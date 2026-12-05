@@ -1,0 +1,588 @@
+{
+  "id": "paladin",
+  "nom": "Paladin",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vêtue d'une armure étincelante sous le soleil, malgré la poussière et la crasse accumulées durant ce long voyage, une humaine pose à terre son épée et son bouclier, puis, sur le corps d'un homme mortellement blessé, elle appose ses mains. Un rayonnement divin s'en échappe, refermant les blessures de l'homme qui ouvre alors les yeux, stupéfait. Accroupis derrière un affleurement rocheux, son manteau noir le rendant quasi invisible dans la nuit, un nain observe une troupe d'orcs fêtant leur dernière victoire. En silence, il s'infiltre dans leur camp et chuchote un serment : deux orcs tombent raide morts avant même d'avoir pu entrevoir sa présence. Sa chevelure couleur argent brillant dans le puits de lumière qui ne semble illuminer que lui, un elfe rit, exultant. Sa lance, comme ses yeux, envoie des éclairs alors qu'il virevolte encore et encore autour d'un géant difforme, jusqu'à ce que sa lumière triomphe de cette hideuse obscurité."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Quelles que soient leurs origines et leurs missions, les paladins sont unis par leur serment de s'opposer aux forces du mal. Qu'il fût prononcé au pied de l'autel d'un dieu en présence d'un prêtre, dans une clairière sacrée devant des esprits de la nature et des êtres-fées, ou bien lors d'un moment de désespoir et de colère avec la mort comme seul témoin, le serment d'un paladin est un lien très puissant. Il est la source d'un pouvoir qui transforme un guerrier dévoué en un champion béni."
+    }
+  ],
+  "traits": [
+    {
+      "id": "creer-un-paladin",
+      "ordre": 1,
+      "code": 99,
+      "titre": "Créer un paladin",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "L'aspect le plus important d'un paladin est la nature sacrée de sa quête. Bien que les caractéristiques du serment n'apparaissent qu'au troisième niveau de la classe, anticipez ce choix en lisant la description de ces serments :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "êtes-vous un serviteur dévoué au bien, loyal aux dieux de la justice et de l'honneur, un chevalier saint dans son armure étincelante parti à l'aventure pour détruire le mal ?",
+            "Êtes-vous un valeureux champion de la Lumière, qui chérit le beau face à l'ombre, un chevalier dont le serment provient d'une tradition encore plus ancienne que les dieux ?",
+            "Ou bien êtes-vous un solitaire aigri, qui a juré de se venger de ceux qui ont répandu le mal, un ange de la mort envoyé par les dieux ou seulement animé d'un besoin de revanche ?",
+            "Comment avez-vous vécu l'appel à devenir un paladin ?",
+            "Avez vous perçu le chuchotement d'un ange ou d'un dieu invisible alors que vous étiez en train de prier ?",
+            "Est-ce qu'un autre paladin a détecté en vous un grand potentiel et a fait de vous un écuyer ?",
+            "Ou bien un terrible événement, la destruction de votre maison par exemple, vous a t'il fait entreprendre votre quête ?",
+            "Peut-être êtes-vous tombé par hasard sur un bosquet sacré ou une enclave elfique cachée et vous avez alors décidé vous-même qu'il fallait protéger ce havre de paix et de beauté. Ou bien dès vos premiers souvenirs, vous avez su que vous répondriez à l'appel du paladinat, un peu comme si vous aviez été envoyé sur le monde avec cet objectif imprégné dans l'âme."
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "En tant que rempart faces aux forces du mal, les paladin sont rarement d'alignement mauvais. Considérez quelle couleur votre alignement donne à votre quête sacrée et comment vous vous comportez face aux dieux et aux mortels. Votre serment et votre alignement peuvent être en harmonie mais votre serment peut aussi représenter un niveau d'exigence que vous n'avez pas encore atteint."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "ordre": 2,
+      "code": 1,
+      "titre": "Base",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "**Dés de vie:** 1d10 par niveau de paladin"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Points de vie au niveau 1 :** 10 + votre modificateur de Constitution"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Armures:** toutes les armures, bouclier / **Armes:** armes courantes, armes de guerre"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Outils:** aucun"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Jets de sauvegarde :** Sagesse, Charisme"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Compétences :** choisissez deux compétences parmi les suivantes : Athlétisme, Intimidation, Médecine, Perspicacité, Persuasion et Religion."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Équipement:**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "(a) une arme de guerre et un bouclier ou(b) deux armes de guerre; (a) cinq javelines ou (b) n'importe quelle arme de corps à corps courante; (a) un paquetage d'ecclésiastique ou (b) un paquetage d'explorateur; une cotte de mailles et un symbole sacré"
+        }
+      ]
+    },
+    {
+      "id": "sens-divin",
+      "ordre": 3,
+      "code": 1,
+      "titre": "Sens divin",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous ressentez le mal comme une odeur nauséabonde, tandis que le bien résonne comme une musique céleste à vos oreilles. Vous pouvez utiliser une action pour mettre vos sens en éveil afin de détecter de telles forces. Jusqu'à la fin de votre prochain tour, vous savez où se trouve tout céleste, fiélon ou mort-vivant qui se trouve dans un rayon de 18 mètres autour de vous et n'est pas caché derrière un abri total. Vous connaissez le type (céleste, fiélon ou mort-vivant) de chaque être dont vous ressentez la présence, mais vous ignorez son identité (le comte Strahd von Zarovich, vampire de son état, par exemple)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Dans le même rayon, vous détectez aussi la présence de tout lieu ou objet qui a été consacré ou profané, comme par exemple avec un sort comme sanctification. Vous pouvez utiliser cette aptitude un nombre de fois égal à 1 + votre modificateur de Charisme. Quand vous terminez un long repos, vous récupérez toutes les utilisations dépensées."
+        }
+      ]
+    },
+    {
+      "id": "imposition-des-mains",
+      "ordre": 4,
+      "code": 1,
+      "titre": "Imposition des mains",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre contact béni peut guérir les blessures. Vous avez un réservoir de pouvoir de guérison qui se remplit quand vous terminez un long repos. Grâce à lui, vous pouvez redonner un nombre de points de vie égalà 5 foisvotre niveau de paladin. Vous pouvez utiliser une action pour toucher une créature et puiser dans votre réserve afin de guérir cette créature en lui rendant un certain nombre de points de vie, qui ne peut pas dépasser le maximum de points restant dans votre réserve."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez aussi puiser 5 points de vie dans cette réserve de guérison pour soigner lavictime d'une maladie ou d'un poison. Vous pouvez guérir plusieurs maladies ou neutraliser plusieurs poisons grâce à une seule imposition des mains, tant que vous payez séparément le prix de chaque acte de soin. Cette aptitude n'a aucun effet sur les morts-vivants ou les créatures artificielles."
+        }
+      ]
+    },
+    {
+      "id": "style-de-combat",
+      "ordre": 5,
+      "code": 2,
+      "titre": "Style de combat",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 2, vous choisissez de vous spécialiser dans un style de combat particulier. Choisissez l'une des options suivantes. Vous ne pouvez pas sélectionner deux fois un même style de combat, mais vous pouvez choisir un autre style plus tard."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**ARMES À DEUX MAINS:**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Quand vous faites 1 ou 2 sur un dé de dégâts pour une attaque avec une arme de corps à corps tenue à deux mains, vous pouvez lancer de nouveau le dé et vous devez conserver ce second résultat, même s'il s'agit encore d'un 1 ou d'un 2. L'arme doit posséder la propriété deux mains ou polyvalente pour que vous puissiez bénéficier de cet avantage."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**DÉFENSE:**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Quand vous portez une armure, vous gagnez un bonus de +1 à votre CA."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**DUEL:**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Quand vous maniez une arme de corps à corps d'une main et aucune autre arme, vous gagnez un bonus de +2 aux jets de dégâts infligés avec cette arme."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**PROTECTION:**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Quand une créature qui se trouve dans votre champ de vision attaque une cible autre que vous qui se trouve dans un rayon de 1,50 mètre, vous pouvez utiliser votre réaction pour imposer un désavantage au jet d'attaque de l'assaillant. Vous devez porter un bouclier pour utiliser cette aptitude."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "***Aptitude optionnelle TASHA***"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**COMBAT EN AVEUGLE:**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous disposez de la vision aveugle sur 3 m. Dans ce rayon, vous « voyez » tout ce qui ne bénéficie pas d'un abri total, même si vous êtes aveuglé ou dans les ténèbres. Vous percevez aussi les créatures invisibles dans ce rayon, sauf celles qui parviennent à se cacher de vous."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "***Aptitude optionnelle TASHA***"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**COMBATTANT BÉNI:**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous apprenez deux sorts mineurs de votre choix issus de la liste du clerc. Ils sont considérés pour vous comme des sorts de paladin et le Charisme est la caractéristique d'incantation associée. Chaque fois vous gagnez un niveau dans cette classe, vous pouvez remplacer l'un de ces sorts mineurs par un autre sort mineur de la liste de sorts de clerc."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "***Aptitude optionnelle TASHA***"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**INTERCEPTION:**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Lorsqu'une créature que vous voyez touche avec une attaque une cible autre que vous située dans un rayon de 1,50 m de vous, vous pouvez jouer votre réaction pour réduire les dégâts subis par la cible de 1d10 + votre bonus de maîtrise (en les réduisant au maximum à 0). Vous devez porter un bouclier ou une arme (courante ou de guerre) pour pouvoir jouer cette réaction."
+        }
+      ]
+    },
+    {
+      "id": "incantation",
+      "ordre": 6,
+      "code": 2,
+      "titre": "Incantation",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "En arrivant au niveau 2, vous avez appris à puiser dans la magie divine grâce à vos méditations et vos prières et vous êtes capable de lancer des sorts comme un clerc."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**PRÉPARER ET LANCER DES SORTS**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour lancer un sort de paladin de niveau 1 ou plus, vous devez dépenser 1 emplacement d'un niveau équivalent ou supérieur. Vous regagnez accès à tous les emplacements dépensés après un long repos. Choisissez dans la liste des sorts que vous pouvez lancer afin de les préparer. Vous choisissez un nombre de sorts de paladin égal à votre modificateur de Charisme + la moitié de votre niveau de paladin (avec un minimum d'un sort). Vous choisissez des sorts que vous pouvez lancer, c'est-à-dire pour lesquels vous possédez au moins un emplacement de niveau équivalent."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Par exemple, paladin de niveau 5, vous avez 4 emplacements de sort de niveau 1 et 2 emplacements de niveau 2. Avec une valeur de Charisme de 14, votre liste de sorts peut compter 4 sorts de niveau 1 ou 2, selon la combinaison de votre choix. Si vous préparez le sort de niveau 1 soin des blessures, vous pouvez le lancer en utilisant un emplacement de sort de niveau 1 ou 2. Vous pouvez changer votre liste de sorts préparés à la fin d'un long repos."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**CARACTÉRISTIQUE D'INCANTATION**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous utilisez le Charisme comme caractéristique d'incantation pour lancer les sorts de paladin car vos pouvoirs découlent de la force de votre conviction. Vous utilisez le Charisme dès qu'un sort de paladin vous demande d'utiliser votre caractéristique d'incantation pour être lancé. En plus de cela, vous utilisez votre modificateur de Charisme quand vous calculez le DD du jet de sauvegarde d'un sort de paladin que vous avez lancé ou quand vous faites une attaque avec un sort."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**DD d'un jet de sauvegarde =** 8 + votre bonus de maîtrise + votre modificateur de Charisme"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Modificateur de sort de combat =** votre bonus de maîtrise + votre modificateur de Charisme"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**FOCALISEUR D'INCANTATION**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez utiliser un symbole sacré (voir le chapitre 5) comme focaliseur d'incantation pour vos sorts de paladin."
+        }
+      ]
+    },
+    {
+      "id": "evolution-du-paladin",
+      "ordre": 7,
+      "code": 15,
+      "titre": "Évolution du paladin",
+      "contenu": [
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "Bonus de maîtrise",
+            "Aptitudes",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "lignes": [
+            [
+              "1",
+              "2",
+              "Sens divin, Imposition des mains",
+              "—",
+              "—",
+              "—",
+              "—",
+              "—"
+            ],
+            [
+              "2",
+              "2",
+              "Style de combat, Incantation, Châtiment divin",
+              "2",
+              "—",
+              "—",
+              "—",
+              "—"
+            ],
+            [
+              "3",
+              "2",
+              "Santé divine, Serment sacré",
+              "3",
+              "—",
+              "—",
+              "—",
+              "—"
+            ],
+            [
+              "4",
+              "2",
+              "Amélioration de caractéristiques",
+              "3",
+              "—",
+              "—",
+              "—",
+              "—"
+            ],
+            [
+              "5",
+              "3",
+              "Attaque supplémentaire",
+              "4",
+              "2",
+              "—",
+              "—",
+              "—"
+            ],
+            [
+              "6",
+              "3",
+              "Aura de protection",
+              "4",
+              "2",
+              "—",
+              "—",
+              "—"
+            ],
+            [
+              "7",
+              "3",
+              "Capacité de serment sacré",
+              "4",
+              "3",
+              "—",
+              "—",
+              "—"
+            ],
+            [
+              "8",
+              "3",
+              "Amélioration de caractéristiques",
+              "4",
+              "3",
+              "—",
+              "—",
+              "—"
+            ],
+            [
+              "9",
+              "4",
+              "-",
+              "4",
+              "3",
+              "2",
+              "—",
+              "—"
+            ],
+            [
+              "10",
+              "4",
+              "Aura de courage",
+              "4",
+              "3",
+              "2",
+              "—",
+              "—"
+            ],
+            [
+              "11",
+              "4",
+              "Châtiment divin amélioré",
+              "4",
+              "3",
+              "3",
+              "—",
+              "—"
+            ],
+            [
+              "12",
+              "4",
+              "Amélioration de caractéristiques",
+              "4",
+              "3",
+              "3",
+              "—",
+              "—"
+            ],
+            [
+              "13",
+              "5",
+              "-",
+              "4",
+              "3",
+              "3",
+              "1",
+              "—"
+            ],
+            [
+              "14",
+              "5",
+              "Contact purifiant",
+              "4",
+              "3",
+              "3",
+              "1",
+              "—"
+            ],
+            [
+              "15",
+              "5",
+              "Capacité de serment sacré",
+              "4",
+              "3",
+              "3",
+              "2",
+              "—"
+            ],
+            [
+              "16",
+              "5",
+              "Amélioration de caractéristiques",
+              "4",
+              "3",
+              "3",
+              "2",
+              "—"
+            ],
+            [
+              "17",
+              "6",
+              "-",
+              "4",
+              "3",
+              "3",
+              "3",
+              "1"
+            ],
+            [
+              "18",
+              "6",
+              "Amélioration d'auras",
+              "4",
+              "3",
+              "3",
+              "3",
+              "1"
+            ],
+            [
+              "19",
+              "6",
+              "Amélioration de caractéristiques",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2"
+            ],
+            [
+              "20",
+              "6",
+              "Capacité de serment sacré",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chatiment-divin",
+      "ordre": 8,
+      "code": 3,
+      "titre": "Châtiment divin",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir d'un iveau 2, quand vous frappez une créature avec une arme de corps à corps, vous pouvez utiliser un emplacement de sort pour infliger des dégâts radiants à cette créature en plus des dégâts normaux de l'arme. Vous infligez 2d8 dégâts supplémentaires si vous utilisez un emplacement de sort de niveau 1, auquel vous ajoutez 1d8 par niveau de sorts supplémentaire jusqu'à un maximum de 5d8. Les dégâts subis sont augmentés d'1d8 supplémentaire si la cible est un mort vivant ou un fiélon."
+        }
+      ]
+    },
+    {
+      "id": "sante-dinine",
+      "ordre": 9,
+      "code": 3,
+      "titre": "Santé dinine",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 3, la magie divine qui vous anime vous immunise contre les maladies."
+        }
+      ]
+    },
+    {
+      "id": "serment-sacre",
+      "ordre": 10,
+      "code": 3,
+      "titre": "Serment sacré",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Quand vous atteignez le niveau 3, vous prêtez un serment qui vous engage à tout jamais. Votre choix vous permet d'accéder à des aptitudes particulières aux niveaux 3, 7, 15 et 20, dont les sorts de serment et la canalisation d'énergie divine."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**SORTS DE SERMENT:**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "À chaque serment est associée une liste de sorts. Vous accédez à ces sorts aux niveaux indiqués dans la description du serment que vous avez choisi. Une fois que vous avez accès à ces sorts, vous les considérez comme préparés en permanence. Les sorts de serments ne sont pas comptabilisés dans le total des sorts que vous préparez ."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**CANALISATION D'ÉNERGIE DIVINE:**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Votre serment permet de canaliser l'énergie divine pour alimenter vos effets magiques. Quand vous l'utilisez, vous choisissez quel effet vous souhaitez produire. Après avoir utilisé une fois cette aptitude, vous devez finir un court repos ou un long repos pour l'utiliser de nouveau. Certains effets impliquent des jets de sauvegarde. Quand vous utilisez un tel effet avec un paladin, utilisez le DD des jets de sauvegarde de vos sorts de paladin."
+        }
+      ]
+    },
+    {
+      "id": "aura-de-protection",
+      "ordre": 11,
+      "code": 4,
+      "titre": "Aura de protection",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 6, quand vous ou une créature amicale qui se trouve dans un rayon de 3 mètres doit faire un jet de sauvegarde, cette créature gagne un bonus à son jet de sauvegarde égal à votre modificateur de Charisme (avec un bonus minimum de +l). Vous devez être conscient pour que ce bonus soit pris en compte. Au niveau 18, le rayon de cette aura atteint 9 mètres."
+        }
+      ]
+    },
+    {
+      "id": "aura-de-courage",
+      "ordre": 12,
+      "code": 5,
+      "titre": "Aura de courage",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 10, vous, ainsi que toute créature amicale qui se trouve à 3 mètres de vous, ne pouvez être terrorisé tant que vous êtes conscient. Au niveau 18, le rayon de cette aura atteint 9 mètres."
+        }
+      ]
+    },
+    {
+      "id": "chatiment-divin-ameliore",
+      "ordre": 13,
+      "code": 6,
+      "titre": "Châtiment divin amélioré",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 11, vous débordez d'une telle puissance vertueuse que tous les coups que vous portez avec vos armes de corps à corps sont imprégnés d'énergie divine. Quand vous touchez une créature avec une arme de corps à corps, elle subit 1d8 dégâts radiants supplémentaires. Si vous utilisez aussi votre aptitude châtiment divin lors de l'attaque, vous additionnez ces dégâts aux dégâts supplémentaires de votre châtiment divin."
+        }
+      ]
+    },
+    {
+      "id": "contact-purifiant",
+      "ordre": 14,
+      "code": 7,
+      "titre": "Contact purifiant",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 14, vous pouvez utiliser votre action pour mettre fin à un sort qui vous affecte ou qui affecte une créature consentante que vous touchez. Vous pouvez utiliser cette aptitude un nombre de fois égal à votre modificateur de Charisme (avec un minimum d'une fois). Vous récupérez les utilisations dépensées dès que vous terminez un long repos"
+        }
+      ]
+    },
+    {
+      "id": "reapprovisionnement-divin",
+      "ordre": 15,
+      "code": 8,
+      "titre": "Réapprovisionnement divin",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "***Aptitude optionnelle TASHA***"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez dépenser une utilisation de votre Conduit divin pour alimenter vos sorts. Par une action bonus, vous touchez votre symbole sacré en adressant une prière pour récupérer un emplacement de sort dépensé, dont le niveau ne peut être supérieur à la moitié de votre bonus de maîtrise (arrondi au supérieur)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le nombre de fois que vous pouvez recourir à cette aptitude dépend du niveau que vous avez atteint dans cette classe : une fois au niveau 3, deux fois au niveau 7, trois fois au niveau 15. Vous récupérez ce quota en terminant un repos long."
+        }
+      ]
+    }
+  ]
+}

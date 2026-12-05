@@ -1,0 +1,294 @@
+{
+  "id": "aubelame",
+  "nom": "Aubelame",
+  "classe": null,
+  "niveaux": [
+    3,
+    9,
+    13,
+    17
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Même l'Ordre du Soleil Immortel a besoin de ceux qui sont prêts à se salir les mains et à ternir leur honneur au service de ce qui doit être fait."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les Lames de l'Aube sont des roublards dévots, puisant leur pouvoir divin de Khors pour frapper comme un rayon soudain de soleil brûlant dans l'obscurité."
+    }
+  ],
+  "traits": [
+    {
+      "id": "incantations",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Incantations",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 3, lorsque vous choisissez cet archétype, vous gagner la capacité de lancer des sorts"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Emplacements de sorts.** La table ci-dessous montre de combien d'emplacements de sorts vous disposez pour lancer vos sorts de Clerc de niveau 1 et supérieur. Pour lancer un de ces sorts, vous devez dépenser un emplacement du niveau du sort ou supérieur. Vous regagnez tous les emplacements de sorts dépensés lorsque vous terminez un repos long."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Sorts connus du niveau 1 et supérieur.** Vous connaissez trois sorts de Clerc de niveau 1 de votre choix. La colonne Sorts connus indique à quel niveau vous apprenez plus de sorts de clerc de niveau 1 ou plus élevé."
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niv",
+            "Sorts mineurs",
+            "Sorts connus",
+            "Slots Niv1",
+            "Slots Niv2",
+            "Slots Niv3",
+            "Slots Niv4"
+          ],
+          "lignes": [
+            [
+              "3",
+              "2",
+              "3",
+              "2",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "4",
+              "2",
+              "4",
+              "3",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "5",
+              "2",
+              "4",
+              "3",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "6",
+              "2",
+              "4",
+              "3",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "7",
+              "2",
+              "5",
+              "4",
+              "2",
+              "-",
+              "-"
+            ],
+            [
+              "8",
+              "2",
+              "6",
+              "4",
+              "2",
+              "-",
+              "-"
+            ],
+            [
+              "9",
+              "2",
+              "6",
+              "4",
+              "2",
+              "-",
+              "-"
+            ],
+            [
+              "10",
+              "3",
+              "7",
+              "4",
+              "3",
+              "-",
+              "-"
+            ],
+            [
+              "11",
+              "3",
+              "8",
+              "4",
+              "3",
+              "-",
+              "-"
+            ],
+            [
+              "12",
+              "3",
+              "8",
+              "4",
+              "3",
+              "-",
+              "-"
+            ],
+            [
+              "13",
+              "3",
+              "9",
+              "4",
+              "3",
+              "2",
+              "-"
+            ],
+            [
+              "14",
+              "3",
+              "10",
+              "4",
+              "3",
+              "2",
+              "-"
+            ],
+            [
+              "15",
+              "3",
+              "10",
+              "4",
+              "3",
+              "2",
+              "-"
+            ],
+            [
+              "16",
+              "3",
+              "11",
+              "4",
+              "3",
+              "3",
+              "-"
+            ],
+            [
+              "17",
+              "3",
+              "11",
+              "4",
+              "3",
+              "3",
+              "-"
+            ],
+            [
+              "18",
+              "3",
+              "11",
+              "4",
+              "3",
+              "3",
+              "-"
+            ],
+            [
+              "19",
+              "3",
+              "12",
+              "4",
+              "3",
+              "3",
+              "1"
+            ],
+            [
+              "20",
+              "3",
+              "13",
+              "4",
+              "3",
+              "3",
+              "1"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yeux-de-l-aube",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Yeux de l'aube",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 3 également, vous gagnez la vision dans le noir dans un rayon de 9 mètres. Si vous avez déjà la vision dans le noir, la portée augmente de 9 mètres."
+        }
+      ]
+    },
+    {
+      "id": "frappe-de-l-aube",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 3,
+      "titre": "Frappe de l'aube",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 3, lorsque vous infligez des dégâts avec votre attaque sournoise, vous pouvez transformer par magie les dégâts supplémentaires infligés en dégâts radiants. Lorsque vous infligez une attaque sournoise radiante à un mort-vivant ou à une créature de l'ombre, vous infligez 1d6 dégâts radiants supplémentaires"
+        }
+      ]
+    },
+    {
+      "id": "renfort-de-la-lumiere",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 9,
+      "titre": "Renfort de la lumière",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 9, si vous réduisez un ennemi à 0 points de vie avec des dégâts radiants, choisissez l'une des options suivantes :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Vous gagnez des points de vie temporaires égaux à deux fois votre niveau de roublard.",
+            "Vous mettez fin à un état qui vous affecte. L'état peut être aveuglé, assourdi ou empoisonné.",
+            "Vous mettez fin à une malédiction qui vous affecte.",
+            "Vous mettez fin à une maladie qui vous affecte."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "illumination-soudaine",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 13,
+      "titre": "Illumination soudaine",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "A partir du niveau 13, lorsque vous faites un test de caractéristique, vous pouvez dépenser un emplacement de sort pour gagner un bonus au test égal à deux fois le niveau de l'emplacement dépensé."
+        }
+      ]
+    },
+    {
+      "id": "aube-ardente",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 17,
+      "titre": "Aube ardente",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 17, lorsque vous infligez une attaque sournoise radiante (en utilisant votre capacité Frappe de l'aube) à une créature qui ne peut pas vous voir, cette dernière doit effectuer un jet de sauvegarde de Constitution contre votre DD de sauvegarde de sorts. En cas d'échec, la créature subit 10d6 dégâts radiants et ne peut pas regagner de points de vie avant le début de votre prochain tour. Une fois qu'une créature a subi des dégâts au travers de cette capacité, elle est immunisée contre votre Aube ardente pendant 24 heures."
+        }
+      ]
+    }
+  ]
+}

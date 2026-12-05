@@ -1,0 +1,57 @@
+{
+  "id": "hadozi",
+  "nom": "Hadozi",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les hadozis sont un peuple aux traits simiens qui s'est depuis longtemps adapté pour vivre parmi les grands arbres de leur monde natal."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Ce sont des grimpeurs naturels, avec des pieds aussi adroits que leurs mains, au point même d'avoir des pouces opposables. Des membranes de peau pendent librement de leurs bras et de leurs jambes. Lorsqu'elles sont tendues, ces membranes permettent à un hadozi de planer temporairement."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les premiers hadozis étaient chassés par de grands prédateurs naturels. Pour survivre dans cet environnement hostile, ils ont développé un sens instinctif de la communauté. Aujourd'hui, ce même instinct oblige de nombreux hadozis à cultiver des amitiés, sachant que le nombre signifie la sécurité."
+    }
+  ],
+  "augmentation_caracteristiques": null,
+  "age": null,
+  "alignement": null,
+  "taille": "Votre taille est Moyenne (M) ou Petite (P). Vous choisissez la taille lorsque vous sélectionnez cette race.",
+  "vitesse": "Votre vitesse de base est de 9 mètres et vous avez une vitesse d'escalade égale à votre vitesse de base.",
+  "langues": null,
+  "type_creature": "Vous êtes un humanoïde.",
+  "traits": [
+    {
+      "id": "pieds-adroits",
+      "ordre": 1,
+      "titre": "Pieds adroits",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez effectuer l'action Utiliser un objet en tant qu'action bonus."
+        }
+      ]
+    },
+    {
+      "id": "planer",
+      "ordre": 2,
+      "titre": "Planer",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Si vous n'êtes pas incapable d'agir et ne portez pas d'armure lourde, vous pouvez étendre les membranes de votre peau et planer. Ce faisant, vous pouvez effectuer les manoeuvres aériennes suivantes :"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous tombez, vous pouvez vous déplacer de 1,50 mètre horizontalement pour chaque 30 cm de chute."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Si vous devez subir des dégâts suite à une chute, vous pouvez utiliser votre réaction pour réduire les dégâts de la chute à 0."
+        }
+      ]
+    }
+  ]
+}

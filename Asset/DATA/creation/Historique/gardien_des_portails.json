@@ -1,0 +1,28 @@
+{
+  "id": "gardien_des_portails",
+  "nom": "Gardien des portails",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vous avez été exposé à la magie d'un autre plan, qui a marqué votre âme à jamais. Vous maîtrisez des langues étrangères et résistez à des éléments surnaturels. Votre connexion aux plans extérieurs vous donne des capacités uniques. Vous êtes un pont entre les mondes, gardien des seuils interdimensionnels."
+    }
+  ],
+  "competences": "Persuasion, Survie",
+  "outils": null,
+  "langues": "Deux langues au choix",
+  "equipement": null,
+  "traits": [
+    {
+      "id": "infusion-des-plans",
+      "ordre": 1,
+      "code": 3,
+      "titre": "Infusion des plans",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Résistance à un type de dégât et capacité de lancer un sort mineur, selon le type de plan choisi."
+        }
+      ]
+    }
+  ]
+}

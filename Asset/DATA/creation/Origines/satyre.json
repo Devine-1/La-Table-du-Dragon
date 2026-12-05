@@ -1,0 +1,71 @@
+{
+  "id": "satyre",
+  "nom": "Satyre",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les satyres, également appelés faunes ou le Peuple Libre, étaient des créatures féeriques qui prenaient plaisir à chanter, danser, festoyer et se livrer à la débauche."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les satyres ressemblaient à des humanoïdes masculins de constitution robuste, avec la partie inférieure du corps et les jambes couvertes de fourrure, ainsi que des sabots fendus semblables à ceux d'une chèvre. De même, des cornes caprines ornaient leur tête ; celles-ci variaient en forme et en taille, allant de petites excroissances à de grandes cornes recourbées semblables à celles d'un bélier. Ils étaient généralement pourvus de pilosité faciale et d'une chevelure sauvage et bouclée, de longueur variable. Les satyres plus jeunes avaient tendance à garder les cheveux courts, tandis que les plus âgés les laissaient pousser jusqu'à leurs épaules."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les satyres étaient bien connus pour leur curiosité et leur hédonisme extrême. Ils étaient prêts à tout pour satisfaire leurs désirs, se souciant peu des conséquences de leurs actes, et entraînaient souvent d'autres créatures dans leurs excès."
+    }
+  ],
+  "augmentation_caracteristiques": null,
+  "age": null,
+  "alignement": null,
+  "taille": "Votre taille est Moyenne (M).",
+  "vitesse": "Votre vitesse de base est de 10,5 mètres",
+  "langues": null,
+  "type_creature": "Vous êtes une fée.",
+  "traits": [
+    {
+      "id": "cabrioles",
+      "ordre": 1,
+      "titre": "Cabrioles",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Chaque fois que vous effectuez un saut en longueur ou en hauteur, y compris sans élan, vous pouvez jeter un d8, multiplier le résultat par 30 et ajouter ce total en centimètres à la distance couverte. Cette distance supplémentaire coûte du déplacement selon la règle normale."
+        }
+      ]
+    },
+    {
+      "id": "coup-de-belier",
+      "ordre": 2,
+      "titre": "Coup de bélier",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez vous servir de votre tête pour effectuer des attaques à mains nues. Si vous touchez avec une telle attaque, vous ijnfligez des dégâts contondants égaux à 1d6 + votre modificateur de Force, au lieu des dégâts contondants normalement associés aux attaques à mains nues"
+        }
+      ]
+    },
+    {
+      "id": "noceur",
+      "ordre": 3,
+      "titre": "Noceur",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Incarnation des réjouissances en tout genre, vous disposez de la maîtrise des compétences Persuasion et Représentation, ainsi que celle de l'instrument de musique de votre choix"
+        }
+      ]
+    },
+    {
+      "id": "resistance-a-la-magie",
+      "ordre": 4,
+      "titre": "Résistance à la magie",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous êtes avantagé aux jets de sauvegarde contre les sorts"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,400 @@
+{
+  "id": "barbare",
+  "nom": "Barbare",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Drapé de fourrure et portant une hache, un humain tribal de haute taille marche à grandes enjambées à travers le blizzard. Riant aux éclats, il charge le géant du givre qui a osé s'en prendre au troupeau de son clan. Une demi-orc grogne férocement contre le dernier adversaire qui a voulu remettre en cause son autorité sur la tribu, prête à lui briser le cou comme elle l'a fait avec les six précédents. L'écume aux lèvres, un nain balance son casque dans le visage d'un premier ennemi drow puis, se retournant, envoie sa cubitière dans le ventre d'un second."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Ces barbares, bien que différents, ont en commun leur rage : un déchaînement de fureur, inextinguible et irraisonné. Bien plus qu'une émotion passagère, leur colère est celle d'un féroce prédateur acculé, l'assaut implacable de la tempête, le tumulte d'une mer démontée. Pour certains, leur rage est le fruit d'une communion avec de fiers esprits animaux. D'autres la puisent d'une réserve trouble de colère contre ce monde de souffrance. Mais pour tous, la rage est une force qui n'alimente pas que leur frénésie guerrière. Elle leur donne aussi des réflexes, une résistance et des prouesses physiques incroyables."
+    }
+  ],
+  "traits": [
+    {
+      "id": "creer-un-barbare",
+      "ordre": 1,
+      "code": 99,
+      "titre": "Créer un barbare",
+      "contenu": [
+        {
+          "type": "liste",
+          "elements": [
+            "Lorsque vous créez un barbare, réfléchissez d'où il vient et quelle est sa place dans le monde. Discutez avec votre MD afin de lui trouver une origine appropriée.",
+            "Venez-vous d'une contrée éloignée faisant de vous un étranger dans la campagne ?",
+            "Ou bien cette même campagne se déroule t-elle dans une rude région frontalière où les barbares sont communs ?",
+            "Qu'est-ce qui vous a poussé à devenir aventurier ? Avez vous été séduit par la certitude de devenir riche dans les pays régis par les lois ?",
+            "Avez-vous joint vos forces avec les soldats de ces mêmes pays afin de repousser une menace commune ?",
+            "Est-ce que des monstres ou une horde étrangère vous ont contraint à l'exil ?",
+            "Vous étiez peut-être un prisonnier de guerre, conduit enchaîné dans les pays « civilisés » et qui tente de regagner sa liberté à tout prix. Ou peut-être avez vous été banni de votre peuple suite à un crime que vous avez commis, un tabou que vous avez brisé ou une révolte qui vous a déchu de votre autorité."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rage",
+      "ordre": 2,
+      "code": 1,
+      "titre": "Rage",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Quand vous vous trouvez au cœur de la bataille, vous êtes animé d'une férocité animale. Lors de votre tour, vous pouvez utiliser une action bonus pour être pris de rage. Tant que vous êtes enragé et si vous ne portez pas d'armure lourde, vous bénéficiez des avantages suivants:"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Vous êtes avantagé sur les tests de Force et les jets de sauvegarde de Force.",
+            "Quand vous portez une attaque basée sur la Force avec une arme de corps à corps, vous gagnez un bonus au jet de dégâts. Ce bonus augmente en même temps que votre niveau de barbare",
+            "Vous devenez résistant aux dégâts contondants, perforants et tranchants. Par contre, tant que vous êtes enragé, vous ne pouvez pas lancer de sorts ni vous concentrer sur des sorts, même si vous"
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**en avez normalement la capacité.** Votre rage dure 1 minute. Cet état prend fin plus tôt si vous êtes assommé ou si votre tour se termine et que vous n'avez pas attaqué de créature hostile ni subi de dégât depuis la fin de votre dernier tour."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez aussi utiliser une action bonus pour mettre fin à votre rage pendant votre tour. Une fois que vous êtes entré en état de rage le nombre de fois permis par votre niveau, vous devez terminer un long repos avant de pouvoir entrer en rage de nouveau."
+        }
+      ]
+    },
+    {
+      "id": "evolution-du-barbare",
+      "ordre": 3,
+      "code": 15,
+      "titre": "Évolution du barbare",
+      "contenu": [
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "BM",
+            "Aptitudes",
+            "Rages",
+            "Dégâts de rage"
+          ],
+          "lignes": [
+            [
+              "1",
+              "2",
+              "Rage, Dégense sans armure",
+              "2",
+              "2"
+            ],
+            [
+              "2",
+              "2",
+              "Attaque téméraire, Sens du danger",
+              "2",
+              "2"
+            ],
+            [
+              "3",
+              "2",
+              "Voie primitive",
+              "3",
+              "2"
+            ],
+            [
+              "4",
+              "2",
+              "Amélioration de caractéristiques",
+              "3",
+              "2"
+            ],
+            [
+              "5",
+              "3",
+              "Attaque supplémentaire, Déplacement rapide",
+              "3",
+              "2"
+            ],
+            [
+              "6",
+              "3",
+              "Capacité de voie",
+              "4",
+              "2"
+            ],
+            [
+              "7",
+              "3",
+              "Instinct sauvage",
+              "4",
+              "2"
+            ],
+            [
+              "8",
+              "3",
+              "Amélioration de caractéristiques",
+              "4",
+              "2"
+            ],
+            [
+              "9",
+              "4",
+              "Critique brutal (1dé)",
+              "4",
+              "3"
+            ],
+            [
+              "10",
+              "4",
+              "Capacité de voie",
+              "4",
+              "3"
+            ],
+            [
+              "11",
+              "4",
+              "Rage implacable",
+              "4",
+              "3"
+            ],
+            [
+              "12",
+              "4",
+              "Amélioration de caractéristiques",
+              "5",
+              "3"
+            ],
+            [
+              "13",
+              "5",
+              "Critique brutal (2 dés)",
+              "5",
+              "3"
+            ],
+            [
+              "14",
+              "5",
+              "Capacité de voie",
+              "5",
+              "3"
+            ],
+            [
+              "15",
+              "5",
+              "Rage persistante",
+              "5",
+              "3"
+            ],
+            [
+              "16",
+              "5",
+              "Amélioration de caractéristiques",
+              "5",
+              "4"
+            ],
+            [
+              "17",
+              "6",
+              "Critique brutal (3 dés)",
+              "6",
+              "4"
+            ],
+            [
+              "18",
+              "6",
+              "Puissance indomptable",
+              "6",
+              "4"
+            ],
+            [
+              "19",
+              "6",
+              "Amélioration de caractéristiques",
+              "6",
+              "4"
+            ],
+            [
+              "20",
+              "6",
+              "Champion primitif",
+              "Illimité",
+              "4"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defense-sans-armure",
+      "ordre": 4,
+      "code": 2,
+      "titre": "Défense sans armure",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Tant que vous ne portez pas d'armure, votre classe d'armure est égale à 10 + votre modificateur de Dextérité + votre modificateur de Constitution. Vous bénéficiez quand même de cette aptitude si vous utilisez un bouclier."
+        }
+      ]
+    },
+    {
+      "id": "attaque-temeraire",
+      "ordre": 5,
+      "code": 3,
+      "titre": "Attaque téméraire",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 2, vous pouvez abandonner toute volonté de vous défendre pour attaquer avec une férocité désespérée. Lors de votre tour, quand vous faites votre première attaque, vous pouvez décider d'attaquer avec témérité. Vous êtes alors avantagé sur tous les jets d'attaque de corps à corps basés sur la Force pendant ce tour, mais les attaques dirigées contre vous sont toutes avantagées jusqu'à votre prochain tour."
+        }
+      ]
+    },
+    {
+      "id": "sens-du-danger",
+      "ordre": 6,
+      "code": 3,
+      "titre": "Sens du danger",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Quand vous atteignez le niveau 2, vous développez un don surnaturel pour remarquer quand quelque chose ne va pas autour de vous, ce qui vous donne un temps d'avance pour tenter d'esquiver un danger. Vous êtes avantagé sur vos jets de sauvegarde de Dextérité contre les dangers que vous pouvez voir, comme les pièges et les sorts. Pour pouvoir bénéficier de cette aptitude, vous ne devez pas être aveuglé, assourdi ou neutralisé."
+        }
+      ]
+    },
+    {
+      "id": "voie-primitive",
+      "ordre": 7,
+      "code": 5,
+      "titre": "Voie primitive",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 3, vous choisissez une voie qui façonne la nature de votre rage. Choisissez la Voie du berserker, la Voie du guerrier Totem, ou une autre voie."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Votre choix vous confère des capacités aux niveaux 3, 6, 10 et 14."
+        }
+      ]
+    },
+    {
+      "id": "savoir-primal",
+      "ordre": 8,
+      "code": 15,
+      "titre": "Savoir primal",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "***Aptitude optionnelle TASHA***"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous atteignez le niveau 3, puis encore au niveau 10, vous recevez la maîtrise d'une compétence de votre choix parmi la liste des compétences accessibles aux barbares de niveau 1."
+        }
+      ]
+    },
+    {
+      "id": "bond-instinctif",
+      "ordre": 9,
+      "code": 15,
+      "titre": "Bond instinctif",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "***Aptitude optionnelle TASHA***"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Dans le cadre de l'action bonus entreprise pour entrer en rage, vous pouvez vous déplacer jusqu'à la moitié de votre vitesse."
+        }
+      ]
+    },
+    {
+      "id": "instinct-sauvage",
+      "ordre": 10,
+      "code": 8,
+      "titre": "Instinct sauvage",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 7, votre instinct devient si affûté que vous avez l'avantage aux jets d'initiative."
+        }
+      ]
+    },
+    {
+      "id": "sens-du-danger-ameliore",
+      "ordre": 11,
+      "code": 9,
+      "titre": "Sens du danger amélioré",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 7, votre instinct s'est affiné au point que vous êtes avantagé sur vosjets d'initiative."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "De plus, si vous êtes surpris au début d'un combat mais que vous n'êtes pas neutralisé, vous avez la possibilité d'agir normalement pendant votre premier tour, mais seulement si vous le commencez en devenant enragé."
+        }
+      ]
+    },
+    {
+      "id": "critique-brutal",
+      "ordre": 12,
+      "code": 10,
+      "titre": "Critique brutal",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 9, vous pouvez lancer un dé de dégâts additionnel quand vous déterminez les dégâts supplémentaires causés par un coup critique lors d'une attaque de corps à corps."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 13, vous lancez deux dés additionnels et, à partir du niveau 17, trois dés."
+        }
+      ]
+    },
+    {
+      "id": "rage-implacable",
+      "ordre": 13,
+      "code": 11,
+      "titre": "Rage implacable",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 11, votre rage vous permet de continuer à combattre même quand vous êtes grièvement blessé. Si vous êtes enragé et tombez à 0 point de vie en combat, mais que vous ne mourrez pas sur-le-champ, vous pouvez faire un jet de sauvegarde de Constitution DD 10. Si vous réussissez, vous conservez 1 point de vie. Par la suite, à chaque fois que vous utilisez cette aptitude, le DD augmente de 5. Il revient à 10 après un court ou un long repos."
+        }
+      ]
+    },
+    {
+      "id": "rage-ininterrompue",
+      "ordre": 14,
+      "code": 12,
+      "titre": "Rage ininterrompue",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 15, vous êtes habité d'une telle rage qu'elle prend fin prématurément uniquement si vous perdez conscience ou si vous choisissez d'y mettre fin."
+        }
+      ]
+    },
+    {
+      "id": "puissance-indomptable",
+      "ordre": 15,
+      "code": 13,
+      "titre": "Puissance indomptable",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 18, si le total que vous obtenez à un test de Force est moins élevé que votre valeur de Force, vous pouvez utiliser votre valeur de Force à la place du résultat du test."
+        }
+      ]
+    },
+    {
+      "id": "champion-primitif",
+      "ordre": 16,
+      "code": 14,
+      "titre": "Champion primitif",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 20, vous devenez une véritable incarnation de la puissance des étendues sauvages. Vos valeurs de Force et de Constitution augmentent de 4. Le maximum que vous pouvez atteindre pour ces caractéristiques est maintenant de 24."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "criminel",
+  "nom": "Criminel",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Membre d'une organisation criminelle, vous avez une spécialité précise dans l'illégalité. Votre contact dans la pègre vous permet d'échanger des informations sur de longues distances. Vous maîtrisez les techniques du vol, de l'effraction ou de l'intimidation. La loi est un obstacle que vous contournez habilement."
+    }
+  ],
+  "competences": "Discrétion, Tromperie",
+  "outils": "un type de jeu, outils de voleur",
+  "langues": null,
+  "equipement": "un pied-de-biche, des vêtements communs sombres avec une capuche et une bourse contenant 15 po.",
+  "traits": [
+    {
+      "id": "specialite-criminelle",
+      "ordre": 1,
+      "code": 4,
+      "titre": "Spécialité criminelle",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Il existe de nombreuses sortes de criminels, et au sein d'une guilde de voleurs ou d'une organisation criminelle similaire, chaque membre a sa spécialité propre. Même les criminels qui opèrent en dehors de ces organisations ont des préférences marquées pour certains types de crimes. Choisissez ou tirez au hasard le rôle que vous avez joué dans votre vie criminelle."
+        }
+      ]
+    },
+    {
+      "id": "accointances-avec-la-pegre",
+      "ordre": 2,
+      "code": 6,
+      "titre": "Accointances avec la pègre",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez un contact fiable et digne de confiance qui agit comme votre agent de liaison avec un réseau d'autres criminels. Vous savez comment envoyer et recevoir des messages via votre contact, même sur de grandes distances. Concrètement, vous connaissez les messagers locaux, les maîtres de caravanes corrompus et les marins miteux qui peuvent délivrer des messages pour vous."
+        }
+      ]
+    }
+  ]
+}

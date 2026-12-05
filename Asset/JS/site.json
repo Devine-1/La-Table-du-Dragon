@@ -1,0 +1,49 @@
+{
+  "version": "V2.0",
+  "date": "01/01/2027",
+  "accueil": {
+    "nom": "Fiche de personnage",
+    "href": "index.html"
+  },
+  "navigation": [
+    {
+      "nom": "Grimoire du mage dément",
+      "href": "Grimoire.html"
+    },
+    {
+      "nom": "Carte",
+      "href": "carte_interactive.html"
+    },
+    {
+      "nom": "Le matos des pégu",
+      "href": "Matos.html"
+    },
+    {
+      "nom": "Élixir du dragon fringant",
+      "href": "elixirs.html"
+    },
+    {
+      "nom": "Le Bazar d'Adhraal",
+      "href": "Objets_Magique.html"
+    },
+    {
+      "nom": "Familier",
+      "href": "familier.html",
+      "selon": "Asset/DATA/Familier/familier.json"
+    },
+    {
+      "nom": "Compendium",
+      "href": "Compendium.html"
+    },
+    {
+      "nom": "Forge au monstre",
+      "href": "Monstre.html"
+    }
+  ],
+  "legal": [
+    "Dungeons & Dragons® est une marque de Wizards of the Coast LLC.",
+    "Ce projet est un outil de fan non officiel et sans affiliation avec Wizards of the Coast.",
+    "© 2027 Devine - Projet communautaire francophone pour Dungeons & Dragons®"
+  ],
+  "_aide": "Lu par Asset/JS/entete.js sur toutes les pages. accueil = bouton central, toujours au même endroit (retour à la fiche). navigation = un bouton par page, même ordre partout ; href vide = page à venir (bouton grisé). legal = mentions légales affichées en bas de la fiche (un paragraphe par ligne). selon (facultatif, sur un bouton de navigation) = chemin d'un JSON dont 'selon' et 'bouton' donnent le libellé du bouton d'après la classe / sous-classe du personnage enregistré (ex. Forme sauvage, Compagnon, Défenseur d'acier)."
+}

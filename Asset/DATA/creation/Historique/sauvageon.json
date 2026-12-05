@@ -1,0 +1,85 @@
+{
+  "id": "sauvageon",
+  "nom": "Sauvageon",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vous avez grandi loin de la civilisation, entre les bois et les montagnes. Votre mémoire des territoires et votre sens de l'orientation sont légendaires. Vous savez trouver nourriture et eau pour vous et vos compagnons. Le monde sauvage est votre domaine et vous en êtes le maître."
+    }
+  ],
+  "competences": "Athlétisme, Survie",
+  "outils": "un type d'instrument de musique",
+  "langues": "Une langue au choix",
+  "equipement": "un bâton, un piège à mâchoires, un trophée d'animal que vous avez tué, des vêtements de voyage et une bourse contenant 10 po.",
+  "traits": [
+    {
+      "id": "origine",
+      "ordre": 1,
+      "code": 5,
+      "titre": "Origine",
+      "contenu": [
+        {
+          "type": "tableau",
+          "colonnes": [
+            "1D10",
+            "Origine"
+          ],
+          "lignes": [
+            [
+              "1",
+              "Forestier"
+            ],
+            [
+              "2",
+              "Trappeur"
+            ],
+            [
+              "3",
+              "Colon"
+            ],
+            [
+              "4",
+              "Guide"
+            ],
+            [
+              "5",
+              "Exilé ou paria"
+            ],
+            [
+              "6",
+              "Chasseur de prime"
+            ],
+            [
+              "7",
+              "Pèlerin"
+            ],
+            [
+              "8",
+              "Nomade tribal"
+            ],
+            [
+              "9",
+              "Chasseur"
+            ],
+            [
+              "10",
+              "Pillard tribal"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eternel-vagabond",
+      "ordre": 2,
+      "code": 6,
+      "titre": "Éternel vagabond",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez une excellente mémoire en ce qui concerne les cartes et la géographie, et vous pouvez toujours vous rappeler de la configuration générale d'un terrain, d'une agglomération ou d'autres agencements autour de vous. De plus, vous pouvez trouver de la nourriture et de l'eau fraîche pour vous même et jusqu'à 5 autres personnes chaque jour, à condition que la terre offre des baies, du petit gibier, de l'eau, etc."
+        }
+      ]
+    }
+  ]
+}

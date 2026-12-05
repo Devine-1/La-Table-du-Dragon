@@ -1,0 +1,28 @@
+{
+  "id": "gardien_tribal",
+  "nom": "Gardien tribal",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Protecteur spirituel de votre peuple, vous êtes lié à un esprit animal qui veille sur vous. Les bêtes sauvages vous respectent et la nature vous guide toujours. Votre amulette sacrée et votre instrument tribal témoignent de votre appartenance. Vous incarnez la puissance primitive des anciens."
+    }
+  ],
+  "competences": "Perspicacité, Survie.",
+  "outils": "Véhicules (terrestres), un instrument de musique au choix.",
+  "langues": "Une langue au choix.",
+  "equipement": "Sac contenant une tente et une couverture, bâton de marche, tenue de voyage grossiers, instrument de musique de votre tribu, amulette à l'effigie de votre gardien spirituel, sacoche contenant des pierres précieuses ou des fragments d'ivoire pour une valeur de 10 po",
+  "traits": [
+    {
+      "id": "esprit-protecteur",
+      "ordre": 1,
+      "code": 5,
+      "titre": "Esprit protecteur",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez un gardien spirituel qui vous suit, invisible, et vous aide parfois. Il incarne la puissance naturelle et animale. Les animaux vous sont rarement hostiles, à moins que vous les menaciez. Au pire ils préfèrent vous éviter. Quand un animal sauvage se présente, il ne prend que rarement la peine de s'enfuir et ne vous agresse que dans des cas extrêmes. De plus, vous êtes toujours capable de retrouver votre chemin en pleine nature."
+        }
+      ]
+    }
+  ]
+}

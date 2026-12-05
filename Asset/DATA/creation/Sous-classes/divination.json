@@ -1,0 +1,84 @@
+{
+  "id": "divination",
+  "nom": "Divination",
+  "classe": null,
+  "niveaux": [
+    2,
+    6,
+    10,
+    14
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les conseils d'un devin sont recherchés par la royauté comme par les roturiers, car tous cherchent à comprendre le passé, le présent et le futur. En tant que devin, vous vous efforcez de retirer les voiles de l'espace, du temps et de la conscience, afin de pouvoir voir clairement. Vous travaillez à maîtriser les sorts de discernement, de visualisation à distance, de connaissance surnaturelle et de prévoyance."
+    }
+  ],
+  "traits": [
+    {
+      "id": "devin-erudit",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 2,
+      "titre": "Devin érudit",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 2, lorsque vous choisissez cette école, l'or et le temps que vous devez dépenser pour copier un sort de divination dans votre grimoire est divisé par deux."
+        }
+      ]
+    },
+    {
+      "id": "presage",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 2,
+      "titre": "Présage",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 2, des aperçus du futur commencent à germer dans votre conscience. Lorsque vous terminez un repos long, lancez deux d20 et notez les résultats. Vous pouvez remplacer n'importe quel jet d'attaque, de sauvegarde ou de caractéristique, qu'il soit lancé par vous ou par une créature que vous pouvez voir, par l'un de ces jets anticipés. Vous devez choisir de faire cela avant de lancer le dé, et vous ne pouvez remplacer qu'un seul jet par tour. Chaque jet anticipé ne peut être utilisé qu'une seule fois. Lorsque vous terminez un repos long, vous perdez tous les jets anticipés non-utilisés."
+        }
+      ]
+    },
+    {
+      "id": "divination-experte",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 6,
+      "titre": "Divination experte",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 6, lancer des sorts de divination vous devient si facile que vous ne dépensez qu'une fraction de vos efforts pour cela. Lorsque vous lancez un sort de divination de niveau 2 ou plus, en utilisant un emplacement de sort, vous récupérez un emplacement de sort dépensé. L'emplacement que vous regagnez doit être d'un niveau inférieur au sort que vous venez de lancer et ne peut pas être d'un niveau supérieur à 5."
+        }
+      ]
+    },
+    {
+      "id": "troisieme-oeil",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 10,
+      "titre": "Troisième oeil",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 10, vous pouvez utiliser votre action pour augmenter vos pouvoirs de perception. Dans ce cas, choisissez l'un des avantages suivants, lequel dure jusqu'à ce que vous soyez incapable d'agir ou que vous preniez un repos, court ou long. Vous ne pouvez pas utiliser de nouveau cette capacité jusqu'à ce que vous terminiez un repos.Compréhension supérieure. Vous pouvez lire toutes les langues.Vision dans le noir. Vous gagnez vision dans le noir à 18 mètres.Vision éthérée. Vous pouvez voir dans le plan éthéré dans un rayon de 18 mètres autour de vous.Voir l'invisible. Vous pouvez voir les créatures et les objets invisibles dans un rayon de 3 mètres autour de vous et dans votre ligne de mire."
+        }
+      ]
+    },
+    {
+      "id": "presage-superieur",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 14,
+      "titre": "Présage supérieur",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 14, les visions de vos rêves s'intensifient et brossent un tableau plus précis dans votre esprit de ce qui va se passer. Vous lancez 3 dés, au lieu de 2, pour votre capacité de Présage."
+        }
+      ]
+    }
+  ]
+}

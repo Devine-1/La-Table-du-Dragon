@@ -1,0 +1,162 @@
+{
+  "id": "serment_des_guetteurs",
+  "nom": "Serment des guetteurs",
+  "classe": null,
+  "niveaux": [
+    3,
+    7,
+    15,
+    20
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Le Serment des Guetteurs engage les paladins à protéger les royaumes mortels contre les assauts des prédateurs extraplanaires souvent capables de dévaster les rangs armés ici-bas. Ainsi, les Guetteurs affûtent leur esprit et leur corps pour en faire les armes ultimes contre ces menaces."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les paladins qui prononcent le Serment des Guetteurs sont à l'affût du moindre signe d'influence extraplanaire suspecte, ces forces tissant souvent des réseaux d'espions et d'informateurs répartis en sectes. Pour un Guetteur, se méfier et rester vigilant, sans tomber dans la paranoïa, est aussi naturel que porter son armure au combat."
+    }
+  ],
+  "traits": [
+    {
+      "id": "principes-des-guetteurs",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Principes des guetteurs",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Un paladin qui adopte le serment des guetteurs jure de protéger le royaume des mortels des menaces d'Outremonde."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vigilance. Les menaces auxquelles vous êtes confronté sont rusées, puissantes et subversives. Soyez toujours vigilant face à leur corruption."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Fidélité. N'acceptez jamais de cadeaux ou de faveurs de la part de fiélons ou de ceux qui les accompagnent. Restez fidèle à votre ordre, à vos camarades et à votre devoir."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Discipline. Vous êtes le bouclier contre les terreurs sans fin qui viennent d'au-delà des étoiles. Votre lame doit toujours être affûtée et votre esprit soucieux de survivre à l'au-delà."
+        }
+      ]
+    },
+    {
+      "id": "sorts-de-serment",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Sorts de serment",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous gagnez des sorts de serment aux niveaux de paladin indiqués."
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "Sort"
+          ],
+          "lignes": [
+            [
+              "3",
+              "alarme, orbe chromatique"
+            ],
+            [
+              "5",
+              "augure, rayon de lune"
+            ],
+            [
+              "9",
+              "contresort, antidétection"
+            ],
+            [
+              "13",
+              "aura de pureté, bannissement"
+            ],
+            [
+              "17",
+              "immobilisation de monstre, sanctification"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conduit-divin",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 3,
+      "titre": "Conduit divin",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Quand vous prêtez votre serment au niveau 3, vous gagnez les deux options suivantes de Conduit divin:"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Volonté du guetteur.** Vous pouvez utiliser votre Conduit divin pour investir votre présence du pouvoir protecteur de votre foi. Par une action, vous pouvez choisir un nombre de créatures que vous pouvez voir dans un rayon de 9 mètres autour de vous, jusqu'à un nombre égal à votre modificateur de Charisme (minimum une créature). Pendant 1 minute, toutes les créatures choisies ont un avantage aux jets de sauvegarde d'Intelligence, de Sagesse et de Charisme."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Conspuer l'extraplanaire.** Vous pouvez utiliser votre Conduit divin pour châtier des êtres surnaturels. Par une action, vous présentez votre symbole sacré et tout élémentaire, fée, fiélon ou aberration à 9 mètres ou moins de vous qui peut vous entendre doit effectuer un jet de sauvegarde de Sagesse. En cas d'échec à la sauvegarde, la créature est repoussée durant 1 minute ou jusqu'à ce qu'elle subisse des dégâts. Une créature repoussée doit passer ses tours à essayer de s'éloigner le plus loin possible de vous, et elle ne peut se déplacer de son plein gré dans un espace à 9 mètres ou moins de vous. En ce qui concerne son action, elle ne peut utiliser que l'action Foncer ou essayer d'échapper à un effet qui l'empêche de bouger. Si elle n'a nulle part où aller, la créature peut utiliser l'action Esquiver."
+        }
+      ]
+    },
+    {
+      "id": "aura-de-la-sentinelle",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 7,
+      "titre": "Aura de la sentinelle",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Tant que vous n'êtes pas incapable d'agir, vous émettez une aura de vigilance. Lorsque vous, ou toute autre créature de votre choix à 3 mètres ou moins de vous, lancez l'initiative, vous gagnez chacun un bonus d'initiative égal à votre modificateur de Charisme (minimum +1). Au niveau 18, la portée de cette aura passe à 9 mètres."
+        }
+      ]
+    },
+    {
+      "id": "represailles-attentives",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 15,
+      "titre": "Représailles attentives",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez appris à châtier magiquement quiconque ose lancer des sorts indésirables contre vous et vos protégés. Chaque fois que vous ou une créature que vous pouvez voir à 9 mètres ou moins de vous réussit un jet de sauvegarde contre un sort, vous pouvez utiliser votre réaction pour infliger au lanceur de sorts des dégâts de force égaux à 2d8 + votre modificateur de Charisme ."
+        }
+      ]
+    },
+    {
+      "id": "rempart-mortel",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 20,
+      "titre": "Rempart mortel",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Une étincelle du pouvoir de votre divinité naît en vous pour défendre votre serment sacré. Par une action bonus, vous bénéficiez des avantages suivants pendant 1 minute :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Vous obtenez vision véritable dans un rayon de 36 mètres.",
+            "Vous avez un avantage aux jets d'attaque contre les élémentaires, les fées, les fiélons et les aberrations.",
+            "Lorsque vous touchez une créature lors d'une attaque et lui infligez des blessures, vous pouvez également la forcer à effectuer un jet de sauvegarde de Charisme. En cas d'échec à la sauvegarde, la créature est magiquement bannie et renvoyée sur son plan natal d'existence si elle n'y était pas. En cas de sauvegarde réussie, la créature ne peut plus être bannie par cette capacité durant 24 heures."
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Une fois que vous avez utilisé cette action bonus, vous ne pouvez plus la réutiliser avant d'avoir terminé un repos long."
+        }
+      ]
+    }
+  ]
+}

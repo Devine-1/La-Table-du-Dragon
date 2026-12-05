@@ -1,0 +1,67 @@
+{
+  "id": "feilh_hyss",
+  "nom": "Feilh'hyss",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les sages disent que les félys accompagnent les hommes depuis toujours et qu'ils sont apparus spontanément, un matin d'hiver, de la promiscuité des chats et des humains dans les villes surpeuplées."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Ils expliquent par cela que la majorité des félys seraient citadins et qu'ils n'auraient jamais développé de société propre à leur peuple. Car les félys sont une race ubiquitaire, qui s'adapte autant aux villes humaines ou naines qu'aux communautés gnomes ou halfelines. Ils n'évitent que les cités elfes, parce que, dit-on, les elfe sentent leur nature foncièrement instable."
+    }
+  ],
+  "augmentation_caracteristiques": "Votre valeur de Dextérité augmente de 2. Votre valeur de Charisme augmente de 1.",
+  "age": null,
+  "alignement": null,
+  "taille": null,
+  "vitesse": "Votre vitesse au sol de base est de 9 mètres.",
+  "langues": "Les feilh'hyss parlent le commercial, le lugha'lshard et deux autres langues de leur choix.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "vision-dans-le-noir",
+      "ordre": 1,
+      "titre": "Vision dans le noir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Comme tous les membres de votre race, vous possédez une vision supérieure dans l'obscurité et par faible luminosité. Dans un rayon de 18 mètres, vous pouvez voir dans une zone de lumière faible comme s'il s'agissait d'une lumière vive et dans l'obscurité comme s'il s'agissait d'une lumière faible. Cependant, vous ne distinguez pas les couleurs dans l'obscurité, seulement des nuances de gris."
+        }
+      ]
+    },
+    {
+      "id": "agilite-feline",
+      "ordre": 2,
+      "titre": "Agilité féline",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous obtenez un avantage sur vos tests de Force (Athlétisme) effectués afin d'escalader. Vous pouvez grimper à votre vitesse de déplacement normale."
+        }
+      ]
+    },
+    {
+      "id": "griffes-du-fauve",
+      "ordre": 3,
+      "titre": "Griffes du fauve",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous possédez de petites griffes rétractiles. Vos dommages à mains nues peuvent être tranchants ou contondants, selon ce que vous préférez. Vous devez choisir avant d'effectuer votre jet d'attaque."
+        }
+      ]
+    },
+    {
+      "id": "toujours-sur-ses-pattes",
+      "ordre": 4,
+      "titre": "Toujours sur ses pattes",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Les chats retombent toujours sur leurs pattes, c'est connu. Lorsque vous versez dans le vide, vous savez comment contrôler votre chute, que cela soit en vous réceptionnant sur les pieds, en roulé-boulé ou simplement en utilisant votre environnement afin de la ralentir. Vous pouvez effectuer un jet de sauvegarde de Dextérité contre une difficulté de 8 + la distance de chute (en mètres). En cas de réussite, vous ne subissez que la moitié des dommages habituels et vous vous réceptionnez correctement, évitant ainsi de vous retrouver à terre."
+        }
+      ]
+    }
+  ]
+}

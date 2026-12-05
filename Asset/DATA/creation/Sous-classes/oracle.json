@@ -1,0 +1,127 @@
+{
+  "id": "oracle",
+  "nom": "Oracle",
+  "classe": null,
+  "niveaux": [
+    1,
+    2,
+    6,
+    8,
+    17
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les oracles ont existé de tout temps et dans toutes les traditions, même si au sein de l'Empire on les trouve plutôt dans les temples priméistes."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "L'oracle est un spécialiste de la divination, capable d'anticiper les événements à venir afin de ne pas être pris au dépourvu. Malgré (ou peut-être à cause de) leurs intuitions, les oracles sont souvent des êtres secrets, voire solitaires, qui rechignent à partager leurs prémonitions car ils ne savent jamais si ces révélations vont modifier le cours des événements et donc leur capacité à les deviner."
+    }
+  ],
+  "traits": [
+    {
+      "id": "anticiper",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 1,
+      "titre": "Anticiper",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Dès le niveau 1, lorsque vous obtenez un bonus de +5 à votre valeur passive de Sagesse (Perception), lorsqu'il s'agit d'éviter d'être surpris (ou si le MJ vous demande un test) , vous obtenez l'avantage à ce test."
+        }
+      ]
+    },
+    {
+      "id": "domaine-de-la-divination",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 1,
+      "titre": "Domaine de la divination",
+      "contenu": [
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "Sort"
+          ],
+          "lignes": [
+            [
+              "1",
+              "détection du poison et des maladies"
+            ],
+            [
+              "3",
+              "augure"
+            ],
+            [
+              "5",
+              "clairvoyance"
+            ],
+            [
+              "7",
+              "divination"
+            ],
+            [
+              "9",
+              "communion"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "champs-des-possibles",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 2,
+      "titre": "Champs des possibles",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 2, l'oracle peut dépenser une canalisation d'énergie divine pour obtenir un d20 par point de bonus de maîtrise. Chacun de ces d20 peut être utilisé pour obtenir l'avantage sur le jet de dé de votre choix. Tous les dés non utilisés sont perdus dès que vous prenez un nouveau repos court ou long."
+        }
+      ]
+    },
+    {
+      "id": "premonition",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 6,
+      "titre": "Prémonition",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "La prémonition d'un événement qui risque de vous affecter vous permet d'augmenter vos chances d'y échapper. À partir du niveau 6, vous pouvez utiliser les dés acquis par l'aptitude champ des possibles, pour imposer un désavantage sur un test d'attaque réalisé contre vous par le MJ."
+        }
+      ]
+    },
+    {
+      "id": "in-extremis",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 8,
+      "titre": "In extremis",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 8, lorsque vous obtenez un résultat de 1 sur le d20, vous pouvez utiliser votre réaction et dépenser un dé obtenu par votre aptitude du champ des possibles pour ignorer cet échec critique et relancer le dé."
+        }
+      ]
+    },
+    {
+      "id": "choix-des-possibles",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 17,
+      "titre": "Choix des possibles",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 17, vous pouvez choisir l'issue d'un événement depuis le champ des possibles. Lorsque vous dépensez une canalisation d'énergie divine pour utiliser votre aptitude du champ des possibles, vous pouvez immédiatement dépenser de un à trois d20 parmi les six obtenus. Vous devez les lancer et consigner le résultat. Il est alors possible d'utiliser ces résultats au moment de votre choix pour remplacer le résultat d'un dé dans les mêmes conditions que si vous utilisiez un dé de vos aptitudes précédentes."
+        }
+      ]
+    }
+  ]
+}

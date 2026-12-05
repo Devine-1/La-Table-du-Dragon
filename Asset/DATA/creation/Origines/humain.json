@@ -1,0 +1,98 @@
+{
+  "id": "humain",
+  "nom": "Humain",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Dans la plupart des mondes, les humains sont la plus jeune des races communes, la dernière à être apparue et celle dotée de la plus faible longévité par rapport aux nains, aux elfes et aux dragons. Peut-être du fait de leurs vies plus courtes, ils s'efforcent d'atteindre autant d'objectifs qu'ils peuvent pendant les années qui leur sont données. Ou peut-être sentent-ils qu'ils ont quelque chose à prouver aux races plus anciennes, et c'est pourquoi ils construisent de puissants empires basés sur la conquête et le commerce. Mais quelle que soit la raison qui les pousse de l'avant, les humains sont les innovateurs, les bâtisseurs et les pionniers de leurs mondes."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Un large spectre"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Avec leur penchant pour les migrations et les conquêtes, il y a plus de diversités physiques chez les humains que chez les autres races communes. Il n'y a pas d'humain moyen. Un individu peut mesurer un peu moins de 1,55 mètre à plus de 1,85 mètre, et peser de 55 à 120 kg. La couleur de leur peau varie du presque noir au blanc le plus pâle, et la couleur de leurs cheveux du noir au blond, qu'ils soient bouclés, frisés ou raides, les hommes arborant parfois une pilosité faciale plus ou moins épaisse. De nombreux humains ont une petite quantité de sang non-humain dans leurs veines, révélant des ascendances elfe, orc, ou d'autres lignages. Les humains atteignent l'âge adulte peu avant vingt ans et vivent rarement plus d'un siècle."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Calishite"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Plus petits et fins que la majorité des autres humains, les Calishites ont la peau les yeux et les cheveux brun-sombre. On les trouve principalement au sud-ouest de Faerûn."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Chondathien"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les Chondathiens sont minces, mates de peau, avec des cheveux bruns allant du presque blond au presque noir. La plupart sont grands et ont les yeux vert ou noisette, mais ces traits ne sont pas universels. Les descendants de ce peuple sont prédominants dans les territoires centraux de Faerûn, et sur le pourtour de la Mer Intérieure."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Damarien"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Établis à l'origine dans le nord-ouest de Faerûn, les Damariens sont d'une taille et d'une carrure moyennes, avec un teint allant du mate au plus clair. Leurs cheveux sont généralement bruns ou noirs et la couleur de leurs yeux varie énormément d'un individu à l'autre, bien que la couleur noisette soit la plus commune."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Illuskien"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les Illuskiens sont grands, avec le teint clair et les yeux bleus ou gris-acier. La majorité d'entre eux ont les cheveux noir-corbeaux, mais ceux qui habitent dans l'extrême nord-ouest de Faerûn ont les cheveux blonds, roux ou châtains-clair."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Mulien"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Prévalant sur les côtes est et sud-est de la Mer Intérieure, les Muliens sont généralement grands, minces, avec le teint olivâtre et des yeux noisettes ou bruns. Leurs cheveux vont du noir au châtain foncé, mais sur les terres où ils sont prédominants, beaucoup, ainsi que la totalité des nobles, se rasent intégralement le crâne."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Rashémi"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Principalement installés à l'est de la Mer Intérieure, et souvent mélangés aux Muliens, les Rashémis sont généralement petits, robustes et musclés. Ils ont habituellement la peau sombre, les yeux noirs et d'épais cheveux noirs."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Shou"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les Shous forment l'ethnie la plus nombreuse et la plus puissante du continent de Kara-Tur, situé loin à l'est de Faerûn. Ils ont une couleur de peau qui tire sur le jaune et le bronze, avec des cheveux noirs et des yeux noirs. Les noms de famille shous sont normalement placés avant les prénoms."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Téthyrien"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Répandus le long de la Côte des Épées, à l'ouest de Faerûn, les Téthyriens sont d'une taille et d'une stature moyenne, avec une peau sombre qui tend à devenir plus claire chez ceux qui vivent le plus au nord. La couleur de leurs cheveux et de leurs yeux varie grandement, mais les cheveux châtains et les yeux bleus sont les plus courants. Les Téthyriens utilisent essentiellement des noms d'origine chondathiens."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Turami"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Natifs de la côte sud de la Mer Intérieure, les Turamis sont généralement grands et musclés, avec une peau de couleur acajou, des cheveux noirs et frisés, et des yeux noirs."
+    }
+  ],
+  "augmentation_caracteristiques": "Toutes vos caractéristiques augmentent de 1.",
+  "age": "Les humains atteignent l'âge adulte peu avant 20 ans et vivent moins d'un siècle.",
+  "alignement": null,
+  "taille": "Les humains ont des tailles et des complexions très variables, pouvant mesurer depuis 1,55 mètre jusqu'à bien plus de 1,85 mètre. Quelle que soit votre taille à l'intérieur de cette plage, votre taille est Moyenne (M).",
+  "vitesse": "Votre vitesse de base est de 9 mètres.",
+  "langues": "Vous pouvez parler, lire et écrire le commun et une langue supplémentaire de votre choix. Les humains apprennent généralement les langues des peuples avec lesquels ils traitent, y compris les dialectes obscurs. Ils sont friands de saupoudrer leur discours avec des mots empruntés à d'autres langues comme les malédictions orcs, les expressions musicales elfiques, les expressions militaires naines, et ainsi de suite.",
+  "type_creature": null,
+  "traits": []
+}

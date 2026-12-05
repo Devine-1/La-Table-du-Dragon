@@ -1,0 +1,73 @@
+{
+  "id": "naturaliste",
+  "nom": "Naturaliste",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Amoureux de la nature, vous étudiez les plantes, les animaux et les écosystèmes. Votre expertise vous permet de survivre dans les milieux les plus hostiles. Vous savez où trouver les informations les plus rares sur le monde vivant. Chaque forêt est un livre et chaque créature une leçon."
+    }
+  ],
+  "competences": "Nature, Survie",
+  "outils": "Véhicules (terrestres), matériel d'herboriste.",
+  "langues": null,
+  "equipement": "Tenue de voyageur, sac contenant tente et couverture, matériel d'herboriste, boîte à amadou, bourse contenant 20 po.",
+  "traits": [
+    {
+      "id": "domaine-d-etudes",
+      "ordre": 1,
+      "code": 4,
+      "titre": "Domaine d'études",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez une affinité pour un sujet d'études en particulier, ce qui vous a amené à vous spécialiser. Si vous avez de nombreuses connaissances sur tous les sujets, c'est dans ce domaine en particulier que d'autres recherchent votre expertise et vous citent en référence:"
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "1D6",
+            ""
+          ],
+          "lignes": [
+            [
+              "1",
+              "Alchimie, Parfums"
+            ],
+            [
+              "2",
+              "Astronomie, Mathématiques"
+            ],
+            [
+              "3",
+              "Magie, Savoirs interdits"
+            ],
+            [
+              "4",
+              "Théologie, Histoire"
+            ],
+            [
+              "5",
+              "Cultures, Géographie"
+            ],
+            [
+              "6",
+              "Philosophie, Littérature"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture-generale",
+      "ordre": 2,
+      "code": 5,
+      "titre": "Culture générale",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Même si vous avez une spécialité, vous avez dû appréhender de multiples sujets d'études pour atteindre votre niveau d'érudition actuel. Vous disposez de connaissances de base dans la plupart des domaines, même les plus inaccessibles. Et lorsque vous ne disposez pas vous-même d'une connaissance, vous savez où l'obtenir et êtes capables d'identifier une personne ou un lieu auprès duquel vous renseigner. Il peut s'agir d'une bibliothèque, d'un monastère, d'un autre érudit, mais aussi d'un endroit perdu ou inaccessible."
+        }
+      ]
+    }
+  ]
+}

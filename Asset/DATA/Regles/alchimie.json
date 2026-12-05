@@ -1,0 +1,508 @@
+{
+ "id": "alchimie",
+ "titre": "Alchimie",
+ "sections": [
+  {
+   "id": "bases",
+   "titre": "Alchimiste, parle aux oiseaux",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Pour créer votre première potion, il faut remplir les conditions suivantes :"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Maîtriser le kit d’alchimiste.**",
+      "Avoir **des ingrédients.**",
+      "Un **contenant.**",
+      "Du **temps.**"
+     ]
+    },
+    {
+     "t": "h3",
+     "texte": "Les alchimistes ont leur propre langage"
+    },
+    {
+     "t": "p",
+     "texte": "**Maîtriser le langage des oiseaux pourrait vous aider à** écrire ou décoder des textes ou une peinture d’alchimiste, car les symboles alchimistes et leur langue sont des plus étranges et cryptiques. Voir [[langage-oiseaux|le langage des oiseaux]]."
+    },
+    {
+     "t": "p",
+     "texte": "C’est pour ça qu’il n’est pas rare de voir un alchimiste avec un grimoire de magicien rempli de découvertes arcano-chimiques et des secrets du monde."
+    },
+    {
+     "t": "h3",
+     "texte": "Mélanger des trucs, comment ça marche ?"
+    },
+    {
+     "t": "p",
+     "texte": "Mélanger des ingrédients au hasard **ne se fait pas sur le coin d’une table.** Il faut **au minimum 8 heures sécables** pour élaborer un seul remède ou élixir, à condition d’avoir les ingrédients déjà prêts. Cependant, plus vous passez de temps, plus vous avez de chances de réussir votre élixir : voir le [[tableau-melanges|tableau des mélanges]]. La création d’un **élixir, d’une potion… légendaire** doit se faire obligatoirement dans un laboratoire digne de ce nom."
+    },
+    {
+     "t": "note",
+     "texte": "**Sous-classe Alchimiste :** à partir du niveau 3, vous pouvez soustraire votre bonus de maîtrise au temps de préparation (minimum 1 heure). Vous pouvez aussi appliquer une huile sur une arme par une action bonus."
+    },
+    {
+     "t": "ul",
+     "items": [
+      {
+       "texte": "Pour la création de potion de soin classique, voir l’annexe *Fabrication de potions de soins ou une antitoxine*.",
+       "sous": [
+        "**Pour mémoire :** pour la cueillette de plantes rares, magiques, pour chaque heure passée à chercher, l’utilisateur trouve 1d20 + SAG + maîtrise du kit d’herboriste.",
+        "Un jet d’Intelligence (Arcanes) DD 15 est nécessaire pour savoir quelles sont les parties intéressantes d’un monstre (s’il y en a).",
+        "Un jet d’Intelligence (Nature) DD 15 permet de les recueillir sans les altérer."
+       ]
+      },
+      "Pour information, une fiole (10 cl) coûte autour d’une pièce d’or et le matériel d’alchimiste dans les 50 pièces d’or et 4 kg, alors faites gaffe au matos."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gameplay",
+   "titre": "Gameplay : un seul dé, ça passe ou ça casse",
+   "blocs": [
+    {
+     "t": "ul",
+     "items": [
+      "**Jet requis :** Intelligence + maîtrise du kit d’alchimiste.",
+      "**Critique :** possibilité d’obtenir une **deuxième potion une seule fois**, si vous réussissez un **nouveau test** et que vous avez un contenant supplémentaire.",
+      "**1 naturel :** les ingrédients et le contenant sont perdus.",
+      "**Mélange exprès :** il est possible de choisir d’augmenter le DD d’une potion afin de gagner du temps. Voir le [[tableau-melanges|tableau des mélanges]]."
+     ]
+    },
+    {
+     "t": "alerte",
+     "texte": "**De plus, une catastrophe en découle. Tous aux abris !**"
+    },
+    {
+     "t": "h3",
+     "texte": "Tableau des mélanges",
+     "id": "tableau-melanges"
+    },
+    {
+     "t": "table",
+     "entetes": [
+      "Rareté",
+      "DD",
+      "DD mélange express / temps retiré",
+      "Temps (sécable) / bonus",
+      "Coût moyen de chaque ingrédient"
+     ],
+     "lignes": [
+      [
+       "Courante",
+       "10",
+       "15 / −6 heures",
+       "1 h = +0",
+       "25"
+      ],
+      [
+       "Peu commune",
+       "14",
+       "19 / −4 heures",
+       "4 h = +1",
+       "35"
+      ],
+      [
+       "Rare",
+       "17",
+       "22 / −4 heures",
+       "1 jour = +2",
+       "50"
+      ],
+      [
+       "Très rare",
+       "20",
+       "25 / −2 heures",
+       "4 jours = +3",
+       "125"
+      ],
+      [
+       "Légendaire",
+       "25",
+       "30 / −2 heures",
+       "7 jours = avantage",
+       "250"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quatre-principes",
+   "titre": "Les quatre principes de base de l’alchimie",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Pour qu’une potion puisse naître, **quatre conditions fondamentales** doivent être réunies :"
+    },
+    {
+     "t": "ol",
+     "items": [
+      {
+       "texte": "**Le Contenant** : récipient adapté à la nature de la préparation.",
+       "sous": [
+        "**Exemple :** une fiole pour les liquides, une boîte pour les onguents, une coupe pour les élixirs solides."
+       ]
+      },
+      {
+       "texte": "**Le Cœur** : le **principe actif** de la potion. C’est lui qui détermine la véritable essence et l’effet recherché."
+      },
+      {
+       "texte": "**L’Âme** : élément complémentaire qui **met en valeur** le cœur. Elle amplifie, oriente ou purifie l’effet du principe actif."
+      },
+      {
+       "texte": "**Le Corps** : la **base stable** de la potion, servant de **catalyseur**.",
+       "sous": [
+        "**Exemple :** graisse animale pour les baumes, eau pure pour les infusions, huile pour les onguents ou 20 plantes rares."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "h3",
+     "texte": "Exemple d’application"
+    },
+    {
+     "t": "table",
+     "entetes": [
+      "Potion",
+      "Contenant",
+      "Cœur",
+      "Âme",
+      "Corps"
+     ],
+     "lignes": [
+      [
+       "**Baume du basilic**",
+       "**Bouteille de vin** (vide). Il faut bien utiliser les bouteilles du vin de messe.",
+       "**Bille de basilic** : l’acide de son estomac redonne forme à la chair pour être digérée.",
+       "**Guano de chauve-souris** : rempli d’acide urique transformable en acide phosphorique, ce qui aiderait à dissoudre la roche.",
+       "**Alcool de contrebande** ou **décoction de 20 plantes rares**."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "langage-oiseaux",
+   "titre": "Le Langage des Oiseaux",
+   "sous_titre": "Petit cours des bases rapides de l’alchimiste",
+   "blocs": [
+    {
+     "t": "h3",
+     "texte": "1. Épellation solennelle"
+    },
+    {
+     "t": "p",
+     "texte": "Prononcer les lettres lentement pour mettre en évidence les associations phonétiques et symboliques."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Exemple :** Mercure épelé « M-E-R-C-U-R-E » peut évoquer « mer » et « cure », suggérant une purification fluide."
+     ]
+    },
+    {
+     "t": "h3",
+     "texte": "2. Symbolisme des lettres"
+    },
+    {
+     "t": "p",
+     "texte": "Chaque lettre a une signification symbolique dans les textes alchimiques."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "S : le serpent (sagesse)",
+      "T : la croix (la matière crucifiée)"
+     ]
+    },
+    {
+     "t": "h3",
+     "texte": "3. Mots codés et acronymes"
+    },
+    {
+     "t": "p",
+     "texte": "Utilisation de mots codés et d’acronymes pour dissimuler des connaissances secrètes."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Exemple :** FORT = F feu, O eau, R air, T terre."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Cela rejoint la règle de l’endroit et de l’envers."
+    },
+    {
+     "t": "h3",
+     "texte": "4. Jeux de mots et homophonies"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Mercure → « mer cure » (purification) ou « mer cœur » (transformation intérieure).",
+      "Soufre → « souffre », la douleur et la purification par le feu.",
+      "Sel → « ciel », élévation spirituelle."
+     ]
+    },
+    {
+     "t": "h3",
+     "texte": "5. Associations sonores"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Aur / Or : « or » entendu comme « aure » (auréole), suggère la lumière divine.",
+      "Plomb : entendu comme « plom » (l’ombre) ou « plom » (l’âme plombée)."
+     ]
+    },
+    {
+     "t": "h3",
+     "texte": "Exemple d’interprétation alchimique"
+    },
+    {
+     "t": "p",
+     "texte": "Ne vous fiez plus aveuglément aux mots : chaque lettre peut avoir un double sens. Comme le dit la règle *endroit et envers* : et n’oubliez pas qu’il ne faut pas juger, car le jugement arrive."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Autrefois, de nombreuses auberges s’appelaient « L’Auberge du Lion d’Or ». → Aux oreilles d’un alchimiste, cela devient : *« Lit on dort »*.",
+      "Autre exemple : L’Oréal signifie « l’eau royale ». On sait aujourd’hui que Marie-Antoinette commandait une eau de jouvence préparée avec de l’or véritable, et que si la guillotine ne l’avait pas rattrapée, c’est l’empoisonnement aux métaux lourds qui aurait fini par la tuer."
+     ]
+    },
+    {
+     "t": "h3",
+     "texte": "Quelques exemples célèbres d’endroit et envers"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Maléfice → *mal et fils*",
+      "Pas sage → *passage*",
+      "Trépasser → *trois passages*",
+      "Maladie → *mal a dit*",
+      "Lunette → *lu net*",
+      "La Mort → *l’âme hors* ou *la lame hors*",
+      "Matière → *l’âme à tiers* (2/3 de matière ?)",
+      "Univers → *unis vers*",
+      "Inconnu → *un connu*",
+      "Verrou → *vers ou*",
+      "Secret → *ce crée*",
+      "S’éteint → *être un*",
+      "Danse → *être dense*",
+      "Monde (envers) → *de mon*",
+      "Enfer → *enfermer*",
+      "Persévérer → *percer et vous verrez*",
+      "Vertu → *le vert tu(e)*"
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "*Je vous l’avais dit : il ne faut pas juger, car le juge ment.*"
+    },
+    {
+     "t": "h3",
+     "texte": "Leçon finale"
+    },
+    {
+     "t": "p",
+     "texte": "Voilà : maintenant que vous avez perdu confiance en vos mots, vous commencez à comprendre un peu mieux ce qui se passe dans la tête d’un alchimiste. Sa quête de l’or n’est pas une richesse matérielle, mais bien une quête de vie."
+    },
+    {
+     "t": "p",
+     "texte": "Et si vous êtes curieux… réécoutez la comptine de la Souris Verte. C’est bien une chanson d’alchimiste qui, en vérité, parle de la pierre philosophale."
+    }
+   ]
+  },
+  {
+   "id": "re-metallica",
+   "titre": "Grimoire Re Metallica",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Ces douze tomes légendaires, écrits par un alchimiste prodige, bouleversèrent la métallurgie de leur époque. Les secrets révèlent des techniques inédites de transmutation, d’alliages magiques ou de catalyseurs élémentaires. Chaque volume esquisse une fusion unique de savoir artisanal et d’alchimie occulte, ouvrant la voie à la création d’objets métalliques surnaturels."
+    },
+    {
+     "t": "note",
+     "texte": "Chaque grimoire renferme au moins deux secrets alchimiques, accessibles uniquement si le lecteur maîtrise des outils de forge **et** réussit un test d’Investigation (DD 20, ou DD 12 avec connaissance du langage des oiseaux par secret)."
+    },
+    {
+     "t": "h3",
+     "texte": "Sieur Argentel"
+    },
+    {
+     "t": "p",
+     "texte": "*On se souvient de lui comme **l’Homme à la Canne d’Argent**, silhouette fière dont le pas résonnait dans les mines et les laboratoires comme un écho de destin. Maître alchimiste, érudit infatigable, il consacra sa vie à percer les secrets enfouis dans la roche et le feu, déchiffrant les techniques des âges révolus. Ses potions, dit-on, étaient des miracles instables : y goûter relevait de la folie pure… mais s’en priver paraissait encore plus insensé. Même **Mordenkainen**, pourtant réputé pour son obsession du savoir, admit qu’aucun mystère ne résistait plus longtemps à l’acharnement du savant argenté.*"
+    },
+    {
+     "t": "p",
+     "texte": "*Ses travaux attirèrent l’œil d’**Oghma**, la déesse de la Connaissance elle-même, qui, dans un geste à la fois de défi et de protection, transforma ses parchemins en pages blanches. Les derniers fragments survivants sont appelés **les Re Metallica** et circulent encore entre les mains des plus téméraires.*"
+    },
+    {
+     "t": "p",
+     "texte": "*Sa quête de compréhension ultime le mena au-delà des frontières du monde matériel. Certains affirment qu’il franchit les brèches des **plans chaotiques élémentaires**, happé par le tumulte primordial du feu, de l’air, de l’eau et de la pierre. Depuis, nul n’a revu le savant, mais des voyageurs jurent entendre parfois le tintement clair d’une canne d’argent résonner dans les tempêtes, les volcans et les cavernes où la matière danse encore au nom du **Sieur Argentel**.*"
+    }
+   ]
+  },
+  {
+   "id": "secrets-argentel",
+   "titre": "Les secrets de Sieur Argentel",
+   "blocs": [
+    {
+     "t": "defs",
+     "items": [
+      {
+       "nom": "1. Argent alchimique",
+       "tag": "métal",
+       "texte": "Un procédé complexe mêlant l’alchimie et la métallurgie permet de faire pénétrer de l’argent dans une arme en acier, afin de la rendre plus efficace contre les lycanthropes (ignore l’immunité aux dégâts des lycanthropes). Cependant, l’arme subit alors un malus de –1 sur les jets de dégâts (avec un minimum de 1 point de dégâts). Le procédé alchimique n’est possible que sur les objets métalliques. Il ne fonctionne pas sur les métaux spéciaux, comme l’adamantium, le fer froid ou le mithral. L’argent alchimique peut être appliqué sur une armure ou un bouclier. Une créature sensible à l’argent subira 1d4 de dégâts de feu lorsqu’elle attaque le porteur, qu’elle touche ou non lors de son attaque. L’argent alchimique peut être obtenu grâce au kit d’alchimie.",
+       "source": "Guide du Maître"
+      },
+      {
+       "nom": "2. Algues traitées",
+       "tag": "cuir",
+       "texte": "Les armures faites en cuir s’abîment très rapidement dans l’eau, et les races aquatiques utilisent à la place des algues traitées alchimiquement pour être à la fois souple et solide. Seules les armures et boucliers normalement en cuir peuvent être en algues traitées (armures légères et de peau). Une telle armure permet d’être avantagé sur ses jets d’athlétisme pour nager et ses jets de discrétion dans l’eau. À l’inverse, elle tend à dépérir à l’air libre et subit 1d4 de dégâts nécrotiques sur sa durée de vie toutes les heures. Une fois à 0, l’armure est détruite. Vous pouvez créer un fouet en algues traitées. Une créature attaquée avec cette arme doit réussir un jet de sauvegarde de Constitution DD 11. En cas d’échec, la cible est empoisonnée. Les algues peuvent être traitées grâce au kit d’alchimiste.",
+       "source": "Codex Monstrueux"
+      },
+      {
+       "nom": "3. Arenak",
+       "tag": "liquide",
+       "texte": "Ce produit est issu d’un procédé alchimique venant du mélange entre du venin de basilic et de la chaux. Il est en général mélangé à de l’acier afin de produire des effets. Forgé en tant qu’armure, le porteur gagne une résistance au poison. Une arme faite d’Arenak inflige 2 dégâts de poison supplémentaires. En cas d’arme de légende, la cible doit effectuer un jet de sauvegarde de Constitution DD 11. En cas d’échec, la cible est paralysée et doit utiliser son action au prochain tour pour retenter le jet et se libérer. En cas de réussite, la cible ne peut plus être atteinte par cet effet pendant les prochaines 24 heures.",
+       "source": "Materials and Enchantments 1.0"
+      },
+      {
+       "nom": "4. Argent pandémoniaque",
+       "tag": "métal",
+       "paragraphes": [
+        "Ce métal qui provient des mines d’argent du plan de Pandémonium possède toutes les propriétés de l’argent alchimique. De plus, une lame en argent pandémoniaque émet un hurlement aigu et irréel lorsqu’elle est dégainée dans le vent. Ce cri a des effets mentaux de son et de terreur qui obligent toutes les créatures dans un rayon de 9 mètres à se recroqueviller pendant 1 round. Elles ont droit à un jet de sauvegarde de Sagesse pour ignorer ces effets, dont le DD dépend de la force du vent selon la table suivante."
+       ],
+       "table": {
+        "entetes": [
+         "Force du vent",
+         "DD de sauvegarde"
+        ],
+        "lignes": [
+         [
+          "Léger (0-15 km/h)",
+          "10"
+         ],
+         [
+          "Modéré (16-30 km/h)",
+          "13"
+         ],
+         [
+          "Important (31-50 km/h)",
+          "16"
+         ],
+         [
+          "Violent (51-80 km/h)",
+          "19"
+         ],
+         [
+          "Tempête (81-120 km/h)",
+          "22"
+         ],
+         [
+          "Ouragan (121-280 km/h)",
+          "25"
+         ],
+         [
+          "Tornade (281-500 km/h)",
+          "28"
+         ]
+        ]
+       },
+       "source": "Codex Martial",
+       "paragraphes_apres": [
+        "L’argent pandémoniaque peut être utilisé pour recouvrir la lame de n’importe quelle arme en acier tranchante ou perforante. Le prix de l’opération dépend de l’arme, selon la table suivante. Dans le cas d’une armure en argent pandémoniaque, le porteur est avantagé sur ses jets d’intimidation. Un bouclier en argent pandémoniaque donne un avantage aux jets de sauvegarde pour ne pas être effrayé."
+       ]
+      },
+      {
+       "nom": "5. Dagal",
+       "tag": "liquide",
+       "texte": "Le dagal est un précipité alchimique créé en effectuant un mélange entre de l’acide d’estomac de Tarasque et du lithium. Ce produit a été conçu pour remplacer le **Zhortium** qui est uniquement trouvable dans le plan des élémentaires de feu. Les deux produits sont extrêmement durs à se procurer et tiennent même du suicide à aller chercher. Le dagal ressemble à une bile jaune épaisse à l’odeur atroce qui ne sert qu’à produire des armes de légende. Le Dagal ne sert qu’à créer des armes. En le mélangeant à de l’acier, l’arme fait 2d6 de dégâts d’acide supplémentaires. En cas de coup critique, la CA de la cible est diminuée jusqu’à la fin de votre prochain tour.",
+       "source": "Materials and Enchantments 1.0"
+      },
+      {
+       "nom": "6. Demi-soie",
+       "tag": "tissu",
+       "texte": "La demi-soie est un mélange de soie et de fil d’argent alchimique. On retrouve la demi-soie le plus souvent dans les académies de magie. Les mages s’en servent pour se protéger contre les attaques dont ils seraient la cible. Il est possible de fabriquer des vêtements en demi-soie qui ajoutent +1 à la CA de son porteur. Qui plus est, les lycanthropes subissent 1d4 de dégâts de feu lorsqu’ils attaquent le porteur de vêtements en demi-soie.",
+       "source": "Materials and Enchantments 1.0"
+      },
+      {
+       "nom": "7. Fléau",
+       "tag": "métal",
+       "texte": "Le fléau est un métal trouvable dans les zones où de grandes catastrophes magiques ou naturelles ont affecté la région. Ce métal varie de manière imprévisible. Par moments, il prend l’aspect d’un minerai, et d’autres fois d’un liquide ou d’un gaz. Il peut paraître clair, sombre, argenté, doré. Le fléau doit tout d’abord être allié à de l’argent alchimique pour qu’il garde sa forme de métal solide. Un objet en Fléau ne peut être porté que par des créatures d’alignement chaotique. Tout autre porteur doit réussir un jet de sauvegarde de Sagesse DD 12 chaque heure. En cas d’échec, celui-ci prend un niveau de fatigue qui ne pourra partir que s’il se sépare de l’objet. En forme d’armure, vous êtes immunisé aux dégâts psychiques et aux sorts « fou rire de Tasha » et « couronne du dément ». En forme d’arme, les dégâts effectués sont des dégâts psychiques. En cas de coup critique, la cible doit effectuer un jet de sauvegarde de Sagesse DD 12. En cas d’échec, la créature devra utiliser sa prochaine action pour s’attaquer elle-même. En cas d’arme légendaire, la créature passe ses 2 prochaines actions à s’attaquer. Tout autre objet provoque la démence progressive de son porteur. Chaque jour, le porteur effectue un jet de sauvegarde de Sagesse DD 12. En cas d’échec, le porteur perd 1 point de Sagesse définitif.",
+       "source": "Materials and Enchantments 1.0"
+      },
+      {
+       "nom": "8. Fractite",
+       "tag": "métal",
+       "texte": "La fractite est un métal gris clair qui ne se trouve que dans le Valbise, dans les coins les plus froids. La fractite est un métal assez instable qui ne se travaille qu’à froid. Dès que la fractite est en contact avec le feu, elle crée une explosion semblable à une boule de feu. Il est donc impossible de créer des armures et des boucliers viables avec un tel métal. La fractite est donc le plus souvent utilisée dans l’alchimie, ou pour créer des armes de jet, des pointes de flèches et des pointes de carreaux. Celles-ci provoquent au contact du feu une explosion de 6 m de rayon. Les créatures dans la portée doivent effectuer un jet de sauvegarde de Dextérité DD 13. En cas d’échec, elles subissent 8d6 de dégâts de feu, la moitié en cas de réussite. Lors de l’explosion, la fractite est détruite. En composé alchimique, il permet de créer une bombe de feu qui, une fois lancée, provoque une boule de feu.",
+       "source": "Materials and Enchantments 1.0"
+      },
+      {
+       "nom": "9. Kalicite",
+       "tag": "métal",
+       "texte": "Le kalicite, parfois appelé à tort plomb alchimique, est un métal gris sombre légèrement moins solide que l’acier. Il a rapidement trouvé divers usages de par ses immunités aux effets de divination, que ce soit pour des pièges magiques ou bien pour cacher des objets. Les filons en kalicite sont néanmoins rares, entre autres car la magie est inutile pour aider à les détecter. Le kalicite résiste à tous les types de détection. De plus, un objet en kalicite n’émet aucune aura. Ainsi, un objet magique en kalicite ne sera pas détecté par un effet de Détection de la magie. De plus, un objet en kalicite ne peut être vu par un sort de clairvoyance. S’il s’agit d’un conteneur, cela s’applique aussi à tout objet qu’il contient. Il ne s’agit pas d’une invisibilité, donc même une Vision véritable n’y fait rien.",
+       "source": "Codex Héroïque"
+      },
+      {
+       "nom": "10. Nécromium",
+       "tag": "minéral",
+       "texte": "Le nécromium est une poudre minérale bleue se trouvant dans les lieux où la mort est constante, tels que les champs de bataille. Le nécromium sert dans l’alchimie pour créer une potion de communication avec les morts. La potion est à verser sur le cadavre. D’autres préfèrent utiliser le nécromium pour le frotter contre une arme comme pour l’application d’un poison. Celui-ci inflige 2d6 de dégâts nécrotiques supplémentaires.",
+       "source": "Materials and Enchantments 1.0"
+      },
+      {
+       "nom": "11. Or alchimique",
+       "tag": "métal",
+       "texte": "Bien que la plupart des habitants n’utilisent l’or que sous la forme de monnaie ou d’ornements, les lanceurs de sorts l’apprécient aussi pour ses propriétés magiques. Une fois raffiné puis traité magiquement, l’or peut être rendu aussi solide que l’acier. Les informations qui suivent ne concernent que l’or magiquement traité. Les armures faites en or procurent une résistance au feu et à l’acide. Les armures d’or sont d’une catégorie plus lourde que leurs versions normales (en acier). Les armures légères sont donc considérées comme des armures intermédiaires et les armures intermédiaires et lourdes comme des armures lourdes. En revanche, elles donnent une vulnérabilité à la foudre. Le bonus maximum de Dextérité est réduit de 2 (ce qui peut l’emmener sous 0). Les armes en or sont considérées comme des armes lourdes.",
+       "source": "Magie de Faerûn"
+      },
+      {
+       "nom": "12. Promethium",
+       "tag": "métal",
+       "texte": "Le promethium est un métal rouge vif ayant la propriété étonnante d’exacerber les capacités cognitives d’une personne. Extrêmement prisé par les magiciens, ce métal est la source de toutes les convoitises, même s’il est très rare. Sous forme de casque ou d’anneau, l’Intelligence du porteur passe à 19. Grâce à un kit d’alchimiste, il est possible d’en faire une poudre très fine. Une créature peut alors la priser pour augmenter pendant une heure son Intelligence de 2 points sans limite à 20. En prendre plusieurs fois d’affilée ne cumule pas l’effet.",
+       "source": "Materials and Enchantments 1.0"
+      },
+      {
+       "nom": "13. Protodermis",
+       "tag": "liquide",
+       "texte": "Le protodermis est une forme de liquide bleu très épais dans lequel se reflète par moments le visage d’une personne. Ce liquide est préparé de manière alchimique à partir de l’âme d’une créature. Celle-ci est alors prise dans une agonie constante et dégage une énergie puissante. Le protodermis est idéal pour créer le cœur de machines et de créatures artificielles. Utilisé dans la fabrication d’un casque, il est possible pour le porteur d’accéder aux souvenirs de l’âme piégée. Les informations sont morcelées et arrivent parfois dans le désordre. Il est possible pour le porteur d’orienter le sujet des souvenirs grâce à un jet d’Arcanes DD 16. Explorer les souvenirs du protodermis ne peut se tenter qu’une fois par jour. Le protodermis, utilisé dans la confection d’objets magiques en bain alchimique, permet de réduire le DD des tests d’Arcanes de 3. Lorsqu’il est mélangé au métal de munitions d’armes de jet, ces dernières infligent 1d6 de dégâts de force supplémentaires.",
+       "source": "Materials and Enchantments 1.0"
+      },
+      {
+       "nom": "14. Sirenic",
+       "tag": "écaille",
+       "texte": "Le sirenic est de l’écaille de dragon marin traitée avec de l’argent alchimique. Il permet de créer des armures intermédiaires donnant une résistance aux dégâts de froid.",
+       "source": "Materials and Enchantments 1.0"
+      },
+      {
+       "nom": "15. Undercore",
+       "tag": "liquide",
+       "texte": "L’undercore est un liquide blanc produit dans l’espace, notamment lorsque plusieurs lunes forment un alignement cosmique. Ce produit, traité par l’alchimie, sert à produire une potion de vision extralucide. Boire cette potion permet, pendant une heure, d’être avantagé sur tous les jets de sorts de divination. De plus, il est impossible d’être surpris durant la durée de la potion.",
+       "source": "Materials and Enchantments 1.0"
+      },
+      {
+       "nom": "16. Verre d’acier",
+       "tag": "minéral",
+       "texte": "Cette matière, que les avariels et les elfes du soleil obtiennent à l’issue d’un procédé alchimique demandant une connaissance approfondie de la métallurgie comme du soufflage du verre, allie la transparence du verre à une résistance supérieure à celle de l’acier. Le verre d’acier, qui sert avant tout à la construction de châteaux fabuleux, peut également être utilisé pour donner armes et armures. Le verre d’acier est ainsi plus résistant et plus léger que le fer de moitié. Les armes en verre d’acier ont la faculté de faire 20 points de dégâts supplémentaires lorsqu’elles sont utilisées pour détruire un objet. Les armures en verre d’acier confèrent à leur porteur une réduction des dégâts dont la valeur dépend du type d’armure : -1 pour les armures légères, -2 pour les armures intermédiaires et -3 pour les armures lourdes. Les armures de verre d’acier sont considérées d’une catégorie plus légère ; le bonus d’attaque aux sorts est augmenté de ; la dextérité est augmentée de 1. Les objets en verre d’acier sont difficiles à repérer de loin (malus de -4 aux tests de perception), mais ce n’est pas le cas d’une armure est transparente que son porteur est aussi indétectable ! En situation de combat, la transparence est plus esthétique qu’autre chose.",
+       "source": "Races de Faerûn"
+      },
+      {
+       "nom": "17. Zortium",
+       "tag": "minéral",
+       "texte": "Le zortium ressemble à de la poudre à canon gris clair qui est trouvable dans le plan élémentaire du feu. Le zortium est en réalité les cendres laissées par un élémentaire de feu quand il vient à mourir. Le zortium sert avant tout en alchimie afin de créer des bombes puissantes infligeant 15d6 de dégâts de feu dans un rayon de 12 m. Ces bombes peuvent être jetées à 18 m de distance. Frotter une arme avec du zortium permet à cette dernière d’infliger 2d6 de dégâts de feu supplémentaires.",
+       "source": "Materials and Enchantments 1.0"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

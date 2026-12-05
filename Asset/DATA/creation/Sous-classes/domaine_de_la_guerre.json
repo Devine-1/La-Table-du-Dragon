@@ -1,0 +1,140 @@
+{
+  "id": "domaine_de_la_guerre",
+  "nom": "Domaine de la guerre",
+  "classe": null,
+  "niveaux": [
+    1,
+    2,
+    6,
+    8,
+    17
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "La guerre se manifeste de plusieurs façons. Elle peut transformer des personnes ordinaires en héros. Elle peut être horrible et désespérée, avec des actes de cruautés et de couardises éclipsant les instants d'excellence et de courage. Dans tous les cas, les dieux de la guerre observent les guerriers et les récompensent pour leurs actes glorieux."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les clercs de ces dieux excellent au combat et sont source d'inspiration pour participer à de bons combats ou pour offrir des actes de violence en tant que prières. Les dieux de la guerre sont des champions de l'honneur et de la chevalerie (comme par exemple Torm, Heironeous et Kiri-Jolith), les dieux de la destruction ou du pillage (comme Erythnul, la Furie, Gruumsh et Ares) et les dieux de la conquête ou de la domination (comme Baine, Hector et Maglubiyet). D'autres dieux de la guerre (comme Tempus, Nike et Nuada) observent une plus grande neutralité, promouvant la guerre dans toutes ces manifestations et supportant les guerriers dans toutes les circonstances."
+    }
+  ],
+  "traits": [
+    {
+      "id": "sorts-de-domaine",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 1,
+      "titre": "Sorts de domaine",
+      "contenu": [
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "Sort"
+          ],
+          "lignes": [
+            [
+              "1",
+              "bouclier de la foi, faveur divine"
+            ],
+            [
+              "3",
+              "arme magique, arme spirituelle"
+            ],
+            [
+              "5",
+              "aura du croisé, esprits gardiens"
+            ],
+            [
+              "7",
+              "liberté de mouvement, peau de pierre"
+            ],
+            [
+              "9",
+              "colonne de flamme, immobilisation de monstre"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maitrises-supplementaires",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 1,
+      "titre": "Maîtrises supplémentaires",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 1, vous gagnez la maîtrise des armes de guerres et des armures lourdes."
+        }
+      ]
+    },
+    {
+      "id": "pretre-de-guerre",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 1,
+      "titre": "Prêtre de guerre",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 1, votre dieu vous inspire lors des combats. Lorsque vous utilisez l'action Attaquer, vous pouvez faire une attaque avec une arme en tant qu'action bonus. Vous pouvez utiliser cette capacité un nombre de fois égal à votre modificateur de Sagesse (minimum 1). Vous regagnez les attaques utilisées à la fin d'un repos long."
+        }
+      ]
+    },
+    {
+      "id": "conduit-divin-frappe-guidee",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 2,
+      "titre": "Conduit divin : frappe guidée",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 2, vous pouvez utiliser votre Conduit divin pour frapper avec une grande précision. Lorsque vous faites un jet d'attaque, vous pouvez utilisez votre Conduit divin pour gagner un bonus de +10 au jet. Vous pouvez décider d'utiliser cette capacité après avoir vu le résultat du jet, mais avant que le MD ne vous en donne le résultat."
+        }
+      ]
+    },
+    {
+      "id": "conduit-divin-benediction-du-dieu-de-la-guerre",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 6,
+      "titre": "Conduit divin : bénédiction du dieu de la guerre",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 6, lorsqu'une créature dans un rayon de 9 mètres autour de vous fait un jet d'attaque, vous pouvez utiliser votre réaction pour faire bénéficier cette créature d'un bonus de +10 à son jet, en utilisant votre Conduit divin. Vous pouvez choisir d'utiliser cette compétence après avoir vu le résultat du jet, mais vous devez le faire avant que le MD ne dise si l'attaque a réussi ou échoué."
+        }
+      ]
+    },
+    {
+      "id": "frappe-divine",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 8,
+      "titre": "Frappe divine",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 8, vous gagnez la possibilité d'imprégner votre arme d'énergie divine. Une fois à chacun de vos tours, lorsque vous touchez une créature avec une attaque d'arme, vous pouvez infliger 1d8 dégâts supplémentaires du même type que celui de votre arme. Lorsque vous atteignez le niveau 14, les dégâts supplémentaires passent à 2d8."
+        }
+      ]
+    },
+    {
+      "id": "avatar-de-bataille",
+      "ordre": 7,
+      "code": 7,
+      "niveau": 17,
+      "titre": "Avatar de bataille",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 17, vous obtenez la résistance aux dégâts contondants, perforants et tranchants d'attaques non magiques."
+        }
+      ]
+    }
+  ]
+}

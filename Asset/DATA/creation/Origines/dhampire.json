@@ -1,0 +1,93 @@
+{
+  "id": "dhampire",
+  "nom": "Dhampire",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Coincés entre le monde des vivants et celui des morts, les dhampires conservent leur emprise sur la vie, mais sont mis à rude épreuve par une faim dévorante. Leurs liens avec les morts-vivants donnent aux dhampires un avant-goût des prouesses immortelles d'un vampire sous la forme d'une vitesse accrue, de la vision dans le noir et d'une morsure mortelle. Avec ces aperçus de la nature des morts-vivants, de nombreux dhampires se tournent vers la vie d'aventurier et de chasseur de monstres. Leurs raisons sont souvent très personnelles. Certains cherchent le danger, imaginant les monstres comme des personnifications de leur propre faim. D'autres cherchent à se venger de ce qui les a transformés en dhampire. Et d'autres encore embrassent la solitude de la chasse, s'efforçant de se distancier de ceux qui pourraient tenter leur faim."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Faim dhampirique"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Chaque dhampire connaît une soif qui n'est assouvie que par des vivants. Ce désir est une voix dans la tête, une sensation visuelle, un réflexe qu'il faut constamment réprimer. Ceux qui abusent de leur soif risquent de perdre le contrôle et de regarder à jamais les vivants comme des proies. Ceux qui résistent peuvent trouver des moyens exceptionnels de contrôler leurs pulsions ou de les supprimer grâce à une contrainte constante qui leur fait grincer les dents. Dans tous les cas, la tentation hante les dhampires, et les circonstances amènent d'infinies occasions de se livrer à leur pulsion. Mais, alors que de nombreux dhampires ont soif de sang, votre personnage pourrait plutôt se sustenter auprès des vivants d'une manière différente."
+    }
+  ],
+  "augmentation_caracteristiques": null,
+  "age": null,
+  "alignement": null,
+  "taille": "Moyenne (M) ou Petite (P) ; vous choisissez quand vous obtenez cette lignée",
+  "vitesse": "10,50 mètres",
+  "langues": null,
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "type",
+      "ordre": 1,
+      "titre": "Type",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Humanoïde et mort-vivant"
+        }
+      ]
+    },
+    {
+      "id": "vision-dans-le-noir",
+      "ordre": 2,
+      "titre": "Vision dans le noir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez voir à 18 mètres dans une lumière faible comme vous verriez avec une lumière vive, et dans le noir comme vous verriez avec une lumière faible."
+        }
+      ]
+    },
+    {
+      "id": "pattes-d-araignee",
+      "ordre": 3,
+      "titre": "Pattes d'araignée",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous obtenez une vitesse d'escalade égale à votre vitesse de marche. De plus, au niveau 3, vous pouvez vous déplacer le long de surfaces verticales et de plafonds, la tête en bas, tout en ayant les mains libres."
+        }
+      ]
+    },
+    {
+      "id": "morsure-vampirique",
+      "ordre": 4,
+      "titre": "Morsure vampirique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "La morsure de vos crocs est une arme naturelle, arme courante de corps à corps que vous maîtrisez. Ajoutez votre modificateur de Constitution aux jets d'attaque et de dégâts lorsque vous attaquez avec votre morsure. Elle inflige 1d4 dégâts perforants si vous touchez. Lorsque vous avez moins de la moitié de vos points de vie, vous avez l'avantage aux jets d'attaque. Lorsque vous touchez une créature qui n'est ni une créature artificielle ni un mort-vivant, vous pouvez obtenir l'une de ces capacités qui suivent. Vous utilisez ces capacités un nombre de fois égal à votre bonus de maîtrise, et vous retrouvez leurs utilisations après un repos long."
+        }
+      ]
+    },
+    {
+      "id": "capacite-1",
+      "ordre": 5,
+      "titre": "Capacité 1",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Regagner des points de vie égaux aux dégâts infligés"
+        }
+      ]
+    },
+    {
+      "id": "capacite-2",
+      "ordre": 6,
+      "titre": "Capacité 2",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Gagner un bonus égal aux dégâts infligés au prochain jet de caractéristiques ou jet d'attaque"
+        }
+      ]
+    }
+  ]
+}

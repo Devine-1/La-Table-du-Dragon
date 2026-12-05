@@ -1,0 +1,107 @@
+{
+  "id": "cercle_du_berger",
+  "nom": "Cercle du berger",
+  "classe": null,
+  "niveaux": [
+    2,
+    6,
+    10,
+    14
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les druides du cercle du berger communient avec les esprits de la nature, en particulier ceux des animaux et des fées, et ils peuvent faire appel à eux en cas de nécessité. Ces druides pensent que tous les êtres vivants ont un rôle à jouer dans le monde naturel, mais font tout particulièrement attention à protéger les animaux et les créatures féeriques qui ont des difficultés à se défendre. Les bergers, comme on les appelle, considèrent que ces créatures sont placées sous leur responsabilité. Ainsi, ils tiennent à distance les monstres qui les menacent, réprimandent les chasseurs qui tuent plus de proies que nécessaire et empêchent la civilisation d'empiéter sur les territoires d'animaux rares ou sur les sites sacrés pour les fées. Beaucoup de ces druides sont plus heureux loin des villes et des villages et préfèrent passer leurs journées en compagnie des animaux et des créatures féeriques qui vivent dans les terres sauvages."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les membres de ce cercle deviennent des aventuriers pour s'opposer aux forces qui menacent leurs protégés ou pour chercher le savoir et le pouvoir qui les aideront à mieux les défendre. Partout où ces druides vont, les esprits de la nature les accompagnent."
+    }
+  ],
+  "traits": [
+    {
+      "id": "langage-de-la-foret",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 2,
+      "titre": "Langage de la forêt",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 2, vous obtenez la possibilité de converser avec les bêtes et de nombreuses créatures féeriques. Vous apprendrez à parler, lire et écrire le sylvestre. En outre, les bêtes peuvent comprendre vos paroles, et vous obtenez la capacité de déchiffrer leurs bruits et leurs mouvements. La plupart des bêtes manquent d'intelligence pour transmettre ou comprendre des concepts sophistiqués, mais une bête amicale pourrait relayer ce qu'elle a vu ou entendu dans un passé récent. Cette capacité ne vous octroie aucune amitié spéciale avec les bêtes, mais vous pouvez par exemple combiner cette capacité avec des cadeaux pour leur faire plaisir comme vous le feriez avec n'importe quel PNJ."
+        }
+      ]
+    },
+    {
+      "id": "totem-spirituel",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 2,
+      "titre": "Totem spirituel",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 2, vous obtenez la capacité d'appeler les esprits de la nature et de les utiliser pour influencer le monde qui vous entoure. Par une action bonus, vous pouvez invoquer par magie un esprit incorporel en un point que vous pouvez voir dans un rayon de 18 mètres autour de vous. L'esprit crée une aura dans un rayon de 9m autour de ce point. Il ne compte ni comme une créature ni comme un objet, bien qu'il ait l'apparence spectrale de la créature qu'il représente. Par une action bonus, vous pouvez déplacer l'esprit de 18m ou moins jusqu'à un point que vous pouvez voir. L'esprit persiste pendant 1 min ou jusqu'à ce que vous soyez incapable d'agir. Une fois que vous avez utilisé cette capacité, vous devez terminer un repos court ou long avant de pouvoir l'utiliser à nouveau. L'effet de l'aura de l'esprit dépend du type d'esprit invoqué parmi les options présentées ci-dessous:"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Esprit de l'ours.** L'esprit de l'ours vous accorde ainsi qu'à vos alliés sa puissance et son endurance. Chaque créature de votre choix à l'intérieur de l'aura lorsque l'esprit apparaît gagne des PV temporaires égaux à 5 + votre niveau de druide. De plus, vous et vos alliés gagnez un avantage aux jets de FOR et aux JDS de FOR tant que vous êtes dans l'aura."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Esprit du faucon.** L'esprit du faucon est un chasseur né qui vous aide, vous et vos alliés, avec sa vue perçante. Quand une créature effectue une attaque contre une cible située dans l'aura de l'esprit, vous pouvez utiliser votre réaction pour accorder un avantage à ce jet d'attaque. De plus, vous et vos alliés gagnez un avantage aux jets de SAG (Perception) tant que vous êtes dans l'aura."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Esprit de la licorne.** L'esprit de la licorne prête sa protection à ceux qui lui sont proches. Vous et vos alliés gagnez un avantage à tous les jets de caractéristique servant à détecter des créatures au sein de l'aura. De plus, si vous lancez un sort qui restaure des points de vie en utilisant un emplacement de sort sur une cible, qu'elle soit située à l'intérieur ou à l'extérieur de l'aura, chaque créature de votre choix au sein de l'aura regagne un nombre de points de vie égal à votre niveau de druide."
+        }
+      ]
+    },
+    {
+      "id": "puissant-invocateur",
+      "ordre": 3,
+      "code": 4,
+      "niveau": 6,
+      "titre": "Puissant invocateur",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 6, vous gagnez la capacité d'invoquer des bêtes et des créatures féeriques puissantes. Chaque bête ou fée invoquée ou créée par l'un de vos sorts gagne les capacités suivantes :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Son maximum de points de vie augmente de 2 par dé de vie",
+            "Les dégâts infligés par ses armes naturelles sont considérés comme magiques et peuvent outrepasser les résistances et immunités aux attaques et dégâts non magiques."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esprit-protecteur",
+      "ordre": 4,
+      "code": 5,
+      "niveau": 10,
+      "titre": "Esprit protecteur",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 10, votre Totem spirituel protège les bêtes et les fées que vous appelez avec votre magie. Quand une bête ou une fée que vous avez invoquée ou créée avec un sort termine son tour dans votre aura de Totem spirituel, cette créature récupère un nombre de points de vie égal à la moitié de votre niveau de druide."
+        }
+      ]
+    },
+    {
+      "id": "convocations-loyales",
+      "ordre": 5,
+      "code": 6,
+      "niveau": 14,
+      "titre": "Convocations loyales",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 14, les esprits de la nature que vous invoquez vous protègent lorsque vous êtes vulnérable. Si vous êtes réduit à 0 point de vie ou que vous êtes incapable d'agir contre votre volonté, vous gagnez immédiatement les bénéfices du sort invocation d'animaux comme s'il était lancé avec un emplacement de niveau 9. Cela invoque quatre créatures de votre choix de FP 2 ou inférieur. Les bêtes apparaissent dans un rayon de 6 mètres autour de vous. Si elles ne reçoivent aucun ordre de votre part, elles vous protègent des menaces et des attaques ennemies. Le sort, qui ne demande aucune concentration, dure 1 heure ou jusqu'à ce que vous y mettiez fin (aucune action n'est nécessaire). Une fois que vous avez utilisé cette capacité, vous devez terminer un repos long avant de pouvoir l'utiliser à nouveau"
+        }
+      ]
+    }
+  ]
+}

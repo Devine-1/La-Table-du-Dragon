@@ -1,0 +1,101 @@
+{
+  "id": "voie_de_la_faim_rassasiee",
+  "nom": "Voie de la faim rassasiée",
+  "classe": null,
+  "niveaux": [
+    3,
+    6,
+    11,
+    17
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "La faim vous a griffé. C'était pour du sang ou pour de la chair, mais il était impossible de l'ignorer. Jusqu'à présent. La faim a autrefois dominé votre vie, mais ce n'est plus le cas. Vous avez transcendé le besoin de vous nourrir par la méditation et la discipline spirituelle, et vous n'êtes plus un prisonnier de votre faim."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Un credo peu populaire suivi par une secte du culte du Dieu de la Faim, la voie de la Faim Assouvie est une voie que peu parcourent avec succès. La plupart de ceux qui essaient succombent à leur faim peu après avoir commencé. Vous avez peut-être trouvé la voie de la Faim Assouvie par le biais de cette secte, ou vous l'avez peut-être trouvée par votre propre méditation personnelle. Quoi qu'il en soit, vous êtes libéré de votre faim, et vous avez même trouvé un moyen de retourner l'énergie de cette faim contre vos ennemis."
+    }
+  ],
+  "traits": [
+    {
+      "id": "restriction-darakhul-ou-dhampir",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Restriction: Darakhul ou Dhampir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous ne pouvez choisir cette tradition monacale que si vous êtes un darakhul ou un dhampir."
+        }
+      ]
+    },
+    {
+      "id": "appetit-rassasie",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Appétit rassasié",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous choisissez cette tradition au niveau 3, vous ne ressentez plus la faim, vous n'avez plus besoin de manger ou de boire, et vous ne subissez plus de pénalités si vous ne mangez pas ou ne buvez pas. Si vous êtes un darakhul, vous bénéficiez de tous les avantages de la Résilience des morts-vivants, même si vous n'avez pas consommé une livre de viande crue au cours des dernières 24 heures."
+        }
+      ]
+    },
+    {
+      "id": "la-faim-est-une-arme",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 3,
+      "titre": "La faim est une arme",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 3, vous avez appris à utiliser votre morsure avec une grande efficacité. Une fois par tour, lorsque vous touchez une créature avec votre morsure, vous pouvez dépenser 1 point de ki pour infliger des dégâts nécrotiques supplémentaires égaux à un jet de votre dé d'arts martiaux. Si le jet d'attaque est un coup critique, vous gagnez un nombre de points de vie temporaires égal aux dégâts nécrotiques infligés pendant 1 heure."
+        }
+      ]
+    },
+    {
+      "id": "nourrir-les-affames",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 6,
+      "titre": "Nourrir les affamés",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 6, vous pouvez partager un peu de votre paix intérieure avec une autre créature en soignant ses blessures et en apaisant sa faim pour un temps. Vous pouvez utiliser votre action et dépenser 1 point de ki pour rendre des points de vie à une créature que vous touchez. La créature regagne un nombre de points de vie égal à un jet de votre dé d'arts martiaux + votre modificateur de Sagesse. Vous pouvez dépenser jusqu'à 2 points de ki supplémentaires pour augmenter le nombre de points de vie rendus. Pour chaque point supplémentaire dépensé, la créature regagne un nombre de points de vie égal à un jet de votre dé d'arts martiaux. Une créature ne peut pas récupérer plus de la moitié de son maximum de points de vie avec cette capacité. Une créature ainsi soignée reçoit suffisamment de nourriture pour tenir une journée."
+        }
+      ]
+    },
+    {
+      "id": "clairvoyance-du-rassasiee",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 11,
+      "titre": "Clairvoyance du rassasiée",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 11, votre maîtrise de la faim vous confère une clairvoyance et une conscience accrues. Vous avez l'avantage aux jets d'initiative et vous pouvez dépenser 4 points de ki pour lancer le sort détection des vivants."
+        }
+      ]
+    },
+    {
+      "id": "donner-faim",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 17,
+      "titre": "Donner faim",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 17, vous pouvez transformer l'énergie de votre faim rassasiée en une faim vorace qui afflige une créature qui ose vous frapper. Lorsqu'une créature vous touche avec une attaque au corps-à-corps, vous pouvez utiliser votre réaction pour provoquer la faim chez l'attaquant. Si vous le faites, l'attaquant subit des dégâts nécrotiques égaux à votre modificateur de Sagesse, et il doit réussir un jet de sauvegarde de Constitution ou être neutralisé par une faim accablante jusqu'à la fin de son prochain tour. Vous ne pouvez pas utiliser cette capacité sur les créatures qui n'ont pas besoin de manger, comme les créatires artificielles, les élémentaires et de nombreux morts-vivants."
+        }
+      ]
+    }
+  ]
+}

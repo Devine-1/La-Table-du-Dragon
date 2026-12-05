@@ -1,0 +1,100 @@
+{
+  "id": "tireur_d_elite",
+  "nom": "Tireur d'élite",
+  "classe": null,
+  "niveaux": [
+    3,
+    7,
+    10,
+    15,
+    18
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Le tireur d'élite est un maître du combat à distance."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Excellent sniper et éclaireur aux yeux de lynx, ce guerrier est un adversaire dangereux qui peut vaincre toute une bande tant que ses cibles sont à portée."
+    }
+  ],
+  "traits": [
+    {
+      "id": "objectif-fige",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Objectif figé",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Dès que vous choisissez cet archétype au niveau 3, votre objectif devient implacable. Par une action bonus durant votre tour, vous figez votre attention sur une créature que vous pouvez voir et qui est à portée d'une arme à distance que vous brandissez. Jusqu'à la fin de ce tour, vos attaques à distance avec cette arme gagnent deux avantages contre la cible :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Les attaques ignorent les abris partiels et les abris importants.",
+            "Pour chaque attaque réussie, l'arme inflige à la cible des dégâts supplémentaires égaux à 2 + la moitié de votre niveau de guerrier."
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez utiliser cette capacité trois fois. Vous récupérez toutes les utilisations dépensées lorsque vous terminez un repos court ou long."
+        }
+      ]
+    },
+    {
+      "id": "regard-attentif",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 7,
+      "titre": "Regard attentif",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 7, vous excellez dans l'art de débusquer des ennemis cachés et autres menaces. Vous pouvez prendre l'action Chercher en tant qu'action bonus. Vous obtenez également la maîtrise d'une compétence au choix parmi : Perception, Investigation ou Survie."
+        }
+      ]
+    },
+    {
+      "id": "tir-rapproche",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 10,
+      "titre": "Tir rapproché",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 10, vous apprenez à vous maîtriser en combat rapproché. Faire un jet d'attaque à distance à 1,50 mètre ou moins d'un ennemi n'impose pas de désavantage à votre lancer. En outre, si vous frappez une créature à 1,50 mètre ou moins de vous avec une attaque à distance durant votre tour, cette créature ne peut pas utiliser de réaction jusqu'à la fin de ce tour."
+        }
+      ]
+    },
+    {
+      "id": "frappe-eclair",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 15,
+      "titre": "Frappe éclair",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 15, vous attaquez en privilégiant la rapidité au détriment de la précision. À votre tour, si vous disposez d'un avantage contre une cible au moment d'effectuer une attaque avec une arme, vous pouvez renoncer à cet avantage afin d'effectuer immédiatement une attaque supplémentaire contre la même cible en tant qu'action bonus."
+        }
+      ]
+    },
+    {
+      "id": "tir-instantane",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 18,
+      "titre": "Tir instantané",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 18, vous êtes toujours prêt à passer à l'action. Si vous prenez l'action Attaquer lors de votre premier tour de combat, vous pouvez faire une attaque à distance avec une arme supplémentaire dans le cadre de cette action."
+        }
+      ]
+    }
+  ]
+}

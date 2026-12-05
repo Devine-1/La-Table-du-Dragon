@@ -1,0 +1,89 @@
+{
+  "id": "samourai",
+  "nom": "Samouraï",
+  "classe": null,
+  "niveaux": [
+    3,
+    7,
+    10,
+    15,
+    18
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Le samouraï est un guerrier qui exploite son implacable combativité pour vaincre ses ennemis."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "La détermination dont fait preuve un samouraï est quasi inébranlable et les ennemis qui se trouvent sur son chemin ont un choix à faire : se rendre ou mourir en combattant."
+    }
+  ],
+  "traits": [
+    {
+      "id": "esprit-combatif",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Esprit combatif",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 3, la force de votre volonté peut vous protéger et vous aider à frapper juste. Par une action bonus à votre tour, vous pouvez bénéficier de deux avantages : obtenir un avantage à tous vos jets d'attaque et la résistance aux dégâts tranchants, perforants et contondants. Ces avantages durent jusqu'à la fin de votre prochain tour. Vous pouvez utiliser cette capacité trois fois, et vous en récupérer toutes les utilisations dépensées lorsque vous terminez un repos court ou long."
+        }
+      ]
+    },
+    {
+      "id": "courtisan-elegant",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 7,
+      "titre": "Courtisan élégant",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 7, votre discipline et votre sens du détail vous permettent d'exceller dans des situations sociales qui nécessitent le strict respect de l'étiquette. Vous pouvez ajouter votre modificateur de Sagesse à n'importe quel jet de Charisme destiné à persuader ou satisfaire un noble ou toute autre personne d'un haut statut social. De plus, vous obtenez la maîtrise d'une compétence de votre choix parmi les compétences suivantes : Histoire, Intuition ou Persuasion. Vous pouvez également opter pour une langue de votre choix à la place d'une compétence."
+        }
+      ]
+    },
+    {
+      "id": "volonte-inebranlable",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 10,
+      "titre": "Volonté inébranlable",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 10, votre grande force de volonté vous permet d'ignorer les effets d'attaques mentales. Vous gagnez la maîtrise des jets de sauvegarde de Sagesse. Si vous possédez déjà cette maîtrise, vous gagnez, au choix, la maîtrise des jets de sauvegarde d'Intelligence ou de Charisme."
+        }
+      ]
+    },
+    {
+      "id": "frappe-fulgurante",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 15,
+      "titre": "Frappe fulgurante",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 15, vous attaquez en privilégiant la rapidité au détriment de la précision. À votre tour, si vous disposez d'un avantage contre une cible au moment d'effectuer une attaque avec une arme, vous pouvez renoncer à cet avantage afin d'effectuer immédiatement une attaque supplémentaire contre la même cible en tant qu'action bonus."
+        }
+      ]
+    },
+    {
+      "id": "solide-face-a-la-mort",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 18,
+      "titre": "Solide face à la mort",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 18, votre état d'esprit combatif peut retarder l'étreinte de la mort. Si vous subissez des dégâts qui vous feraient passer à 0 point de vie, vous pouvez retarder ces dégâts et effectuer immédiatement un tour de combat en bonus, interrompant le tour de combat en cours. Vous ne prenez pas les dommages jusqu'à ce que ce tour bonus soit achevé. Il vous est alors possible de faire des choses, comme par exemple bénéficier d'une résistance aux dégâts, ce qui a pour effet de modifier les dégâts encaissés. Une fois cette capacité utilisée, vous devez terminer un repos long avant de pouvoir l'utiliser de nouveau."
+        }
+      ]
+    }
+  ]
+}

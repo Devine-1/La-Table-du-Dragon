@@ -1,0 +1,167 @@
+{
+  "id": "serment_de_justice",
+  "nom": "Serment de justice",
+  "classe": null,
+  "niveaux": [
+    3,
+    7,
+    15,
+    20
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Toutes les actions ont des conséquences, qu'elles soient positives ou négatives, mais le monde est un endroit compliqué et désordonné où les innocents sont lésés et les coupables restent impunis."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Pour ceux qui prêtent le serment de justice, c'est leur tâche de veiller à ce que la justice soit faite et tous ceux qui tentent d'échapper à ce destin se retrouvent dans l'incapacité."
+    }
+  ],
+  "traits": [
+    {
+      "id": "preceptes-de-justice",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Préceptes de justice",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Tous les paladins de la justice font respecter la loi d'une manière ou d'une autre, mais leur serment diffère en fonction de leur poste. Un paladin au service d'une reine respecte des principes légèrement différents de ceux d'un paladin au service d'une petite ville."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Faire respecter la loi. La loi représente le triomphe de la civilisation sur la sauvagerie. Elle doit être préservée à tout prix."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Juste châtiment. La sévérité de la justice est proportionnelle à la gravité des transgressions commises par l'auteur du délit."
+        }
+      ]
+    },
+    {
+      "id": "sorts-de-serment",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Sorts de serment",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous gagnez des sorts de serment aux niveaux de paladin indiqués."
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "Sort"
+          ],
+          "lignes": [
+            [
+              "3",
+              "balisage, couleurs dansantes"
+            ],
+            [
+              "5",
+              "localiser un objet, zone de vérité"
+            ],
+            [
+              "9",
+              "éclair, lenteur"
+            ],
+            [
+              "13",
+              "localiser une créature, oeil magique"
+            ],
+            [
+              "17",
+              "immobiliser un monstre, main magique"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "canalisation-d-energie-divine",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 3,
+      "titre": "Canalisation d'énergie divine",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous accédez aux deux options suivantes de canalisation d'énergie divine: Chaînes de la justice. Vous pouvez lier votre cible à vous. Par une action, vous étendez une ligne d'énergie vers une créature que vous pouvez voir dans un rayon de 9m. Cette créature doit réussir un JDS de DEX. En cas d'échec, elle est enchaînée et ne peut s'éloigner de vous de plus de 9m. Tant qu'elle est enchaînée, la cible subit à la fin de chacun de ses tours des dégâts de foudre égaux à votre mod. de CHA. Vous pouvez utiliser votre action pour faire un test de Force opposé à la créature enchaînée. Sur une réussite, vous pouvez la tirer jusqu'à 4,5m vers vous en ligne droite. La créature enchaînée peut utiliser son action pour tenter de se libérer par un test de FOR contre votre DD de sauvegarde de sorts. Sur une réussite, elle rompt le lien. / Célérité de justicier. Vous pouvez utiliser votre canalisation d'énergie divine pour réagir au danger à la vitesse de l'éclair. Lorsqu'une créature que vous pouvez voir est attaquée, vous pouvez utiliser votre réaction pour vous déplacer à votre vitesse. Si vous terminez votre déplacement adjacent à l'attaquant, vous pouvez effectuer une attaque de corps-à-corps unique contre lui dans le cadre de cette réaction. Si vous terminez votre déplacement adjacent à la cible attaquée, vous pouvez devenir la cible de l'attaque dans le cadre de cette réaction. Vous pouvez utiliser cette capacité après avoir vu le jet d'attaque de l'attaquant, mais avant que le MJ ne dise s'il a touché ou raté"
+        }
+      ]
+    },
+    {
+      "id": "en-vertu-de-la-loi",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 7,
+      "titre": "En vertu de la loi",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 7, vous avez plié les lois de la magie pour qu'elles correspondent aux lois de votre civilisation. Lorsque vous réduisez une créature à 0 point de vie avec un sort, vous pouvez l'assommer au lieu de la tuer. La créature tombe inconsciente et reste stable."
+        }
+      ]
+    },
+    {
+      "id": "aura-de-controle",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 7,
+      "titre": "Aura de contrôle",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 7, toutes les créatures situées à moins de 3 mètres de vous doivent dépenser 1 mètre de déplacement supplémentaire pour chaque mètre qu'elles parcourent. Si une créature termine son tour dans la zone d'effet de l'aura, elle doit réussir un jet de sauvegarde de Sagesse ou tomber à terre. Les créatures qui sont immunisées contre l'état terrorisé sont immunisées contre cette aura."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 18, la portée de cette aura s'étend à 9 mètres."
+        }
+      ]
+    },
+    {
+      "id": "chaines-de-lumiere",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 15,
+      "titre": "Chaînes de lumière",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "A partir du niveau 15, une fois par tour, lorsque vous infligez des dégâts radiants à une créature, celle-ci doit effectuer un jet de sauvegarde de Constitution. En cas d'échec, elle est entravée jusqu'à la fin de son prochain tour."
+        }
+      ]
+    },
+    {
+      "id": "avatar-de-l-ordre-parfait",
+      "ordre": 7,
+      "code": 7,
+      "niveau": 20,
+      "titre": "Avatar de l'ordre parfait",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 20, vous pouvez prendre l'aspect de la justice elle-même. Au prix d'une action, vous vous enveloppez d'un voile de lumière froide. Pendant 1 minute, vous bénéficiez des effets suivants :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Vous êtes immunisé contre les dégâts contondants, perforants et tranchants.",
+            "Vous pouvez utiliser votre capacité Célérité du justicier sans dépenser une utilisation de Canalisation d'énergie divine.",
+            "Lorsqu'une créature que vous pouvez voir entreprend l'action Attaquer ou Lancer un sort, vous pouvez utiliser votre réaction pour l'obliger à effectuer un jet de sauvegarde de Sagesse. En cas d'échec, elle doit effectuer une action différente de votre choix à la place."
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Une fois que vous avez utilisé cette capacité, vous ne pouvez plus l'utiliser avant d'avoir terminé un repos long."
+        }
+      ]
+    }
+  ]
+}

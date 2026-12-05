@@ -1,0 +1,135 @@
+{
+  "id": "orc",
+  "nom": "Orc",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Bien qu'ils présentent de grandes différences, les orcs partageaient certaines caractéristiques physiques. Tous avaient généralement une posture voûtée, une peau grisâtre et des cheveux noirs et rêches, avec un front bas, des yeux rougeâtres et un visage porcin doté de grandes canines inférieures semblables à des défenses de sanglier. Ils possédaient également des oreilles pointues rappelant celles des loups. Les orcs étaient à peu près de la même taille que les humains et autres humanoïdes similaires, bien qu'ils soient souvent plus grands."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Sous-races et races apparentées"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Orcs des montagnes"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "La sous-race la plus commune et la première historiquement recensée. On les trouvait dans la majeure partie de Faerûn, le long des chaînes de montagnes issues de la Colonne Vertébrale du Monde, dans le grand nord."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Orcs gris"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Une sous-race moins bestiale et plus civilisée, amenée à Faerûn lors des Guerres de la Porte des Orcs via l'un des nombreux portails imaskari."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Orogs"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Une lignée d'orcs issue des orcs des montagnes, vivant principalement dans l'Outreterre. Ces dernières années, ils sont revenus en grand nombre à la surface, prenant le contrôle de tribus d'orcs des montagnes grâce à leur supériorité, dominant leurs inférieurs et organisant des raids."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Ogrillons"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Résultat de croisements entre orcs et ogres."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Ondontis"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Cousins pacifistes des orcs, possédant une nature féerique."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Néo-orogs"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Hybrides magiques d'orcs gris, d'orogs et d'autres créatures. Ils sont généralement divisés en deux groupes : les noirs (formés comme éclaireurs) et les rouges (entraînés comme troupes de choc d'élite)."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Boogins"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Résultat de croisements entre orcs des montagnes et quaggoths."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Sans être strictement des sous-races, le fruit d'une union entre un humain et un orc est appelé demi-orc, tandis que celui d'un demi-fiélon et d'un orc est appelé tanarukk."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Personnalité"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les orcs avaient un tempérament difficile et se mettaient facilement en colère. Susceptibles et impatients, ils privilégiaient généralement les solutions violentes et réfléchissaient rarement à plusieurs façons d'aborder un problème. Malgré cela, beaucoup d'orcs excellaient à obtenir des résultats, car ils étaient des créatures d'action plutôt que de réflexion. Il existait toutefois des exceptions à ce profil, comme le célèbre roi Obould."
+    }
+  ],
+  "augmentation_caracteristiques": null,
+  "age": null,
+  "alignement": null,
+  "taille": "Votre taille est Moyenne (M).",
+  "vitesse": "Votre vitesse de base est de 9 mètres.",
+  "langues": null,
+  "type_creature": "Vous êtes un humanoïde.",
+  "traits": [
+    {
+      "id": "acharnement",
+      "ordre": 1,
+      "titre": "Acharnement",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Si vous tombez à 0 PV sans être tué sur le coup, vous pouvez en fait vous retrouver à 1 PV. Une fois ce trait utilisé, vous devez terminer un repos long pour pouvoir y recourir de nouveau"
+        }
+      ]
+    },
+    {
+      "id": "forte-carrure",
+      "ordre": 2,
+      "titre": "Forte carrure",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous êtes considéré comme d'une catégorie de plus que la réalité lorsqu'il s'agit de déterminer votre capacité de charge et le poids que vous pouvez pousser, tirer ou soulever."
+        }
+      ]
+    },
+    {
+      "id": "poussee-d-adrenaline",
+      "ordre": 3,
+      "titre": "Poussée d'adrénaline",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez entreprendre l'action Foncer par une action bonus. Vous pouvez recourir à ce trait autant de fois que votre bonus de maîtrise et vous récupérez ce quota en terminant un repos long. Chaque fois que vous utilisez ce trait, vous gagnez autant de points de vie temporaires que votre bonus de maîtrise."
+        }
+      ]
+    },
+    {
+      "id": "vision-dans-le-noir",
+      "ordre": 4,
+      "titre": "Vision dans le noir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Dans un rayon de 18 mètres, vous pouvez voir dans une zone de lumière faible comme s'il s'agissait d'une lumière vive et dans l'obscurité comme s'il s'agissait d'une lumière faible. En revanche, vous ne distinguez pas les couleurs dans l'obscurité, seulement des nuances de gris."
+        }
+      ]
+    }
+  ]
+}

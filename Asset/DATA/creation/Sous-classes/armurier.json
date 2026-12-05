@@ -1,0 +1,147 @@
+{
+  "id": "armurier",
+  "nom": "Armurier",
+  "classe": null,
+  "niveaux": [
+    3,
+    5,
+    9,
+    15
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Un artificier qui se spécialise en tant qu'Armurier modifie son armure pour fonctionner presque comme une seconde peau."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "L'armure est améliorée pour aiguiser la magie de l'artificier, libérer de puissantes attaques, et générer une redoutable défense. L'artificier se lie à son armure, comme s'ils ne faisaient qu'un même lorsqu'il expérimente avec elle et affine ses capacités magiques."
+    }
+  ],
+  "traits": [
+    {
+      "id": "techniques-du-metier",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Techniques Du Métier",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous recevez la maîtrise des armures lourdes. Vous gagnez aussi la maîtrise des outils de forgeron. Si vous disposez déjà de cette maîtrise d'outils, vous recevez en fait celle d'un autre type d'outils d'artisan de votre choix."
+        }
+      ]
+    },
+    {
+      "id": "sorts-d-armurier",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Sorts D'Armurier",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous atteignez certains niveaux dans cette classe, certains sorts sont toujours préparés en ce qui vous concerne, comme le montre la table Sorts d'Armurier. Ces sorts sont considérés pour vous comme des sorts d'artificier, mais ne sont pas décomptés du nombre de sorts d'artificier que vous pouvez préparer."
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "Sorts"
+          ],
+          "lignes": [
+            [
+              "3",
+              "projectile magique, vague tonnante"
+            ],
+            [
+              "5",
+              "fracassement, image miroir"
+            ],
+            [
+              "9",
+              "éclair, motif hypnotique"
+            ],
+            [
+              "13",
+              "bouclier de feu, invisibilité suprême"
+            ],
+            [
+              "17",
+              "mur de force, passe-muraille"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "armure-arcanique",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 3,
+      "titre": "Armure Arcanique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre passion métallurgique vous a conduit à transformer votre armure en vecteur de votre magie. Au prix d'une action, vous pouvez convertir une armure que vous portez en armure arcanique, à condition d'avoir des outils de forgeron en main. Vous recevez les bénéfices suivants tant que vous portez cette armure : • Si l'armure affiche normalement un prérequis de Force, l'armure arcanique correspondante n'a plus ce prérequis dans votre cas. • Vous pouvez utiliser l'armure arcanique comme focaliseur d'incantation pour vos sorts d'artificier. • L'armure se fixe à vous et ne peut être retirée contre votre volonté. Elle s'étend également de manière à recouvrir l'intégralité de votre corps, mais vous pouvez retirer le casque ou vous en équiper par une action bonus. L'armure remplace d'éventuels membres manquants et fonctionne comme s'ils étaient pleinement présents. • Vous pouvez enfiler ou retirer l'armure au prix d'une action. L'armure reste une armure arcanique jusqu'à ce que vous enfiliez une autre armure ou que vous mouriez."
+        }
+      ]
+    },
+    {
+      "id": "modele-d-armure",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 3,
+      "titre": "Modèle D'Armure",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Chaque modèle comprend une arme spéciale. Lorsque vous attaquez avec cette arme, vous pouvez ajouter votre modificateur d'intelligence, au lieu de celui de Force ou de Dextérité, aux jets d'attaque et de dégâts. Vous pouvez changer de modèle d'armure chaque fois que vous terminez un repos court ou long, à condition d'avoir des outils de forgeron en main: GARDIEN. Vous concevez votre armure pour les lignes de front. Elle présente les propriétés suivantes : • Gantelets tonnerre. Chacun des gantelets de l'armure fait office d'arme courante de corps à corps tant que vous ne tenez rien de la main correspondante et inflige 1d8 dégâts de tonnerre quand elle touche. Une créature touchée par le gantelet est désavantagée aux jets d'attaque contre les cibles autres que vous jusqu'au début de votre tour suivant, l'armure émettant magiquement des pulsations dérangeantes chaque fois que la créature attaque quelqu'un d'autre. • Champ protecteur. Par une action bonus, vous pouvez gagner autant de points de vie temporaires que votre niveau dans cette classe, ce qui remplace tous les éventuels points de vie temporaires dont vous disposez déjà. Vous perdez ces points de vie temporaires si vous retirez l'armure. Vous pouvez recourir à cette action bonus autant de fois que votre bonus de maîtrise et vous récupérez ce quota en terminant un repos long."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "INFILTRE. Vous personnalisez votre armure pour des tâches subtiles. Elle présente les propriétés suivantes : • Lance-foudre. Un nodule à l'aspect de gemme apparaît sur l'un de vos gantelets ou sur le poitrail (à votre convenance). Il s'agit d'une arme courante à distance, dont la portée normale est de 27 m et la portée longue de 90 m , qui inflige 1d6 dégâts de foudre quand elle touche. Une fois à chacun de vos tours, lorsque vous touchez une créature avec cette arme, vous pouvez lui infliger 1d6 dégâts de foudre supplémentaires. • Foulée énergisée. Votre vitesse au sol augmente de 1,50 m. • Champ amortissant. Vous êtes avantagé aux tests de Dextérité (Discrétion). Si l'armure impose normalement le désavantage à ces tests, l'avantage et le désavantage se neutralisent, selon la règle normale."
+        }
+      ]
+    },
+    {
+      "id": "attaque-supplementaire",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 5,
+      "titre": "Attaque Supplémentaire",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez attaquer deux fois au lieu d'une seule lorsque vous entreprenez l'action Attaquer à votre tour."
+        }
+      ]
+    },
+    {
+      "id": "modifications-d-armure",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 9,
+      "titre": "Modifications D'Armure",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous apprenez à utiliser vos influx d'artificier pour altérer spécifiquement votre armure arcanique. Cette armure est désormais considérée comme plusieurs objets dans le cadre de votre aptitude Influx d'objet : armure (le plastron), bottes, casque et l'arme spéciale de l'armure. Chacun de ces objets peut porter l'un de vos influx, sachant que ces influx se transfèrent si vous changez de modèle d'armure par le biais de l'aptitude Modèle d'armure. De plus, le nombre maximum d'objets que vous pouvez imprégner en même temps augmente de 2, à condition que ces objets en surplus fassent partie de votre armure arcanique."
+        }
+      ]
+    },
+    {
+      "id": "armure-parachevee",
+      "ordre": 7,
+      "code": 7,
+      "niveau": 15,
+      "titre": "Armure Parachevée",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "GARDIEN. Lorsqu'une créature que vous voyez, de taille TG ou inférieure, termine son tour dans un rayon de 9 m de vous, vous pouvez jouer votre réaction pour la forcer magiquement à réussir un JDS de Force contre votre DD de sauvegarde de sort, sinon elle se retrouve tirée vers vous d'un maximum de 9 m jusqu'à un espace inoccupé. Si vous attirez ainsi la cible dans un espace situé à 1,50 m ou moins de vous, vous pouvez aussitôt effectuer un jet d'attaque d'arme de corps à corps contre elle. Vous pouvez recourir à cette réaction autant de fois que votre BM et vous récupérez ce quota en terminant un repos long. INFILTRE. Toute créature qui subit des dégâts de foudre de votre Lance-foudre scintille d'une lueur magique jusqu'au début de votre tour suivant. La créature émet une lumière faible sur un rayon de 1,50 m et subit un désavantage aux jets d'attaque contre vous, la lueur lui envoyant de petites décharges dès qu'elle vous attaque. De plus, le prochain jet d'attaque contre la créature est avantagé et, si l'attaque touche, la cible subit 1d6 dégâts de foudre supplémentaires."
+        }
+      ]
+    }
+  ]
+}

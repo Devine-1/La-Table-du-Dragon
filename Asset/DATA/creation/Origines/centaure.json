@@ -1,0 +1,86 @@
+{
+  "id": "centaure",
+  "nom": "Centaure",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les centaures ont le torse, les bras et la tête d'un humain, et le corps d'un cheval. Ces êtres des bois sont des créatures sociables, vivant en groupe de familles organisés en tribus plus grandes. Les tribus survivent par la chasse, la cueillette, la pêche, l'agriculture et le commerce. Ils tendent à éviter les humains, mais commercent souvent avec les elfes pour de la nourriture et du vin."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les centaures accueillent les elfes sur leurs territoires, allant même jusqu'à établir des territoires communs avec eux. Les humains et nains sont poliment invités à partir, alors que les petites-gens et gnomes sont habituellement tolérés."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les centaures se choisissent une compagne pour la vie, et les mâles ont un rôle clairement dominant dans la société. Ce sont des êtres bucoliques qui peuvent devenir violent si le besoin s'en fait sentir. Ils vivent en harmonie avec la nature et savent comment préserver ses ressources. Ils essayent de maintenir l'équilibre, plantant un arbre lorsqu'ils en abattent un, et ne prenant que ce que l'environnement peut facilement donner."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Ces créatures sylvestres utilisent tout un éventail d'armes, comprenant des gourdins de chêne, arcs composites et lances de cavalier moyennes. Certains portent des boucliers, et quelques-uns portent une armure centaurine spéciale."
+    }
+  ],
+  "augmentation_caracteristiques": "Votre Force augmente de 2 et votre Sagesse augmente de 1.",
+  "age": "Les centaures grandissent et vieillissent au même rythme que les humains.",
+  "alignement": "Les centaures sont le plus souvent neutres.",
+  "taille": "Votre taille est Moyenne (M), même si les centaures sont plus grands que la plupart des humanoïdes.",
+  "vitesse": "Votre vitesse de base est de 12 mètres.",
+  "langues": "Vous pouvez parler, lire et écrire le commun et le sylvestre.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "charge",
+      "ordre": 1,
+      "titre": "Charge",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Si vous vous déplacez d'au moins 6 mètres en ligne droite vers une cible, et la touchez avec une attaque au corps à corps avec une arme pendant le même tour, jetez les dés de dommage de votre arme deux fois et additionnez-les. Une fois que vous avez utilisé cette capacité, vous devez terminer un repos court ou long avant de pouvoir l'utiliser à nouveau."
+        }
+      ]
+    },
+    {
+      "id": "sabots",
+      "ordre": 2,
+      "titre": "Sabots",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vos sabots sont des armes de corps à corps naturelles que vous maîtrisez automatiquement. Si vous touchez avec vos sabots, la cible prend des dégâts contondants égaux à 1d6 + votre modificateur de Force."
+        }
+      ]
+    },
+    {
+      "id": "forme-equine",
+      "ordre": 3,
+      "titre": "Forme équine",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous comptez comme une créature une taille plus grande pour déterminer votre capacité de charge et le poids que vous pouvez pousser ou faire glisser. De plus, toute escalade nécessitant des mains et des pieds est particulièrement difficile pour vous à cause de vos sabots. Lors d'une telle ascension, chaque mètre vous coûte 4 mètres de plus au lieu de 2. Enfin, une créature de taille M ou plus petite peut monter sur votre dos équin si vous le permettez. Dans une telle situation, vous continuez à agir de manière indépendante, et non pas comme une monture contrôlée."
+        }
+      ]
+    },
+    {
+      "id": "survivant",
+      "ordre": 4,
+      "titre": "Survivant",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous gagnez la maîtrise de la compétence Survie."
+        }
+      ]
+    },
+    {
+      "id": "nature-hybride",
+      "ordre": 5,
+      "titre": "Nature hybride",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous possédez deux types de créature : humanoïde et monstruosité. Vous pouvez être affecté par un effet de jeu s'il fonctionne sur l'un de ces deux types de créature."
+        }
+      ]
+    }
+  ]
+}

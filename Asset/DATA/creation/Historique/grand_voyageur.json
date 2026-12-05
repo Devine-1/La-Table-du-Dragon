@@ -1,0 +1,28 @@
+{
+  "id": "grand_voyageur",
+  "nom": "Grand voyageur",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Venu d'un pays lointain, vous débarquez en terre inconnue avec votre accent et vos manières exotiques. Votre différence attire la curiosité, parfois l'hostilité, souvent l'intérêt. Vous portez les cartes grossières de votre patrie et un bijou de valeur sentimentale. Chaque pas est une découverte et chaque rencontre une aventure."
+    }
+  ],
+  "competences": "Intuition, Perception",
+  "outils": "Un Instrument de musique ou un jeu au choix",
+  "langues": "Une langue au choix",
+  "equipement": "Une tenue de voyageur, un instrument de musique ou un jeu, des cartes grossièrement tracées récupérées dans votre patrie et qui vous indiquent où vous vous trouvez sur Faerun, un petit bijou valant 10 PO dans un style propre à votre patrie, une bourse contenant 5 PO",
+  "traits": [
+    {
+      "id": "au-centre-de-l-attention",
+      "ordre": 1,
+      "code": 5,
+      "titre": "Au centre de l'attention",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre accent, vos manières, les métaphores que vous employez, et peut-être même votre apparence vous identifient clairement comme un étranger. Vous attirez des regards curieux partout où vous vous rendez, ce qui peut être pesant, mais également vous valoir l'intérêt amical d'érudits et autres individus curieux du vaste monde, sans parler du tout un chacun avide d'entendre des anecdotes sur votre nation."
+        }
+      ]
+    }
+  ]
+}

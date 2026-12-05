@@ -1,0 +1,115 @@
+{
+  "id": "mortifie",
+  "nom": "Mortifié",
+  "classe": null,
+  "niveaux": [
+    1,
+    2,
+    6,
+    8,
+    17
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les clercs mettent à l'épreuve leur foi et en tirent la magie que leurs dieux leur permettent ensuite de canaliser. Mais certains pensent qu'agir de la sorte, c'est aussi tester la résistance de sa volonté, que la douleur physique permettra de canaliser  et donc d'en canaliser la puissance. On appelle ce type de clercs des mortifiés. Solitaires, ils voyagent à l'écart des temples. Ils se mettent à l'épreuve, que ce soit physiquement, face à eux-même, ou face au monde qu'ils doivent affronter. Il n'est pas une épreuve qu'ils appréhendent, car c'est dans l'épreuve qu'ils cheminent vers leur propre illumination."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Bien des mortifiés connaissent un destin funeste et l'acceptent. Cependant, ils ne le recherchent pas particulièrement : c'est leur voie que de se confronter à eux, à leur douleur et au monde."
+    }
+  ],
+  "traits": [
+    {
+      "id": "par-la-douleur-le-pouvoir",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 1,
+      "titre": "Par la douleur, le pouvoir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 1, lorsque vous prenez un repos court, vous pouvez utiliser un objet pointu, souvent un petit poinçon, afin de scarifier vos mains et le creux de vos coudes. Vous récupérez un emplacement de sort de niveau 1 que vous avez dépensé. Vous pouvez utiliser cette aptitude une fois entre deux repos longs."
+        }
+      ]
+    },
+    {
+      "id": "par-la-pitie-le-soulagement",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 1,
+      "titre": "Par la pitié, le soulagement",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Dès le niveau 1, lorsque vous utilisez un sort de soins sur une créature du même alignement que le vôtre, celle-ci récupère un nombre de PV supplémentaires égal à votre bonus de maîtrise."
+        }
+      ]
+    },
+    {
+      "id": "par-le-sang-la-puissance",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 2,
+      "titre": "Par le sang, la puissance",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 2, lorsque vous utilisez votre action pour lancer un sort, il est possible d'utiliser votre action bonus pour vous scarifier et ainsi l'améliorer. Au choix, vous pouvez soit dépenser une canalisation d'énergie divine ou sacrifier 1d6 PV : cela vous permet de lancer le sort avec un emplacement de sort d'un niveau au-dessus de son niveau normal. Vous ne pouvez jamais utiliser cette aptitude pour augmenter le niveau d'un sort qui produit des soins. Vous ne pouvez pas augmenter de plus d'un niveau l'emplacement du sort de cette façon."
+        }
+      ]
+    },
+    {
+      "id": "par-la-volonte-le-chatiment",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 6,
+      "titre": "Par la volonté, le châtiment",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 6, lorsque vous lancez un sort sur une créature dont l'alignement est strictement opposé au vôtre, vous lui imposez un désavantage à son jet de sauvegarde."
+        }
+      ]
+    },
+    {
+      "id": "par-la-punition-le-renouveau",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 8,
+      "titre": "Par la punition, le renouveau",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 8, pendant un repos court, vous vous infligez de multiples et légères scarifications tout en entrant dans un état méditatif profond. Certains mortifiés ne se scarifient pas mais s'infligent brûlures et autres punitions corporelles visibles. Vous récupérez un emplacement de sort de niveau 2 ou 3 que vous avez dépensé. Vous n'obtenez aucun autre bénéfice durant ce repos court. Vous pouvez utiliser cette aptitude une fois entre deux repos longs."
+        }
+      ]
+    },
+    {
+      "id": "par-la-voix-les-esprits",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 8,
+      "titre": "Par la voix, les esprits",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Également au niveau 8, votre zèle et votre rigueur spirituelle vous rapprochent du royaume des morts. Désormais vous bénéficiez de l'avantage à tous vos tests de Charisme ou de Sagesse lorsque vous tentez de communiquer avec un mort ou un mort-vivant."
+        }
+      ]
+    },
+    {
+      "id": "par-la-chair-la-revelation",
+      "ordre": 7,
+      "code": 7,
+      "niveau": 17,
+      "titre": "Par la chair, la révélation",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 17, pendant un repos court, vous vous infligez des blessures et cicatrices plus profondes et douloureuses, mettant votre volonté à l'épreuve. Vous récupérez un emplacement de sort de niveau 4 ou 5 que vous avez dépensé. Le châtiment corporel peut être infligé par vous-même ou par un officiant de votre choix. Vous perdez 1d8 PV, qui sont retranchés sur votre valeur maximale de PV. Vous ne récupérerez ses PV qu'après un repos long. Vous n'obtenez aucun autre bénéfice durant ce repos court. Vous pouvez utiliser cette aptitude une fois entre deux repos longs."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "acolyte",
+  "nom": "Acolyte",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vous avez servi dans un temple dédié à une divinité spécifique, apprenant les rites sacrés et les prières. Votre foi vous a valu le respect de la communauté religieuse. Vous connaissez les secrets des cérémonies et les mystères de votre panthéon. Votre dévotion vous ouvre les portes des lieux saints."
+    }
+  ],
+  "competences": "Intuition, Religion",
+  "outils": null,
+  "langues": "Deux de votre choix",
+  "equipement": "un symbole sacré (cadeau reçu lorsque vous êtes entré en sacerdoce), un livre de prières, 5 bâtons d'encens, des habits de cérémonie, des vêtements communs et une bourse contenant 15 po.",
+  "traits": [
+    {
+      "id": "abri-du-fidele",
+      "ordre": 1,
+      "code": 4,
+      "titre": "Abri du fidèle",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "En tant qu'acolyte, vous imposez le respect à ceux qui partagent votre foi, et pouvez mener les cérémonies religieuses de votre divinité. Vous et vos compagnons aventuriers pouvez vous attendre à recevoir des soins gratuits dans un temple, un sanctuaire ou toute autre présence établie de votre foi, bien que vous soyez responsable de fournir toutes les composantes matérielles nécessaires aux sorts. Ceux qui partagent votre religion vous aideront (mais seulement vous) et vous offriront un mode de vie modeste."
+        }
+      ]
+    }
+  ]
+}

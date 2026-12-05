@@ -1,0 +1,49 @@
+{
+  "id": "giff",
+  "nom": "Giff",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les giffs sont un peuple grand et large d'épaules avec des traits semblables à ceux d'un hippopotame. Certains ont la peau lisse, tandis que d'autres ont des poils courts sur le visage et le sommet de la tête."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "De part leur taille impressionnante et leur apparence inoubliable, les giffs sont remarqués partout où ils vont. Raconter des histoires est une riche tradition parmi les giffs, et il n'est pas rare de voir un giff raconter ses exploits passés devant une foule ravie. Avoir un giff amical à proximité lorsqu'une bagarre de taverne éclate peut également être utile, car un giff peut généralement tenir le coup lorsque des réjouissances agréables se transforment en coups de poing."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les giffs se divisent en deux camps en ce qui concerne la façon dont leur nom doit être prononcé. La moitié d'entre eux le disent avec un g dur, l'autre moitié avec un g doux. Les désaccords sur la prononciation correcte se transforment souvent en rancunes, en disputes bruyantes et en concours de coups de tête, mais ils dégénèrent rarement au-delà."
+    }
+  ],
+  "augmentation_caracteristiques": null,
+  "age": null,
+  "alignement": null,
+  "taille": "Votre taille est Moyenne (M).",
+  "vitesse": "Votre vitesse de base est de 9 mètres et vous avez une vitesse de nage égale à votre vitesse de base.",
+  "langues": null,
+  "type_creature": "Vous êtes un humanoïde.",
+  "traits": [
+    {
+      "id": "gros-dommages",
+      "ordre": 1,
+      "titre": "Gros dommages",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Comme un hippopotame dans un magasin de porcelaine, vous êtes naturellement doué pour endommager les choses. Lorsque vous obtenez un 1 sur un dé de dégâts lors d'une attaque au corps à corps, vous pouvez relancer le dé et utiliser le nouveau jet. Vous ne pouvez faire cela qu'une fois par tour."
+        }
+      ]
+    },
+    {
+      "id": "gabarit-d-hippopotame",
+      "ordre": 2,
+      "titre": "Gabarit d'hippopotame",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous bénéficiez d'un avantage aux jets de caractéristiques basés sur la Force et aux jets de sauvegarde de Force. De plus, vous comptez comme une taille plus grande pour déterminer votre capacité de charge et le poids que vous pouvez pousser, traîner ou soulever."
+        }
+      ]
+    }
+  ]
+}

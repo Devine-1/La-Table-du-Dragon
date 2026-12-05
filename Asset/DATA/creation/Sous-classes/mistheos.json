@@ -1,0 +1,114 @@
+{
+  "id": "mistheos",
+  "nom": "Mistheos",
+  "classe": null,
+  "niveaux": [
+    3,
+    9,
+    13,
+    17
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "À la fois mercenaire et chasseur de primes, le mistheos possède une réputation de traqueur impitoyable au flair infaillible."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Il aime entretenir cette légende, sachant jouer de cet aspect terrible et mystérieux de façon à pousser leurs cibles à commettre des imprudences qui leurs seront fatales."
+    }
+  ],
+  "traits": [
+    {
+      "id": "pisteur-emerite",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Pisteur émérite",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 3, vous obtenez un avantage aux tests de Sagesse (Survie) destinés à pister et aux tests de Sagesse (Perception) destinés à prélever des traces de passage dans un lieu."
+        }
+      ]
+    },
+    {
+      "id": "entraver",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Entraver",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Également au niveau 3, vous pouvez tenter d'entraver une créature lorsque vous infligez une attaque sournoise. Au lieu d'occasionner des dégâts supplémentaires, la victime doit faire un jet de sauvegarde de Constitution de difficulté 8 + votre bonus de maîtrise + votre Mod. de Dextérité. En cas d'échec, elle est entravée pendant 1 round."
+        }
+      ]
+    },
+    {
+      "id": "limier",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 9,
+      "titre": "Limier",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 9, vous pouvez désigner une créature comme étant votre cible à tout moment. Vous n'avez pas besoin de voir ou de connaître cette cible, il vous suffit de connaître son existence. Vous ne pourrez pas changer de cible avant d'avoir pris un repos long. Vous bénéficiez d'un avantage à tous les tests d'Intelligence (Investigation) destinés à trouver des indices laissés par cette cible."
+        }
+      ]
+    },
+    {
+      "id": "neutraliser",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 9,
+      "titre": "Neutraliser",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Également au niveau 9, vous pouvez tenter de neutraliser une créature lorsque vous infligez une attaque sournoise. Au lieu d'occasionner des dégâts supplémentaires, la victime doit faire un jet de sauvegarde de Constitution de difficulté 8 + votre bonus de maîtrise + votre Mod. de Dextérité. En cas d'échec, elle est neutralisée pendant 1 round."
+        }
+      ]
+    },
+    {
+      "id": "intimidant",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 13,
+      "titre": "Intimidant",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 13, vous savez jouer de votre réputation pour obtenir un avantage aux tests de Charisme (Intimidation) destinés à obtenir des aveux ou des renseignements."
+        }
+      ]
+    },
+    {
+      "id": "etourdir",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 13,
+      "titre": "Étourdir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Également au niveau 13, vous pouvez tenter d'étourdir une créature lorsque vous infligez une attaque sournoise. Au lieu d'occasionner des dégâts supplémentaires, la victime doit faire un jet de sauvegarde de Constitution de difficulté 8 + votre bonus de maîtrise + votre Mod. de Dextérité. En cas d'échec, elle est étourdie pendant 1 round."
+        }
+      ]
+    },
+    {
+      "id": "paralyser",
+      "ordre": 7,
+      "code": 7,
+      "niveau": 17,
+      "titre": "Paralyser",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 17, vous pouvez tenter de paralyser une créature lorsque vous infligez une attaque sournoise. Au lieu d'occasionner des dégâts supplémentaires, la victime doit faire un jet de sauvegarde de Constitution de difficulté 8 + votre bonus de maîtrise + votre Mod. de Dextérité. En cas d'échec, elle est paralysée pendant 1 round"
+        }
+      ]
+    }
+  ]
+}

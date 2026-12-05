@@ -1,0 +1,28 @@
+{
+  "id": "philosophe_planaire",
+  "nom": "Philosophe planaire",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vous avez voyagé entre les plans d'existence, étudiant les philosophies cosmiques. Votre clé de portail et votre manifeste témoignent de vos pérégrinations interdimensionnelles. Vous maîtrisez des langues exotiques et des savoirs oubliés. La réalité telle que les autres la connaissent n'est pour vous qu'une facette du tout."
+    }
+  ],
+  "competences": "Arcanes, une compétence de votre choix",
+  "outils": null,
+  "langues": "Deux langues au choix.",
+  "equipement": "Une clé de portail (comme un sachet de feuilles de thé dorées ou la dent d'une bête planaire), un manifeste de votre philosophie directrice, un ensemble devêtements communsdans le style de votre faction, et unpochecontenant 10 po de pièces provenant de différents mondes et plans.",
+  "traits": [
+    {
+      "id": "conviction",
+      "ordre": 1,
+      "code": 4,
+      "titre": "Conviction",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous obtenez le don « Héritier des Plans Extérieurs ». De plus, les membres de votre organisation vous offrent un hébergement et une nourriture modestes et gratuits dans leurs propriétés ou chez les autres membres de la faction."
+        }
+      ]
+    }
+  ]
+}

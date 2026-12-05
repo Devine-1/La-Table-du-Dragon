@@ -1,0 +1,21 @@
+{
+  "id": "college_des_epees",
+  "nom": "Collège des épées",
+  "classe": null,
+  "niveaux": [],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les bardes du collège des épées sont appelés James. Ils divertissent leur public à l'aide d'audacieuses prouesses qu'ils réalisent grâce à leurs armes. Les lames exécutent des tours, comme avaler des sabres, jongler avec des couteaux ou les lancer, et simuler des combats. Bien qu'ils utilisent Jeurs armes dans un but de divertissement, ils sont également des guerriers aussi entraînés que compétents."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les lames font preuve d'un tel talent avec Jeurs armes qu'ils sont nombreux à choisir de mener une double vie. Ainsi, une lame peut utiliser une troupe de cirque comme couverture tout en menant des activités illicites comme l'assassinat, le vol ou le chantage. D'autres lames décident de s'en prendre aux criminels et de se faire le bras armé de la justice, frappant les individus cruels et puissants. La plupart des troupes sont contentes d'avoir une lame parmi eux, car ces bardes ajoutent du piment à une représentation, mais bien peu d'artistes leur font entièrement confiance."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Certaines James abandonnent leur vie d'artiste après s'être trouvées dans une situation qui a rendu leurs activités secrètes impossibles à continuer. La plupart des troupes refusent en effet d'assumer la responsabilité d'une lame démasquée en train de voler ou de rendre une justice sommaire. Grâce à leurs compétences martiales et magiques, ces lames deviennent alors hommes de main pour des guildes de voleurs, ou des aventuriers à leur propre compte."
+    }
+  ],
+  "traits": []
+}

@@ -1,0 +1,96 @@
+{
+  "id": "lignee_draconique",
+  "nom": "Lignée draconique",
+  "classe": null,
+  "niveaux": [
+    1,
+    6,
+    14,
+    18
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Votre magie innée vient de la magie draconique qui a été mêlé avec votre sang ou celui de vos ancêtres. Le plus souvent, la généalogie des ensorceleurs de cette origine remonte jusqu'à un puissant ensorceleur des temps anciens qui a fait un pacte avec un dragon, ou qui pourrait même avoir un dragon comme parent."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Certaines de ces lignées sont bien établies dans le monde, mais la plupart sont obscures. Tout ensorceleur donné pourrait être le premier d'une nouvelle lignée, à la suite d'un pacte ou d'une autre circonstance exceptionnelle."
+    }
+  ],
+  "traits": [
+    {
+      "id": "ancetre-draconique",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 1,
+      "titre": "Ancêtre draconique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 1, vous choisissez un type de dragon comme votre ancêtre. Le type de dégât associé à chaque dragon est utilisé par les capacités que vous gagnerez plus tard."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Blanc (Froid); Bleu (Foudre); Noir (Acide); Rouge (Feu); Vert (Poison); Airain (Feu); Argent (Froid); Bronze (Foudre); Cuivre (Acide); Or (Feu)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez parler, lire et écrire le draconique. De plus, chaque fois que vous faites un jet de Charisme pour interagir avec des dragons, votre bonus de maîtrise est doublé s'il s'applique au jet."
+        }
+      ]
+    },
+    {
+      "id": "resistance-draconique",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 1,
+      "titre": "Résistance draconique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "La magie qui coule à travers votre corps fait émerger des traits physiques de vos ancêtres dragons. Au niveau 1, votre maximum de points de vie augmente de 1 et également de 1 à chaque fois que vous gagnez un niveau dans cette classe. En outre, des parties de votre peau sont couvertes d'un mince reflet d'écailles de dragon. Lorsque vous ne portez pas d'armure, votre CA est égale à 13 + votre modificateur de Dextérité."
+        }
+      ]
+    },
+    {
+      "id": "affinite-elementaire",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 6,
+      "titre": "Affinité élémentaire",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 6, lorsque vous lancez un sort qui inflige des dégâts du type associé à votre ascendance draconique, vous pouvez ajouter votre modificateur de Charisme aux dégâts d'un seul jet. Dans le même temps, vous pouvez dépenser 1 point de sorcellerie pour gagner une résistance à ce type de dégâts pendant 1 heure."
+        }
+      ]
+    },
+    {
+      "id": "ailes-draconiques",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 14,
+      "titre": "Ailes draconiques",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 14, vous obtenez la possibilité de faire pousser une paire d'ailes de dragon dans votre dos et gagnez une vitesse de vol égale à votre vitesse actuelle. Vous pouvez créer ces ailes en une action bonus à votre tour. Elles durent jusqu'à ce que vous les rejetiez par une action bonus à votre tour. Vous ne pouvez pas faire apparaître vos ailes si vous portez une armure, sauf si l'armure est faite pour les accueillir. De même, des vêtements non prévus pour accueillir vos ailes pourraient être détruits lorsque vous les faîtes apparaître."
+        }
+      ]
+    },
+    {
+      "id": "presence-draconique",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 18,
+      "titre": "Présence draconique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 18, vous pouvez canaliser la présence effrayante de votre ancêtre dragon, causant autour de vous la terreur ou la fascination. En une action, vous pouvez dépenser 5 points de sorcellerie pour déclencher ce pouvoir et dégager une aura de fascination ou de peur (à votre choix) sur une distance de 18 mètres. Pendant 1 minute ou jusqu'à ce que vous perdiez votre concentration (comme lorsqu'on lance un sort avec concentration), chaque créature hostile qui commence son tour dans cette aura doit réussir un jet de sauvegarde de Sagesse ou être charmée (si vous avez choisi la fascination) ou effrayée (si vous avez choisi la peur) jusqu'à ce que l'aura se termine. Une créature qui réussit sur ce jet de sauvegarde est immunisée de votre aura pendant 24 heures."
+        }
+      ]
+    }
+  ]
+}

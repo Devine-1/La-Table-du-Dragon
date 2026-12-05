@@ -1,0 +1,65 @@
+{
+  "id": "commercant",
+  "nom": "Commerçant",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Négociant chevronné, vous achetez et revendez des marchandises dans tout le royaume. Votre guilde vous protège et votre sens des affaires vous enrichit. Vous connaissez les routes commerciales et les places de marché. Le commerce est votre langue et l'or votre seul maître."
+    }
+  ],
+  "competences": "Intuition, Persuasion",
+  "outils": null,
+  "langues": "Deux de votre choix",
+  "equipement": "Habits de bonne qualité, insigne, emblème ou lettre de marque prouvant votre appartenance à votre guilde, sceau de la guilde, balance de marchand, livre de comptes, plume et encre, bourse contenant 20 po.",
+  "traits": [
+    {
+      "id": "negoce",
+      "ordre": 1,
+      "code": 4,
+      "titre": "Négoce",
+      "contenu": [
+        {
+          "type": "tableau",
+          "colonnes": [
+            "1D8",
+            "Marchandise"
+          ],
+          "lignes": [
+            [
+              "1",
+              "Matériaux de construction (bois, pierres, fer, marbre, etc.)"
+            ],
+            [
+              "2",
+              "Aliments de première nécessité (céréales, viande, sel, etc.)"
+            ],
+            [
+              "3",
+              "Vin, bière et autres alcools"
+            ],
+            [
+              "4",
+              "Cuirs, peaux et tissus (laine, coton, soie, étoffes, etc.)"
+            ],
+            [
+              "5",
+              "Métaux précieux et joaillerie (or, gemmes, bijoux, etc.)"
+            ],
+            [
+              "6",
+              "Curiosités (porcelaine, fourrures, oeuvres d'art, etc.)"
+            ],
+            [
+              "7",
+              "Aliments exotiques (cacao, thé, poivre, sucre, épices, etc.)"
+            ],
+            [
+              "8",
+              "Esclaves, contrebande, recel, produits interdits"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

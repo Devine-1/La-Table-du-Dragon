@@ -1,0 +1,93 @@
+{
+  "id": "elfe_d_aether",
+  "nom": "Elfe d'aether",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les elfes d'aether portent des vêtements amples et légers, souvent de soie ou de lin, dans les gammes de bleu ou de blanc. Leurs cheveux sont dans des tons pastel, bleus, roses, violines, ou blancs, et leurs yeux en amande sont clairs, parfois nuancés d'éclats d'or ou de cuivre. Leur peau est d'une grande pâleur. Ils vivent dans des cités bâties au fond de gorges escarpées, à proximité de cascades. Elles se marient avec les falaises et s'élancent vers le ciel avec des centaines d'étroites tours reliées par des passerelles."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les elfes d'aether consacrent la majeure partie de leur vie à approfondir leur savoir magique et à améliorer leurs talents artistiques. Ils recherchent la beauté en chaque chose, poussant leur soif d'esthétisme à un tel extrême que même les autres elfes peinent à comprendre. L'harmonie et la sérénité dictent leur vie et ils sont connus pour rester calmes en toutes circonstances. S'ils se laissent tenter par une richesse, ce n'est que celle de l'esprit."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Ils considèrent ainsi la plupart des autres races avec un profond dédain, ne comprenant pas leurs motivations bassement terrestres. Les elfes d'aether pratiquent une magie épurée, instinctive, et sont pour beaucoup des ensorceleurs. Leur style de combat est virevoltant, et lorsqu'ils se battent au corps-à-corps, ils gardent leur adversaire à distance respectable à l'aide d'armes longues. Ils affectionnent les armes à distance, en particulier les arcs longs."
+    }
+  ],
+  "augmentation_caracteristiques": "Votre valeur de Dextérité augmente de 2. Votre valeur d'Intelligence augmente de 1.",
+  "age": "Bien que les elfes atteignent leur maturité physique environ au même âge que les humains, ils considèrent qu'être un adulte dépasse ce simple aspect et prend en compte l'expérience de la vie. Un elfe se déclare généralement adulte vers 100 ans et choisit à ce moment-là son nom d'adulte. Les elfes peuvent vivre jusqu'à 750 ans.",
+  "alignement": "Les elfes sont épris de liberté, de diversité et d'expression individuelle. C'est pourquoi ils tendent fortement vers les aspects les plus modérés du chaos. La liberté des autres a autant de valeur à leurs yeux que la leur et ils sont plutôt enclins à faire le bien. Les elfes de sang sont une exception. Leur exil les a rendus vicieux et dangereux et, en ce qui les concerne, ils sont plutôt enclins à faire le mal.",
+  "taille": "Les elfes mesurent généralement entre 1,50 et 1,80 mètre, et sont minces. Ils sont de taille moyenne.",
+  "vitesse": "Votre vitesse au sol de base est de 9 mètres.",
+  "langues": "Vous pouvez parler, lire et écrire en commun et en elfe. Le langage des elfes est fluide, avec des intonations subtiles et une grammaire élaborée. La littérature elfique est riche et variée, et leurs chansons et poèmes sont populaires parmi les autres races. De nombreux bardes apprennent à parler elfe afin de pouvoir ajouter des ballades elfiques à leur répertoire.\nVous pouvez parler, lire et écrire une langue supplémentaire de votre choix.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "vision-dans-le-noir",
+      "ordre": 1,
+      "titre": "Vision dans le noir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Habitué à la pénombre des forêts et au ciel nocturne, vous jouissez d'une vision supérieure dans l'obscurité et dans la lumière faible. Dans un rayon de 18 mètres, vous pouvez voir dans une zone de lumière faible comme s'il s'agissait d'une lumière vive et dans l'obscurité comme s'il s'agissait d'une lumière faible. Par contre, vous ne distinguez pas les couleurs dans l'obscurité, seulement des nuances de gris."
+        }
+      ]
+    },
+    {
+      "id": "sens-aiguises",
+      "ordre": 2,
+      "titre": "Sens aiguisés",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous maîtrisez la compétence Perception."
+        }
+      ]
+    },
+    {
+      "id": "ascendance-feerique",
+      "ordre": 3,
+      "titre": "Ascendance féerique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous obtenez un avantage sur les jets de sauvegarde contre l'effet charmé et un effet magique ne peut pas vous plonger dans le sommeil."
+        }
+      ]
+    },
+    {
+      "id": "transe",
+      "ordre": 4,
+      "titre": "Transe",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Les elfes n'ont pas besoin de dormir. À la place, ils passent 4 heures par jour dans un état de méditation profonde, tout en restant semi-conscients. Le mot qui décrit cette méditation en langage commun est « transe ». Pendant cette méditation, vous pouvez avoir un équivalent de rêves. De tels rêves sont en réalité des exercices mentaux qui sont devenus des réflexes au bout de plusieurs années de pratique. En vous reposant ainsi, vous obtenez les mêmes bénéfices que ceux d'un sommeil de 8 heures pour un humain. Toutefois, il faut toujours 8 heures à un elfe pour obtenir les effets d'un repos long."
+        }
+      ]
+    },
+    {
+      "id": "entrainement-aux-armes-elfiques",
+      "ordre": 5,
+      "titre": "Entraînement aux armes elfiques",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous maîtrisez les épées longues, les épées courtes, les arcs longs et les arcs courts."
+        }
+      ]
+    },
+    {
+      "id": "tour-de-magie",
+      "ordre": 6,
+      "titre": "Tour de magie",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous connaissez un tour de magie de votre choix parmi la liste de sorts de magicien. Votre caractéristique d'incantation pour ce tour de magie est l'Intelligence."
+        }
+      ]
+    }
+  ]
+}

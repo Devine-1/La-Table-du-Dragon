@@ -1,0 +1,104 @@
+{
+  "id": "elfe_astral",
+  "nom": "Elfe astral",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Il y a de cela longtemps, des groupes d'elfes de la Féerie se sont aventurés sur le plan astral pour se rapprocher de leurs dieux. La vie dans le Vide d'Argent a imprégné leurs âmes d'une étincelle de lumière divine. Cette lumière se manifeste par une lueur étoilée dans les yeux d'un elfe astral."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Parce que rien ne vieillit dans le plan astral, les elfes astraux de ce plan ont des milliers d'années et leur longévité leur donne une perspective inhabituelle sur le temps. Certains sont enclins à la mélancolie, d'autres affichent une absence de sentiment, et beaucoup cherchent des moyens créatifs de s'occuper."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Qu'ils choisissent de vivre dans une contemplation tranquille ou qu'ils se lancent dans l'exploration des confins du multivers, ils ont tendance à voir les choses à travers le prisme du temps comme n'ayant que peu ou pas de sens pour eux. Les elfes astraux qui n'habitent pas sur le plan astral peuvent vivre jusqu'à 750 ans."
+    }
+  ],
+  "augmentation_caracteristiques": null,
+  "age": null,
+  "alignement": null,
+  "taille": "Votre taille est Moyenne (M).",
+  "vitesse": "Votre vitesse de base est de 9 mètres.",
+  "langues": null,
+  "type_creature": "Vous êtes un humanoïde.",
+  "traits": [
+    {
+      "id": "feu-astral",
+      "ordre": 1,
+      "titre": "Feu astral",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous connaissez l'un des sorts mineurs suivants de votre choix : lumières dansantes, lumière ou flamme sacrée. L'Intelligence, la Sagesse ou le Charisme est votre caractéristique d'incantation (à choisir lorsque vous sélectionnez cette race)."
+        }
+      ]
+    },
+    {
+      "id": "vision-dans-le-noir",
+      "ordre": 2,
+      "titre": "Vision dans le noir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez voir à 18 mètres dans une lumière faible comme vous verriez avec une lumière vive, et dans le noir comme vous verriez avec une lumière faible. Dans le noir, vous ne discernez pas les couleurs, uniquement des nuances de gris."
+        }
+      ]
+    },
+    {
+      "id": "sens-aiguises",
+      "ordre": 3,
+      "titre": "Sens aiguisés",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous maîtrisez la compétence Perception."
+        }
+      ]
+    },
+    {
+      "id": "ascendance-feerique",
+      "ordre": 4,
+      "titre": "Ascendance féerique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez un avantage aux jets de sauvegarde contre les effets de charme ou pour mettre fin à l'état charmé sur vous-même."
+        }
+      ]
+    },
+    {
+      "id": "ame-rayonnante",
+      "ordre": 5,
+      "titre": "Âme rayonnante",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous réussissez un jet de sauvegarde contre la mort, vous pouvez récupérer un nombre de points de vie égal à votre bonus de maîtrise + votre modificateur d'Intelligence, de Sagesse ou de Charisme (à choisir lorsque vous sélectionnez cette race). Vous ne pouvez plus réutiliser ce trait avant d'avoir terminé un repos long."
+        }
+      ]
+    },
+    {
+      "id": "transe",
+      "ordre": 6,
+      "titre": "Transe",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous n'avez pas besoin de dormir et la magie ne peut pas vous endormir. Vous pouvez terminer un repos long en 4 heures si vous passez ces heures dans une méditation semblable à une transe, pendant laquelle vous restez conscient."
+        }
+      ]
+    },
+    {
+      "id": "maitrises-de-la-transe",
+      "ordre": 7,
+      "titre": "Maîtrises de la transe",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Chaque fois que vous terminez un repos long en utilisant votre trait Transe, vous gagnez deux maîtrises, d'une arme ou d'un outil de votre choix. Vous acquérez mystiquement ces maîtrises de la mémoire elfique partagée, et vous les conservez jusqu'à la fin de votre prochain repos long."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "college_de_la_vaillance",
+  "nom": "Collège de la vaillance",
+  "classe": null,
+  "niveaux": [
+    3,
+    6,
+    14
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les bardes du collège de la vaillance sont d'hardis poètes dont les contes perpétuent la mémoire des grands héros du passé et inspirent la nouvelle génération. Ces bardes se réunissent dans des prés ou autour de grands feux de joie pour chanter les actes des puissants, passés et présents. Ils parcourent le monde pour être témoin de grands événements et s'assurer que la mémoire de ces événements ne s'efface pas de ce monde. Avec leurs chansons, ils inspirent les autres pour qu'ils atteignent les mêmes sommets que les héros d'autres fois."
+    }
+  ],
+  "traits": [
+    {
+      "id": "maitrises-supplementaires",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Maîtrises supplémentaires",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous rejoignez le collège de la vaillance au niveau 3, vous gagnez la maîtrise des armures intermédiaires, des boucliers et des armes de guerre."
+        }
+      ]
+    },
+    {
+      "id": "inspiration-martiale",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Inspiration martiale",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Également au niveau 3, vous apprenez à inspirer les autres dans la bataille. Une créature qui a un dé d'Inspiration bardique de votre part peut jeter ce dé et ajouter le résultat au jet de dégâts d'une arme qu'elle vient de faire. Ou bien, quand un jet d'attaque est fait contre cette créature, elle peut utiliser sa réaction pour jeter le dé d'Inspiration bardique et ajouter le résultat à sa CA contre cette attaque, après avoir vu le jet mais avant de savoir si elle touche ou non."
+        }
+      ]
+    },
+    {
+      "id": "attaque-supplementaire",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 6,
+      "titre": "Attaque supplémentaire",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir de niveau 6, vous pouvez attaquer deux fois, au lieu d'une seule, chaque fois que vous réalisez l'action Attaquer durant votre tour."
+        }
+      ]
+    },
+    {
+      "id": "magie-de-combat",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 14,
+      "titre": "Magie de combat",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 14, vous maîtrisez l'art de tisser les sorts et d'utiliser une arme en un seul acte harmonieux. Lorsque vous utilisez votre action pour lancer un sort de barde, vous pouvez faire une attaque avec une arme en tant qu'action bonus."
+        }
+      ]
+    }
+  ]
+}

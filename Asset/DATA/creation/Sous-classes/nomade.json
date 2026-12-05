@@ -1,0 +1,124 @@
+{
+  "id": "nomade",
+  "nom": "Nomade",
+  "classe": null,
+  "niveaux": [
+    3,
+    7,
+    11,
+    15
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les rôdeurs du conclave des nomades maintiennent leur esprit dans un état étrange et peu répandu. Leur but est de rassembler les connaissances sur la nature ainsi qu'un savoir plus profond de la fondation de toutes choses."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les nomades combinent leurs aptitudes psioniques et leur affinité avec la nature pour atteindre leurs objectifs. Comme l'indique leur nom, les nomades apprécient les voyages, l'exploration et la découverte. Ils souhaitent accumuler le plus d'expérience et de connaissances possible, leur poursuite des secrets pouvant devenir leur obsession."
+    }
+  ],
+  "traits": [
+    {
+      "id": "vaste-savoir",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Vaste savoir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 3, vous maîtrisez une compétence, un outil ou une langue de votre choix. De plus, vous avec un avantage aux jets de sauvegarde pour éviter d'être perdu par des moyens magiques."
+        }
+      ]
+    },
+    {
+      "id": "influence-psionique",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Influence psionique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous apprenez des pouvoirs psioniques. Choisissez-en 3 dans la liste ci-dessous."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Quand vous atteignez le niveau 7, vous apprenez 1 pouvoir psionique supplémentaire de votre choix:"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Flèche nomade.** Vous imprégnez une arme d'une étrange conscience qui lui permet de trouver sa cible sans faute. Vous ignorez les désavantages que vous pourriez avoir à vos jets d'attaque à distance. Si un désavantage devait normalement s'appliquer, vous ne pouvez pas bénéficier d'un avantage sur ce jet."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Ego caméléon.** Vous avez un avantage à vos jets de DEX (Discrétion) quand vous n'êtes ni charmé ni effrayé et que vous êtes en contrôle de votre esprit."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Vol d'image.** Par une action, vous pouvez effacer votre image de l'esprit d'une autre créature. Cette créature doit effectuer un JDS de SAG. En cas d'échec, vous êtes invisible à ses yeux jusqu'au début de son prochain tour."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Reconnaissance rapide.** Votre vitesse de déplacement au sol augmente de 3 m."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Esprit sauvage.** Vous avez appris à trancher la chair avec plus de vigueur, que ce soit par plaisir, par expérience, par votre simple volonté ou une combinaison des 3. 1X par tour, quand vous faites un jet d'attaque avec une arme, vous pouvez relancer le dé de dégât de l'arme et utiliser le résultat de votre choix."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Accès au savoir.** Choisissez une combinaison de 2 compétences, langues ou outils. Vous maîtrisez les 2 options choisies."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Volonté réaffirmée.** Vous pouvez échanger votre agilité physique contre une autre résistance de votre choix. Vous pouvez échanger votre JDS de DEX de rôdeur pour un autre JDS de la caractéristique de votre choix pendant 1h. Ce changement doit être fait à la fin d'un repos court ou long. Ce JDS peut être changé plusieurs fois."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Perception intègre.** Vous avez un avantage aux jets d'INT (Investigation) effectués pour discerner la véritable nature des illusions."
+        }
+      ]
+    },
+    {
+      "id": "memoire-de-mille-pas",
+      "ordre": 3,
+      "code": 4,
+      "niveau": 7,
+      "titre": "Mémoire de mille pas",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 7, vous obtenez la capacité d'utiliser vos pouvoirs psioniques pour vous souvenir de vos pas. Par une réaction quand vous êtes touché par une attaque, vous pouvez vous téléporter à l'endroit où vous vous trouviez au début de votre tour précédent, si l'espace n'est pas occupé, ce qui vous permet d'éviter l'attaque. Vous devez finir un repos court ou long avant de pouvoir utiliser cette capacité à nouveau."
+        }
+      ]
+    },
+    {
+      "id": "esprit-tiers",
+      "ordre": 4,
+      "code": 5,
+      "niveau": 11,
+      "titre": "Esprit tiers",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 11, vous apprenez des pouvoirs psioniques supérieurs. Choisissez un pouvoir dans la liste ci-dessous. Au niveau 15, vous pouvez choisir un pouvoir psionique supérieur supplémentaire de votre choix: Combat à trois armes. Vous acquérez la capacité de manipuler une arme par la pensée dans un rayon de 1,50 m autour de vous. Cette arme doit être une arme de corps à corps à une main que vous pouvez porter en temps normal. Si vous attaquez pendant votre tour, vous pouvez effectuer une attaque au corps à corps supplémentaire avec cette arme en tant que réaction. Vous n'ajoutez pas votre modificateur de caractéristique au jet de dégât. / Projectile jumeau. Quand vous touchez une cible avec une arme à distance ou une arme de jet, vous pouvez par une action bonus créer une version spectrale de cette arme qui inflige des dégâts psychiques correspondant au dé de dégâts de l'arme en question. Vous n'ajoutez pas votre modificateur de caractéristique à ces dégâts. / Psion de la nature. Au prix d'une action, vous pouvez choisir une créature visible dans un rayon de 9 m autour de vous. Cette créature doit effectuer un jet de sauvegarde d'Intelligence. En cas d'échec, elle subit 3d10 dégâts psychiques ; son esprit commence à être consumé par les énergies psioniques de la nature."
+        }
+      ]
+    },
+    {
+      "id": "voyage-sans-effort",
+      "ordre": 5,
+      "code": 6,
+      "niveau": 15,
+      "titre": "Voyage sans effort",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 15, vous vous déplacez de manière mystique. Vous pouvez échanger autant de vitesse de déplacement que vous voulez pour vous téléporter à la même distance sur un espace non-occupé visible."
+        }
+      ]
+    }
+  ]
+}

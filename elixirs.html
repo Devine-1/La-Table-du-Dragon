@@ -1,0 +1,606 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Les Élixirs du Dragon Fringant</title>
+    <style>
+/* ═══════════════════════════════════════════════════════════════
+   THÈME : même habillage que Grimoire.html (charte « 1 · Charte DA »)
+   Mêmes variables, polices, barre, cartes, boutons et puces que Grimoire.html
+   (charte « 1 · Charte DA » : parchemin, encre, bordeaux, or terni).
+   Chemins relatifs à Asset/css/ : Asset/Font/ et Asset/image/
+   ═══════════════════════════════════════════════════════════════ */
+
+@font-face { font-family: "Cinzel Deco"; src: url("Asset/Font/CinzelDecorative-Bold.ttf"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "IM Fell"; src: url("Asset/Font/IMFellEnglish-Regular.ttf"); font-style: normal; font-display: swap; }
+@font-face { font-family: "IM Fell"; src: url("Asset/Font/IMFellEnglish-Italic.ttf"); font-style: italic; font-display: swap; }
+@font-face { font-family: "Cormorant"; src: url("Asset/Font/CormorantGaramond-Regular.ttf"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Cormorant"; src: url("Asset/Font/CormorantGaramond-SemiBoldItalic.ttf"); font-weight: 600; font-style: italic; font-display: swap; }
+@font-face { font-family: "Medieval"; src: url("Asset/Font/MedievalSharp-Regular.ttf"); font-display: swap; }
+@font-face { font-family: "Hand"; src: url("Asset/Font/EduNSWACTHandPre-Medium.ttf"); font-display: swap; }
+@font-face { font-family: "Stamp"; src: url("Asset/Font/TopSecretStamp-Regular.ttf"); font-display: swap; }
+
+:root {
+  --ink: #2a1a10;
+  --ink-soft: #5b4331;
+  --blood: #5e1914;
+  --blood-d: #3d0f0b;
+  --gold: #9c7a1e;
+  --gold-l: #c9a227;
+  --parch: rgba(246, 234, 208, 0.86);
+  --parch-solid: #f4e7c8;
+  --line: rgba(94, 25, 20, 0.28);
+  /* statuts des mixtures */
+  --bleu: #1f4f99;        /* potion du règlement */
+  --rouge: #b3261e;       /* potion interdite */
+  --f-title: "Cinzel Deco", "Cinzel", Georgia, serif;
+  --f-name: "IM Fell", "IM Fell English", Georgia, serif;
+  --f-body: "Cormorant", "Cormorant Garamond", Georgia, serif;
+  --f-label: "Medieval", "MedievalSharp", Georgia, serif;
+  --f-hand: "Hand", "Edu NSW ACT Hand Pre", cursive;
+  --f-stamp: "Stamp", "Top Secret Stamp", Impact, sans-serif;
+}
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body {
+  background: #e8d6ac url("Asset/image/Fond-DND.jpg") center / cover fixed;
+  color: var(--ink);
+  font-family: var(--f-body);
+  font-size: 18px;
+  line-height: 1.45;
+  font-variant-numeric: lining-nums;
+  overflow: hidden;
+}
+button, input, select { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--blood); outline-offset: 2px; }
+a { color: var(--blood); }
+
+.app { display: grid; grid-template-rows: auto 1fr; height: 100dvh; }
+
+/* ───────── Barre du haut : mêmes règles que Grimoire.html (le bandeau vient de Asset/JS/entete.js) ───────── */
+header.top {
+  display: flex; align-items: center; gap: 14px; padding: 10px 18px;
+  background: linear-gradient(180deg, var(--blood), var(--blood-d));
+  color: #f6ead0; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+  border-bottom: 2px solid var(--gold-l);
+}
+header.top .btn { border-color: rgba(246, 234, 208, 0.6); color: #f6ead0; display: none; }
+header.top .btn:hover { background: rgba(255, 255, 255, 0.14); }
+#count { margin-left: auto; font-family: var(--f-label); font-size: 0.95rem; white-space: nowrap; }
+#badge { display: none; margin-left: 6px; background: var(--gold-l); color: var(--blood-d); border-radius: 10px; padding: 0 7px; font-size: 0.8rem; }
+
+/* ───────── Boutons et champs ───────── */
+.btn {
+  min-height: 42px; padding: 0 16px; border-radius: 8px; border: 1px solid var(--blood);
+  background: transparent; font-family: var(--f-label); font-size: 0.95rem;
+  display: inline-flex; align-items: center; justify-content: center; text-decoration: none; color: var(--ink);
+}
+.btn:hover { background: rgba(94, 25, 20, 0.1); }
+.btn.primary { background: var(--blood); color: #f6ead0; }
+.btn.primary:hover { background: var(--blood-d); }
+.btn:disabled { opacity: 0.4; cursor: default; }
+
+.fg { margin-bottom: 16px; }
+.fg > label, .fg > .lbl { display: block; font-family: var(--f-label); color: var(--blood); font-size: 0.95rem; margin-bottom: 6px; letter-spacing: 0.03em; }
+.fin {
+  width: 100%; min-height: 44px; padding: 0 12px; border: 1px solid var(--line); border-radius: 8px;
+  background: rgba(255, 252, 240, 0.9); font-size: 1.05rem;
+}
+.fin::placeholder { color: var(--ink-soft); opacity: 0.7; font-style: italic; }
+select { width: 100%; min-height: 42px; padding: 0 10px; border: 1px solid var(--line); border-radius: 8px; background: rgba(255, 252, 240, 0.9); font-size: 1rem; }
+.reset { width: 100%; }
+
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip {
+  min-height: 38px; padding: 0 12px; border: 1px solid var(--line); border-radius: 19px;
+  background: rgba(255, 252, 240, 0.7); font-family: var(--f-name); font-size: 1rem; line-height: 1;
+  display: inline-flex; align-items: center; text-decoration: none; color: var(--ink);
+}
+.chip:hover { border-color: var(--blood); }
+.chip[aria-pressed="true"], .chip[aria-current="page"] { background: var(--blood); border-color: var(--blood); color: #f6ead0; }
+.chip.bleu[aria-pressed="true"] { background: var(--bleu); border-color: var(--bleu); }
+.chip.rouge[aria-pressed="true"] { background: var(--rouge); border-color: var(--rouge); }
+
+.legende { font-size: 0.95rem; color: var(--ink-soft); line-height: 1.7; }
+.legende span { display: block; }
+.legende i { display: inline-block; width: 12px; height: 12px; border-radius: 2px; margin-right: 8px; vertical-align: -1px; }
+.legende .l-b i { background: var(--bleu); }
+.legende .l-r i { background: var(--rouge); }
+.legende .l-n i { background: var(--blood); }
+
+/* ───────── Disposition ───────── */
+main { display: grid; grid-template-columns: 290px minmax(320px, 400px) 1fr; gap: 14px; padding: 14px; min-height: 0; position: relative; }
+main.deux { grid-template-columns: 290px 1fr; }
+.pane {
+  background: var(--parch); border: 1px solid var(--line); border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(60, 30, 10, 0.2), inset 0 0 40px rgba(150, 110, 50, 0.14);
+  min-height: 0; overflow: auto; overscroll-behavior: contain;
+}
+#filters { padding: 14px; }
+.scrim { display: none; position: fixed; inset: 0; background: rgba(30, 15, 5, 0.45); z-index: 20; }
+
+/* ───────── Liste ───────── */
+#list { padding: 0; }
+.grp {
+  position: sticky; top: 0; z-index: 2; padding: 6px 14px; background: rgba(94, 25, 20, 0.92);
+  color: #f6ead0; font-family: var(--f-title); font-size: 0.9rem; letter-spacing: 0.06em;
+}
+.row {
+  display: flex; align-items: center; gap: 12px; width: 100%; min-height: 58px; padding: 8px 14px;
+  border: 0; border-bottom: 1px solid rgba(94, 25, 20, 0.14); background: transparent; text-align: left;
+}
+.row:hover { background: rgba(201, 162, 39, 0.18); }
+.row[aria-current="true"] { background: rgba(94, 25, 20, 0.14); box-shadow: inset 4px 0 0 var(--blood); }
+.row.reglement { box-shadow: inset 4px 0 0 var(--bleu); }
+.row.interdit { box-shadow: inset 4px 0 0 var(--rouge); }
+.row.reglement .rname { color: var(--bleu); }
+.row.interdit .rname { color: var(--rouge); }
+.seal {
+  flex: none; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--blood); color: #f6ead0; font-family: var(--f-title); font-size: 0.8rem;
+  box-shadow: inset 0 0 0 2px rgba(201, 162, 39, 0.7);
+}
+.seal.reglement { background: var(--bleu); }
+.seal.interdit { background: var(--rouge); }
+.rtxt { flex: 1; min-width: 0; }
+.rname { font-family: var(--f-name); font-size: 1.12rem; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: block; }
+.rmeta { font-size: 0.9rem; color: var(--ink-soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: block; }
+.rtags { flex: none; display: flex; gap: 4px; }
+.rtags b {
+  font-family: var(--f-stamp); font-weight: 400; font-size: 0.7rem; color: var(--rouge);
+  border: 1.5px solid var(--rouge); border-radius: 3px; padding: 1px 4px; opacity: 0.9;
+}
+.rtags b.reglement { color: var(--bleu); border-color: var(--bleu); }
+.rtags b.neutre { color: var(--ink-soft); border-color: var(--ink-soft); }
+.empty { padding: 30px 18px; text-align: center; font-family: var(--f-hand); color: var(--ink-soft); }
+
+/* ───────── Fiche (carte parchemin à double filet) ───────── */
+#detail, #doc { padding: 18px; background: transparent; border: 0; box-shadow: none; overflow: auto; }
+.sheet {
+  max-width: 820px; margin: 0 auto 18px; padding: 26px 34px 30px; background: var(--parch-solid);
+  border: 1px solid var(--blood); border-radius: 6px;
+  box-shadow: 0 4px 18px rgba(60, 30, 10, 0.28), inset 0 0 60px rgba(150, 110, 50, 0.18);
+  position: relative;
+}
+.sheet::before { content: ""; position: absolute; inset: 7px; border: 1px solid var(--gold); border-radius: 3px; pointer-events: none; }
+.sheet.reglement { border-color: var(--bleu); }
+.sheet.interdit { border-color: var(--rouge); }
+.sheet .nav { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
+.sheet .nav .btn { min-width: 44px; padding: 0 12px; }
+.sheet .nav .pos { flex: 1; text-align: center; font-family: var(--f-label); font-size: 0.9rem; color: var(--ink-soft); }
+#back { display: none; }
+.sheet h2 {
+  font-family: var(--f-title); color: var(--blood); font-size: clamp(1.4rem, 2.5vw, 2.1rem); line-height: 1.15;
+  margin: 6px 0 2px; text-align: center; font-weight: 700; text-wrap: balance;
+}
+.sheet.reglement h2 { color: var(--bleu); }
+.sheet.interdit h2 { color: var(--rouge); }
+.sub { font-family: var(--f-name); font-style: italic; text-align: center; font-size: 1.15rem; margin: 8px 0 0; }
+.en { font-family: var(--f-hand); text-align: center; color: var(--ink-soft); font-size: 1rem; margin: 0; }
+.orn { height: 18px; margin: 12px 0; position: relative; }
+.orn::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: linear-gradient(90deg, transparent, var(--gold), transparent); }
+.orn::after { content: ""; position: absolute; left: 50%; top: 50%; width: 9px; height: 9px; background: var(--blood); transform: translate(-50%, -50%) rotate(45deg); box-shadow: 0 0 0 3px var(--parch-solid); }
+.stamps { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; margin: 8px 0 4px; }
+.stamp {
+  font-family: var(--f-stamp); color: var(--rouge); border: 3px solid var(--rouge); border-radius: 5px;
+  padding: 2px 10px; font-size: 1.05rem; letter-spacing: 0.08em; transform: rotate(-4deg); opacity: 0.85;
+}
+.stamp:nth-child(2) { transform: rotate(3deg); }
+.stamp.reglement { color: var(--bleu); border-color: var(--bleu); }
+.stamp.neutre { color: var(--ink-soft); border-color: var(--ink-soft); }
+.recette { margin-top: 4px; }
+.recette .titre { font-family: var(--f-label); color: var(--blood); font-size: 0.95rem; margin-bottom: 8px; }
+.recette .lien { margin: 10px 0 0; font-size: 0.95rem; }
+.stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 24px; }
+.stat .k { font-family: var(--f-label); color: var(--blood); font-size: 0.9rem; }
+.stat .v { font-family: var(--f-name); font-size: 1.15rem; line-height: 1.25; white-space: pre-line; }
+.stat.wide { grid-column: 1 / -1; }
+.body p { margin: 0 0 0.75em; font-size: 1.22rem; line-height: 1.5; text-wrap: pretty; }
+.sup { margin-top: 14px; padding: 10px 14px; border-left: 3px solid var(--gold); background: rgba(201, 162, 39, 0.12); font-family: var(--f-hand); font-size: 1.02rem; line-height: 1.55; white-space: pre-line; }
+.sup.alerte { border-left-color: var(--rouge); background: rgba(179, 38, 30, 0.08); }
+.cls { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.cls a, .cls span { padding: 3px 12px; border: 1px solid var(--blood); border-radius: 14px; font-family: var(--f-name); font-size: 1rem; color: var(--ink); text-decoration: none; }
+.cls a:hover { background: rgba(94, 25, 20, 0.1); }
+mark { background: rgba(201, 162, 39, 0.45); color: inherit; border-radius: 2px; padding: 0 1px; }
+.welcome { margin: 12vh auto 0; max-width: 420px; text-align: center; font-family: var(--f-hand); font-size: 1.25rem; color: var(--ink-soft); line-height: 1.7; }
+.welcome big { display: block; font-family: var(--f-title); font-size: 2rem; color: var(--blood); margin-bottom: 10px; }
+
+/* ───────── Chargement / erreur ───────── */
+#boot { position: fixed; inset: 0; display: grid; place-items: center; background: rgba(232, 214, 172, 0.9); z-index: 50; padding: 20px; }
+.box { max-width: 520px; background: var(--parch-solid); border: 1px solid var(--blood); border-radius: 8px; padding: 24px 28px; text-align: center; box-shadow: 0 6px 24px rgba(0, 0, 0, 0.3); }
+.box h3 { font-family: var(--f-title); color: var(--blood); margin: 0 0 8px; }
+.box p { margin: 8px 0; }
+.box small { display: block; color: var(--ink-soft); font-size: 0.9rem; word-break: break-all; }
+.drop { margin-top: 14px; border: 2px dashed var(--gold); border-radius: 8px; padding: 16px; }
+.drop.over { background: rgba(201, 162, 39, 0.2); }
+
+/* ───────── Tablette : filtres / sommaire en tiroir ───────── */
+@media (max-width: 1179px) {
+  main { grid-template-columns: minmax(300px, 380px) 1fr; }
+  main.deux { grid-template-columns: 1fr; }
+  header.top .btn.tog { display: inline-flex; align-items: center; }
+  #filters {
+    position: fixed; z-index: 30; left: 0; top: 0; bottom: 0; width: min(340px, 88vw);
+    border-radius: 0 12px 12px 0; transform: translateX(-102%); transition: transform 0.22s ease; background: var(--parch-solid);
+  }
+  body.fopen #filters { transform: none; }
+  body.fopen .scrim { display: block; }
+}
+@media (min-width: 760px) and (max-width: 899px) {
+  main { grid-template-columns: minmax(270px, 320px) 1fr; }
+  .sheet { padding: 22px 22px 26px; }
+}
+/* ───────── Étroit : fiche en plein écran ───────── */
+@media (max-width: 759px) {
+  main { grid-template-columns: 1fr; }
+  #detail {
+    position: fixed; z-index: 25; inset: 0; background: var(--parch-solid);
+    transform: translateX(102%); transition: transform 0.22s ease; padding: 10px;
+  }
+  body.dopen #detail { transform: none; }
+  #back { display: inline-flex; align-items: center; }
+  .sheet { padding: 20px 18px 24px; }
+  .stats { grid-template-columns: 1fr; }
+}
+@media (pointer: coarse) { .chip { min-height: 44px; } .row { min-height: 64px; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+@media print {
+  body { background: #fff; overflow: visible; }
+  header.top, #filters, .scrim, .sheet .nav { display: none !important; }
+  .app { display: block; height: auto; }
+  main { display: block; padding: 0; }
+  .pane { box-shadow: none; border: 0; background: #fff; overflow: visible; }
+  #list { display: none; }
+}
+
+/* ───────── Source de la mixture, bouton Grimoire masqué ───────── */
+.src { margin-top: 16px; text-align: right; font-family: var(--f-name); font-style: italic; font-size: 0.95rem; color: var(--ink-soft); }
+    </style>
+  </head>
+  <body>
+    <div class="app">
+      <header class="top">
+        <div class="hl" id="hnav"></div>
+        <div class="ht" id="hct"></div>
+        <div class="hr">
+          <button class="btn tog" id="ftog" type="button" aria-controls="filters">Filtres<span id="badge"></span></button>
+          <span id="count" aria-live="polite"></span>
+        </div>
+      </header>
+      <main>
+        <aside class="pane" id="filters" aria-label="Filtres">
+          <div class="fg"><label for="f-nom">Nom</label><input class="fin" type="search" id="f-nom" placeholder="Ex. : baume" autocomplete="off" /></div>
+          <div class="fg"><label for="f-desc">Description</label><input class="fin" type="search" id="f-desc" placeholder="Ex. : résistance au feu" autocomplete="off" /></div>
+          <div class="fg"><label for="f-ingr">Ingrédient</label><input class="fin" type="search" id="f-ingr" placeholder="Ex. : basilic" autocomplete="off" /></div>
+          <div class="fg"><span class="lbl">Kit nécessaire</span><div class="chips" id="c-kits"></div></div>
+          <div class="fg"><span class="lbl">Statut</span><div class="chips" id="c-statut"></div></div>
+          <div class="fg"><span class="lbl">Catégorie</span><div class="chips" id="c-cat"></div></div>
+          <div class="fg"><span class="lbl">Rareté</span><div class="chips" id="c-rar"></div></div>
+          <div class="fg"><label for="f-type">Type</label><select id="f-type"><option value="">Tous les types</option></select></div>
+          <div class="fg"><label for="f-source">Source</label><select id="f-source"><option value="">Toutes les sources</option></select></div>
+          <div class="fg"><label for="f-tri">Trier par</label>
+            <select id="f-tri">
+              <option value="nom">Nom</option>
+              <option value="rarete">Rareté</option>
+              <option value="type">Type</option>
+            </select>
+          </div>
+          <div class="fg"><button class="btn reset" id="reset" type="button">Réinitialiser les filtres</button></div>
+          <div class="legende" aria-label="Légende des couleurs">
+            <span class="l-b"><i></i>Bleu : potion du règlement ou réglementée</span>
+            <span class="l-r"><i></i>Rouge : potion interdite</span>
+            <span class="l-n"><i></i>Bordeaux : autres mixtures</span>
+            <span>Guenaude et drogues : substances non fabricables</span>
+          </div>
+        </aside>
+        <section class="pane" id="list" aria-label="Liste des mixtures" tabindex="-1"></section>
+        <article class="pane" id="detail" aria-live="polite"></article>
+      </main>
+    </div>
+    <div class="scrim" id="scrim"></div>
+    <div id="boot">
+      <div class="box">
+        <h3>Ouverture du grimoire des élixirs…</h3>
+        <p>Chargement des mixtures.</p>
+      </div>
+    </div>
+
+    <script src="Asset/JS/entete.js"></script>
+    <script>
+      /* ═════════ Configuration ═════════ */
+      const DATA_URL = "Asset/DATA/Elixirs/elixirs_dnd.json";
+      const KITS = [
+        ["alchimiste", "Alchimiste", "regles.html?kit=alchimie"],
+        ["empoisonneur", "Empoisonneur", "regles.html?kit=empoisonneur"],
+        ["herboriste", "Herboriste", "regles.html?kit=herboristerie"],
+      ];
+      const STATUTS = [
+        ["reglement", "Règlement", "bleu"],
+        ["interdit", "Interdites", "rouge"],
+        ["autre", "Autres", ""],
+      ];
+      const RARETES = [
+        ["Courante", "C"],
+        ["Peu commun", "PC"],
+        ["Rare", "R"],
+        ["Très rare", "TR"],
+        ["Légendaire", "L"],
+      ];
+      const CATEGORIES = [
+        ["fabricable", "Fabricables"],
+        ["guenaude", "Potions de Guenaude"],
+        ["drogue", "Drogues"],
+      ];
+      const CAT_TAG = { guenaude: "Guenaude", drogue: "Drogue" };
+      const sealText = (e) => (e.rarete ? abrev(e.rarete) : e.cat === "guenaude" ? "G" : e.cat === "drogue" ? "D" : "?");
+      const tagOf = (e) => (e.statut === "reglement" ? (e.reglemente ? "Réglementé" : "Règlement") : e.statut === "interdit" ? "Interdit" : "");
+
+      /* ═════════ Outils ═════════ */
+      const $ = (s) => document.querySelector(s);
+      const esc = (s) =>
+        String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+      /* minuscules, sans accents, œ → oe : « ame » trouve « Âme » */
+      const norm = (s) =>
+        String(s ?? "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/œ/g, "oe").replace(/æ/g, "ae");
+      const termes = (s) => norm(s).split(/\s+/).filter(Boolean);
+      const rangRar = (r) => { const i = RARETES.findIndex((x) => x[0] === r); return i < 0 ? 99 : i; };
+      const abrev = (r) => (RARETES.find((x) => x[0] === r) || [, "?"])[1];
+
+      /* Surligne les termes (insensible aux accents), puis échappe le HTML */
+      function surligne(texte, ts) {
+        const t = String(texte ?? "");
+        if (!ts.length) return esc(t);
+        let n = "", idx = [];
+        for (let i = 0; i < t.length; i++) {
+          const c = norm(t[i]);
+          for (let k = 0; k < c.length; k++) { n += c[k]; idx.push(i); }
+        }
+        const plages = [];
+        for (const terme of ts) {
+          let p = n.indexOf(terme);
+          while (p !== -1) { plages.push([idx[p], idx[p + terme.length - 1] + 1]); p = n.indexOf(terme, p + terme.length); }
+        }
+        if (!plages.length) return esc(t);
+        plages.sort((a, b) => a[0] - b[0]);
+        const fus = [plages[0].slice()];
+        for (const [d, f] of plages.slice(1)) {
+          const L = fus[fus.length - 1];
+          if (d <= L[1]) L[1] = Math.max(L[1], f); else fus.push([d, f]);
+        }
+        let out = "", pos = 0;
+        for (const [d, f] of fus) { out += esc(t.slice(pos, d)) + "<mark>" + esc(t.slice(d, f)) + "</mark>"; pos = f; }
+        return out + esc(t.slice(pos));
+      }
+
+      /* ═════════ État ═════════ */
+      const S = { all: [], view: [], sel: null, kits: new Set(), statuts: new Set(), cats: new Set(), rar: new Set(), tn: [], td: [], ti: [] };
+      const MQ_NARROW = matchMedia("(max-width:759px)");
+
+      /* ═════════ Chargement ═════════ */
+      async function load() {
+        try {
+          const r = await fetch(DATA_URL, { cache: "no-cache" });
+          if (!r.ok) throw new Error("HTTP " + r.status);
+          start(await r.json());
+        } catch (e) { bootError(e); }
+      }
+      function bootError(e) {
+        $("#boot").innerHTML = `<div class="box"><h3>Élixirs introuvables</h3>
+    <p>Le fichier des mixtures n'a pas pu être chargé :</p><small>${esc(DATA_URL)}</small>
+    <p>${esc(e.message || e)}. Ouvrez la page depuis votre serveur local (pas en double-cliquant sur le fichier), ou chargez le JSON à la main :</p>
+    <div class="drop" id="drop"><input type="file" id="file" accept=".json,application/json"><p>…ou déposez <b>elixirs_dnd.json</b> ici</p></div></div>`;
+        const take = (f) => f && f.text().then((t) => start(JSON.parse(t))).catch((err) => bootError(err));
+        $("#file").onchange = (ev) => take(ev.target.files[0]);
+        const d = $("#drop");
+        d.ondragover = (ev) => { ev.preventDefault(); d.classList.add("over"); };
+        d.ondragleave = () => d.classList.remove("over");
+        d.ondrop = (ev) => { ev.preventDefault(); take(ev.dataTransfer.files[0]); };
+      }
+      function start(json) {
+        const brut = Array.isArray(json) ? json : json.elixirs;
+        if (!Array.isArray(brut)) throw new Error("Format inattendu : une liste de mixtures est attendue");
+        S.all = brut.map((e, i) => {
+          const desc = Array.isArray(e.description) ? e.description : String(e.description || "").split("\n").filter(Boolean);
+          return {
+            ...e, i, id: e.id ?? "e" + i, desc, cle: e.statut || "autre", cat: e.categorie || "fabricable",
+            kits: e.kits || [], nom: e.nom || "Sans nom",
+            _n: norm(e.nom), _d: norm(desc.join(" ")), _i: norm([e.ingredients, ...Object.values(e.recette || {})].join(" ")),
+          };
+        });
+        buildFilters();
+        bind();
+        apply();
+        showDetail(null);
+        $("#boot").remove();
+      }
+
+      /* ═════════ Filtres ═════════ */
+      const chip = (cle, label, cls, groupe) =>
+        `<button type="button" class="chip ${cls}" aria-pressed="false" data-g="${groupe}" data-v="${esc(cle)}">${esc(label)}</button>`;
+      function buildFilters() {
+        $("#c-kits").innerHTML = KITS.map(([k, l]) => chip(k, l, "", "kits")).join("");
+        $("#c-statut").innerHTML = STATUTS.map(([k, l, c]) => chip(k, l, c, "statuts")).join("");
+        $("#c-cat").innerHTML = CATEGORIES.map(([k, l]) => chip(k, l, "", "cats")).join("");
+        $("#c-rar").innerHTML = RARETES.map(([k]) => chip(k, k, "", "rar")).join("");
+        const types = [...new Set(S.all.map((e) => e.type).filter(Boolean))].sort((a, b) => a.localeCompare(b, "fr"));
+        $("#f-type").innerHTML = '<option value="">Tous les types</option>' + types.map((t) => `<option>${esc(t)}</option>`).join("");
+        const sources = [...new Set(S.all.map((e) => e.source).filter(Boolean))].sort((a, b) => a.localeCompare(b, "fr"));
+        $("#f-source").innerHTML = '<option value="">Toutes les sources</option>' + sources.map((t) => `<option>${esc(t)}</option>`).join("");
+      }
+
+      function bind() {
+        for (const id of ["#f-nom", "#f-desc", "#f-ingr"]) $(id).addEventListener("input", apply);
+        for (const id of ["#f-type", "#f-source", "#f-tri"]) $(id).addEventListener("change", apply);
+        $("#reset").onclick = reset;
+        $("#filters").addEventListener("click", (ev) => {
+          const c = ev.target.closest(".chip");
+          if (!c) return;
+          const set = S[c.dataset.g], v = c.dataset.v;
+          set.has(v) ? set.delete(v) : set.add(v);
+          c.setAttribute("aria-pressed", set.has(v));
+          apply();
+        });
+        $("#ftog").onclick = () => document.body.classList.toggle("fopen");
+        $("#scrim").onclick = () => document.body.classList.remove("fopen");
+        $("#list").addEventListener("click", (ev) => {
+          const r = ev.target.closest(".row");
+          if (r) select(r.dataset.id);
+        });
+        $("#detail").addEventListener("click", (ev) => {
+          const b = ev.target.closest("[data-nav]");
+          if (!b) return;
+          if (b.dataset.nav === "back") document.body.classList.remove("dopen");
+          else step(+b.dataset.nav);
+        });
+        document.addEventListener("keydown", (e) => {
+          const typing = /^(INPUT|SELECT|TEXTAREA)$/.test(document.activeElement.tagName);
+          if (e.key === "/" && !typing) { e.preventDefault(); $("#f-nom").focus(); }
+          else if (!typing && (e.key === "ArrowDown" || e.key === "ArrowUp")) { e.preventDefault(); step(e.key === "ArrowDown" ? 1 : -1); }
+          else if (e.key === "Escape") document.body.classList.remove("fopen", "dopen");
+        });
+      }
+      function reset() {
+        for (const id of ["#f-nom", "#f-desc", "#f-ingr", "#f-type", "#f-source"]) $(id).value = "";
+        $("#f-tri").value = "nom";
+        S.kits.clear(); S.statuts.clear(); S.cats.clear(); S.rar.clear();
+        document.querySelectorAll(".chip").forEach((c) => c.setAttribute("aria-pressed", "false"));
+        apply();
+      }
+
+      /* ═════════ Filtrage / tri / liste ═════════ */
+      const byName = (a, b) => a.nom.localeCompare(b.nom, "fr", { sensitivity: "base" });
+      const SORTS = {
+        nom: byName,
+        rarete: (a, b) => rangRar(a.rarete) - rangRar(b.rarete) || byName(a, b),
+        type: (a, b) => (a.type || "~").localeCompare(b.type || "~", "fr") || byName(a, b),
+      };
+      const groupOf = (e, tri) =>
+        tri === "rarete" ? e.rarete || (e.cat === "guenaude" ? "Potions de Guenaude" : "Rareté non précisée") : tri === "type" ? e.type || "Sans type" : (norm(e.nom)[0] || "#").toUpperCase();
+
+      function apply() {
+        S.tn = termes($("#f-nom").value); S.td = termes($("#f-desc").value); S.ti = termes($("#f-ingr").value);
+        const type = $("#f-type").value, source = $("#f-source").value, tri = $("#f-tri").value;
+        S.view = S.all
+          .filter(
+            (e) =>
+              S.tn.every((t) => e._n.includes(t)) &&
+              S.td.every((t) => e._d.includes(t)) &&
+              S.ti.every((t) => e._i.includes(t)) &&
+              (!type || e.type === type) &&
+              (!source || e.source === source) &&
+              (!S.rar.size || S.rar.has(e.rarete)) &&
+              (!S.kits.size || e.kits.some((k) => S.kits.has(k))) &&
+              (!S.statuts.size || S.statuts.has(e.cle)) &&
+              (!S.cats.size || S.cats.has(e.cat)),
+          )
+          .sort(SORTS[tri]);
+        renderList(tri);
+        const n = S.view.length, t = S.all.length;
+        $("#count").textContent = n === t ? `${t} mixtures` : `${n} / ${t} mixtures`;
+        const act = S.kits.size + S.statuts.size + S.cats.size + S.rar.size + (type ? 1 : 0) + (source ? 1 : 0) + (S.tn.length ? 1 : 0) + (S.td.length ? 1 : 0) + (S.ti.length ? 1 : 0);
+        const b = $("#badge");
+        b.textContent = act || "";
+        b.style.display = act ? "inline" : "none";
+        if (S.sel !== null && S.all[S.sel] && $("#detail .sheet")) showDetail(S.all[S.sel]); // met à jour surlignage et position
+      }
+
+      function renderList(tri) {
+        if (!S.view.length) {
+          $("#list").innerHTML = '<div class="empty">Aucune mixture ne répond à ces critères…</div>';
+          return;
+        }
+        let g = null, h = "";
+        for (const e of S.view) {
+          const k = groupOf(e, tri);
+          if (k !== g) { g = k; h += `<div class="grp">${esc(k)}</div>`; }
+          const cls = e.statut || "";
+          const meta = S.ti.length && e.ingredients ? "Ingrédients : " + e.ingredients.replace(/\n/g, " ; ") : [e.type, e.rarete || (e.dd ? "DD " + e.dd : CAT_TAG[e.cat] || "")].filter(Boolean).join(" · ");
+          const tags = (tagOf(e) ? `<b class="${e.statut}">${tagOf(e)}</b>` : "") + (CAT_TAG[e.cat] ? `<b class="neutre">${CAT_TAG[e.cat]}</b>` : "");
+          h += `<button type="button" class="row ${cls}" data-id="${esc(e.id)}" ${S.sel === e.i ? 'aria-current="true"' : ""}>
+            <span class="seal ${cls}" title="${esc(e.rarete || CAT_TAG[e.cat] || "Rareté non précisée")}">${sealText(e)}</span>
+            <span class="rtxt"><span class="rname">${esc(e.nom)}</span><span class="rmeta">${esc(meta)}</span></span>
+            <span class="rtags">${tags}</span></button>`;
+        }
+        $("#list").innerHTML = h;
+      }
+
+      /* ═════════ Fiche ═════════ */
+      function select(id) {
+        const e = S.all.find((x) => x.id === id);
+        if (!e) return;
+        S.sel = e.i;
+        document.querySelectorAll(".row[aria-current]").forEach((r) => r.removeAttribute("aria-current"));
+        const r = document.querySelector(`.row[data-id="${CSS.escape(id)}"]`);
+        if (r) {
+          r.setAttribute("aria-current", "true");
+          const L = $("#list"), top = r.offsetTop - 34, bot = r.offsetTop + r.offsetHeight;
+          if (top < L.scrollTop) L.scrollTop = top;
+          else if (bot > L.scrollTop + L.clientHeight) L.scrollTop = bot - L.clientHeight;
+        }
+        showDetail(e);
+        if (MQ_NARROW.matches) document.body.classList.add("dopen");
+        $("#detail").scrollTop = 0;
+      }
+      function step(d) {
+        if (!S.view.length) return;
+        const i = S.view.findIndex((e) => e.i === S.sel);
+        const j = i < 0 ? (d > 0 ? 0 : S.view.length - 1) : Math.min(S.view.length - 1, Math.max(0, i + d));
+        select(S.view[j].id);
+      }
+      function showDetail(e) {
+        const el = $("#detail");
+        if (!e) {
+          el.innerHTML = '<div class="welcome"><big>Élixirs</big>Choisissez une mixture dans la liste pour en lire la fiche.<br>Astuce : flèches haut et bas pour feuilleter, / pour chercher.</div>';
+          return;
+        }
+        const i = S.view.findIndex((x) => x.i === e.i);
+        const pos = i < 0 ? "hors filtre" : `${i + 1} / ${S.view.length}`;
+        const cls = e.statut || "";
+        const stat = (k, v, c = "") => (v ? `<div class="stat ${c}"><div class="k">${k}</div><div class="v">${v}</div></div>` : "");
+        const fab = e.fabricable !== false;
+        const stamps = (tagOf(e) ? `<span class="stamp ${e.statut}">${tagOf(e)}</span>` : "") + (fab ? "" : '<span class="stamp neutre">Non fabricable</span>');
+        const kits = KITS.filter(([k]) => e.kits.includes(k))
+          .map(([, l, href]) => `<a href="${href}" target="_blank" rel="noopener">${l}</a>`).join("");
+        const sub = [e.type, e.rarete || CAT_TAG[e.cat] || ""].filter(Boolean).join(" · ");
+        const rec = e.recette || {};
+        const recette = Object.keys(rec).length
+          ? `<div class="orn"></div><div class="recette"><div class="titre">Recette connue (recette officielle)</div>
+              <div class="stats">${stat("Contenant", esc(rec.contenant))}${stat("Cœur", esc(rec.coeur))}${stat("Âme", esc(rec.ame))}${stat("Corps", esc(rec.corps))}</div>
+              <p class="lien"><a href="regles.html?kit=alchimie#quatre-principes" target="_blank" rel="noopener">Les quatre principes de l’alchimie</a></p></div>`
+          : "";
+        el.innerHTML = `<div class="sheet ${cls}">
+          <div class="nav"><button class="btn" id="back" data-nav="back" type="button">Liste</button>
+            <button class="btn" data-nav="-1" type="button">Précédent</button><span class="pos">${pos}</span>
+            <button class="btn" data-nav="1" type="button">Suivant</button></div>
+          <h2>${surligne(e.nom, S.tn)}</h2>
+          ${e.sous_titre ? `<p class="en">${esc(e.sous_titre)}</p>` : ""}
+          <p class="sub">${esc(sub)}</p>
+          ${stamps ? `<div class="stamps">${stamps}</div>` : ""}
+          <div class="orn"></div>
+          <div class="stats">
+            ${stat("Type", esc(e.type))}
+            ${stat("Rareté", e.rarete ? esc(e.rarete) + (e.rarete_detail ? ` <small>(${esc(e.rarete_detail)})</small>` : "") : "")}
+            ${stat("DD de fabrication", esc(e.dd))}
+            ${stat("Prix", esc(e.prix))}
+            ${stat("Application", esc(e.application))}
+            ${stat("Ingrédients / cœurs connus", surligne(e.ingredients, S.ti), "wide")}
+          </div>
+          ${e.prix_note ? `<div class="sup">${esc(e.prix_note)}</div>` : ""}
+          ${e.note ? `<div class="sup">${esc(e.note)}</div>` : ""}
+          ${fab ? "" : '<div class="sup">Substance non fabricable : elle ne se prépare avec aucun kit.</div>'}
+          <div class="orn"></div>
+          <div class="body">${e.desc.map((p) => `<p>${surligne(p, S.td)}</p>`).join("")}</div>
+          ${recette}
+          ${kits ? `<div class="orn"></div><div class="stat"><div class="k">Kits nécessaires (voir les règles)</div></div><div class="cls">${kits}</div>` : ""}
+          ${e.source ? `<div class="src">Source : ${esc(e.source)}</div>` : ""}
+        </div>`;
+      }
+
+      /* ═════════ Démarrage ═════════ */
+      try { Entete.init(); } catch (e) { console.warn("Bandeau indisponible : " + e.message); }
+      load();
+    </script>
+  </body>
+</html>

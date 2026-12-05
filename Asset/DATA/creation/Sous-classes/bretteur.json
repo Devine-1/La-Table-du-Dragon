@@ -1,0 +1,89 @@
+{
+  "id": "bretteur",
+  "nom": "Bretteur",
+  "classe": null,
+  "niveaux": [
+    3,
+    7,
+    10,
+    15,
+    18
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vous concentrez votre formation sur l'art de la lame, en vous reposant sur la vitesse, l'élégance et le charisme à parts égales. Alors que d'autres combattants sont des brutes vêtues d'armure lourde, votre méthode de combat ressemble plus à une représentation."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Duellistes et pirates suivent généralement cet archétype. Un bretteur excelle au combat en un contre un, et peut se battre avec deux armes tout en filant comme une flèche loin de l'adversaire."
+    }
+  ],
+  "traits": [
+    {
+      "id": "jeu-de-jambes",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Jeu de jambes",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 3, vous gagnez la maîtrise des sauvegardes de Dextérité."
+        }
+      ]
+    },
+    {
+      "id": "feinte",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 7,
+      "titre": "Feinte",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 7, lorsque vous effectuez une attaque de corps-à-corps avec une arme qui dispose de la propriété finesse, vous pouvez choisir de subir un désavantage sur cette attaque pour obtenir un avantage sur une autre attaque contre la même cible et dans le même tour."
+        }
+      ]
+    },
+    {
+      "id": "frappe-chirurgicale",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 10,
+      "titre": "Frappe chirurgicale",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 10, vous êtes passé maître dans l'art de viser les points vitaux de vos adversaires. Lorsque vous réussissez une attaque de corps-à-corps, pour laquelle vous aviez un avantage, avec une arme qui dispose de la propriété finesse, vous pouvez ajouter votre bonus de maîtrise aux dégâts infligés par cette attaque."
+        }
+      ]
+    },
+    {
+      "id": "parade",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 15,
+      "titre": "Parade",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre lame est à la fois votre arme et votre meilleure armure. Au niveau 15, vous pouvez ajouter +5 à votre CA contre une unique attaque au corps-à-corps qui devrait vous toucher à ce round. Vous devez voir votre agresseur, ne pas être surpris ni neutralisé et manier une arme de corps à corps dotée de la propriété finesse pour pouvoir parer de cette façon."
+        }
+      ]
+    },
+    {
+      "id": "riposte",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 18,
+      "titre": "Riposte",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 18, une fois par round, lorsque vous utilisez avec succès votre aptitude de parade ou qu'un adversaire vous rate avec une attaque de corps à corps, vous pouvez lui infliger les dégâts de l'arme que vous avez en main comme si vous aviez réussi une attaque contre lui (cette arme doit être dotée de la propriété finesse). De plus, à chaque fois que vous utilisez votre aptitude de frappe chirurgicale, vous pouvez choisir d'ignorer la résistance qui s'appliquait aux dégâts de votre attaque au lieu d'ajouter votre bonus de maîtrise"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1877 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Forge au monstre</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/feather-icons/dist/feather.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <style>
+    /* ═════ POLICES LOCALES ═════ */
+    :root {
+      --accent: #5e1914;
+      --gold: #c9a227;
+      --border: rgba(94,25,20,0.3);
+      --bg-light: #f5f0e8;
+    }
+    body {
+      background: #e8e4dc;
+      font-family: Georgia, serif;
+      margin: 0 !important; padding: 0 !important;
+      overflow-x: auto;
+    }
+    .container { max-width: 1400px; margin: 0 auto; padding: 0 0.5rem; }
+    .topbar {
+      background: linear-gradient(180deg, #5e1914, #3d0f0b);
+      padding: 0.5rem 0;
+      position: sticky; top: 0; z-index: 100;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+    }
+    .topbar .btn {
+      background: rgba(255,255,255,0.15);
+      border: 1px solid rgba(255,255,255,0.3);
+      color: white;
+      padding: 0.35rem 0.8rem;
+      border-radius: 6px;
+      cursor: pointer;
+      font-family: Georgia, serif;
+      font-size: 0.85rem;
+      transition: background 0.2s;
+    }
+    .topbar .btn:hover { background: rgba(255,255,255,0.25); }
+
+    .monster-layout { display: grid; grid-template-columns: 1fr auto; gap: 1rem; align-items: start; }
+    @media (max-width: 1300px) { .monster-layout { grid-template-columns: 1fr; } .stat-block-panel { position: relative !important; top: 0 !important; } }
+    @media (max-width: 900px) { #sb-combined { flex-direction: column !important; } #sb-text-wrapper { width: 100% !important; } #stat-block-output-2 { border-left: none !important; border-top: 1px solid #d4c4a8 !important; width: 100% !important; min-width: auto !important; padding-left: 0 !important; margin-top: 0.5rem !important; padding-top: 0.5rem !important; } }
+
+    .monster-form { display: flex; flex-direction: column; gap: 0.5rem; margin-left: 0 !important; padding-left: 0 !important; border-right: 1px solid #c4bfb6; padding-right: 1rem; }
+    .sheet-section { background: #fff; border: 1px solid #d4cfc7; border-radius: 8px; padding: 0.75rem; box-shadow: 0 1px 4px rgba(0,0,0,0.08); }
+    .sheet-section h3 {
+      font-family: 'Cinzel', serif;
+      color: var(--accent);
+      font-size: 1.05rem;
+      margin: 0 0 0.6rem 0;
+      border-bottom: 2px solid var(--gold);
+      padding-bottom: 0.3rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .mc-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.4rem; margin-bottom: 0.4rem; }
+    .mc-row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.4rem; margin-bottom: 0.4rem; }
+    .mc-row-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.35rem; margin-bottom: 0.4rem; }
+    .mc-row-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.35rem; margin-bottom: 0.4rem; }
+    .mc-row-5 { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.3rem; margin-bottom: 0.4rem; }
+    .mc-row-6 { display: grid; grid-template-columns: repeat(6, 1fr); gap: 0.3rem; margin-bottom: 0.4rem; }
+    @media (max-width: 768px) { .mc-row, .mc-row-2, .mc-row-3, .mc-row-4, .mc-row-5, .mc-row-6 { grid-template-columns: 1fr; } }
+
+    .mc-group { display: flex; flex-direction: column; gap: 0.15rem; }
+    .mc-group label { font-size: 0.78rem; color: #5e1914; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .mc-group input, .mc-group select, .mc-group textarea {
+      padding: 0.4rem 0.6rem;
+      font-size: 0.9rem;
+      min-height: 34px;
+      border: 1px solid #c4bfb6;
+      border-radius: 4px;
+      background: #faf8f5;
+      font-family: Georgia, serif;
+      color: #2b1f17;
+    }
+    .mc-group input:focus, .mc-group select:focus, .mc-group textarea:focus {
+      outline: none;
+      border-color: var(--gold);
+      box-shadow: 0 0 0 2px rgba(201,162,39,0.2);
+    }
+    .mc-group input[readonly] { background: #eeeae4; color: #666; }
+    .mc-group textarea { min-height: 60px; resize: vertical; font-size: 0.85rem; line-height: 1.4; }
+
+    .mc-check {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.4rem 0.6rem;
+      background: #f5f0e8;
+      border-radius: 6px;
+      border: 1px dashed var(--gold);
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+    .mc-check input[type="checkbox"] { width: 18px; height: 18px; accent-color: var(--accent); margin: 0; cursor: pointer; }
+    .mc-check label { margin: 0; cursor: pointer; font-weight: 600; color: #2b1f17; }
+
+    .mc-info { font-size: 0.72rem; color: #999; margin-top: 0.1rem; font-style: italic; }
+
+    .stat-block-panel { position: sticky; top: 70px; min-width: 0; }
+    .stat-block {
+      background: transparent;
+      border: 1px solid #e69a28;
+      border-top: 3px solid #e69a28;
+      border-bottom: 3px solid #e69a28;
+      border-radius: 6px;
+      padding: 0.8rem 1rem;
+      font-family: 'IM Fell English', Georgia, serif;
+      color: var(--sb-text, #2b1f17);
+      font-size: 0.82rem;
+      line-height: 1.4;
+    }
+    .stat-block-header { border-bottom: 2px solid var(--sb-title, #9c2b1b); padding-bottom: 0.3rem; margin-bottom: 0.4rem; }
+    .stat-block-header h2 { font-family: 'Cinzel', serif; font-size: 1.4rem; font-weight: 700; color: var(--sb-title, #9c2b1b); margin: 0; line-height: 1.1; text-transform: capitalize; }
+    .stat-block-header .meta { font-size: 0.78rem; font-style: italic; color: var(--sb-text, #2b1f17); margin-top: 0.15rem; }
+    .stat-block-divider { height: 3px; background: var(--sb-title, #9c2b1b); margin: 0.35rem 0; position: relative; }
+    .stat-block-divider::after { content: ""; position: absolute; top: 50%; left: 0; right: 0; height: 1px; background: var(--sb-title, #9c2b1b); }
+    .stat-block-line { margin: 0.2rem 0; }
+    .stat-block-line strong { color: var(--sb-title, #9c2b1b); font-weight: 700; }
+
+    /* === NOUVEAU : Stats en ligne unique === */
+    .stat-block-abilities-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 0.25rem 0;
+      margin: 0.35rem 0;
+    }
+    .stat-block-ability-cell {
+      flex: 1;
+      text-align: center;
+      padding: 0.15rem 0;
+    }
+    .stat-block-ability-cell:not(:last-child) {
+      border-right: 1px solid #d4c4a8;
+    }
+    .stat-block-ability-cell strong {
+      display: block;
+      font-weight: 700;
+      font-size: 0.75rem;
+      color: var(--sb-title, #9c2b1b);
+      margin-bottom: 0.1rem;
+    }
+    .stat-block-ability-cell span {
+      font-size: 0.78rem;
+    }
+
+    .stat-block-section { margin-top: 0.4rem; }
+    .stat-block-section h4 { font-family: 'Cinzel', serif; font-size: 1rem; color: #9c2b1b; border-bottom: 1px solid #9c2b1b; margin-bottom: 0.2rem; padding-bottom: 0.05rem; }
+    .stat-block-feature { margin: 0.25rem 0; }
+    .stat-block-feature strong { font-style: italic; font-weight: 700; color: var(--sb-title, #9c2b1b); }
+
+    .export-bar { display: flex; gap: 0.5rem; margin-top: 0.8rem; flex-wrap: wrap; }
+    .export-bar button {
+      flex: 1;
+      min-width: 90px;
+      padding: 0.5rem 0.6rem;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 0.8rem;
+      cursor: pointer;
+      border: 2px solid var(--border);
+      font-family: 'IM Fell English', Georgia, serif;
+      transition: all 0.15s;
+    }
+    .export-bar button:hover { transform: translateY(-1px); box-shadow: 0 3px 8px rgba(0,0,0,0.2); }
+    .btn-png { background: linear-gradient(180deg, #c8e6c9, #a5d6a7); color: #1b5e20; }
+    .btn-pdf { background: linear-gradient(180deg, #ffcdd2, #ef9a9a); color: #b71c1c; }
+    .btn-json { background: linear-gradient(180deg, var(--gold), #b88a40); color: #2b1f17; }
+
+    .save-chip:has(input:checked) {
+      background: #ede4d4 !important;
+      border-color: #c9a227 !important;
+      color: #9c2b1b !important;
+      box-shadow: inset 0 0 0 1px rgba(201,162,39,0.4);
+    }
+    .save-chip:hover {
+      background: #f0e8d8;
+    }
+    /* === TITRES DANS LE STAT BLOCK (style D&D officiel) === */
+    .sb-title {
+      font-family: 'Cinzel', serif;
+      color: var(--sb-title, #9c2b1b);
+      font-size: 1.15rem;
+      font-weight: 700;
+      border-bottom: 1px solid var(--sb-title, #9c2b1b);
+      margin: 0.5rem 0 0.25rem 0;
+      padding-bottom: 0.35rem;        /* ↑ augmenté de 0.15 à 0.35rem */
+      line-height: 1.4;               /* ↑ augmenté de 1.2 à 1.4 */
+      text-transform: none;
+      letter-spacing: 0.3px;
+      display: block;                 /* ← ajouté pour forcer le bloc */
+      clear: both;                    /* ← ajouté pour éviter les flottants */
+    }
+    .sb-title:first-child {
+      margin-top: 0;
+    }
+    .sb-title:first-child {
+      margin-top: 0;
+    }
+    .stat-block-feature strong {
+      font-style: italic;
+      font-weight: 700;
+    }
+
+    .stat-block-col2 {
+      background: transparent;
+      border: none;
+      box-shadow: none;
+    }
+    .stat-block-col2 .sb-title {
+      border-bottom: 1px solid var(--sb-title, #9c2b1b);
+    }
+    @media print { body { background: white !important; } .topbar, .monster-form, .export-bar { display: none !important; } .stat-block-panel { position: static !important; width: 100% !important; max-width: none !important; } .stat-block { box-shadow: none !important; border: 2px solid #000 !important; } }
+  @font-face{font-family:"Cinzel";src:url("Asset/Font/CinzelDecorative-Bold.ttf");font-weight:400 700}
+@font-face{font-family:"Cinzel Decorative";src:url("Asset/Font/CinzelDecorative-Bold.ttf");font-weight:400 700}
+@font-face{font-family:"IM Fell English";src:url("Asset/Font/IMFellEnglish-Regular.ttf")}
+@font-face{font-family:"IM Fell English";src:url("Asset/Font/IMFellEnglish-Italic.ttf");font-style:italic}
+@font-face{font-family:"Cormorant Garamond";src:url("Asset/Font/CormorantGaramond-Regular.ttf");font-weight:400 700}
+@font-face{font-family:"Cormorant Garamond";src:url("Asset/Font/CormorantGaramond-SemiBoldItalic.ttf");font-style:italic;font-weight:600}
+@font-face{font-family:"MedievalSharp";src:url("Asset/Font/MedievalSharp-Regular.ttf")}
+.topbar{top:var(--hh,0px)!important}
+</style>
+</head>
+<body>
+  <header class="top"><div class="hl" id="hnav"></div><div class="ht" id="hct"></div><div class="hr"><button class="btn perso" id="bsend" type="button">Envoyer au compendium</button><a class="btn" id="bopen" href="Compendium.html">Ouvrir le compendium</a></div></header>
+  <div class="topbar">
+    <div class="container flex justify-between items-center">
+      <div class="flex gap-2 items-center">
+        <div class="flex items-center gap-1" style="background:rgba(255,255,255,0.1);padding:0.25rem 0.6rem;border-radius:6px;border:1px solid rgba(255,255,255,0.2);">
+          <label style="color:rgba(255,255,255,0.85);font-size:0.75rem;font-weight:700;white-space:nowrap;">Titre</label>
+          <input type="color" id="sb-color-title" value="#9c2b1b" onchange="updateStatBlockColors()" style="width:22px;height:22px;border:none;border-radius:4px;cursor:pointer;background:none;padding:0;">
+        </div>
+        <div class="flex items-center gap-1" style="background:rgba(255,255,255,0.1);padding:0.25rem 0.6rem;border-radius:6px;border:1px solid rgba(255,255,255,0.2);">
+          <label style="color:rgba(255,255,255,0.85);font-size:0.75rem;font-weight:700;white-space:nowrap;">Texte</label>
+          <input type="color" id="sb-color-text" value="#2b1f17" onchange="updateStatBlockColors()" style="width:22px;height:22px;border:none;border-radius:4px;cursor:pointer;background:none;padding:0;">
+        </div>
+        <div class="flex items-center gap-1" style="background:rgba(255,255,255,0.1);padding:0.25rem 0.6rem;border-radius:6px;border:1px solid rgba(255,255,255,0.2);">
+          <button class="btn" onclick="document.getElementById('sb-bg-input').click()" style="padding:0.2rem 0.5rem;font-size:0.75rem;white-space:nowrap;">
+            <i data-feather="image" style="width:12px;height:12px;vertical-align:middle;margin-right:3px;"></i> Fond
+          </button>
+          <button class="btn" onclick="clearStatBlockBg()" style="padding:0.2rem 0.4rem;font-size:0.75rem;" title="Supprimer le fond">×</button>
+          <input id="sb-bg-input" type="file" accept="image/*" style="display:none" onchange="loadStatBlockBg(this)">
+        </div>
+        <div class="flex items-center gap-1" style="background:rgba(255,255,255,0.1);padding:0.25rem 0.6rem;border-radius:6px;border:1px solid rgba(255,255,255,0.2);">
+          <button class="btn" onclick="document.getElementById('sb-illust-input').click()" style="padding:0.2rem 0.5rem;font-size:0.75rem;white-space:nowrap;">
+            <i data-feather="camera" style="width:12px;height:12px;vertical-align:middle;margin-right:3px;"></i> Illustration
+          </button>
+          <button class="btn" onclick="clearStatBlockIllust()" style="padding:0.2rem 0.4rem;font-size:0.75rem;" title="Supprimer l'illustration">×</button>
+          <input id="sb-illust-input" type="file" accept="image/*" style="display:none" onchange="loadStatBlockIllust(this)">
+        </div>
+                <span style="color:rgba(255,255,255,0.3);">|</span>
+        <div class="flex items-center gap-1" style="background:rgba(255,255,255,0.1);padding:0.25rem 0.6rem;border-radius:6px;border:1px solid rgba(255,255,255,0.2);">
+          <label style="color:rgba(255,255,255,0.85);font-size:0.75rem;font-weight:700;white-space:nowrap;">Police titres</label>
+          <select id="sb-font-title" onchange="updateStatBlockFonts()" style="background:rgba(0,0,0,0.3);color:#fff;border:1px solid rgba(255,255,255,0.3);border-radius:4px;padding:0.2rem 0.4rem;font-size:0.75rem;cursor:pointer;max-width:130px;">
+            <option value="'Cinzel', serif">Cinzel</option>
+            <option value="'Cinzel Decorative', serif">Cinzel Decorative</option>
+            <option value="'Cormorant Garamond', serif">Cormorant Garamond</option>
+            <option value="'MedievalSharp', cursive">MedievalSharp</option>
+            <option value="Georgia, serif">Georgia</option>
+            <option value="'Times New Roman', serif">Times New Roman</option>
+          </select>
+        </div>
+        <div class="flex items-center gap-1" style="background:rgba(255,255,255,0.1);padding:0.25rem 0.6rem;border-radius:6px;border:1px solid rgba(255,255,255,0.2);">
+          <label style="color:rgba(255,255,255,0.85);font-size:0.75rem;font-weight:700;white-space:nowrap;">Police texte</label>
+          <select id="sb-font-text" onchange="updateStatBlockFonts()" style="background:rgba(0,0,0,0.3);color:#fff;border:1px solid rgba(255,255,255,0.3);border-radius:4px;padding:0.2rem 0.4rem;font-size:0.75rem;cursor:pointer;max-width:130px;">
+            <option value="'IM Fell English', Georgia, serif">IM Fell English</option>
+            <option value="'Cormorant Garamond', Georgia, serif">Cormorant Garamond</option>
+            <option value="Georgia, serif">Georgia</option>
+            <option value="'Times New Roman', serif">Times New Roman</option>
+            <option value="'Palatino Linotype', serif">Palatino</option>
+          </select>
+        </div>
+<span style="color:rgba(255,255,255,0.3);">|</span>
+        <button class="btn" onclick="saveMonsterJSON()">
+          <i data-feather="save" style="width:14px;height:14px;vertical-align:middle;margin-right:4px;"></i> Enregistrer
+        </button>
+        <button class="btn" onclick="document.getElementById('monster-json-input').click()">
+          <i data-feather="upload" style="width:14px;height:14px;vertical-align:middle;margin-right:4px;"></i> Charger
+        </button>
+        <input id="monster-json-input" type="file" accept=".json,application/json" style="display:none" onchange="loadMonsterFromFile(this)">
+      </div>
+    </div>
+  </div>
+
+  <div class="container" style="margin-top:1rem;margin-left:0;padding-left:0;">
+    <header class="text-center" style="margin-bottom:1rem;padding-left:0;">
+      <h1 style="font-family:'Cinzel',serif;font-size:28px;margin:0;color:var(--accent);">Créateur de Monstres & PNJ</h1>
+      <p style="margin:0.2rem 0 0;color:#5e1914;font-size:0.9rem;opacity:0.7;">Créez, visualisez et exportez vos créatures</p>
+    </header>
+
+    <div class="monster-layout">
+      <!-- ========== FORMULAIRE ========== -->
+      <div class="monster-form">
+
+        <!-- === INFORMATIONS DE BASE === -->
+        <section class="sheet-section">
+          <h3>Informations de base</h3>
+          <div class="mc-row-2">
+            <div class="mc-group" style="grid-column:1/-1">
+              <label>Nom</label>
+              <input type="text" id="m-name" placeholder="Nom de la créature" oninput="updatePreview()">
+            </div>
+          </div>
+          <div class="mc-row">
+            <div class="mc-group">
+              <label>Taille</label>
+              <select id="m-size" onchange="updatePreview()">
+                <option value="TP">Très Petite</option>
+                <option value="P">Petite</option>
+                <option value="M" selected>Moyenne</option>
+                <option value="G">Grande</option>
+                <option value="TG">Très Grande</option>
+                <option value="Gig">Gigantesque</option>
+              </select>
+            </div>
+            <div class="mc-group">
+              <label>Dangerosité</label>
+              <select id="m-cr" onchange="updateAC(); updatePreview()">
+                <option value="0" selected>0 (10 PX)</option>
+                <option value="1/8">1/8 (25 PX)</option>
+                <option value="1/4">1/4 (50 PX)</option>
+                <option value="1/2">1/2 (100 PX)</option>
+                <option value="1">1 (200 PX)</option>
+                <option value="2">2 (450 PX)</option>
+                <option value="3">3 (700 PX)</option>
+                <option value="4">4 (1 100 PX)</option>
+                <option value="5">5 (1 800 PX)</option>
+                <option value="6">6 (2 300 PX)</option>
+                <option value="7">7 (2 900 PX)</option>
+                <option value="8">8 (3 900 PX)</option>
+                <option value="9">9 (5 000 PX)</option>
+                <option value="10">10 (5 900 PX)</option>
+                <option value="11">11 (7 200 PX)</option>
+                <option value="12">12 (8 400 PX)</option>
+                <option value="13">13 (10 000 PX)</option>
+                <option value="14">14 (11 500 PX)</option>
+                <option value="15">15 (13 000 PX)</option>
+                <option value="16">16 (15 000 PX)</option>
+                <option value="17">17 (18 000 PX)</option>
+                <option value="18">18 (20 000 PX)</option>
+                <option value="19">19 (22 000 PX)</option>
+                <option value="20">20 (25 000 PX)</option>
+                <option value="21">21 (33 000 PX)</option>
+                <option value="22">22 (41 000 PX)</option>
+                <option value="23">23 (50 000 PX)</option>
+                <option value="24">24 (62 000 PX)</option>
+                <option value="25">25 (75 000 PX)</option>
+                <option value="26">26 (90 000 PX)</option>
+                <option value="27">27 (105 000 PX)</option>
+                <option value="28">28 (120 000 PX)</option>
+                <option value="29">29 (135 000 PX)</option>
+                <option value="30">30 (155 000 PX)</option>
+              </select>
+            </div>
+            <div class="mc-group">
+              <label>Bonus de maîtrise</label>
+              <input type="text" id="m-prof" value="+2" readonly>
+            </div>
+          </div>
+          <div class="mc-row">
+            <div class="mc-group">
+              <label>Type</label>
+              <select id="m-type" onchange="updatePreview()">
+                <option value="aberration">Aberration</option>
+                <option value="bête">Bête</option>
+                <option value="céleste">Céleste</option>
+                <option value="Artificielle">Artificielle</option>
+                <option value="dragon">Dragon</option>
+                <option value="élémentaire">Élémentaire</option>
+                <option value="fée">Fée</option>
+                <option value="fiélon">Fiélon</option>
+                <option value="géant">Géant</option>
+                <option value="humanoïde" selected>Humanoïde</option>
+                <option value="monstruosité">Monstruosité</option>
+                <option value="mort-vivant">Mort-vivant</option>
+                <option value="plante">Plante</option>
+                <option value="vase">Vase</option>
+                <option value="Vivant">Vivant</option>
+              </select>
+            </div>
+            <div class="mc-group">
+              <label>Sous-type</label>
+              <input type="text" id="m-subtype" placeholder="ex: gobelinoïde" oninput="updatePreview()">
+            </div>
+            <div class="mc-group">
+              <label>Alignement</label>
+              <select id="m-alignment" onchange="updatePreview()">
+                <option value="non aligné" selected>Non aligné</option>
+                <option value="Incertain">Incertain</option>
+                <option value="loyal bon">Loyal Bon</option>
+                <option value="neutre bon">Neutre Bon</option>
+                <option value="chaotique bon">Chaotique Bon</option>
+                <option value="loyal neutre">Loyal Neutre</option>
+                <option value="neutre">Neutre</option>
+                <option value="chaotique neutre">Chaotique Neutre</option>
+                <option value="loyal mauvais">Loyal Mauvais</option>
+                <option value="neutre mauvais">Neutre Mauvais</option>
+                <option value="chaotique mauvais">Chaotique Mauvais</option>
+                <option value="tout alignement">Tout alignement</option>
+              </select>
+            </div>
+          </div>
+          <div class="mc-row-2" style="margin-top:0.3rem">
+            <div class="mc-check">
+              <input type="checkbox" id="m-swarm" onchange="toggleSwarm(); updatePreview()">
+              <label for="m-swarm">Nuée</label>
+            </div>
+            <div class="mc-group" id="swarm-size-group" style="display:none">
+              <label>Taille des créatures</label>
+              <select id="m-swarm-size" onchange="updatePreview()">
+                <option value="TP">Très Petite</option>
+                <option value="P">Petite</option>
+                <option value="M" selected>Moyenne</option>
+              </select>
+            </div>
+          </div>
+        </section>
+
+        <!-- === CARACTÉRISTIQUES === -->
+        <section class="sheet-section">
+          <h3>Caractéristiques</h3>
+          <div class="mc-row-6">
+            <div class="mc-group" style="text-align:center">
+              <label>Force</label>
+              <input type="number" id="m-str" value="10" min="1" max="30" oninput="updatePreview()" style="text-align:center;font-weight:700">
+              <span id="mod-str" style="font-size:0.75rem;color:#999">+0</span>
+            </div>
+            <div class="mc-group" style="text-align:center">
+              <label>Dextérité</label>
+              <input type="number" id="m-dex" value="10" min="1" max="30" oninput="updateAC(); updatePreview()" style="text-align:center;font-weight:700">
+              <span id="mod-dex" style="font-size:0.75rem;color:#999">+0</span>
+            </div>
+            <div class="mc-group" style="text-align:center">
+              <label>Constitution</label>
+              <input type="number" id="m-con" value="10" min="1" max="30" oninput="updateHP(); updatePreview()" style="text-align:center;font-weight:700">
+              <span id="mod-con" style="font-size:0.75rem;color:#999">+0</span>
+            </div>
+            <div class="mc-group" style="text-align:center">
+              <label>Intelligence</label>
+              <input type="number" id="m-int" value="10" min="1" max="30" oninput="updatePreview()" style="text-align:center;font-weight:700">
+              <span id="mod-int" style="font-size:0.75rem;color:#999">+0</span>
+            </div>
+            <div class="mc-group" style="text-align:center">
+              <label>Sagesse</label>
+              <input type="number" id="m-wis" value="10" min="1" max="30" oninput="updatePreview()" style="text-align:center;font-weight:700">
+              <span id="mod-wis" style="font-size:0.75rem;color:#999">+0</span>
+            </div>
+            <div class="mc-group" style="text-align:center">
+              <label>Charisme</label>
+              <input type="number" id="m-cha" value="10" min="1" max="30" oninput="updatePreview()" style="text-align:center;font-weight:700">
+              <span id="mod-cha" style="font-size:0.75rem;color:#999">+0</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- === DÉFENSES === -->
+        <section class="sheet-section">
+          <h3>Défenses</h3>
+          <!-- Ligne 1 : Tout ce qui concerne la vie -->
+          <div class="mc-row-5" style="display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.5rem; margin-bottom: 0.5rem;">
+            <div class="mc-group">
+              <label>Dés de vie</label>
+              <input type="number" id="m-hd-count" value="1" min="1" max="50" oninput="updateHP(); updatePreview()">
+            </div>
+            <div class="mc-group">
+              <label>Taille du dé de vie</label>
+              <select id="m-hd-size" onchange="updateHP(); updatePreview()">
+                <option value="4">d4</option>
+                <option value="6">d6</option>
+                <option value="8" selected>d8</option>
+                <option value="10">d10</option>
+                <option value="12">d12</option>
+                <option value="20">d20</option>
+              </select>
+            </div>
+            <div class="mc-group">
+              <label>Dé de vie personnalisé</label>
+              <input type="text" id="m-hd-custom" placeholder="ex: 5d8+10" oninput="updatePreview()">
+              <div class="mc-info">Laisser vide pour calcul auto</div>
+            </div>
+            <div class="mc-group">
+              <label>Points de vie</label>
+              <input type="number" id="m-hp" value="4" min="1" oninput="updatePreview()">
+            </div>
+            <div class="mc-group">
+              <label>PV calculés</label>
+              <input type="text" id="m-hp-calc" value="4 (1d8)" readonly>
+            </div>
+          </div>
+          <!-- Ligne 2 : Classe d'armure -->
+          <div class="mc-row">
+            <div class="mc-group">
+              <label>Classe d'armure</label>
+              <input type="number" id="m-ac" value="10" min="1" max="40" oninput="updatePreview()">
+              <div class="mc-info">Calcul auto selon l'armure. Modifier pour forcer.</div>
+            </div>
+            <div class="mc-group">
+              <label>Type d'armure</label>
+              <select id="m-ac-type" onchange="updateAC()">
+                <option value="" selected>Sans armure</option>
+                <option value="armure naturelle">Armure naturelle</option>
+                <option value="matelassée">Armure matelassée</option>
+                <option value="cuir">Armure de cuir</option>
+                <option value="cuir clouté">Armure de cuir clouté</option>
+                <option value="peaux">Armure de peaux</option>
+                <option value="chemise de mailles">Chemise de mailles</option>
+                <option value="écailles">Armure d'écailles</option>
+                <option value="cuirasse">Cuirasse</option>
+                <option value="demi-plate">Demi-plate</option>
+                <option value="broigne">Broigne</option>
+                <option value="cotte de mailles">Cotte de mailles</option>
+                <option value="clibanion">Clibanion</option>
+                <option value="harnois">Harnois</option>
+              </select>
+            </div>
+            <div class="mc-group">
+              <label for="m-shield">Bouclier</label>
+              <div class="mc-check" style="min-height:34px;padding:0.4rem 0.6rem;box-sizing:border-box;display:flex;align-items:center;justify-content:center;gap:0.5rem;background:#f5f0e8;border:1px dashed var(--gold);border-radius:4px;font-size:0.85rem;cursor:pointer;">
+                <input type="checkbox" id="m-shield" onchange="updateAC()" style="width:18px;height:18px;accent-color:var(--accent);margin:0;cursor:pointer;">
+                <label for="m-shield" style="margin:0;cursor:pointer;font-weight:600;color:#2b1f17;">Bouclier</label>
+              </div>
+            </div>
+          </div>
+        </section><!-- === MAÎTRISES === -->
+        <section class="sheet-section">
+          <h3>Maîtrises</h3>
+
+          <!-- Jets de sauvegarde ultra-compact -->
+          <div style="margin-bottom:0.4rem;">
+            <label style="font-size:0.72rem;color:#5e1914;font-weight:700;display:block;margin-bottom:0.2rem;">Jets de sauvegarde</label>
+            <div class="saves-row" style="display:flex;gap:0.12rem;flex-wrap:wrap;">
+              <label class="save-chip" style="flex:1;min-width:45px;display:flex;align-items:center;justify-content:center;gap:0.2rem;padding:0.2rem 0.1rem;background:#f5f0e8;border:1px solid #c4bfb6;border-radius:4px;cursor:pointer;font-size:0.7rem;font-weight:700;color:#5e1914;transition:all 0.1s;" onmouseenter="this.style.borderColor='#c9a227'" onmouseleave="this.style.borderColor='#c4bfb6'">
+                <input type="checkbox" id="save-str" onchange="updateSaves(); updatePreview()" style="width:12px;height:12px;accent-color:#5e1914;margin:0;cursor:pointer;flex-shrink:0;">FOR
+              </label>
+              <label class="save-chip" style="flex:1;min-width:45px;display:flex;align-items:center;justify-content:center;gap:0.2rem;padding:0.2rem 0.1rem;background:#f5f0e8;border:1px solid #c4bfb6;border-radius:4px;cursor:pointer;font-size:0.7rem;font-weight:700;color:#5e1914;transition:all 0.1s;" onmouseenter="this.style.borderColor='#c9a227'" onmouseleave="this.style.borderColor='#c4bfb6'">
+                <input type="checkbox" id="save-dex" onchange="updateSaves(); updatePreview()" style="width:12px;height:12px;accent-color:#5e1914;margin:0;cursor:pointer;flex-shrink:0;">DEX
+              </label>
+              <label class="save-chip" style="flex:1;min-width:45px;display:flex;align-items:center;justify-content:center;gap:0.2rem;padding:0.2rem 0.1rem;background:#f5f0e8;border:1px solid #c4bfb6;border-radius:4px;cursor:pointer;font-size:0.7rem;font-weight:700;color:#5e1914;transition:all 0.1s;" onmouseenter="this.style.borderColor='#c9a227'" onmouseleave="this.style.borderColor='#c4bfb6'">
+                <input type="checkbox" id="save-con" onchange="updateSaves(); updatePreview()" style="width:12px;height:12px;accent-color:#5e1914;margin:0;cursor:pointer;flex-shrink:0;">CON
+              </label>
+              <label class="save-chip" style="flex:1;min-width:45px;display:flex;align-items:center;justify-content:center;gap:0.2rem;padding:0.2rem 0.1rem;background:#f5f0e8;border:1px solid #c4bfb6;border-radius:4px;cursor:pointer;font-size:0.7rem;font-weight:700;color:#5e1914;transition:all 0.1s;" onmouseenter="this.style.borderColor='#c9a227'" onmouseleave="this.style.borderColor='#c4bfb6'">
+                <input type="checkbox" id="save-int" onchange="updateSaves(); updatePreview()" style="width:12px;height:12px;accent-color:#5e1914;margin:0;cursor:pointer;flex-shrink:0;">INT
+              </label>
+              <label class="save-chip" style="flex:1;min-width:45px;display:flex;align-items:center;justify-content:center;gap:0.2rem;padding:0.2rem 0.1rem;background:#f5f0e8;border:1px solid #c4bfb6;border-radius:4px;cursor:pointer;font-size:0.7rem;font-weight:700;color:#5e1914;transition:all 0.1s;" onmouseenter="this.style.borderColor='#c9a227'" onmouseleave="this.style.borderColor='#c4bfb6'">
+                <input type="checkbox" id="save-wis" onchange="updateSaves(); updatePreview()" style="width:12px;height:12px;accent-color:#5e1914;margin:0;cursor:pointer;flex-shrink:0;">SAG
+              </label>
+              <label class="save-chip" style="flex:1;min-width:45px;display:flex;align-items:center;justify-content:center;gap:0.2rem;padding:0.2rem 0.1rem;background:#f5f0e8;border:1px solid #c4bfb6;border-radius:4px;cursor:pointer;font-size:0.7rem;font-weight:700;color:#5e1914;transition:all 0.1s;" onmouseenter="this.style.borderColor='#c9a227'" onmouseleave="this.style.borderColor='#c4bfb6'">
+                <input type="checkbox" id="save-cha" onchange="updateSaves(); updatePreview()" style="width:12px;height:12px;accent-color:#5e1914;margin:0;cursor:pointer;flex-shrink:0;">CHA
+              </label>
+            </div>
+          </div>
+
+          <!-- Compétences ultra-compact : chips en ligne -->
+          <div style="margin-bottom:0.3rem;">
+            <label style="font-size:0.72rem;color:#5e1914;font-weight:700;display:block;margin-bottom:0.15rem;">Compétences <span style="font-weight:400;font-size:0.65rem;color:#999">cliquez pour faire défiler</span></label>
+            <div id="skills-row" style="display:flex;gap:0.12rem;flex-wrap:wrap;">
+              <div class="skill-chip" data-skill="acrobatics" data-ability="dex" data-pro="0" onclick="cycleSkillChip(this)" style="display:flex;align-items:center;gap:0.25rem;padding:0.18rem 0.35rem;background:#f5f0e8;border:1px solid #c4bfb6;border-radius:4px;cursor:pointer;font-size:0.7rem;font-weight:600;color:#5e1914;transition:all 0.1s;user-select:none;white-space:nowrap;" onmouseenter="this.style.borderColor='#c9a227'" onmouseleave="this.style.borderColor='#c4bfb6'">
+                <span class="skill-icon" style="font-size:0.75rem;color:#9c2b1b;font-weight:700;min-width:12px;text-align:center;">–</span>
+                <span class="skill-name">Acrobatie</span>
+                <span class="skill-val" style="font-size:0.7rem;color:#5e1914;font-weight:700;min-width:20px;text-align:right;">+0</span>
+              </div>
+              <div class="skill-chip" data-skill="arcana" data-ability="int" data-pro="0" onclick="cycleSkillChip(this)" style="display:flex;align-items:center;gap:0.25rem;padding:0.18rem 0.35rem;background:#f5f0e8;border:1px solid #c4bfb6;border-radius:4px;cursor:pointer;font-size:0.7rem;font-weight:600;color:#5e1914;transition:all 0.1s;user-select:none;white-space:nowrap;" onmouseenter="this.style.borderColor='#c9a227'" onmouseleave="this.style.borderColor='#c4bfb6'">
+                <span class="skill-icon" style="font-size:0.75rem;color:#9c2b1b;font-weight:700;min-width:12px;text-align:center;">–</span>
+                <span class="skill-name">Arcane</span>
+                <span class="skill-val" style="font-size:0.7rem;color:#5e1914;font-weight:700;min-width:20px;text-align:right;">+0</span>
+              </div>
+              <div class="skill-chip" data-skill="athletics" data-ability="str" data-pro="0" onclick="cycleSkillChip(this)" style="display:flex;align-items:center;gap:0.25rem;padding:0.18rem 0.35rem;background:#f5f0e8;border:1px solid #c4bfb6;border-radius:4px;cursor:pointer;font-size:0.7rem;font-weight:600;color:#5e1914;transition:all 0.1s;user-select:none;white-space:nowrap;" onmouseenter="this.style.borderColor='#c9a227'" onmouseleave="this.style.borderColor='#c4bfb6'">
+                <span class="skill-icon" style="font-size:0.75rem;color:#9c2b1b;font-weight:700;min-width:12px;text-align:center;">–</span>
+                <span class="skill-name">Athlétisme</span>
+                <span class="skill-val" style="font-size:0.7rem;color:#5e1914;font-weight:700;min-width:20px;text-align:right;">+0</span>
+              </div>
+              <div class="skill-chip" data-skill="stealth" data-ability="dex" data-pro="0" onclick="cycleSkillChip(this)" style="display:flex;align-items:center;gap:0.25rem;padding:0.18rem 0.35rem;background:#f5f0e8;border:1px solid #c4bfb6;border-radius:4px;cursor:pointer;font-size:0.7rem;font-weight:600;color:#5e1914;transition:all 0.1s;user-select:none;white-space:nowrap;" onmouseenter="this.style.borderColor='#c9a227'" onmouseleave="this.style.borderColor='#c4bfb6'">
+                <span class="skill-icon" style="font-size:0.75rem;color:#9c2b1b;font-weight:700;min-width:12px;text-align:center;">–</span>
+                <span class="skill-name">Discrétion</span>
+                <span class="skill-val" style="font-size:0.7rem;color:#5e1914;font-weight:700;min-width:20px;text-align:right;">+0</span>
+              </div>
+              <div class="skill-chip" data-skill="animal-handling" data-ability="wis" data-pro="0" onclick="cycleSkillChip(this)" style="display:flex;align-items:center;gap:0.25rem;padding:0.18rem 0.35rem;background:#f5f0e8;border:1px solid #c4bfb6;border-radius:4px;cursor:pointer;font-size:0.7rem;font-weight:600;color:#5e1914;transition:all 0.1s;user-select:none;white-space:nowrap;" onmouseenter="this.style.borderColor='#c9a227'" onmouseleave="this.style.borderColor='#c4bfb6'">
+                <span class="skill-icon" style="font-size:0.75rem;color:#9c2b1b;font-weight:700;min-width:12px;text-align:center;">–</span>
+                <span class="skill-name">Dressage</span>
+                <span class="skill-val" style="font-size:0.7rem;color:#5e1914;font-weight:700;min-width:20px;text-align:right;">+0</span>
+              </div>
+              <div class="skill-chip" data-skill="sleight-of-hand" data-ability="dex" data-pro="0" onclick="cycleSkillChip(this)" style="display:flex;align-items:center;gap:0.25rem;padding:0.18rem 0.35rem;background:#f5f0e8;border:1px solid #c4bfb6;border-radius:4px;cursor:pointer;font-size:0.7rem;font-weight:600;color:#5e1914;transition:all 0.1s;user-select:none;white-space:nowrap;" onmouseenter="this.style.borderColor='#c9a227'" onmouseleave="this.style.borderColor='#c4bfb6'">
+                <span class="skill-icon" style="font-size:0.75rem;color:#9c2b1b;font-weight:700;min-width:12px;text-align:center;">–</span>
+                <span class="skill-name">Escamotage</span>
+                <span class="skill-val" style="font-size:0.7rem;color:#5e1914;font-weight:700;min-width:20px;text-align:right;">+0</span>
+              </div>
+              <div class="skill-chip" data-skill="history" data-ability="int" data-pro="0" onclick="cycleSkillChip(this)" style="display:flex;align-items:center;gap:0.25rem;padding:0.18rem 0.35rem;background:#f5f0e8;border:1px solid #c4bfb6;border-radius:4px;cursor:pointer;font-size:0.7rem;font-weight:600;color:#5e1914;transition:all 0.1s;user-select:none;white-space:nowrap;" onmouseenter="this.style.borderColor='#c9a227'" onmouseleave="this.style.borderColor='#c4bfb6'">
+                <span class="skill-icon" style="font-size:0.75rem;color:#9c2b1b;font-weight:700;min-width:12px;text-align:center;">–</span>
+                <span class="skill-name">Histoire</span>
+                <span class="skill-val" style="font-size:0.7rem;color:#5e1914;font-weight:700;min-width:20px;text-align:right;">+0</span>
+              </div>
+              <div class="skill-chip" data-skill="intimidation" data-ability="cha" data-pro="0" onclick="cycleSkillChip(this)" style="display:flex;align-items:center;gap:0.25rem;padding:0.18rem 0.35rem;background:#f5f0e8;border:1px solid #c4bfb6;border-radius:4px;cursor:pointer;font-size:0.7rem;font-weight:600;color:#5e1914;transition:all 0.1s;user-select:none;white-space:nowrap;" onmouseenter="this.style.borderColor='#c9a227'" onmouseleave="this.style.borderColor='#c4bfb6'">
+                <span class="skill-icon" style="font-size:0.75rem;color:#9c2b1b;font-weight:700;min-width:12px;text-align:center;">–</span>
+                <span class="skill-name">Intimidation</span>
+                <span class="skill-val" style="font-size:0.7rem;color:#5e1914;font-weight:700;min-width:20px;text-align:right;">+0</span>
+              </div>
+              <div class="skill-chip" data-skill="insight" data-ability="wis" data-pro="0" onclick="cycleSkillChip(this)" style="display:flex;align-items:center;gap:0.25rem;padding:0.18rem 0.35rem;background:#f5f0e8;border:1px solid #c4bfb6;border-radius:4px;cursor:pointer;font-size:0.7rem;font-weight:600;color:#5e1914;transition:all 0.1s;user-select:none;white-space:nowrap;" onmouseenter="this.style.borderColor='#c9a227'" onmouseleave="this.style.borderColor='#c4bfb6'">
+                <span class="skill-icon" style="font-size:0.75rem;color:#9c2b1b;font-weight:700;min-width:12px;text-align:center;">–</span>
+                <span class="skill-name">Intuition</span>
+                <span class="skill-val" style="font-size:0.7rem;color:#5e1914;font-weight:700;min-width:20px;text-align:right;">+0</span>
+              </div>
+              <div class="skill-chip" data-skill="investigation" data-ability="int" data-pro="0" onclick="cycleSkillChip(this)" style="display:flex;align-items:center;gap:0.25rem;padding:0.18rem 0.35rem;background:#f5f0e8;border:1px solid #c4bfb6;border-radius:4px;cursor:pointer;font-size:0.7rem;font-weight:600;color:#5e1914;transition:all 0.1s;user-select:none;white-space:nowrap;" onmouseenter="this.style.borderColor='#c9a227'" onmouseleave="this.style.borderColor='#c4bfb6'">
+                <span class="skill-icon" style="font-size:0.75rem;color:#9c2b1b;font-weight:700;min-width:12px;text-align:center;">–</span>
+                <span class="skill-name">Investigation</span>
+                <span class="skill-val" style="font-size:0.7rem;color:#5e1914;font-weight:700;min-width:20px;text-align:right;">+0</span>
+              </div>
+              <div class="skill-chip" data-skill="medicine" data-ability="wis" data-pro="0" onclick="cycleSkillChip(this)" style="display:flex;align-items:center;gap:0.25rem;padding:0.18rem 0.35rem;background:#f5f0e8;border:1px solid #c4bfb6;border-radius:4px;cursor:pointer;font-size:0.7rem;font-weight:600;color:#5e1914;transition:all 0.1s;user-select:none;white-space:nowrap;" onmouseenter="this.style.borderColor='#c9a227'" onmouseleave="this.style.borderColor='#c4bfb6'">
+                <span class="skill-icon" style="font-size:0.75rem;color:#9c2b1b;font-weight:700;min-width:12px;text-align:center;">–</span>
+                <span class="skill-name">Médecine</span>
+                <span class="skill-val" style="font-size:0.7rem;color:#5e1914;font-weight:700;min-width:20px;text-align:right;">+0</span>
+              </div>
+              <div class="skill-chip" data-skill="nature" data-ability="int" data-pro="0" onclick="cycleSkillChip(this)" style="display:flex;align-items:center;gap:0.25rem;padding:0.18rem 0.35rem;background:#f5f0e8;border:1px solid #c4bfb6;border-radius:4px;cursor:pointer;font-size:0.7rem;font-weight:600;color:#5e1914;transition:all 0.1s;user-select:none;white-space:nowrap;" onmouseenter="this.style.borderColor='#c9a227'" onmouseleave="this.style.borderColor='#c4bfb6'">
+                <span class="skill-icon" style="font-size:0.75rem;color:#9c2b1b;font-weight:700;min-width:12px;text-align:center;">–</span>
+                <span class="skill-name">Nature</span>
+                <span class="skill-val" style="font-size:0.7rem;color:#5e1914;font-weight:700;min-width:20px;text-align:right;">+0</span>
+              </div>
+              <div class="skill-chip" data-skill="perception" data-ability="wis" data-pro="0" onclick="cycleSkillChip(this)" style="display:flex;align-items:center;gap:0.25rem;padding:0.18rem 0.35rem;background:#f5f0e8;border:1px solid #c4bfb6;border-radius:4px;cursor:pointer;font-size:0.7rem;font-weight:600;color:#5e1914;transition:all 0.1s;user-select:none;white-space:nowrap;" onmouseenter="this.style.borderColor='#c9a227'" onmouseleave="this.style.borderColor='#c4bfb6'">
+                <span class="skill-icon" style="font-size:0.75rem;color:#9c2b1b;font-weight:700;min-width:12px;text-align:center;">–</span>
+                <span class="skill-name">Perception</span>
+                <span class="skill-val" style="font-size:0.7rem;color:#5e1914;font-weight:700;min-width:20px;text-align:right;">+0</span>
+              </div>
+              <div class="skill-chip" data-skill="persuasion" data-ability="cha" data-pro="0" onclick="cycleSkillChip(this)" style="display:flex;align-items:center;gap:0.25rem;padding:0.18rem 0.35rem;background:#f5f0e8;border:1px solid #c4bfb6;border-radius:4px;cursor:pointer;font-size:0.7rem;font-weight:600;color:#5e1914;transition:all 0.1s;user-select:none;white-space:nowrap;" onmouseenter="this.style.borderColor='#c9a227'" onmouseleave="this.style.borderColor='#c4bfb6'">
+                <span class="skill-icon" style="font-size:0.75rem;color:#9c2b1b;font-weight:700;min-width:12px;text-align:center;">–</span>
+                <span class="skill-name">Persuasion</span>
+                <span class="skill-val" style="font-size:0.7rem;color:#5e1914;font-weight:700;min-width:20px;text-align:right;">+0</span>
+              </div>
+              <div class="skill-chip" data-skill="religion" data-ability="int" data-pro="0" onclick="cycleSkillChip(this)" style="display:flex;align-items:center;gap:0.25rem;padding:0.18rem 0.35rem;background:#f5f0e8;border:1px solid #c4bfb6;border-radius:4px;cursor:pointer;font-size:0.7rem;font-weight:600;color:#5e1914;transition:all 0.1s;user-select:none;white-space:nowrap;" onmouseenter="this.style.borderColor='#c9a227'" onmouseleave="this.style.borderColor='#c4bfb6'">
+                <span class="skill-icon" style="font-size:0.75rem;color:#9c2b1b;font-weight:700;min-width:12px;text-align:center;">–</span>
+                <span class="skill-name">Religion</span>
+                <span class="skill-val" style="font-size:0.7rem;color:#5e1914;font-weight:700;min-width:20px;text-align:right;">+0</span>
+              </div>
+              <div class="skill-chip" data-skill="performance" data-ability="cha" data-pro="0" onclick="cycleSkillChip(this)" style="display:flex;align-items:center;gap:0.25rem;padding:0.18rem 0.35rem;background:#f5f0e8;border:1px solid #c4bfb6;border-radius:4px;cursor:pointer;font-size:0.7rem;font-weight:600;color:#5e1914;transition:all 0.1s;user-select:none;white-space:nowrap;" onmouseenter="this.style.borderColor='#c9a227'" onmouseleave="this.style.borderColor='#c4bfb6'">
+                <span class="skill-icon" style="font-size:0.75rem;color:#9c2b1b;font-weight:700;min-width:12px;text-align:center;">–</span>
+                <span class="skill-name">Représentation</span>
+                <span class="skill-val" style="font-size:0.7rem;color:#5e1914;font-weight:700;min-width:20px;text-align:right;">+0</span>
+              </div>
+              <div class="skill-chip" data-skill="survival" data-ability="wis" data-pro="0" onclick="cycleSkillChip(this)" style="display:flex;align-items:center;gap:0.25rem;padding:0.18rem 0.35rem;background:#f5f0e8;border:1px solid #c4bfb6;border-radius:4px;cursor:pointer;font-size:0.7rem;font-weight:600;color:#5e1914;transition:all 0.1s;user-select:none;white-space:nowrap;" onmouseenter="this.style.borderColor='#c9a227'" onmouseleave="this.style.borderColor='#c4bfb6'">
+                <span class="skill-icon" style="font-size:0.75rem;color:#9c2b1b;font-weight:700;min-width:12px;text-align:center;">–</span>
+                <span class="skill-name">Survie</span>
+                <span class="skill-val" style="font-size:0.7rem;color:#5e1914;font-weight:700;min-width:20px;text-align:right;">+0</span>
+              </div>
+              <div class="skill-chip" data-skill="deception" data-ability="cha" data-pro="0" onclick="cycleSkillChip(this)" style="display:flex;align-items:center;gap:0.25rem;padding:0.18rem 0.35rem;background:#f5f0e8;border:1px solid #c4bfb6;border-radius:4px;cursor:pointer;font-size:0.7rem;font-weight:600;color:#5e1914;transition:all 0.1s;user-select:none;white-space:nowrap;" onmouseenter="this.style.borderColor='#c9a227'" onmouseleave="this.style.borderColor='#c4bfb6'">
+                <span class="skill-icon" style="font-size:0.75rem;color:#9c2b1b;font-weight:700;min-width:12px;text-align:center;">–</span>
+                <span class="skill-name">Tromperie</span>
+                <span class="skill-val" style="font-size:0.7rem;color:#5e1914;font-weight:700;min-width:20px;text-align:right;">+0</span>
+              </div>
+            </div>
+          </div>
+        </section>
+<!-- === RÉSISTANCES ET VULNÉRABILITÉS === -->
+        <section class="sheet-section">
+          <h3>Résistances et vulnérabilités</h3>
+          <div class="mc-row-2">
+            <div class="mc-group">
+              <label>Immunité états spéciaux</label>
+              <div style="display:flex;gap:0.4rem;align-items:stretch;">
+                <input type="text" id="m-cond" placeholder="Aveuglé, Charmé, Effrayé..." oninput="updatePreview()" readonly style="flex:1;cursor:pointer;" onclick="openResModal('cond')">
+                <button type="button" onclick="openResModal('cond')" style="padding:0.4rem 0.7rem;background:var(--accent);color:#fff;border:none;border-radius:4px;cursor:pointer;font-family:Georgia,serif;font-size:0.85rem;white-space:nowrap;">⚙️ Choisir</button>
+              </div>
+            </div>
+            <div class="mc-group">
+              <label>Vulnérabilité au dégâts</label>
+              <div style="display:flex;gap:0.4rem;align-items:stretch;">
+                <input type="text" id="m-vuln" placeholder="Feu, Froid, Acide..." oninput="updatePreview()" readonly style="flex:1;cursor:pointer;" onclick="openResModal('vuln')">
+                <button type="button" onclick="openResModal('vuln')" style="padding:0.4rem 0.7rem;background:var(--accent);color:#fff;border:none;border-radius:4px;cursor:pointer;font-family:Georgia,serif;font-size:0.85rem;white-space:nowrap;">⚙️ Choisir</button>
+              </div>
+            </div>
+          </div>
+          <div class="mc-row-2">
+            <div class="mc-group">
+              <label>Résistance au dégâts</label>
+              <div style="display:flex;gap:0.4rem;align-items:stretch;">
+                <input type="text" id="m-res" placeholder="Feu, Froid, Acide..." oninput="updatePreview()" readonly style="flex:1;cursor:pointer;" onclick="openResModal('res')">
+                <button type="button" onclick="openResModal('res')" style="padding:0.4rem 0.7rem;background:var(--accent);color:#fff;border:none;border-radius:4px;cursor:pointer;font-family:Georgia,serif;font-size:0.85rem;white-space:nowrap;">⚙️ Choisir</button>
+              </div>
+            </div>
+            <div class="mc-group">
+              <label>Immunité au dégâts</label>
+              <div style="display:flex;gap:0.4rem;align-items:stretch;">
+                <input type="text" id="m-imm" placeholder="Feu, Froid, Acide..." oninput="updatePreview()" readonly style="flex:1;cursor:pointer;" onclick="openResModal('imm')">
+                <button type="button" onclick="openResModal('imm')" style="padding:0.4rem 0.7rem;background:var(--accent);color:#fff;border:none;border-radius:4px;cursor:pointer;font-family:Georgia,serif;font-size:0.85rem;white-space:nowrap;">⚙️ Choisir</button>
+              </div>
+            </div>
+          </div>
+        </section><!-- === DÉPLACEMENTS === -->
+        <section class="sheet-section">
+          <h3>Déplacements</h3>
+          <div class="mc-row-6">
+            <div class="mc-group">
+              <label>Au sol</label>
+              <input type="number" id="m-speed-walk" value="9" min="0" step="1.5" oninput="updatePreview()">
+            </div>
+            <div class="mc-group">
+              <label>Escalade</label>
+              <input type="number" id="m-speed-climb" value="" placeholder="-" oninput="updatePreview()">
+            </div>
+            <div class="mc-group">
+              <label>Fouissement</label>
+              <input type="number" id="m-speed-burrow" value="" placeholder="-" oninput="updatePreview()">
+            </div>
+            <div class="mc-group">
+              <label>Nage</label>
+              <input type="number" id="m-speed-swim" value="" placeholder="-" oninput="updatePreview()">
+            </div>
+            <div class="mc-group">
+              <label>Vol</label>
+              <input type="number" id="m-speed-fly" value="" placeholder="-" oninput="updatePreview()">
+            </div>
+            <div class="mc-check" style="align-self:end;justify-content:center;min-height:34px;padding:0.4rem 0.6rem;box-sizing:border-box;display:flex;align-items:center;gap:0.5rem;background:#f5f0e8;border:1px dashed var(--gold);border-radius:4px;font-size:0.85rem;cursor:pointer;">
+              <input type="checkbox" id="m-hover" onchange="updatePreview()" style="width:18px;height:18px;accent-color:var(--accent);margin:0;cursor:pointer;">
+              <label for="m-hover" style="margin:0;cursor:pointer;font-weight:600;color:#2b1f17;">Vol stationnaire</label>
+            </div>
+          </div>
+        </section>
+
+        <!-- === SENS === -->
+        <section class="sheet-section">
+          <h3>Sens</h3>
+          <div class="mc-row-5">
+            <div class="mc-group">
+              <label>Perception des vibrations (m)</label>
+              <input type="number" id="m-tremorsense" value="" placeholder="-" oninput="updatePreview()">
+            </div>
+            <div class="mc-group">
+              <label>Vision aveugle (m)</label>
+              <input type="number" id="m-blindsight" value="" placeholder="-" oninput="updatePreview()">
+            </div>
+            <div class="mc-group">
+              <label>Vision dans le noir (m)</label>
+              <input type="number" id="m-darkvision" value="" placeholder="-" oninput="updatePreview()">
+            </div>
+            <div class="mc-group">
+              <label>Vision parfaite (m)</label>
+              <input type="number" id="m-truesight" value="" placeholder="-" oninput="updatePreview()">
+            </div>
+            <div class="mc-group">
+              <label>Perception passive</label>
+              <input type="number" id="m-passive-perception" value="10" min="1" max="30" oninput="updatePreview()">
+            </div>
+          </div>
+        </section>
+
+        <!-- === LANGUES ET COMMUNICATION === -->
+        <section class="sheet-section">
+          <h3>Langues et communication</h3>
+          <div class="mc-row-3">
+            <div class="mc-group">
+              <label>Langues</label>
+              <input type="text" id="m-lang" placeholder="Commun, Elfique, Draconique..." oninput="updatePreview()">
+            </div>
+            <div class="mc-group">
+              <label>Langue personnalisée</label>
+              <input type="text" id="m-custom-lang" placeholder="ex: Langue des profondeurs" oninput="updatePreview()">
+            </div>
+            <div class="mc-group">
+              <label>Télépathie (m)</label>
+              <input type="number" id="m-telepathy" value="" placeholder="-" oninput="updatePreview()">
+            </div>
+          </div>
+        </section>
+
+        <!-- === CAPACITÉS === -->
+        <section class="sheet-section">
+          <h3>Capacités, Actions, Réactions et Actions légendaires</h3>
+          <p style="font-size:0.78rem;color:#999;margin-bottom:0.5rem">
+            Support markdown : <em>_Italique_</em>, <strong>**Gras**</strong>, <em><strong>_**Gras italique**_</strong></em>, ## Titres, <code>||COLONNE||</code> pour un 2<sup>e</sup> bloc à droite
+          </p>
+          <div class="mc-group">
+            <textarea id="m-abilities" style="min-height:180px;font-size:0.85rem;line-height:1.5"
+              placeholder="## Capacités&#10;_**Amphibie.**_ La créature peut respirer...&#10;&#10;## Actions&#10;_**Attaque.**_ Attaque d'arme au corps à corps : +4 pour toucher...&#10;&#10;||COLONNE||&#10;&#10;## Réactions&#10;_**Parade.**_ Lorsqu'une attaque...&#10;&#10;## Actions légendaires&#10;La créature peut effectuer 3 actions légendaires..."
+              oninput="updatePreview()"></textarea>
+          </div>
+        </section>
+
+        <!-- === AUTEUR === -->
+        <section class="sheet-section">
+          <div class="mc-row-2">
+            <div class="mc-group" style="grid-column:1/-1">
+              <label>Auteur</label>
+              <input type="text" id="m-author" placeholder="Votre nom" oninput="updatePreview()">
+            </div>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- ========== STAT BLOCK ========== -->
+      <div class="stat-block-panel">
+        <div id="sb-combined" style="display:flex;gap:0;align-items:stretch;width:fit-content;">
+          <div id="sb-illust-wrapper" style="display:none;flex-shrink:0;flex-grow:0;border:2px solid var(--sb-title, #9c2b1b);border-right:none;border-radius:6px 0 0 6px;overflow:hidden;box-shadow:0 2px 6px rgba(0,0,0,0.2);background:#f5f0e8;align-self:stretch;">
+            <img id="sb-illust-img" src="" alt="Illustration" style="height:100%;display:block;object-fit:cover;object-position:top center;">
+          </div>
+          <div id="sb-text-wrapper" style="display:flex;gap:0;align-items:stretch;background-color:#fdf1dc;background-image:var(--sb-bg,none);background-size:cover;background-position:center;background-repeat:no-repeat;border:1px solid #e69a28;border-top:3px solid #e69a28;border-bottom:3px solid #e69a28;border-radius:6px;box-shadow:0 3px 15px rgba(0,0,0,0.2);">
+            <div class="stat-block" id="stat-block-output" style="width:400px;min-width:400px;border:none;border-radius:0;overflow-wrap:break-word;background:transparent;">
+            <div class="stat-block-header">
+            <h2 id="p-name">Nouvelle Créature</h2>
+            <div class="meta" id="p-meta">de taille moyenne, non alignée</div>
+          </div>
+          <div class="stat-block-divider"></div>
+          <div class="stat-block-line"><strong>Classe d'armure</strong> <span id="p-ac">10</span></div>
+          <div class="stat-block-line"><strong>Points de vie</strong> <span id="p-hp">4 (1d8)</span></div>
+          <div class="stat-block-line"><strong>Vitesse</strong> <span id="p-speed">9 m</span></div>
+          <div class="stat-block-divider"></div>
+          
+          <!-- === NOUVEAU RENDU : Stats en ligne unique === -->
+          <div class="stat-block-abilities-row" id="p-abilities">
+            <div class="stat-block-ability-cell">
+              <strong>FOR</strong>
+              <span>10 (+0)</span>
+            </div>
+            <div class="stat-block-ability-cell">
+              <strong>DEX</strong>
+              <span>10 (+0)</span>
+            </div>
+            <div class="stat-block-ability-cell">
+              <strong>CON</strong>
+              <span>10 (+0)</span>
+            </div>
+            <div class="stat-block-ability-cell">
+              <strong>INT</strong>
+              <span>10 (+0)</span>
+            </div>
+            <div class="stat-block-ability-cell">
+              <strong>SAG</strong>
+              <span>10 (+0)</span>
+            </div>
+            <div class="stat-block-ability-cell">
+              <strong>CHA</strong>
+              <span>10 (+0)</span>
+            </div>
+          </div>
+          
+          <div class="stat-block-divider"></div>
+          <div class="stat-block-line" id="p-saves-line" style="display:none"><strong>Jets de sauvegarde</strong> <span id="p-saves"></span></div>
+          <div class="stat-block-line" id="p-skills-line" style="display:none"><strong>Compétences</strong> <span id="p-skills"></span></div>
+          <div class="stat-block-line" id="p-expert-line" style="display:none"><strong>Compétences expert</strong> <span id="p-expert"></span></div>
+          <div class="stat-block-line" id="p-vuln-line" style="display:none"><strong>Vulnérabilité aux dégâts</strong> <span id="p-vuln"></span></div>
+          <div class="stat-block-line" id="p-res-line" style="display:none"><strong>Résistance aux dégâts</strong> <span id="p-res"></span></div>
+          <div class="stat-block-line" id="p-imm-line" style="display:none"><strong>Immunité aux dégâts</strong> <span id="p-imm"></span></div>
+          <div class="stat-block-line" id="p-cond-line" style="display:none"><strong>Immunité états spéciaux</strong> <span id="p-cond"></span></div>
+          <div class="stat-block-line" id="p-senses-line"><strong>Sens</strong> <span id="p-senses">Perception passive 10</span></div>
+          <div class="stat-block-line" id="p-langs-line"><strong>Langues</strong> <span id="p-langs">-</span></div>
+          <div class="stat-block-line"><strong>Dangerosité</strong> <span id="p-cr">0 (PX : 0 ou 10)</span></div>
+          <div class="stat-block-divider"></div>
+          <div id="p-content"></div>
+          <div id="p-author-line" style="display:none;margin-top:0.6rem;padding-top:0.4rem;border-top:1px solid #d4c4a8;font-size:0.72rem;color:#8a7a6a;font-style:italic;clear:both;">Auteur : <span></span></div>
+          </div>
+          <!-- Colonne 2 -->
+          <div class="stat-block-col2" id="stat-block-output-2" style="display:none;width:400px;min-width:400px;padding:0.8rem 1rem;padding-left:0.6rem;font-family:'IM Fell English', Georgia, serif;color:var(--sb-text, #2b1f17);font-size:0.82rem;line-height:1.4;overflow-wrap:break-word;border:none;background:transparent;">
+            <div id="p-content-2"></div>
+          </div>
+          </div>
+        </div>
+        <div class="export-bar">
+          <button class="btn-png" onclick="exportPNG()">
+            <i data-feather="image" style="width:14px;height:14px;vertical-align:middle;margin-right:3px"></i> PNG
+          </button>
+          <button class="btn-pdf" onclick="exportPDF()">
+            <i data-feather="file-text" style="width:14px;height:14px;vertical-align:middle;margin-right:3px"></i> PDF
+          </button>
+          <button class="btn-json" onclick="saveMonsterJSON()">
+            <i data-feather="download" style="width:14px;height:14px;vertical-align:middle;margin-right:3px"></i> JSON
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="Asset/JS/entete.js"></script>
+<script src="Asset/JS/forge.js"></script>
+<script>
+    // ════════════════════════════════════════════════════════════
+    // DONNÉES DE RÉFÉRENCE
+    // ════════════════════════════════════════════════════════════
+    const sizeNames = {
+      'TP': { m: 'très petite', f: 'très petite' },
+      'P': { m: 'petit', f: 'petite' },
+      'M': { m: 'moyen', f: 'moyenne' },
+      'G': { m: 'grand', f: 'grande' },
+      'TG': { m: 'très grand', f: 'très grande' },
+      'Gig': { m: 'gigantesque', f: 'gigantesque' }
+    };
+    const abilityMap = { 'str': 'FOR', 'dex': 'DEX', 'con': 'CON', 'int': 'INT', 'wis': 'SAG', 'cha': 'CHA' };
+
+    const crTable = {
+      '0': { prof: 2, xp: '0 ou 10' }, '1/8': { prof: 2, xp: '25' }, '1/4': { prof: 2, xp: '50' },
+      '1/2': { prof: 2, xp: '100' }, '1': { prof: 2, xp: '200' }, '2': { prof: 2, xp: '450' },
+      '3': { prof: 2, xp: '700' }, '4': { prof: 2, xp: '1 100' }, '5': { prof: 3, xp: '1 800' },
+      '6': { prof: 3, xp: '2 300' }, '7': { prof: 3, xp: '2 900' }, '8': { prof: 3, xp: '3 900' },
+      '9': { prof: 4, xp: '5 000' }, '10': { prof: 4, xp: '5 900' }, '11': { prof: 4, xp: '7 200' },
+      '12': { prof: 4, xp: '8 400' }, '13': { prof: 5, xp: '10 000' }, '14': { prof: 5, xp: '11 500' },
+      '15': { prof: 5, xp: '13 000' }, '16': { prof: 5, xp: '15 000' }, '17': { prof: 6, xp: '18 000' },
+      '18': { prof: 6, xp: '20 000' }, '19': { prof: 6, xp: '22 000' }, '20': { prof: 6, xp: '25 000' },
+      '21': { prof: 7, xp: '33 000' }, '22': { prof: 7, xp: '41 000' }, '23': { prof: 7, xp: '50 000' },
+      '24': { prof: 7, xp: '62 000' }, '25': { prof: 8, xp: '75 000' }, '26': { prof: 8, xp: '90 000' },
+      '27': { prof: 8, xp: '105 000' }, '28': { prof: 8, xp: '120 000' }, '29': { prof: 9, xp: '135 000' },
+      '30': { prof: 9, xp: '155 000' }
+    };
+
+    function calcMod(score) { return Math.floor((score - 10) / 2); }
+    function fmtMod(score) { const m = calcMod(score); return (m >= 0 ? '+' : '') + m; }
+    function getCRData(cr) { return crTable[cr] || { prof: 2, xp: '-' }; }
+
+    function updateHP() {
+      const count = parseInt(document.getElementById('m-hd-count').value) || 1;
+      const size = parseInt(document.getElementById('m-hd-size').value) || 8;
+      const con = parseInt(document.getElementById('m-con').value) || 10;
+      const conMod = calcMod(con);
+      const avg = Math.floor(count * ((size + 1) / 2)) + (count * conMod);
+      const hp = Math.max(1, avg);
+      document.getElementById('m-hp').value = hp;
+      let calc = hp + ' (' + count + 'd' + size;
+      if (conMod !== 0) calc += (conMod >= 0 ? '+' : '') + (count * conMod);
+      calc += ')';
+      document.getElementById('m-hp-calc').value = calc;
+    }
+
+    // ════════════════════════════════════════════════════════════
+    // CALCUL AUTOMATIQUE DE LA CLASSE D'ARMURE
+    // ════════════════════════════════════════════════════════════
+    // Table de calcul : base + formule
+    const acTable = {
+      '': { base: 10, dex: true, maxDex: null, label: '' },
+      'armure naturelle': { base: 10, dex: true, maxDex: null, prof: true, label: 'armure naturelle' },
+      'matelassée': { base: 11, dex: true, maxDex: null, label: 'armure matelassée' },
+      'cuir': { base: 11, dex: true, maxDex: null, label: 'armure de cuir' },
+      'cuir clouté': { base: 12, dex: true, maxDex: null, label: 'armure de cuir clouté' },
+      'peaux': { base: 12, dex: true, maxDex: 2, label: 'armure de peaux' },
+      'chemise de mailles': { base: 13, dex: true, maxDex: 2, label: 'chemise de mailles' },
+      'écailles': { base: 14, dex: true, maxDex: 2, label: "armure d'écailles" },
+      'cuirasse': { base: 14, dex: true, maxDex: 2, label: 'cuirasse' },
+      'demi-plate': { base: 15, dex: true, maxDex: 2, label: 'demi-plate' },
+      'broigne': { base: 14, dex: false, label: 'broigne' },
+      'cotte de mailles': { base: 16, dex: false, label: 'cotte de mailles' },
+      'clibanion': { base: 17, dex: false, label: 'clibanion' },
+      'harnois': { base: 18, dex: false, label: 'harnois' },
+      'personnalisé': { base: null, dex: false, label: '' }
+    };
+
+    function updateAC() {
+      const acType = document.getElementById('m-ac-type').value;
+      const shield = document.getElementById('m-shield').checked;
+      const dex = parseInt(document.getElementById('m-dex').value) || 10;
+      const dexMod = calcMod(dex);
+      const cr = document.getElementById('m-cr').value;
+      const prof = getCRData(cr).prof;
+
+      const armor = acTable[acType];
+      if (!armor || acType === 'personnalisé') {
+        // Personnalisé : on ne touche pas à la CA, l'utilisateur la modifie manuellement
+        updatePreview();
+        return;
+      }
+
+      let ac = armor.base;
+      if (armor.dex) {
+        if (armor.maxDex !== null) {
+          ac += Math.min(dexMod, armor.maxDex);
+        } else {
+          ac += dexMod;
+        }
+      }
+      if (armor.prof) {
+        ac += prof;
+      }
+      if (shield) {
+        ac += 2;
+      }
+
+      document.getElementById('m-ac').value = ac;
+      updatePreview();
+    }
+
+    function toggleSwarm() {
+      document.getElementById('swarm-size-group').style.display = document.getElementById('m-swarm').checked ? '' : 'none';
+    }
+
+    // ════════════════════════════════════════════════════════════
+    // MARKDOWN PARSER
+    // ════════════════════════════════════════════════════════════
+    function parseMarkdown(text) {
+      if (!text) return '';
+      let html = escapeHtml(text);
+      // Titres markdown → rendu style stat block officiel D&D
+      html = html.replace(/^###\s+(.+)$/gm, '<h4 class="sb-title">$1</h4>');
+      html = html.replace(/^##\s+(.+)$/gm, '<h3 class="sb-title">$1</h3>');
+      html = html.replace(/^#\s+(.+)$/gm, '<h2 class="sb-title">$1</h2>');
+      html = html.replace(/_\*\*(.+?)\*\*_/g, '<em><strong>$1</strong></em>');
+      html = html.replace(/\*\*\*(.+?)\*\*\*/g, '<em><strong>$1</strong></em>');
+      html = html.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+      html = html.replace(/_(.+?)_/g, '<em>$1</em>');
+      html = html.replace(/\n/g, '<br>');
+      return html;
+    }
+
+    // Parse le contenu capacités et retourne [colonne1_html, colonne2_html]
+    function parseAbilitiesTwoCol(text) {
+      if (!text) return ['', ''];
+      if (text.includes('||COLONNE||')) {
+        const parts = text.split('||COLONNE||');
+        return [parseMarkdown(parts[0].trim()), parseMarkdown(parts[1].trim())];
+      }
+      return [parseMarkdown(text), ''];
+    }
+
+    function escapeHtml(text) {
+      const d = document.createElement('div');
+      d.textContent = text;
+      return d.innerHTML;
+    }
+
+        // ════════════════════════════════════════════════════════════
+    // COMPÉTENCES - Chips ultra-compact (4 niveaux)
+    // ════════════════════════════════════════════════════════════
+    const skillIcons = ['–', '½', '●', '★'];
+    const skillChipData = [
+      {id:'acrobatics', ability:'dex', name:'Acrobatie'},
+      {id:'arcana', ability:'int', name:'Arcane'},
+      {id:'athletics', ability:'str', name:'Athlétisme'},
+      {id:'stealth', ability:'dex', name:'Discrétion'},
+      {id:'animal-handling', ability:'wis', name:'Dressage'},
+      {id:'sleight-of-hand', ability:'dex', name:'Escamotage'},
+      {id:'history', ability:'int', name:'Histoire'},
+      {id:'intimidation', ability:'cha', name:'Intimidation'},
+      {id:'insight', ability:'wis', name:'Intuition'},
+      {id:'investigation', ability:'int', name:'Investigation'},
+      {id:'medicine', ability:'wis', name:'Médecine'},
+      {id:'nature', ability:'int', name:'Nature'},
+      {id:'perception', ability:'wis', name:'Perception'},
+      {id:'persuasion', ability:'cha', name:'Persuasion'},
+      {id:'religion', ability:'int', name:'Religion'},
+      {id:'performance', ability:'cha', name:'Représentation'},
+      {id:'survival', ability:'wis', name:'Survie'},
+      {id:'deception', ability:'cha', name:'Tromperie'}
+    ];
+
+    function cycleSkillChip(chip) {
+      const cur = parseInt(chip.getAttribute('data-pro') || '0');
+      const next = (cur + 1) % 4;
+      chip.setAttribute('data-pro', next);
+      chip.querySelector('.skill-icon').textContent = skillIcons[next];
+      if (next === 0) {
+        chip.style.background = '#f5f0e8'; chip.style.borderColor = '#c4bfb6'; chip.style.color = '#5e1914';
+      } else if (next === 1) {
+        chip.style.background = '#f0e8d8'; chip.style.borderColor = '#c9a227'; chip.style.color = '#5e1914';
+      } else if (next === 2) {
+        chip.style.background = '#ede4d4'; chip.style.borderColor = '#9c2b1b'; chip.style.color = '#9c2b1b';
+      } else {
+        chip.style.background = '#e8ddd0'; chip.style.borderColor = '#5e1914'; chip.style.color = '#5e1914';
+      }
+      updateSkillChipValues();
+      updatePreview();
+    }
+
+    function updateSkillChipValues() {
+      const cr = document.getElementById('m-cr').value;
+      const prof = getCRData(cr).prof;
+      skillChipData.forEach(s => {
+        const chip = document.querySelector('.skill-chip[data-skill="' + s.id + '"]');
+        if (!chip) return;
+        const level = parseInt(chip.getAttribute('data-pro') || '0');
+        const abilityScore = parseInt(document.getElementById('m-' + s.ability)?.value || 10);
+        const base = calcMod(abilityScore);
+        let add = 0;
+        if (level === 1) add = Math.ceil(prof / 2);
+        if (level === 2) add = prof;
+        if (level === 3) add = prof * 2;
+        chip.querySelector('.skill-val').textContent = (base + add >= 0 ? '+' : '') + (base + add);
+      });
+    }
+
+function updateSaves() {
+      // Les valeurs sont calculées et affichées uniquement dans le stat block
+    }
+
+    // ════════════════════════════════════════════════════════════
+    // MISE À JOUR DU STAT BLOCK
+    // ════════════════════════════════════════════════════════════
+    function updatePreview() {
+      updateSaves();
+      const name = document.getElementById('m-name').value.trim() || 'Nouvelle Créature';
+      const size = document.getElementById('m-size').value;
+      const type = document.getElementById('m-type').value;
+      const subtype = document.getElementById('m-subtype').value.trim();
+      const alignment = document.getElementById('m-alignment').value;
+      const isSwarm = document.getElementById('m-swarm').checked;
+      const swarmSize = document.getElementById('m-swarm-size').value;
+      const cr = document.getElementById('m-cr').value;
+      const crData = getCRData(cr);
+
+      document.getElementById('m-prof').value = '+' + crData.prof;
+      document.getElementById('p-name').textContent = name;
+
+      let meta = '';
+      if (isSwarm) {
+        meta = 'Nuée de créatures ' + sizeNames[swarmSize].f + 's';
+      } else {
+        const sizeInfo = sizeNames[size];
+        // Déterminer le genre grammatical selon le type
+        const feminineTypes = ['aberration', 'bête', 'construction', 'fée', 'monstruosité', 'plante', 'vase'];
+        const isFem = feminineTypes.includes(type);
+        meta = sizeInfo[isFem ? 'f' : 'm'] + ' ' + type;
+        if (subtype) meta += ' (' + subtype + ')';
+      }
+      meta += ', ' + alignment;
+      document.getElementById('p-meta').textContent = meta;
+
+
+
+      // CA
+      const ac = parseInt(document.getElementById('m-ac').value) || 10;
+      const acType = document.getElementById('m-ac-type').value;
+      const shield = document.getElementById('m-shield').checked;
+      let acText = String(ac);
+      const armor = acTable[acType];
+      if (armor && armor.label) acText += ' (' + armor.label + ')';
+      if (shield) acText += ', bouclier';
+      document.getElementById('p-ac').textContent = acText;
+
+      // PV
+      const hp = document.getElementById('m-hp').value || '4';
+      const hdCustom = document.getElementById('m-hd-custom').value.trim();
+      if (hdCustom) {
+        document.getElementById('p-hp').textContent = hp + ' (' + hdCustom + ')';
+      } else {
+        const hdCount = document.getElementById('m-hd-count').value || '1';
+        const hdSize = document.getElementById('m-hd-size').value || '8';
+        const con = parseInt(document.getElementById('m-con').value) || 10;
+        const conMod = calcMod(con);
+        let hpText = hp + ' (' + hdCount + 'd' + hdSize;
+        if (conMod !== 0) hpText += (conMod >= 0 ? '+' : '') + (hdCount * conMod);
+        hpText += ')';
+        document.getElementById('p-hp').textContent = hpText;
+      }
+
+      // Vitesse
+      const speeds = [];
+      const walk = parseFloat(document.getElementById('m-speed-walk').value);
+      const fly = parseFloat(document.getElementById('m-speed-fly').value);
+      const swim = parseFloat(document.getElementById('m-speed-swim').value);
+      const climb = parseFloat(document.getElementById('m-speed-climb').value);
+      const burrow = parseFloat(document.getElementById('m-speed-burrow').value);
+      const hover = document.getElementById('m-hover').checked;
+      if (walk > 0) speeds.push(walk + ' m');
+      if (climb > 0) speeds.push('escalade ' + climb + ' m');
+      if (burrow > 0) speeds.push('fouissement ' + burrow + ' m');
+      if (swim > 0) speeds.push('nage ' + swim + ' m');
+      if (fly > 0) {
+        let f = 'vol ' + fly + ' m';
+        if (hover) f += ' (stationnaire)';
+        speeds.push(f);
+      }
+      document.getElementById('p-speed').textContent = speeds.join(', ') || '0 m';
+
+      // ════════════════════════════════════════════════════════════
+      // CARACTÉRISTIQUES EN LIGNE UNIQUE (NOUVEAU)
+      // ════════════════════════════════════════════════════════════
+      const abs = ['str','dex','con','int','wis','cha'];
+      const abbr = ['FOR','DEX','CON','INT','SAG','CHA'];
+      const abContainer = document.getElementById('p-abilities');
+      abContainer.innerHTML = '';
+      abs.forEach((ab, i) => {
+        const score = parseInt(document.getElementById('m-' + ab).value) || 10;
+        const mod = fmtMod(score);
+        const cell = document.createElement('div');
+        cell.className = 'stat-block-ability-cell';
+        cell.innerHTML = '<strong>' + abbr[i] + '</strong><span>' + score + ' (' + mod + ')</span>';
+        abContainer.appendChild(cell);
+        // Mettre à jour aussi les modificateurs affichés sous les inputs du formulaire
+        const modEl = document.getElementById('mod-' + ab);
+        if (modEl) modEl.textContent = mod;
+      });
+
+      // Maîtrises
+      const prof = crData.prof;
+
+      // Jets de sauvegarde (depuis les checkboxes)
+      const saveAbilities = ['str','dex','con','int','wis','cha'];
+      const saveLabels = ['FOR','DEX','CON','INT','SAG','CHA'];
+      const activeSaves = [];
+      saveAbilities.forEach((ab, i) => {
+        const cb = document.getElementById('save-' + ab);
+        if (cb && cb.checked) {
+          const score = parseInt(document.getElementById('m-' + ab)?.value) || 10;
+          const mod = calcMod(score);
+          const saveVal = mod + prof;
+          activeSaves.push(saveLabels[i] + ' ' + (saveVal >= 0 ? '+' : '') + saveVal);
+        }
+      });
+      updateTextLine('p-saves-line', 'p-saves', activeSaves.join(', '));
+
+      // Compétences depuis les chips
+      updateSkillChipValues();
+      const activeSkills = [];
+      skillChipData.forEach(s => {
+        const chip = document.querySelector('.skill-chip[data-skill="' + s.id + '"]');
+        if (!chip) return;
+        const level = parseInt(chip.getAttribute('data-pro') || '0');
+        if (level > 0) {
+          const abilityScore = parseInt(document.getElementById('m-' + s.ability)?.value || 10);
+          const base = calcMod(abilityScore);
+          let add = 0;
+          if (level === 1) add = Math.ceil(prof / 2);
+          if (level === 2) add = prof;
+          if (level === 3) add = prof * 2;
+          const total = base + add;
+          activeSkills.push(s.name + ' ' + (total >= 0 ? '+' : '') + total);
+        }
+      });
+      updateTextLine('p-skills-line', 'p-skills', activeSkills.join(', '));
+      const expertLine = document.getElementById('p-expert-line');
+      if (expertLine) expertLine.style.display = 'none';
+
+      // Résistances
+      updateTextLine('p-vuln-line', 'p-vuln', document.getElementById('m-vuln').value.trim());
+      updateTextLine('p-res-line', 'p-res', document.getElementById('m-res').value.trim());
+      updateTextLine('p-imm-line', 'p-imm', document.getElementById('m-imm').value.trim());
+      updateTextLine('p-cond-line', 'p-cond', document.getElementById('m-cond').value.trim());
+
+      // Sens
+      const senses = [];
+      const tremorsense = parseFloat(document.getElementById('m-tremorsense').value);
+      const blindsight = parseFloat(document.getElementById('m-blindsight').value);
+      const darkvision = parseFloat(document.getElementById('m-darkvision').value);
+      const truesight = parseFloat(document.getElementById('m-truesight').value);
+      if (tremorsense > 0) senses.push('perception des vibrations ' + tremorsense + ' m');
+      if (blindsight > 0) senses.push('vision aveugle ' + blindsight + ' m');
+      if (darkvision > 0) senses.push('vision dans le noir ' + darkvision + ' m');
+      if (truesight > 0) senses.push('vision parfaite ' + truesight + ' m');
+      const pp = document.getElementById('m-passive-perception').value || '10';
+      senses.push('Perception passive ' + pp);
+      document.getElementById('p-senses').textContent = senses.join(', ');
+
+      // Langues
+      const langs = [];
+      const langText = document.getElementById('m-lang').value.trim();
+      if (langText) langs.push(...langText.split(',').map(s => s.trim()).filter(s => s));
+      const customLang = document.getElementById('m-custom-lang').value.trim();
+      if (customLang) langs.push(customLang);
+      const telepathy = parseFloat(document.getElementById('m-telepathy').value);
+      if (telepathy > 0) langs.push('télépathie ' + telepathy + ' m');
+      document.getElementById('p-langs').textContent = langs.length > 0 ? langs.join(', ') : '-';
+
+      // CR
+      document.getElementById('p-cr').textContent = cr + ' (PX : ' + crData.xp + ')';
+
+      // Capacités - deux colonnes possibles
+      const abilitiesText = document.getElementById('m-abilities').value.trim();
+      const [col1, col2] = parseAbilitiesTwoCol(abilitiesText);
+      document.getElementById('p-content').innerHTML = col1;
+      const pContent2 = document.getElementById('p-content-2');
+      if (pContent2) pContent2.innerHTML = col2;
+      const sb2 = document.getElementById('stat-block-output-2');
+      if (sb2) sb2.style.display = col2 ? '' : 'none';
+
+      // Auteur (affiché à la fin du stat block)
+      const author = document.getElementById('m-author').value.trim();
+      const authorLine = document.getElementById('p-author-line');
+      if (author) {
+        authorLine.style.display = '';
+        authorLine.querySelector('span').textContent = author;
+      } else {
+        authorLine.style.display = 'none';
+      }
+    }
+
+    function updateTextLine(lineId, spanId, text, formatter) {
+      const line = document.getElementById(lineId);
+      if (text) {
+        line.style.display = '';
+        if (formatter) {
+          const items = text.split(',').map(s => s.trim()).filter(s => s);
+          document.getElementById(spanId).textContent = items.map(formatter).join(', ');
+        } else {
+          document.getElementById(spanId).textContent = text;
+        }
+      } else {
+        line.style.display = 'none';
+      }
+    }
+
+    // ════════════════════════════════════════════════════════════
+    // EXPORT PNG
+    // ════════════════════════════════════════════════════════════
+    async function exportPNG() {
+      try {
+        const combined = document.getElementById('sb-combined');
+        const clone = combined.cloneNode(true);
+        const exportContainer = document.createElement('div');
+        exportContainer.style.cssText = 'position:fixed;top:-9999px;left:-9999px;width:max-content;height:auto;overflow:visible;z-index:-1;';
+        exportContainer.appendChild(clone);
+        document.body.appendChild(exportContainer);
+
+        const canvas = await html2canvas(clone, {
+          backgroundColor: '#e8e4dc',
+          scale: 2,
+          useCORS: true,
+          allowTaint: true,
+          width: clone.scrollWidth,
+          height: clone.scrollHeight,
+          logging: false
+        });
+
+        document.body.removeChild(exportContainer);
+
+        const link = document.createElement('a');
+        const name = (document.getElementById('m-name').value || 'creature').replace(/\s+/g, '_');
+        link.download = name + '_statblock.png';
+        link.href = canvas.toDataURL('image/png');
+        document.body.appendChild(link);
+        link.click();
+        link.remove();
+      } catch (e) {
+        console.error(e);
+        alert('Erreur export PNG : ' + e.message);
+      }
+    }
+
+    // ════════════════════════════════════════════════════════════
+    // EXPORT PDF
+    // ════════════════════════════════════════════════════════════
+    async function exportPDF() {
+      const { jsPDF } = window.jspdf;
+      try {
+        const combined = document.getElementById('sb-combined');
+        const clone = combined.cloneNode(true);
+        const exportContainer = document.createElement('div');
+        exportContainer.style.cssText = 'position:fixed;top:-9999px;left:-9999px;width:max-content;height:auto;overflow:visible;z-index:-1;';
+        exportContainer.appendChild(clone);
+        document.body.appendChild(exportContainer);
+
+        const canvas = await html2canvas(clone, {
+          backgroundColor: '#e8e4dc',
+          scale: 2,
+          useCORS: true,
+          allowTaint: true,
+          width: clone.scrollWidth,
+          height: clone.scrollHeight,
+          logging: false
+        });
+
+        document.body.removeChild(exportContainer);
+
+        const imgData = canvas.toDataURL('image/png');
+        const pdf = new jsPDF('l', 'mm', 'a4');
+        const pw = pdf.internal.pageSize.getWidth();
+        const ph = pdf.internal.pageSize.getHeight();
+        const margin = 10;
+        const maxW = pw - (margin * 2);
+        const maxH = ph - (margin * 2);
+        let iw = canvas.width;
+        let ih = canvas.height;
+        const ratio = iw / ih;
+        if (iw > maxW) { iw = maxW; ih = iw / ratio; }
+        if (ih > maxH) { ih = maxH; iw = ih * ratio; }
+        const x = (pw - iw) / 2;
+        const y = (ph - ih) / 2;
+        pdf.addImage(imgData, 'PNG', x, y, iw, ih);
+        const name = (document.getElementById('m-name').value || 'creature').replace(/\s+/g, '_');
+        pdf.save(name + '_statblock.pdf');
+      } catch (e) {
+        console.error(e);
+        alert('Erreur export PDF : ' + e.message);
+      }
+    }
+
+    // ════════════════════════════════════════════════════════════
+    // SAUVEGARDE / CHARGEMENT JSON
+    // ════════════════════════════════════════════════════════════
+    function collectData() {
+      return {
+        version: '2.0',
+        sbTitleColor: document.getElementById('sb-color-title').value,
+        sbTextColor: document.getElementById('sb-color-text').value,
+        sbFontTitle: document.getElementById('sb-font-title').value,
+        sbFontText: document.getElementById('sb-font-text').value,
+        sbBg: sbBgDataUrl,
+        sbIllust: sbIllustDataUrl,
+        name: document.getElementById('m-name').value,
+        size: document.getElementById('m-size').value,
+        type: document.getElementById('m-type').value,
+        subtype: document.getElementById('m-subtype').value,
+        alignment: document.getElementById('m-alignment').value,
+        cr: document.getElementById('m-cr').value,
+        swarm: document.getElementById('m-swarm').checked,
+        swarmSize: document.getElementById('m-swarm-size').value,
+        author: document.getElementById('m-author').value,
+        abilities: {
+          str: document.getElementById('m-str').value,
+          dex: document.getElementById('m-dex').value,
+          con: document.getElementById('m-con').value,
+          int: document.getElementById('m-int').value,
+          wis: document.getElementById('m-wis').value,
+          cha: document.getElementById('m-cha').value
+        },
+        ac: document.getElementById('m-ac').value,
+        acType: document.getElementById('m-ac-type').value,
+        acCustom: document.getElementById('m-ac-type').value === 'personnalisé',
+        shield: document.getElementById('m-shield').checked,
+        hdCount: document.getElementById('m-hd-count').value,
+        hdSize: document.getElementById('m-hd-size').value,
+        hdCustom: document.getElementById('m-hd-custom').value,
+        hp: document.getElementById('m-hp').value,
+        speeds: {
+          walk: document.getElementById('m-speed-walk').value,
+          climb: document.getElementById('m-speed-climb').value,
+          burrow: document.getElementById('m-speed-burrow').value,
+          swim: document.getElementById('m-speed-swim').value,
+          fly: document.getElementById('m-speed-fly').value,
+          hover: document.getElementById('m-hover').checked
+        },
+        senses: {
+          tremorsense: document.getElementById('m-tremorsense').value,
+          blindsight: document.getElementById('m-blindsight').value,
+          darkvision: document.getElementById('m-darkvision').value,
+          truesight: document.getElementById('m-truesight').value,
+          pp: document.getElementById('m-passive-perception').value
+        },
+        saves: {
+          str: document.getElementById('save-str')?.checked || false,
+          dex: document.getElementById('save-dex')?.checked || false,
+          con: document.getElementById('save-con')?.checked || false,
+          int: document.getElementById('save-int')?.checked || false,
+          wis: document.getElementById('save-wis')?.checked || false,
+          cha: document.getElementById('save-cha')?.checked || false
+        },
+        skills: (function() {
+          const out = {};
+          skillChipData.forEach(s => {
+            const chip = document.querySelector('.skill-chip[data-skill="' + s.id + '"]');
+            if (chip) out[s.id] = parseInt(chip.getAttribute('data-pro') || '0');
+          });
+          return out;
+        })(),
+        cond: document.getElementById('m-cond').value,
+        vuln: document.getElementById('m-vuln').value,
+        res: document.getElementById('m-res').value,
+        imm: document.getElementById('m-imm').value,
+        lang: document.getElementById('m-lang').value,
+        customLang: document.getElementById('m-custom-lang').value,
+        telepathy: document.getElementById('m-telepathy').value,
+        abilitiesText: document.getElementById('m-abilities').value
+      };
+    }
+
+    function saveMonsterJSON() {
+      const data = collectData();
+      const name = (data.name || 'creature').replace(/\s+/g, '_');
+      const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = name + '_monster.json';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+    }
+
+    function loadMonsterFromFile(input) {
+      if (!input.files || !input.files[0]) return;
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        try {
+          const data = JSON.parse(e.target.result);
+          populate(data);
+        } catch (err) {
+          alert('Fichier JSON invalide : ' + err.message);
+        }
+      };
+      reader.readAsText(input.files[0]);
+      input.value = '';
+    }
+
+    function populate(data) {
+      if (!data) return;
+      if (data.sbTitleColor) document.getElementById('sb-color-title').value = data.sbTitleColor;
+      if (data.sbTextColor) document.getElementById('sb-color-text').value = data.sbTextColor;
+      if (data.sbFontTitle) document.getElementById('sb-font-title').value = data.sbFontTitle;
+      if (data.sbFontText) document.getElementById('sb-font-text').value = data.sbFontText;
+      updateStatBlockColors();
+      updateStatBlockFonts();
+      if (data.sbBg) { sbBgDataUrl = data.sbBg; applyStatBlockBg(); }
+      if (data.sbIllust) { sbIllustDataUrl = data.sbIllust; applyStatBlockIllust(); }
+      document.getElementById('m-name').value = data.name || '';
+      document.getElementById('m-size').value = data.size || 'M';
+      document.getElementById('m-type').value = data.type || 'humanoïde';
+      document.getElementById('m-subtype').value = data.subtype || '';
+      document.getElementById('m-alignment').value = data.alignment || 'non aligné';
+      document.getElementById('m-cr').value = data.cr || '0';
+      document.getElementById('m-swarm').checked = data.swarm || false;
+      document.getElementById('m-swarm-size').value = data.swarmSize || 'M';
+      document.getElementById('m-author').value = data.author || '';
+      toggleSwarm();
+
+      if (data.abilities) {
+        Object.keys(data.abilities).forEach(k => {
+          const el = document.getElementById('m-' + k);
+          if (el) el.value = data.abilities[k];
+        });
+      }
+
+      document.getElementById('m-ac-type').value = data.acType || '';
+      document.getElementById('m-ac').value = data.ac || '10';
+      // Si c'était une armure calculée auto, on recalcule
+      if (data.acType && data.acType !== 'personnalisé') {
+        updateAC();
+      }
+      document.getElementById('m-shield').checked = data.shield || false;
+      document.getElementById('m-hd-count').value = data.hdCount || '1';
+      document.getElementById('m-hd-size').value = data.hdSize || '8';
+      document.getElementById('m-hd-custom').value = data.hdCustom || '';
+      document.getElementById('m-hp').value = data.hp || '4';
+
+      if (data.speeds) {
+        document.getElementById('m-speed-walk').value = data.speeds.walk || '9';
+        document.getElementById('m-speed-climb').value = data.speeds.climb || '';
+        document.getElementById('m-speed-burrow').value = data.speeds.burrow || '';
+        document.getElementById('m-speed-swim').value = data.speeds.swim || '';
+        document.getElementById('m-speed-fly').value = data.speeds.fly || '';
+        document.getElementById('m-hover').checked = data.speeds.hover || false;
+      }
+
+      if (data.senses) {
+        document.getElementById('m-tremorsense').value = data.senses.tremorsense || '';
+        document.getElementById('m-blindsight').value = data.senses.blindsight || '';
+        document.getElementById('m-darkvision').value = data.senses.darkvision || '';
+        document.getElementById('m-truesight').value = data.senses.truesight || '';
+        document.getElementById('m-passive-perception').value = data.senses.pp || '10';
+      }
+
+      // Nouveaux champs texte (v2)
+      if (data.saves) {
+        if (typeof data.saves === 'object' && !Array.isArray(data.saves)) {
+          Object.keys(data.saves).forEach(k => {
+            const el = document.getElementById('save-' + k);
+            if (el) el.checked = !!data.saves[k];
+          });
+        }
+        // v1 compat: string format
+        if (typeof data.saves === 'string') {
+          const saveMap = { 'for': 'str', 'dex': 'dex', 'con': 'con', 'int': 'int', 'sag': 'wis', 'cha': 'cha' };
+          data.saves.toLowerCase().split(',').forEach(s => {
+            const ab = saveMap[s.trim()];
+            if (ab) {
+              const el = document.getElementById('save-' + ab);
+              if (el) el.checked = true;
+            }
+          });
+        }
+      }
+      // Restaurer compétences chips
+      if (data.skills && typeof data.skills === 'object') {
+        Object.keys(data.skills).forEach(k => {
+          const chip = document.querySelector('.skill-chip[data-skill="' + k + '"]');
+          if (chip) {
+            const level = parseInt(data.skills[k]) || 0;
+            chip.setAttribute('data-pro', level);
+            chip.querySelector('.skill-icon').textContent = skillIcons[level];
+            if (level === 0) {
+              chip.style.background = '#f5f0e8'; chip.style.borderColor = '#c4bfb6'; chip.style.color = '#5e1914';
+            } else if (level === 1) {
+              chip.style.background = '#f0e8d8'; chip.style.borderColor = '#c9a227'; chip.style.color = '#5e1914';
+            } else if (level === 2) {
+              chip.style.background = '#ede4d4'; chip.style.borderColor = '#9c2b1b'; chip.style.color = '#9c2b1b';
+            } else {
+              chip.style.background = '#e8ddd0'; chip.style.borderColor = '#5e1914'; chip.style.color = '#5e1914';
+            }
+          }
+        });
+      }
+      // Compatibilité v1: skills et expert étaient des strings
+      if (typeof data.skills === 'string' && data.skills.trim()) {
+        data.skills.split(',').forEach(tag => {
+          const name = tag.trim().toLowerCase();
+          const found = skillChipData.find(s => s.name.toLowerCase() === name);
+          if (found) {
+            const chip = document.querySelector('.skill-chip[data-skill="' + found.id + '"]');
+            if (chip) { chip.setAttribute('data-pro', '2'); chip.querySelector('.skill-icon').textContent = '●'; chip.style.background = '#ede4d4'; chip.style.borderColor = '#9c2b1b'; chip.style.color = '#9c2b1b'; }
+          }
+        });
+      }
+      if (typeof data.expert === 'string' && data.expert.trim()) {
+        data.expert.split(',').forEach(tag => {
+          const name = tag.trim().toLowerCase();
+          const found = skillChipData.find(s => s.name.toLowerCase() === name);
+          if (found) {
+            const chip = document.querySelector('.skill-chip[data-skill="' + found.id + '"]');
+            if (chip) { chip.setAttribute('data-pro', '3'); chip.querySelector('.skill-icon').textContent = '★'; chip.style.background = '#e8ddd0'; chip.style.borderColor = '#5e1914'; chip.style.color = '#5e1914'; }
+          }
+        });
+      }
+      if (data.cond !== undefined) document.getElementById('m-cond').value = data.cond;
+      if (data.vuln !== undefined) document.getElementById('m-vuln').value = data.vuln;
+      if (data.res !== undefined) document.getElementById('m-res').value = data.res;
+      if (data.imm !== undefined) document.getElementById('m-imm').value = data.imm;
+      if (data.lang !== undefined) document.getElementById('m-lang').value = data.lang;
+
+      // Anciens champs tags (v1 compat)
+      if (data.tags) {
+        if (data.tags.saves) {
+          const saveMap = { 'for': 'str', 'dex': 'dex', 'con': 'con', 'int': 'int', 'sag': 'wis', 'cha': 'cha' };
+          data.tags.saves.forEach(s => {
+            const ab = saveMap[s.toLowerCase().trim()];
+            if (ab) {
+              const el = document.getElementById('save-' + ab);
+              if (el) el.checked = true;
+            }
+          });
+        }
+        // v1 compat: skills/expert handled by chip system above
+        if (data.tags.cond) document.getElementById('m-cond').value = data.tags.cond.join(', ');
+        if (data.tags.vuln) document.getElementById('m-vuln').value = data.tags.vuln.join(', ');
+        if (data.tags.res) document.getElementById('m-res').value = data.tags.res.join(', ');
+        if (data.tags.imm) document.getElementById('m-imm').value = data.tags.imm.join(', ');
+        if (data.tags.lang) document.getElementById('m-lang').value = data.tags.lang.join(', ');
+      }
+
+      document.getElementById('m-custom-lang').value = data.customLang || '';
+      document.getElementById('m-telepathy').value = data.telepathy || '';
+      document.getElementById('m-abilities').value = data.abilitiesText || '';
+
+      updateHP();
+      updatePreview();
+    }
+
+
+    // ════════════════════════════════════════════════════════════
+    // MODAL RÉSISTANCES / VULNÉRABILITÉS
+    // ════════════════════════════════════════════════════════════
+    const resModalData = {
+      cond: {
+        title: 'Immunité états spéciaux',
+        items: ['Agrippé','Assourdi','Aveuglé','Charmé','Effrayé','Empoisonné','Entravé','Épuisé','Étourdi','Inconscient','Invisible','Paralysé','Pétrifié','À terre']
+      },
+      vuln: {
+        title: 'Vulnérabilité au dégâts',
+        items: ['Acide','Contondant','Contondant, perforant et tranchant d\'attaques non magiques','Contondant, perforant et tranchant d\'attaques non magiques non réalisées avec des armes en adamantium','Contondant, perforant et tranchant d\'attaques non magiques non réalisées avec des armes en argent','Dégâts d\'armes non magiques','Feu','Foudre','Force','Froid','Nécrotique','Perforant','Poison','Psychique','Radiant','Tonnerre','Tranchant']
+      },
+      res: {
+        title: 'Résistance au dégâts',
+        items: ['Acide','Contondant','Contondant, perforant et tranchant d\'attaques non magiques','Contondant, perforant et tranchant d\'attaques non magiques non réalisées avec des armes en adamantium','Contondant, perforant et tranchant d\'attaques non magiques non réalisées avec des armes en argent','Feu','Foudre','Force','Froid','Nécrotique','Perforant','Poison','Psychique','Radiant','Tonnerre','Tranchant']
+      },
+      imm: {
+        title: 'Immunité au dégâts',
+        items: ['Acide','Contondant','Contondant, perforant et tranchant d\'attaques non magiques','Contondant, perforant et tranchant d\'attaques non magiques non réalisées avec des armes en adamantium','Contondant, perforant et tranchant d\'attaques non magiques non réalisées avec des armes en argent','Feu','Foudre','Force','Froid','Nécrotique','Perforant','Poison','Psychique','Radiant','Tonnerre','Tranchant']
+      }
+    };
+    let currentResField = null;
+
+    function openResModal(field) {
+      currentResField = field;
+      const data = resModalData[field];
+      document.getElementById('res-modal-title').textContent = data.title;
+      const container = document.getElementById('res-modal-content');
+      container.innerHTML = '';
+      const currentValues = (document.getElementById('m-' + field).value || '').split(',').map(s => s.trim()).filter(s => s);
+      data.items.forEach(item => {
+        const isChecked = currentValues.includes(item);
+        const label = document.createElement('label');
+        label.style.cssText = 'display:flex;align-items:center;gap:0.4rem;padding:0.35rem 0.5rem;background:#f5f0e8;border:1px solid #c4bfb6;border-radius:4px;cursor:pointer;font-size:0.82rem;transition:all 0.15s;user-select:none;';
+        label.onmouseenter = function() { this.style.borderColor = '#c9a227'; this.style.background = '#ede4d4'; };
+        label.onmouseleave = function() { if (!this.querySelector('input').checked) { this.style.borderColor = '#c4bfb6'; this.style.background = '#f5f0e8'; } else { this.style.borderColor = '#9c2b1b'; this.style.background = '#ede4d4'; } };
+        const cb = document.createElement('input');
+        cb.type = 'checkbox';
+        cb.value = item;
+        cb.checked = isChecked;
+        cb.style.cssText = 'width:16px;height:16px;accent-color:#5e1914;margin:0;cursor:pointer;flex-shrink:0;';
+        cb.onchange = function() {
+          if (this.checked) { label.style.borderColor = '#9c2b1b'; label.style.background = '#ede4d4'; }
+          else { label.style.borderColor = '#c4bfb6'; label.style.background = '#f5f0e8'; }
+        };
+        if (isChecked) { label.style.borderColor = '#9c2b1b'; label.style.background = '#ede4d4'; }
+        const span = document.createElement('span');
+        span.textContent = item;
+        span.style.cssText = 'line-height:1.2;';
+        label.appendChild(cb);
+        label.appendChild(span);
+        container.appendChild(label);
+      });
+      document.getElementById('res-modal-overlay').style.display = 'flex';
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeResModal(e) {
+      if (e && e.target !== document.getElementById('res-modal-overlay')) return;
+      document.getElementById('res-modal-overlay').style.display = 'none';
+      document.body.style.overflow = '';
+      currentResField = null;
+    }
+
+    function clearResModal() {
+      document.querySelectorAll('#res-modal-content input[type="checkbox"]').forEach(cb => {
+        cb.checked = false;
+        cb.dispatchEvent(new Event('change'));
+      });
+    }
+
+    function applyResModal() {
+      if (!currentResField) return;
+      const checked = Array.from(document.querySelectorAll('#res-modal-content input[type="checkbox"]:checked')).map(cb => cb.value);
+      document.getElementById('m-' + currentResField).value = checked.join(', ');
+      updatePreview();
+      closeResModal();
+    }
+
+    // ════════════════════════════════════════════════════════════
+    // COULEURS DU STAT BLOCK
+    // ════════════════════════════════════════════════════════════
+    function updateStatBlockColors() {
+      const titleColor = document.getElementById('sb-color-title').value;
+      const textColor = document.getElementById('sb-color-text').value;
+      const sb = document.getElementById('stat-block-output');
+      const sb2 = document.getElementById('stat-block-output-2');
+      const wrapper = document.getElementById('sb-text-wrapper');
+      if (sb) { sb.style.setProperty('--sb-title', titleColor); sb.style.setProperty('--sb-text', textColor); }
+      if (sb2) { sb2.style.setProperty('--sb-title', titleColor); sb2.style.setProperty('--sb-text', textColor); }
+      if (wrapper) { wrapper.style.setProperty('--sb-title', titleColor); wrapper.style.setProperty('--sb-text', textColor); }
+    }
+
+
+    // ════════════════════════════════════════════════════════════
+    // POLICES DU STAT BLOCK
+    // ════════════════════════════════════════════════════════════
+    function updateStatBlockFonts() {
+      const titleFont = document.getElementById('sb-font-title').value;
+      const textFont = document.getElementById('sb-font-text').value;
+
+      const sb = document.getElementById('stat-block-output');
+      const sb2 = document.getElementById('stat-block-output-2');
+      const wrapper = document.getElementById('sb-text-wrapper');
+
+      if (sb) sb.style.fontFamily = textFont;
+      if (sb2) sb2.style.fontFamily = textFont;
+      if (wrapper) wrapper.style.fontFamily = textFont;
+
+      // Titres dans le stat block
+      document.querySelectorAll('.sb-title, .stat-block-header h2, .stat-block-section h4').forEach(el => {
+        el.style.fontFamily = titleFont;
+      });
+    }
+
+    let sbBgDataUrl = null;
+
+    function loadStatBlockBg(input) {
+      if (!input.files || !input.files[0]) return;
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        sbBgDataUrl = e.target.result;
+        applyStatBlockBg();
+      };
+      reader.readAsDataURL(input.files[0]);
+      input.value = '';
+    }
+
+    function applyStatBlockBg() {
+      const wrapper = document.getElementById('sb-text-wrapper');
+      if (sbBgDataUrl && wrapper) {
+        wrapper.style.setProperty('--sb-bg', 'url(' + sbBgDataUrl + ')');
+      }
+    }
+
+    function clearStatBlockBg() {
+      sbBgDataUrl = null;
+      const wrapper = document.getElementById('sb-text-wrapper');
+      if (wrapper) wrapper.style.setProperty('--sb-bg', 'none');
+    }
+
+    let sbIllustDataUrl = null;
+
+    function loadStatBlockIllust(input) {
+      if (!input.files || !input.files[0]) return;
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        sbIllustDataUrl = e.target.result;
+        applyStatBlockIllust();
+      };
+      reader.readAsDataURL(input.files[0]);
+      input.value = '';
+    }
+
+    function applyStatBlockIllust() {
+      const wrapper = document.getElementById('sb-illust-wrapper');
+      const img = document.getElementById('sb-illust-img');
+      if (sbIllustDataUrl && wrapper && img) {
+        img.src = sbIllustDataUrl;
+        wrapper.style.display = 'block';
+      }
+    }
+
+    function clearStatBlockIllust() {
+      sbIllustDataUrl = null;
+      const wrapper = document.getElementById('sb-illust-wrapper');
+      const img = document.getElementById('sb-illust-img');
+      if (wrapper) wrapper.style.display = 'none';
+      if (img) img.src = '';
+    }
+
+    // ════════════════════════════════════════════════════════════
+    // INIT
+    // ════════════════════════════════════════════════════════════
+    document.addEventListener('DOMContentLoaded', () => {
+      updateHP();
+      updatePreview();
+      updateStatBlockColors();
+      updateStatBlockFonts();
+      feather.replace();
+    });
+  </script>
+
+  <!-- === MODAL RÉSISTANCES ET VULNÉRABILITÉS === -->
+  <div id="res-modal-overlay" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.5);z-index:1000;align-items:center;justify-content:center;" onclick="closeResModal(event)">
+    <div id="res-modal" style="background:#fdf1dc;border:3px solid #9c2b1b;border-radius:8px;padding:1.2rem;max-width:520px;width:90%;max-height:80vh;overflow-y:auto;box-shadow:0 8px 30px rgba(0,0,0,0.4);font-family:Georgia,serif;" onclick="event.stopPropagation()">
+      <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid #9c2b1b;padding-bottom:0.5rem;margin-bottom:0.8rem;">
+        <h3 id="res-modal-title" style="margin:0;font-family:'Cinzel',serif;color:#9c2b1b;font-size:1.1rem;">Sélection</h3>
+        <button type="button" onclick="closeResModal()" style="background:none;border:none;font-size:1.4rem;cursor:pointer;color:#9c2b1b;line-height:1;">×</button>
+      </div>
+      <div id="res-modal-content" style="display:grid;grid-template-columns:1fr 1fr;gap:0.4rem;"></div>
+      <div style="display:flex;gap:0.5rem;margin-top:1rem;justify-content:flex-end;">
+        <button type="button" onclick="clearResModal()" style="padding:0.4rem 0.8rem;background:#f5f0e8;border:1px solid #c4bfb6;border-radius:4px;cursor:pointer;font-family:Georgia,serif;color:#5e1914;">Tout décocher</button>
+        <button type="button" onclick="applyResModal()" style="padding:0.4rem 1rem;background:linear-gradient(180deg,#c9a227,#b88a40);border:none;border-radius:4px;cursor:pointer;font-family:Georgia,serif;color:#2b1f17;font-weight:700;">Valider</button>
+      </div>
+    </div>
+  </div>
+<script>
+/* ═════ Intégration à la Forge au monstre : en-tête commun, envoi au compendium, illustration recadrable ═════ */
+(() => {
+const F = Forge, $ = s => document.querySelector(s);
+let curUid = null, orig = null, fx = { cx: 50, cy: 35, z: 100, r: .7 };
+const hh = () => document.documentElement.style.setProperty('--hh', document.querySelector('header.top').offsetHeight + 'px');
+hh(); addEventListener('resize', hh); setTimeout(hh, 500); Entete.init().then(hh);
+const toast = t => { let d = $('#fgtoast'); if (!d) { d = document.createElement('div'); d.id = 'fgtoast'; d.style.cssText = 'position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#2f6b2f;color:#fff;padding:8px 18px;border-radius:8px;z-index:999;font:15px Georgia,serif;box-shadow:0 4px 14px rgba(0,0,0,.3)'; document.body.append(d); } d.textContent = t; d.style.display = 'block'; clearTimeout(d._t); d._t = setTimeout(() => d.style.display = 'none', 2800); };
+/* - illustration : image réduite (qualité maîtrisée) puis recadrée à la demande - */
+const load = () => new Promise(ok => { const i = new Image(); i.onload = () => ok(i); i.src = orig; });
+async function recrop() {
+  if (!orig) return; const im = await load(), W = im.width, H = im.height, r = fx.r, z = fx.z / 100; let cw, ch;
+  if (W / H >= r) { ch = H / z; cw = ch * r; } else { cw = W / z; ch = cw / r; }
+  const left = Math.min(Math.max(fx.cx / 100 * W - cw / 2, 0), W - cw), top = Math.min(Math.max(fx.cy / 100 * H - ch / 2, 0), H - ch);
+  const oh = Math.min(Math.round(ch), 1600), ow = Math.round(oh * r), c = document.createElement('canvas'); c.width = ow; c.height = oh;
+  const x = c.getContext('2d'); x.imageSmoothingQuality = 'high'; x.drawImage(im, left, top, cw, ch, 0, 0, ow, oh);
+  sbIllustDataUrl = c.toDataURL(/^data:image\/png/.test(orig) ? 'image/png' : 'image/jpeg', .92); applyStatBlockIllust();
+}
+async function autoFocus() {
+  const im = await load(), k = Math.min(1, 240 / Math.max(im.width, im.height)), c = document.createElement('canvas'); c.width = Math.max(1, Math.round(im.width * k)); c.height = Math.max(1, Math.round(im.height * k));
+  const x = c.getContext('2d'); x.drawImage(im, 0, 0, c.width, c.height); const d = x.getImageData(0, 0, c.width, c.height).data; let x0 = 1e9, y0 = 1e9, x1 = -1, y1 = -1, tr = 0;
+  for (let y = 0; y < c.height; y++) for (let xx = 0; xx < c.width; xx++) { if (d[(y * c.width + xx) * 4 + 3] < 16) tr++; else { x0 = Math.min(x0, xx); x1 = Math.max(x1, xx); y0 = Math.min(y0, y); y1 = Math.max(y1, y); } }
+  if (x1 < 0 || tr < c.width * c.height * .02) return false;
+  const bw = (x1 - x0 + 1) / c.width, bh = (y1 - y0 + 1) / c.height; fx.cx = (x0 + x1) / 2 / c.width * 100; fx.cy = (y0 + y1) / 2 / c.height * 100;
+  const W = im.width, H = im.height; let cw0, ch0; if (W / H >= fx.r) { ch0 = H; cw0 = H * fx.r; } else { cw0 = W; ch0 = W / fx.r; }
+  fx.z = Math.round(Math.min(300, Math.max(100, 100 * Math.min(cw0 / (bw * W * 1.08), ch0 / (bh * H * 1.08))))); return true;
+}
+const pn = document.createElement('div'); pn.id = 'fxp'; pn.style.cssText = 'display:none;background:#f6ead0;border-bottom:2px solid #5e1914;padding:6px 16px;font:14px Georgia,serif;color:#2b1f17;gap:16px;flex-wrap:wrap;align-items:center;justify-content:center';
+pn.innerHTML = `<b>Cadrage de l'illustration</b>${[['cx', 'Horizontal', 0, 100], ['cy', 'Vertical', 0, 100], ['z', 'Zoom', 100, 300], ['r', 'Largeur', 45, 110]].map(([k, l, a, b]) => `<label style="display:flex;gap:6px;align-items:center">${l}<input type="range" data-fx="${k}" min="${a}" max="${b}"></label>`).join('')}<button id="fxa" type="button" style="padding:.2rem .7rem;border:1px solid #5e1914;border-radius:6px;background:transparent;color:#5e1914;cursor:pointer">Centrer le sujet</button><span id="fxi" style="color:#5b4331"></span>`;
+document.querySelector('.topbar').insertAdjacentElement('afterend', pn);
+const sync = () => { pn.style.display = orig ? 'flex' : 'none'; pn.querySelectorAll('[data-fx]').forEach(i => { const k = i.dataset.fx; i.value = k == 'r' ? Math.round(fx.r * 100) : Math.round(fx[k]); }); };
+pn.addEventListener('input', e => { const k = e.target.dataset.fx; if (!k) return; fx[k] = k == 'r' ? e.target.value / 100 : +e.target.value; clearTimeout(pn._t); pn._t = setTimeout(recrop, 60); });
+$('#fxa').onclick = async () => { const ok = await autoFocus(); sync(); $('#fxi').textContent = ok ? '' : 'Pas de transparence détectée : réglez à la main.'; recrop(); };
+loadStatBlockIllust = async function (input) { const f = input.files && input.files[0]; input.value = ''; if (!f) return; orig = await F.illust(f, 2200); fx = { cx: 50, cy: 35, z: 100, r: .7 }; await autoFocus(); sync(); await recrop(); };
+const _clr = clearStatBlockIllust; clearStatBlockIllust = function () { orig = null; sync(); _clr(); };
+/* - identité de la créature (compendium) - */
+const _cd = collectData; collectData = function () { const d = _cd(); d.uid = curUid; return d; };
+const _pp = populate; populate = function (data) { curUid = data && data.uid || null; _pp(data); if (sbIllustDataUrl) { orig = sbIllustDataUrl; const i = new Image(); i.onload = () => { fx = { cx: 50, cy: 50, z: 100, r: Math.min(1.1, Math.max(.45, i.width / i.height)) }; sync(); }; i.src = orig; } else { orig = null; sync(); } link(); };
+const link = () => { $('#bopen').href = 'Compendium.html' + (curUid ? '?sel=' + curUid : ''); };
+$('#bsend').onclick = async () => { const d = collectData(); if (!(d.name || '').trim()) { alert('Donnez un nom à la créature avant de l\'envoyer.'); return; }
+  curUid = curUid || F.uid(); d.uid = curUid; d.thumb = await F.thumb(d.sbIllust); d.updated = Date.now();
+  try { await F.Store.put('monstres', d); history.replaceState(null, '', '?id=' + curUid); link(); toast('Enregistré dans le compendium'); } catch (e) { alert('Enregistrement impossible : ' + e.message + '\nOuvrez la page depuis votre serveur local.'); } };
+addEventListener('load', () => { const id = new URLSearchParams(location.search).get('id'); if (id) F.Store.get('monstres', id).then(m => { if (m) { populate(m); toast('Créature chargée depuis le compendium'); } }).catch(() => {}); });
+})();
+</script>
+</body>
+</html>

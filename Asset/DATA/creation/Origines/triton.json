@@ -1,0 +1,98 @@
+{
+  "id": "triton",
+  "nom": "Triton",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les tritons étaient une race extraplanaire originaire des mers, mais provenant du Plan Élémentaire de l'Eau."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les tritons étaient des humanoïdes à l'apparence humaine, remarquables par leurs nombreuses adaptations aquatiques qui les distinguaient visuellement des autres races. Leur peau était le plus souvent d'un bleu profond, mais pouvait aussi être nacrée, vert clair ou, plus rarement, d'autres couleurs atypiques. Leurs mains et leurs pieds étaient palmés, et ils possédaient de petites nageoires dorsales courant du milieu du mollet jusqu'aux chevilles. Ils étaient généralement plus petits que les humains, mesurant en moyenne environ un mètre cinquante."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les cheveux des tritons étaient souvent bleu foncé ou vert foncé, portés longs et flottants comme une crinière. Les hommes tritons coupaient généralement leurs cheveux à environ une dizaine de centimètres sous les épaules et les tressaient pour dégager leur vue. Les femmes pouvaient suivre cette coutume, mais certaines laissaient leur chevelure libre. Les cheveux ne poussaient pas sur environ cinq centimètres à la base de leurs oreilles pointues, donnant l'impression d'une zone rasée. En combat, ils attachaient souvent leurs cheveux en coiffures serrées, comme des queues-de-cheval, afin de conserver une bonne visibilité. Ils étaient également connus pour tresser des morceaux de corail ou de métal dans leurs cheveux, pouvant servir d'armes improvisées."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les yeux des tritons variaient généralement entre des teintes éclatantes de vert ou de bleu. Sous un éclairage normal, ils ressemblaient à ceux des humains. Dans la pénombre, leurs pupilles se dilataient fortement pour améliorer leur vision nocturne, pouvant parfois rendre l'oeil entièrement noir. Ils possédaient aussi une membrane nictitante qui protégeait leurs yeux des variations brusques de lumière. Grâce à cela, ils pouvaient voir normalement jusqu'à environ 300 mètres de profondeur, et étaient capables de plonger sans danger jusqu'à près de 900 mètres."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Personnalité"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les tritons étaient un peuple très fier, marqué par de nombreux préjugés et idées préconçues issus de leur mode de vie. Pendant des siècles, ils avaient protégé le monde contre de grandes menaces venues des profondeurs, ce qui les amenait à penser qu'ils méritaient loyauté et respect de la part des autres races  une reconnaissance rarement accordée, faute de connaissance de leur existence. Leur isolement les rendait également ignorants des grandes réalisations et des épreuves des autres civilisations, qu'ils considéraient souvent comme mineures en comparaison de leur propre mission."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Malgré cela, les tritons étaient nobles et bienveillants, attachés à la protection du monde et des autres peuples. En dépit de leur arrogance, ils étaient prêts à se sacrifier pour autrui, à combattre et mourir pour défendre les autres races. Ils ressentaient une forme de culpabilité d'avoir laissé les menaces du Plan Élémentaire de l'Eau atteindre ce monde, et cherchaient à expier cette faute. Le fait que leur nom, « triton », signifie « gardien » dans leur langue illustre bien leur nature héroïque."
+    }
+  ],
+  "augmentation_caracteristiques": null,
+  "age": null,
+  "alignement": null,
+  "taille": "Votre taille est Moyenne (M).",
+  "vitesse": "Votre vitesse de base est de 9m et vous êtes doté d'une vitesse de nage égale à votre vitesse au sol",
+  "langues": null,
+  "type_creature": "Vous êtes un humanoïde.",
+  "traits": [
+    {
+      "id": "amphibie",
+      "ordre": 1,
+      "titre": "Amphibie",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez respirer aussi bien dans l'air que sous l'eau."
+        }
+      ]
+    },
+    {
+      "id": "controle-de-l-air-et-de-l-eau",
+      "ordre": 2,
+      "titre": "Contrôle de l'air et de l'eau",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez lancer nappe de brouillard par ce trait. A partir du niveau 3, vous pouvez lancer le sort bourrasque. A partir du niveau 5, vous pouvez également lancer le sort marche sur l'eau. Une fois l'un de ces sorts lancés, vous devez terminer un repos long pour pouvoir le relancer ainsi. Vous pouvez également lancer ces sorts avec vos éventuels emplacements de sort. L'intelligence, la sagesse ou le charisme est votre caractéristique d'incantation pour lancer ces sorts."
+        }
+      ]
+    },
+    {
+      "id": "emissaires-des-mers",
+      "ordre": 3,
+      "titre": "Emissaires des mers",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez communiquer des concepts simples avec tous les élémentaires, bêtes et monstruosités dotés d'une vitesse de nage. Elles saisissent le sens de vos paroles, mais vous n'avez pas la capacité de les comprendre."
+        }
+      ]
+    },
+    {
+      "id": "gardien-des-profondeurs",
+      "ordre": 4,
+      "titre": "Gardien des profondeurs",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Adapté aux profondeurs marines les plus extrêmes, vous êtes doté de la résistance aux dégâts de froid."
+        }
+      ]
+    },
+    {
+      "id": "vision-dans-le-noir",
+      "ordre": 5,
+      "titre": "Vision dans le noir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez voir à 18 mètres dans une lumière faible comme vous verriez avec une lumière vive, et dans le noir comme vous verriez avec une lumière faible. Dans le noir, vous ne discernez pas les couleurs, uniquement des nuances de gris."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+ "_aide": "Défense sans armure donnée par une classe (Reference/defense_sans_armure.json). CA = base + modificateurs des caractéristiques listées, tant qu'aucune armure n'est portée. 'bouclier' : true si le bouclier reste autorisé. Si plusieurs classes en donnent une (multiclassage), seule celle de la première classe prise s'applique ; l'autre est grisée.",
+ "classes": {
+  "barbare": {
+   "base": 10,
+   "carac": [
+    "dex",
+    "con"
+   ],
+   "bouclier": true
+  },
+  "moine": {
+   "base": 10,
+   "carac": [
+    "dex",
+    "sag"
+   ],
+   "bouclier": false
+  }
+ }
+}

@@ -1,0 +1,343 @@
+{
+ "_aide": "Sacs d'équipement. Chaque ligne de 'contenu' : nom affiché, quantite, et facultativement 'ref' (nom exact dans le catalogue d'équipement pour retrouver poids et prix), 'poids' (kg, par unité) et 'prix' pour forcer une valeur. Un objet absent du catalogue sans 'poids' est ajouté avec un poids de 0.",
+ "sacs": [
+  {
+   "id": "sac_artiste",
+   "nom": "Sac d'artiste",
+   "prix": "40 po",
+   "description": "Comprend un sac à dos, un sac de couchage, 2 costumes, 5 bougies, 5 jours de rations, une gourde d'eau et un kit de déguisement.",
+   "contenu": [
+    {
+     "nom": "Sac à dos",
+     "quantite": 1
+    },
+    {
+     "nom": "Sac de couchage",
+     "quantite": 1
+    },
+    {
+     "nom": "Costume",
+     "quantite": 2,
+     "ref": "Vêtements, costume"
+    },
+    {
+     "nom": "Bougie",
+     "quantite": 5
+    },
+    {
+     "nom": "Rations (1 jour)",
+     "quantite": 5
+    },
+    {
+     "nom": "Gourde d'eau",
+     "quantite": 1,
+     "ref": "Gourde (pleine)"
+    },
+    {
+     "nom": "Kit de déguisement",
+     "quantite": 1
+    }
+   ]
+  },
+  {
+   "id": "sac_cambrioleur",
+   "nom": "Sac de cambrioleur",
+   "prix": "16 po",
+   "description": "Comprend un sac à dos, un sac de 1000 billes, 3 mètres de chaîne, une cloche, 5 bougies, un pied-de-biche, un marteau, 10 pitons, une lanterne à capuchon, 2 flasques d'huile, 5 jours de rations, une boîte d'allume-feu et une gourde d'eau. Le sac comprend aussi 15 mètres de corde de chanvre attachée sur son côté.",
+   "contenu": [
+    {
+     "nom": "Sac à dos",
+     "quantite": 1
+    },
+    {
+     "nom": "Sac de 1000 billes",
+     "quantite": 1,
+     "ref": "Billes (sac de 1000)"
+    },
+    {
+     "nom": "Chaîne (3 m)",
+     "quantite": 1
+    },
+    {
+     "nom": "Cloche",
+     "quantite": 1
+    },
+    {
+     "nom": "Bougie",
+     "quantite": 5
+    },
+    {
+     "nom": "Pied-de-biche",
+     "quantite": 1
+    },
+    {
+     "nom": "Marteau",
+     "quantite": 1
+    },
+    {
+     "nom": "Piton",
+     "quantite": 10
+    },
+    {
+     "nom": "Lanterne à capuchon",
+     "quantite": 1,
+     "ref": "Lanterne à capote"
+    },
+    {
+     "nom": "Flasque d'huile",
+     "quantite": 2,
+     "ref": "Huile (flasque)"
+    },
+    {
+     "nom": "Rations (1 jour)",
+     "quantite": 5
+    },
+    {
+     "nom": "Boîte d'allume-feu",
+     "quantite": 1
+    },
+    {
+     "nom": "Gourde d'eau",
+     "quantite": 1,
+     "ref": "Gourde (pleine)"
+    },
+    {
+     "nom": "Corde de chanvre (15 m)",
+     "quantite": 1,
+     "ref": "Corde en chanvre (15 m)"
+    }
+   ]
+  },
+  {
+   "id": "sac_diplomate",
+   "nom": "Sac de diplomate",
+   "prix": "39 po",
+   "description": "Comprend un coffre, 2 étuis à cartes ou parchemins, des vêtements fins, une bouteille d'encre, une plume d'écriture, une lampe, deux flasques d'huile, 5 feuilles de papier, un flacon de parfum, de la cire à cacheter et du savon.",
+   "contenu": [
+    {
+     "nom": "Coffre",
+     "quantite": 1
+    },
+    {
+     "nom": "Étui à cartes ou parchemins",
+     "quantite": 2
+    },
+    {
+     "nom": "Vêtements fins",
+     "quantite": 1
+    },
+    {
+     "nom": "Bouteille d'encre",
+     "quantite": 1,
+     "ref": "Encre (bouteille de 30 ml)"
+    },
+    {
+     "nom": "Plume d'écriture",
+     "quantite": 1
+    },
+    {
+     "nom": "Lampe",
+     "quantite": 1
+    },
+    {
+     "nom": "Flasque d'huile",
+     "quantite": 2,
+     "ref": "Huile (flasque)"
+    },
+    {
+     "nom": "Feuille de papier",
+     "quantite": 5,
+     "ref": "Papier (une feuille)"
+    },
+    {
+     "nom": "Flacon de parfum",
+     "quantite": 1,
+     "ref": "Parfum (fiole)"
+    },
+    {
+     "nom": "Cire à cacheter",
+     "quantite": 1
+    },
+    {
+     "nom": "Savon",
+     "quantite": 1
+    }
+   ]
+  },
+  {
+   "id": "sac_ecclesiastique",
+   "nom": "Sac d'ecclésiastique",
+   "prix": "19 po",
+   "description": "Comprend un sac à dos, une couverture, 10 bougies, une boîte d'allume-feu, une boîte pour l'aumône, 2 bâtonnets d'encens, un encensoir, des habits de cérémonie, 2 jours de rations et une gourde d'eau.",
+   "contenu": [
+    {
+     "nom": "Sac à dos",
+     "quantite": 1
+    },
+    {
+     "nom": "Couverture",
+     "quantite": 1
+    },
+    {
+     "nom": "Bougie",
+     "quantite": 10
+    },
+    {
+     "nom": "Boîte d'allume-feu",
+     "quantite": 1
+    },
+    {
+     "nom": "Boîte pour l'aumône",
+     "quantite": 1
+    },
+    {
+     "nom": "Bâtonnet d'encens",
+     "quantite": 2
+    },
+    {
+     "nom": "Encensoir",
+     "quantite": 1
+    },
+    {
+     "nom": "Habits de cérémonie",
+     "quantite": 1
+    },
+    {
+     "nom": "Rations (1 jour)",
+     "quantite": 2
+    },
+    {
+     "nom": "Gourde d'eau",
+     "quantite": 1,
+     "ref": "Gourde (pleine)"
+    }
+   ]
+  },
+  {
+   "id": "sac_erudit",
+   "nom": "Sac d'érudit",
+   "prix": "40 po",
+   "description": "Comprend un sac à dos, un livre de connaissance, une bouteille d'encre, une plume d'écriture, 10 feuilles de parchemin, un petit sac de sable et un petit couteau.",
+   "contenu": [
+    {
+     "nom": "Sac à dos",
+     "quantite": 1
+    },
+    {
+     "nom": "Livre de connaissance",
+     "quantite": 1,
+     "ref": "Livre"
+    },
+    {
+     "nom": "Bouteille d'encre",
+     "quantite": 1,
+     "ref": "Encre (bouteille de 30 ml)"
+    },
+    {
+     "nom": "Plume d'écriture",
+     "quantite": 1
+    },
+    {
+     "nom": "Feuille de parchemin",
+     "quantite": 10
+    },
+    {
+     "nom": "Petit sac de sable",
+     "quantite": 1
+    },
+    {
+     "nom": "Petit couteau",
+     "quantite": 1
+    }
+   ]
+  },
+  {
+   "id": "sac_explorateur",
+   "nom": "Sac d'explorateur",
+   "prix": "10 po",
+   "description": "Comprend un sac à dos, un sac de couchage, une gamelle, une boîte d'allume-feu, 10 torches, 10 jours de rations et une gourde d'eau. Le sac comprend aussi 15 mètres de corde de chanvre attachée sur son côté.",
+   "contenu": [
+    {
+     "nom": "Sac à dos",
+     "quantite": 1
+    },
+    {
+     "nom": "Sac de couchage",
+     "quantite": 1
+    },
+    {
+     "nom": "Gamelle",
+     "quantite": 1
+    },
+    {
+     "nom": "Boîte d'allume-feu",
+     "quantite": 1
+    },
+    {
+     "nom": "Torche",
+     "quantite": 10
+    },
+    {
+     "nom": "Rations (1 jour)",
+     "quantite": 10
+    },
+    {
+     "nom": "Gourde d'eau",
+     "quantite": 1,
+     "ref": "Gourde (pleine)"
+    },
+    {
+     "nom": "Corde de chanvre (15 m)",
+     "quantite": 1,
+     "ref": "Corde en chanvre (15 m)"
+    }
+   ]
+  },
+  {
+   "id": "sac_exploration_souterraine",
+   "nom": "Sac d'exploration souterraine",
+   "prix": "12 po",
+   "description": "Comprend un sac à dos, un pied de biche, un marteau, 10 pitons, 10 torches, une boîte d'allume-feu, 10 jours de rations et une gourde d'eau. Le sac comprend aussi 15 mètres de corde de chanvre attachée sur son côté.",
+   "contenu": [
+    {
+     "nom": "Sac à dos",
+     "quantite": 1
+    },
+    {
+     "nom": "Pied-de-biche",
+     "quantite": 1
+    },
+    {
+     "nom": "Marteau",
+     "quantite": 1
+    },
+    {
+     "nom": "Piton",
+     "quantite": 10
+    },
+    {
+     "nom": "Torche",
+     "quantite": 10
+    },
+    {
+     "nom": "Boîte d'allume-feu",
+     "quantite": 1
+    },
+    {
+     "nom": "Rations (1 jour)",
+     "quantite": 10
+    },
+    {
+     "nom": "Gourde d'eau",
+     "quantite": 1,
+     "ref": "Gourde (pleine)"
+    },
+    {
+     "nom": "Corde de chanvre (15 m)",
+     "quantite": 1,
+     "ref": "Corde en chanvre (15 m)"
+    }
+   ]
+  }
+ ]
+}

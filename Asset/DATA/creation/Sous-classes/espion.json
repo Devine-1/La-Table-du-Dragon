@@ -1,0 +1,114 @@
+{
+  "id": "espion",
+  "nom": "Espion",
+  "classe": null,
+  "niveaux": [
+    3,
+    9,
+    13,
+    17
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Si d'autres font commerce de la mort ou de trésors, votre lot est une denrée à la fois plus simple à appréhender et plus complexe à manipuler : l'information. Un espion est à la fois un maître dans l'art d'observer et d'écouter, mais c'est aussi un séducteur et un acrobate capable de prendre de grands risques pour approcher sa cible au plus près, que ce soit en se mêlant à la foule ou en s'introduisant dans un château bien gardé."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Franc tireur ou au contraire agent très spécial au service de sa majesté, vous mettez vos talents au service d'une cause, d'une confrérie ou d'une entité politique. Car aucune organisation, aucun seigneur, ne peut prospérer sans un solide réseau d'information et d'espionnage."
+    }
+  ],
+  "traits": [
+    {
+      "id": "specialiste",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Spécialiste",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 3, vous obtenez la maîtrise des accessoires de déguisement et des accessoires de faussaire. De plus, au niveau 6, vous ajoutez ces deux ensembles d'outils à la liste des compétences auxquelles vous pouvez choisir d'appliquer votre aptitude d'expertise"
+        }
+      ]
+    },
+    {
+      "id": "don-pour-les-langues",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Don pour les langues",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Également au niveau 3 et par la suite, vous apprenez une langue supplémentaire issue de la liste des langues standards ou exotiques (voir le chapitre Personnalité et historique - Langues) par point de bonus de maîtrise. Vous apprenez de nouvelles langues lorsque votre bonus de maîtrise augmente."
+        }
+      ]
+    },
+    {
+      "id": "lire-sur-les-levres",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 9,
+      "titre": "Lire sur les lèvres",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 9, vous devenez capable de lire sur les lèvres ce que dit quelqu'un que vous n'entendez pas mais dont vous pouvez voir le visage. Vous devez réussir un test de Sagesse (Perception) dont la difficulté est égale à la moitié de la distance en mètres entre vous et votre cible (avec un minimum de 10 si la cible est à moins de 20 mètres). Vous subissez un désavantage si votre cible est dans une zone de lumière faible."
+        }
+      ]
+    },
+    {
+      "id": "seducteur-hors-pair",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 9,
+      "titre": "Séducteur hors pair",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Également au niveau 9, nul n'est insensible au charme envoûtant que vous dégagez. Lorsque vous faites preuve de charme ou d'entregents, vous obtenez un avantage à tous les tests de Charisme effectués contre des humanoïdes attirés par les individus de votre sexe."
+        }
+      ]
+    },
+    {
+      "id": "esprit-obscur",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 13,
+      "titre": "Esprit obscur",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous atteignez le niveau 13, vous ne pouvez plus être la cible de magie de divination, ni être aperçu ou détecté à travers des sens magiques. Cette aptitude est équivalente à un sort de non-détection permanent."
+        }
+      ]
+    },
+    {
+      "id": "agent-tres-special",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 17,
+      "titre": "Agent très spécial",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 17, vous obtenez un avantage aux tests d'Intelligence (Investigation), de Sagesse (Perception) et de Charisme (Supercherie)."
+        }
+      ]
+    },
+    {
+      "id": "incassable",
+      "ordre": 7,
+      "code": 7,
+      "niveau": 17,
+      "titre": "Incassable",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Également au niveau 17, rien ne semble pouvoir venir à bout de votre résistance, les bagarres les plus dures comme les chutes les plus vertigineuses. Vous obtenez la résistance aux dégâts contondants"
+        }
+      ]
+    }
+  ]
+}

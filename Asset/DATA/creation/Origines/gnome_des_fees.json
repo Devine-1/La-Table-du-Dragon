@@ -1,0 +1,67 @@
+{
+  "id": "gnome_des_fees",
+  "nom": "Gnome des fées",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les gnomes des fées sont plus mystérieux et peu d'entre eux se mêlent aux humains. Ils ont gardé un rapport très étroit avec la nature et vivent dans des terriers dans des forêts anciennes où le voile entre le monde féerique et le monde des hommes est perméable."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Leurs maisons sont creusées moins en profondeur, souvent au pied d'arbres multicentenaires ou de champignons gigantesques. Ils s'organisent en villages de taille modeste, totalement dissimulés à la vue, sous l'égide d'un sage qui sert d'intermédiaire avec le monde extérieur. Bien qu'ils ne fuient pas les autres races, ils ne ressentent pas le besoin d'aller vers elles, hormis vers les elfes des sylves qu'ils jugent être leurs cousins. Ils apprécient l'ingénierie mais préfèrent des applications proches de l'environnement. Leurs inventions sont souvent faites de végétaux et de pierres, combinées avec des enchantements et des illusions. Leurs vêtements prennent des teintes plus végétales que terreuses et leurs cheveux peuvent être d'un roux vif."
+    }
+  ],
+  "augmentation_caracteristiques": "Votre Intelligence augmente de 2. Votre Dextérité augmente de 1.",
+  "age": "Les gnomes vieillissent au même rythme que les humains, et la plupart passent à l'âge adulte aux alentours de 40 ans. Ils peuvent vivre 350 ans, voire jusqu'à 500 ans.",
+  "alignement": null,
+  "taille": "Les gnomes mesurent entre 90 cm et 1,20 m pour un poids aux alentours de 18 kg. Votre taille est Petite (P).",
+  "vitesse": "Votre vitesse de base est de 7,50 mètres.",
+  "langues": "Vous parlez, lisez et écrivez le commun et le gnome. La langue gnome, qui utilise l'alphabet nain, est connue pour ses traités techniques et ses catalogues de connaissances sur le monde naturel.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "vision-dans-le-noir",
+      "ordre": 1,
+      "titre": "Vision dans le noir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Habitué à vivre sous terre, vous avez une vision supérieure dans le noir et les conditions de faible éclairage. Vous pouvez voir à 18 mètres dans une lumière faible comme vous verriez avec une lumière vive, et dans le noir comme vous verriez avec une lumière faible. Dans le noir, vous ne discernez pas les couleurs, uniquement des nuances de gris."
+        }
+      ]
+    },
+    {
+      "id": "ruse-gnome",
+      "ordre": 2,
+      "titre": "Ruse gnome",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez un avantage aux jets de sauvegarde d'Intelligence, de Sagesse et de Charisme contre la magie."
+        }
+      ]
+    },
+    {
+      "id": "sens-aiguises",
+      "ordre": 3,
+      "titre": "Sens aiguisés",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vos sens supérieurs vous permettent de suivre n'importe quelle piste. Vous bénéficiez d'un avantage à tous vos tests de Sagesse (Survie) effectués afin de pister une créature."
+        }
+      ]
+    },
+    {
+      "id": "projection-spirituelle",
+      "ordre": 4,
+      "titre": "Projection spirituelle",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À l'aide de sons et de gestes, vous pouvez communiquer des idées simples à des bêtes de taille P ou plus petite. Les gnomes des forêts aiment les animaux et traitent de manière bienveillante comme un animal domestique tout animal qu'ils peuvent trouver (écureuils, blaireaux, lapins, taupes, picidés, etc.)."
+        }
+      ]
+    }
+  ]
+}

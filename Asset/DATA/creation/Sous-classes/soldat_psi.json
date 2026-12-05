@@ -1,0 +1,129 @@
+{
+  "id": "soldat_psi",
+  "nom": "Soldat psi",
+  "classe": null,
+  "niveaux": [
+    3,
+    7,
+    10,
+    15,
+    18
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "En phase avec le pouvoir psionique qui l'habite, le Soldat psi est un guerrier qui agrémente sa puissance physique de coups armés chargés de psi, de secousses télékinétiques et de barrages de force mentale. De nombreux githyankis s'entraînent dans cette optique, ainsi que certains hauts-elfes parmi les plus disciplinés. Dans le monde d'Éberron, bien des jeunes kalashtars rêvent de devenir Soldats psi."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Soldat psi, vous avez affûté vos pouvoirs psioniques à force d'une grande discipline personnelle, à moins d'avoir été l'élève d'un maître ou d'une académie consacrée à la conversion du pouvoir de l'esprit en arme et bouclier."
+    }
+  ],
+  "traits": [
+    {
+      "id": "talent-psionique",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Talent psionique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous abritez en vous une source de puissance psionique, une énergie qui reflue et coule lorsque vous la canalisez de diverses manières. Ce pouvoir est représenté par votre dé de Talent psionique, dont la taille de départ est un d6."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Options de talents psioniques. Vous pouvez utiliser votre dé de Talent psionique de la manière suivante :"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Champ de protection.** Lorsque vous ou une autre créature que vous pouvez voir dans un rayon de 9 mètres autour de vous subit des dégâts, vous pouvez utiliser votre réaction pour lancer votre dé de Talent psionique et réduire les dégâts subis du nombre obtenu plus votre modificateur d'Intelligence (réduction minimale de 1), créant momentanément un bouclier de force télékinétique."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Saut de psi.** Lorsque vous effectuez un saut en hauteur ou en longueur, vous pouvez lancer votre dé de Talent psionique et étendre la distance du saut jusqu'à un nombre de mètres égal aux 2/3 de la somme du nombre obtenu et de votre modificateur d'Intelligence (minimum 30 cm supplémentaires). Cette distance supplémentaire ne vous coûte que 30 cm de mouvement."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Frappe télékinétique.** Vous pouvez propulser vos attaques avec une force télékinétique. Une fois à chacun de vos tours, immédiatement après avoir infligé des dégâts à une cible à 9 mètres ou moins de vous lors d'une attaque avec par arme, vous pouvez lancer votre dé de Talent psionique et également infliger à la cible des dégâts de force égaux au nombre obtenu."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Modification de la taille du dé.** Si vous lancez le nombre le plus élevé sur votre dé de Talent psionique, il diminue d'une taille de dé après le jet. Cela représente le fait que vous brûlez votre énergie psionique. Par exemple, si le dé est un d6 et que vous obtenez un 6, il devient un d4. Si c'est un d4 et que vous obtenez un 4, il devient inutilisable jusqu'à ce que vous ayez terminé un repos long. Inversement, si vous lancez un 1 sur votre dé Talent psionique, il augmente d'une taille de dé après le jet, jusqu'à sa taille de départ."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Cela signifie que vous conservez de l'énergie psionique pour une utilisation ultérieure. Par exemple, si vous lancez un 1 sur un d4, le dé devient alors un d6. Chaque fois que vous terminez un repos long, votre dé de Talent psionique retrouve sa taille de départ."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous atteignez certains niveaux, la taille de départ de votre dé de Talent psionique augmente : au niveau 5 (d8), au niveau 11 (d10) et au niveau 17 (d12). Si vous avez un dé de Talent psionique provenant d'une autre source, comme d'une capacité de classe, vous n'obtenez pas plus d'un dé ; utilisez uniquement celui avec la plus grande taille de départ."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Reconstitution du psi.** Par une action bonus, vous pouvez calmer votre esprit un instant et restaurer votre dé de Talent psionique à sa taille de départ. Vous ne pourrez alors plus utiliser la Reconstitution du psi avant d'avoir terminé un repos long."
+        }
+      ]
+    },
+    {
+      "id": "adepte-telekinetique",
+      "ordre": 2,
+      "code": 3,
+      "niveau": 7,
+      "titre": "Adepte télékinétique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous maîtrisez de nouvelles façons d'utiliser votre télékinésie :Poussée psionique. Lorsque vous infligez des dégâts à une cible avec la Frappe télékinétique de votre Talent psionique, vous pouvez forcer la cible à effectuer un jet de sauvegarde de Force contre un DD égal à 8 + votre bonus de maîtrise + votre modificateur d'Intelligence."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "À moins que la sauvegarde ne réussisse, vous pouvez mettre à terre la cible ou la déplacer horizontalement jusqu'à 6 mètres dans n'importe quelle direction."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Mouvement télékinetique.** Si votre dé de Talent psionique est disponible, vous pouvez déplacer un objet ou une créature avec votre esprit. Par une action, vous ciblez un objet non tenu de taille G ou plus petit ou une créature consentante, autre que vous-même. Si vous pouvez voir la cible et qu'elle est à 9 mètres ou moins de vous, vous pouvez la déplacer jusqu'à 6 mètres vers un espace inoccupé que vous pouvez voir. Par ailleurs, s'il s'agit d'un objet de taille TP, vous pouvez le déplacer vers ou depuis votre main. Dans les deux cas, vous pouvez déplacer la cible horizontalement, verticalement ou les deux. Lorsque vous effectuez cette action, votre dé de Talent psionique diminue d'une taille de dé."
+        }
+      ]
+    },
+    {
+      "id": "metabolisme-ameliore-par-le-psi",
+      "ordre": 3,
+      "code": 4,
+      "niveau": 10,
+      "titre": "Métabolisme amélioré par le psi",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "L'énergie psionique qui vous traverse a renforcé votre esprit et votre corps. Vous gagnez la résistance au poison et aux dommages psychiques, et vous êtes immunisé contre l'état empoisonné."
+        }
+      ]
+    },
+    {
+      "id": "rempart-de-force",
+      "ordre": 4,
+      "code": 5,
+      "niveau": 15,
+      "titre": "Rempart de force",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez vous protéger et protéger les autres avec une force télékinétique. Par une action bonus, vous pouvez choisir des créatures, qui peuvent vous inclure, que vous pouvez voir dans un rayon de 9 mètres autour de vous, jusqu'à concurrence d'un nombre de créatures égal à votre modificateur d'Intelligence (minimum une créature). Chacune des créatures choisies est protégée par un abri partiel (50 %) pendant 1 minute ou jusqu'à ce que vous soyez incapable d'agir. Une fois que vous avez utilisé cette capacité, vous devez terminer un repos long avant de pouvoir l'utiliser à nouveau, à moins que vous ne réduisiez votre dé de Talent Psionique d'une taille de dé pour utiliser à nouveau cette capacité."
+        }
+      ]
+    },
+    {
+      "id": "maitre-telekinetique",
+      "ordre": 5,
+      "code": 6,
+      "niveau": 18,
+      "titre": "Maître télékinétique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre capacité à déplacer des créatures et des objets avec votre esprit n'a pas d'équivalent. Si votre dé de Talent psionique est disponible, vous pouvez lancer le sort télékinésie sans aucune composante. Votre caractéristique d'incantation pour le sort est l'Intelligence. Lorsque vous lancez ce sort, votre dé de Talent psionique diminue d'une taille de dé."
+        }
+      ]
+    }
+  ]
+}

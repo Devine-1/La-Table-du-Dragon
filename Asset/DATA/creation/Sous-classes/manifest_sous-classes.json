@@ -1,0 +1,2404 @@
+[
+ {
+  "id": "aberrance",
+  "nom": "Aberrance",
+  "classe": "Ensorceleur",
+  "niveaux": [
+   1,
+   6,
+   14,
+   18
+  ]
+ },
+ {
+  "id": "abjuration",
+  "nom": "Abjuration",
+  "classe": "Magicien",
+  "niveaux": [
+   2,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "academicien",
+  "nom": "Académicien",
+  "classe": "Magicien",
+  "niveaux": [
+   2,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "affame",
+  "nom": "Affamé",
+  "classe": "Ensorceleur",
+  "niveaux": [
+   1,
+   6,
+   14,
+   18
+  ]
+ },
+ {
+  "id": "alchimiste",
+  "nom": "Alchimiste",
+  "classe": "Artificier",
+  "niveaux": [
+   3,
+   5,
+   9,
+   15
+  ]
+ },
+ {
+  "id": "ame_aceree",
+  "nom": "Âme acérée",
+  "classe": "Roublard",
+  "niveaux": [
+   3,
+   9,
+   13,
+   17
+  ]
+ },
+ {
+  "id": "ame_divine",
+  "nom": "Âme divine",
+  "classe": "Ensorceleur",
+  "niveaux": [
+   1,
+   6,
+   14,
+   18
+  ]
+ },
+ {
+  "id": "ame_du_geant",
+  "nom": "Âme du géant",
+  "classe": "Ensorceleur",
+  "niveaux": [
+   1,
+   6,
+   14,
+   18
+  ]
+ },
+ {
+  "id": "ame_mecanique",
+  "nom": "Âme mécanique",
+  "classe": "Ensorceleur",
+  "niveaux": [
+   1,
+   6,
+   14,
+   18
+  ]
+ },
+ {
+  "id": "archer_arcane",
+  "nom": "Archer arcane",
+  "classe": "Rôdeur",
+  "niveaux": [
+   3,
+   7,
+   11,
+   15
+  ]
+ },
+ {
+  "id": "archer_arcanique",
+  "nom": "Archer arcanique",
+  "classe": "Guerrier",
+  "niveaux": [
+   3,
+   7,
+   15
+  ]
+ },
+ {
+  "id": "archifee",
+  "nom": "Archifée",
+  "classe": "Occultiste",
+  "niveaux": [
+   1,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "armurier",
+  "nom": "Armurier",
+  "classe": "Artificier",
+  "niveaux": [
+   3,
+   5,
+   9,
+   15
+  ]
+ },
+ {
+  "id": "arpenteur",
+  "nom": "Arpenteur",
+  "classe": "Magicien",
+  "niveaux": [
+   2,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "arpenteur_de_l_horizon",
+  "nom": "Arpenteur de l'horizon",
+  "classe": "Rôdeur",
+  "niveaux": [
+   3,
+   7,
+   11,
+   15
+  ]
+ },
+ {
+  "id": "arpenteur_du_temps",
+  "nom": "Arpenteur du temps",
+  "classe": "Rôdeur",
+  "niveaux": [
+   3,
+   7,
+   11,
+   15
+  ]
+ },
+ {
+  "id": "artilleur",
+  "nom": "Artilleur",
+  "classe": "Artificier",
+  "niveaux": [
+   3,
+   5,
+   9,
+   15
+  ]
+ },
+ {
+  "id": "assassin",
+  "nom": "Assassin",
+  "classe": "Roublard",
+  "niveaux": [
+   3,
+   9,
+   13,
+   17
+  ]
+ },
+ {
+  "id": "aubelame",
+  "nom": "Aubelame",
+  "classe": "Roublard",
+  "niveaux": [
+   3,
+   9,
+   13,
+   17
+  ]
+ },
+ {
+  "id": "bretteur",
+  "nom": "Bretteur",
+  "classe": "Roublard",
+  "niveaux": [
+   3,
+   7,
+   10,
+   15,
+   18
+  ]
+ },
+ {
+  "id": "bretteur_2",
+  "nom": "Bretteur (variante 2)",
+  "classe": "Roublard",
+  "niveaux": [
+   9,
+   13,
+   17
+  ]
+ },
+ {
+  "id": "brute",
+  "nom": "Brute",
+  "classe": "Guerrier",
+  "niveaux": [
+   3,
+   7,
+   10,
+   15,
+   18
+  ]
+ },
+ {
+  "id": "celeste",
+  "nom": "Céleste",
+  "classe": "Occultiste",
+  "niveaux": [
+   1,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "cercle_de_la_lune",
+  "nom": "Cercle de la lune",
+  "classe": "Druide",
+  "niveaux": [
+   2,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "cercle_de_la_terre",
+  "nom": "Cercle de la terre",
+  "classe": "Druide",
+  "niveaux": [
+   2,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "cercle_de_la_verdoyance",
+  "nom": "Cercle de la Verdoyance",
+  "classe": "Druide",
+  "niveaux": [
+   2,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "cercle_de_la_vie",
+  "nom": "Cercle de la vie",
+  "classe": "Druide",
+  "niveaux": [
+   2,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "cercle_des_chatiments",
+  "nom": "Cercle des châtiments",
+  "classe": "Druide",
+  "niveaux": [
+   2,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "cercle_des_fees",
+  "nom": "Cercle des fées",
+  "classe": "Druide",
+  "niveaux": [
+   2,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "cercle_des_fournaises",
+  "nom": "Cercle des fournaises",
+  "classe": "Druide",
+  "niveaux": [
+   2,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "cercle_des_profondeurs",
+  "nom": "Cercle des profondeurs",
+  "classe": "Druide",
+  "niveaux": [
+   2,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "cercle_des_reves",
+  "nom": "Cercle des rêves",
+  "classe": "Druide",
+  "niveaux": [
+   2,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "cercle_des_saisons",
+  "nom": "Cercle des saisons",
+  "classe": "Druide",
+  "niveaux": [
+   2,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "cercle_des_spores",
+  "nom": "Cercle des spores",
+  "classe": "Druide",
+  "niveaux": [
+   2,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "cercle_du_berger",
+  "nom": "Cercle du berger",
+  "classe": "Druide",
+  "niveaux": [
+   2,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "cercle_du_crepuscule",
+  "nom": "Cercle du crépuscule",
+  "classe": "Druide",
+  "niveaux": [
+   2,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "cercle_du_fletrissement",
+  "nom": "Cercle du flétrissement",
+  "classe": "Druide",
+  "niveaux": [
+   2,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "cercle_sans_nom",
+  "nom": "Cercle sans nom",
+  "classe": "Druide",
+  "niveaux": [
+   2,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "cercles_des_astres",
+  "nom": "Cercles des astres",
+  "classe": "Druide",
+  "niveaux": [
+   2,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "champion",
+  "nom": "Champion",
+  "classe": "Guerrier",
+  "niveaux": [
+   3,
+   7,
+   10,
+   15,
+   18
+  ]
+ },
+ {
+  "id": "chantelame",
+  "nom": "Chantelame",
+  "classe": "Magicien",
+  "niveaux": [
+   2,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "chasseur",
+  "nom": "Chasseur",
+  "classe": "Rôdeur",
+  "niveaux": [
+   3,
+   7,
+   11,
+   15
+  ]
+ },
+ {
+  "id": "chasseur_de_monstres",
+  "nom": "Chasseur de monstres",
+  "classe": "Guerrier",
+  "niveaux": [
+   3,
+   9,
+   13,
+   17
+  ]
+ },
+ {
+  "id": "chevalier",
+  "nom": "Chevalier",
+  "classe": "Guerrier",
+  "niveaux": [
+   3,
+   7,
+   10,
+   15,
+   18
+  ]
+ },
+ {
+  "id": "chevalier_occulte",
+  "nom": "Chevalier occulte",
+  "classe": "Guerrier",
+  "niveaux": [
+   3,
+   7,
+   10,
+   15,
+   18
+  ]
+ },
+ {
+  "id": "chevalier_runique",
+  "nom": "Chevalier runique",
+  "classe": "Guerrier",
+  "niveaux": [
+   3,
+   7,
+   10,
+   15,
+   18
+  ]
+ },
+ {
+  "id": "cogneur",
+  "nom": "Cogneur",
+  "classe": "Roublard",
+  "niveaux": [
+   3,
+   9,
+   13,
+   17
+  ]
+ },
+ {
+  "id": "college_de_criminologie",
+  "nom": "Collège de criminologie",
+  "classe": "Barde",
+  "niveaux": [
+   3,
+   6,
+   14
+  ]
+ },
+ {
+  "id": "college_de_l_eloquence",
+  "nom": "Collège de l'éloquence",
+  "classe": "Barde",
+  "niveaux": [
+   3,
+   6,
+   14
+  ]
+ },
+ {
+  "id": "college_de_l_eloquence_mythic",
+  "nom": "Collège de l'éloquence Mythic",
+  "classe": "Barde",
+  "niveaux": [
+   3,
+   6,
+   14
+  ]
+ },
+ {
+  "id": "college_de_la_creation",
+  "nom": "Collège de la création",
+  "classe": "Barde",
+  "niveaux": [
+   3,
+   6,
+   14
+  ]
+ },
+ {
+  "id": "college_de_la_seduction",
+  "nom": "Collège de la séduction",
+  "classe": "Barde",
+  "niveaux": [
+   3,
+   6,
+   14
+  ]
+ },
+ {
+  "id": "college_de_la_tragedie",
+  "nom": "Collège de la tragédie",
+  "classe": "Barde",
+  "niveaux": [
+   3,
+   6,
+   14
+  ]
+ },
+ {
+  "id": "college_de_la_vaillance",
+  "nom": "Collège de la vaillance",
+  "classe": "Barde",
+  "niveaux": [
+   3,
+   6,
+   14
+  ]
+ },
+ {
+  "id": "college_des_diplomates",
+  "nom": "Collège des diplomates",
+  "classe": "Barde",
+  "niveaux": [
+   3,
+   6,
+   14
+  ]
+ },
+ {
+  "id": "college_des_epees",
+  "nom": "Collège des épées",
+  "classe": "Barde",
+  "niveaux": []
+ },
+ {
+  "id": "college_des_esprits",
+  "nom": "Collège des esprits",
+  "classe": "Barde",
+  "niveaux": [
+   3,
+   6,
+   14
+  ]
+ },
+ {
+  "id": "college_des_herauts",
+  "nom": "Collège des hérauts",
+  "classe": "Barde",
+  "niveaux": [
+   3,
+   6,
+   14
+  ]
+ },
+ {
+  "id": "college_des_murmures",
+  "nom": "Collège des murmures",
+  "classe": "Barde",
+  "niveaux": [
+   3,
+   6,
+   14
+  ]
+ },
+ {
+  "id": "college_des_reves",
+  "nom": "Collège des rêves",
+  "classe": "Barde",
+  "niveaux": [
+   3,
+   6,
+   14
+  ]
+ },
+ {
+  "id": "college_des_saltimbanques",
+  "nom": "Collège des saltimbanques",
+  "classe": "Barde",
+  "niveaux": [
+   3,
+   6,
+   14
+  ]
+ },
+ {
+  "id": "college_des_taromanciens",
+  "nom": "Collège des taromanciens",
+  "classe": "Barde",
+  "niveaux": [
+   3,
+   6,
+   14
+  ]
+ },
+ {
+  "id": "college_du_savoir",
+  "nom": "Collège du savoir",
+  "classe": "Barde",
+  "niveaux": [
+   3,
+   6,
+   14
+  ]
+ },
+ {
+  "id": "conclave_des_betes",
+  "nom": "Conclave des bêtes",
+  "classe": "Rôdeur",
+  "niveaux": [
+   3,
+   7,
+   11,
+   15
+  ]
+ },
+ {
+  "id": "conclave_des_chasseurs",
+  "nom": "Conclave des chasseurs",
+  "classe": "Rôdeur",
+  "niveaux": [
+   3,
+   7,
+   11,
+   15
+  ]
+ },
+ {
+  "id": "conclave_des_profondeurs",
+  "nom": "Conclave des profondeurs",
+  "classe": "Rôdeur",
+  "niveaux": [
+   3,
+   7,
+   11,
+   15
+  ]
+ },
+ {
+  "id": "conspirateur",
+  "nom": "Conspirateur",
+  "classe": "Roublard",
+  "niveaux": [
+   3,
+   9,
+   13,
+   17
+  ]
+ },
+ {
+  "id": "defenseur",
+  "nom": "Défenseur",
+  "classe": "Guerrier",
+  "niveaux": [
+   3,
+   7,
+   10,
+   15,
+   18
+  ]
+ },
+ {
+  "id": "divination",
+  "nom": "Divination",
+  "classe": "Magicien",
+  "niveaux": [
+   2,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "domaine_de_l_ordre",
+  "nom": "Domaine de l'ordre",
+  "classe": "Clerc",
+  "niveaux": [
+   1,
+   2,
+   6,
+   8,
+   17
+  ]
+ },
+ {
+  "id": "domaine_de_la_biere",
+  "nom": "Domaine de la bière",
+  "classe": "Clerc",
+  "niveaux": [
+   1,
+   2,
+   6,
+   8,
+   17
+  ]
+ },
+ {
+  "id": "domaine_de_la_duperie",
+  "nom": "Domaine de la duperie",
+  "classe": "Clerc",
+  "niveaux": [
+   1,
+   2,
+   6,
+   8,
+   17
+  ]
+ },
+ {
+  "id": "domaine_de_la_forge",
+  "nom": "Domaine de la forge",
+  "classe": "Clerc",
+  "niveaux": [
+   1,
+   2,
+   6,
+   8,
+   17
+  ]
+ },
+ {
+  "id": "domaine_de_la_guerre",
+  "nom": "Domaine de la guerre",
+  "classe": "Clerc",
+  "niveaux": [
+   1,
+   2,
+   6,
+   8,
+   17
+  ]
+ },
+ {
+  "id": "domaine_de_la_lumiere",
+  "nom": "Domaine de la lumière",
+  "classe": "Clerc",
+  "niveaux": [
+   1,
+   2,
+   6,
+   8,
+   17
+  ]
+ },
+ {
+  "id": "domaine_de_la_lune",
+  "nom": "Domaine de la lune",
+  "classe": "Clerc",
+  "niveaux": [
+   1,
+   2,
+   6,
+   8,
+   17
+  ]
+ },
+ {
+  "id": "domaine_de_la_mort",
+  "nom": "Domaine de la mort",
+  "classe": "Clerc",
+  "niveaux": [
+   1,
+   2,
+   6,
+   8,
+   17
+  ]
+ },
+ {
+  "id": "domaine_de_la_nature",
+  "nom": "Domaine de la nature",
+  "classe": "Clerc",
+  "niveaux": [
+   1,
+   2,
+   6,
+   8,
+   17
+  ]
+ },
+ {
+  "id": "domaine_de_la_paix",
+  "nom": "Domaine de la paix",
+  "classe": "Clerc",
+  "niveaux": [
+   1,
+   2,
+   6,
+   8,
+   17
+  ]
+ },
+ {
+  "id": "domaine_de_la_tempete",
+  "nom": "Domaine de la tempête",
+  "classe": "Clerc",
+  "niveaux": [
+   1,
+   2,
+   6,
+   8,
+   17
+  ]
+ },
+ {
+  "id": "domaine_de_la_tombe",
+  "nom": "Domaine de la tombe",
+  "classe": "Clerc",
+  "niveaux": [
+   1,
+   2,
+   6,
+   8,
+   17
+  ]
+ },
+ {
+  "id": "domaine_de_la_vie",
+  "nom": "Domaine de la vie",
+  "classe": "Clerc",
+  "niveaux": [
+   1,
+   2,
+   6,
+   8,
+   17
+  ]
+ },
+ {
+  "id": "domaine_du_crepuscule",
+  "nom": "Domaine du crépuscule",
+  "classe": "Clerc",
+  "niveaux": [
+   1,
+   2,
+   6,
+   8,
+   17
+  ]
+ },
+ {
+  "id": "domaine_du_sang",
+  "nom": "Domaine du sang",
+  "classe": "Clerc",
+  "niveaux": [
+   1,
+   2,
+   6,
+   8,
+   17
+  ]
+ },
+ {
+  "id": "domaine_du_savoir",
+  "nom": "Domaine du savoir",
+  "classe": "Clerc",
+  "niveaux": [
+   1,
+   2,
+   6,
+   8,
+   17
+  ]
+ },
+ {
+  "id": "eclaireur",
+  "nom": "Eclaireur",
+  "classe": "Roublard",
+  "niveaux": [
+   3,
+   9,
+   13,
+   17
+  ]
+ },
+ {
+  "id": "ecole_de_l_invention",
+  "nom": "Ecole de l'invention",
+  "classe": "Magicien",
+  "niveaux": [
+   2,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "elementaliste",
+  "nom": "Elémentaliste",
+  "classe": "Magicien",
+  "niveaux": [
+   2,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "eminence_grise",
+  "nom": "Eminence grise",
+  "classe": "Magicien",
+  "niveaux": [
+   2,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "enchantement",
+  "nom": "Enchantement",
+  "classe": "Magicien",
+  "niveaux": [
+   2,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "enfant_des_runes",
+  "nom": "Enfant des runes",
+  "classe": "Ensorceleur",
+  "niveaux": [
+   1,
+   6,
+   14,
+   18
+  ]
+ },
+ {
+  "id": "enqueteur",
+  "nom": "Enquêteur",
+  "classe": "Roublard",
+  "niveaux": [
+   3,
+   9,
+   13,
+   17
+  ]
+ },
+ {
+  "id": "escroc_arcanique",
+  "nom": "Escroc arcanique",
+  "classe": "Roublard",
+  "niveaux": [
+   3,
+   9,
+   13,
+   17
+  ]
+ },
+ {
+  "id": "espion",
+  "nom": "Espion",
+  "classe": "Roublard",
+  "niveaux": [
+   3,
+   9,
+   13,
+   17
+  ]
+ },
+ {
+  "id": "evocation",
+  "nom": "Evocation",
+  "classe": "Magicien",
+  "niveaux": [
+   2,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "exile",
+  "nom": "Exilé",
+  "classe": "Rôdeur",
+  "niveaux": [
+   3,
+   7,
+   11,
+   15
+  ]
+ },
+ {
+  "id": "fielon",
+  "nom": "Fiélon",
+  "classe": "Occultiste",
+  "niveaux": [
+   1,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "forgeron_de_guerre",
+  "nom": "Forgeron de guerre",
+  "classe": "Artificier",
+  "niveaux": [
+   3,
+   5,
+   9,
+   15
+  ]
+ },
+ {
+  "id": "gardien_de_drake",
+  "nom": "Gardien de drake",
+  "classe": "Rôdeur",
+  "niveaux": [
+   3,
+   7,
+   11,
+   15
+  ]
+ },
+ {
+  "id": "gardien_des_nuees",
+  "nom": "Gardien des nuées",
+  "classe": "Rôdeur",
+  "niveaux": [
+   3,
+   7,
+   11,
+   15
+  ]
+ },
+ {
+  "id": "gardien_des_traditions",
+  "nom": "Gardien des traditions",
+  "classe": "Clerc",
+  "niveaux": [
+   1,
+   2,
+   6,
+   8,
+   17
+  ]
+ },
+ {
+  "id": "gardien_primitif",
+  "nom": "Gardien primitif",
+  "classe": "Rôdeur",
+  "niveaux": [
+   3,
+   7,
+   11,
+   15
+  ]
+ },
+ {
+  "id": "genie_dao",
+  "nom": "Génie (Dao)",
+  "classe": "Occultiste",
+  "niveaux": [
+   1,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "genie_djinn",
+  "nom": "Génie (Djinn)",
+  "classe": "Occultiste",
+  "niveaux": [
+   1
+  ]
+ },
+ {
+  "id": "genie_efrit",
+  "nom": "Génie (Efrit)",
+  "classe": "Occultiste",
+  "niveaux": [
+   1
+  ]
+ },
+ {
+  "id": "genie_maride",
+  "nom": "Génie (Maride)",
+  "classe": "Occultiste",
+  "niveaux": [
+   1
+  ]
+ },
+ {
+  "id": "grand_ancien",
+  "nom": "Grand Ancien",
+  "classe": "Occultiste",
+  "niveaux": [
+   1,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "guide_spirituel",
+  "nom": "Guide spirituel",
+  "classe": "Clerc",
+  "niveaux": [
+   1,
+   2,
+   6,
+   8,
+   17
+  ]
+ },
+ {
+  "id": "illusion",
+  "nom": "Illusion",
+  "classe": "Magicien",
+  "niveaux": [
+   2,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "insondable",
+  "nom": "Insondable",
+  "classe": "Occultiste",
+  "niveaux": [
+   1,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "invocation",
+  "nom": "Invocation",
+  "classe": "Magicien",
+  "niveaux": [
+   2,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "kal_thori",
+  "nom": "Kal'Thori",
+  "classe": "Guerrier",
+  "niveaux": [
+   3,
+   7,
+   10,
+   15,
+   18
+  ]
+ },
+ {
+  "id": "kalanthe",
+  "nom": "Kalanthe",
+  "classe": "Roublard",
+  "niveaux": [
+   3,
+   9,
+   13,
+   17
+  ]
+ },
+ {
+  "id": "l_entite_extra_dimensionnelle",
+  "nom": "L'entité extra-dimensionnelle",
+  "classe": "Occultiste",
+  "niveaux": [
+   1,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "la_reine_corneille",
+  "nom": "La Reine Corneille",
+  "classe": "Occultiste",
+  "niveaux": [
+   1,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "lame_maudite",
+  "nom": "Lame maudite",
+  "classe": "Occultiste",
+  "niveaux": [
+   1,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "lancier_du_crepuscule",
+  "nom": "Lancier du crépuscule",
+  "classe": "Guerrier",
+  "niveaux": [
+   3,
+   7,
+   10,
+   15,
+   18
+  ]
+ },
+ {
+  "id": "le_bois_ancien",
+  "nom": "Le Bois Ancien",
+  "classe": "Occultiste",
+  "niveaux": [
+   1,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "le_seigneur_deux_visages",
+  "nom": "Le seigneur Deux-visages",
+  "classe": "Occultiste",
+  "niveaux": [
+   1,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "le_seigneur_immortel",
+  "nom": "le seigneur immortel",
+  "classe": "Occultiste",
+  "niveaux": [
+   1,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "lignee_celeste",
+  "nom": "Lignée céleste",
+  "classe": "Ensorceleur",
+  "niveaux": [
+   1,
+   6,
+   14,
+   18
+  ]
+ },
+ {
+  "id": "lignee_draconique",
+  "nom": "Lignée draconique",
+  "classe": "Ensorceleur",
+  "niveaux": [
+   1,
+   6,
+   14,
+   18
+  ]
+ },
+ {
+  "id": "lignee_feerique",
+  "nom": "Lignée féerique",
+  "classe": "Ensorceleur",
+  "niveaux": [
+   1,
+   6,
+   14,
+   18
+  ]
+ },
+ {
+  "id": "lignee_infernale",
+  "nom": "Lignée infernale",
+  "classe": "Ensorceleur",
+  "niveaux": [
+   1,
+   6,
+   14,
+   18
+  ]
+ },
+ {
+  "id": "lignee_proteenne",
+  "nom": "Lignée protéenne",
+  "classe": "Ensorceleur",
+  "niveaux": [
+   1,
+   6,
+   14,
+   18
+  ]
+ },
+ {
+  "id": "mage_de_guerre",
+  "nom": "Mage de guerre",
+  "classe": "Magicien",
+  "niveaux": [
+   2,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "magie_de_guerre",
+  "nom": "Magie de guerre",
+  "classe": "Magicien",
+  "niveaux": [
+   2,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "magie_des_ombres",
+  "nom": "Magie des ombres",
+  "classe": "Ensorceleur",
+  "niveaux": [
+   1,
+   6,
+   14,
+   18
+  ]
+ },
+ {
+  "id": "magie_du_sang",
+  "nom": "Magie du sang",
+  "classe": "Magicien",
+  "niveaux": [
+   2,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "magie_sauvage",
+  "nom": "Magie sauvage",
+  "classe": "Ensorceleur",
+  "niveaux": [
+   1,
+   6,
+   14,
+   18
+  ]
+ },
+ {
+  "id": "maitre_d_etudes",
+  "nom": "Maître d'études",
+  "classe": "Magicien",
+  "niveaux": [
+   2,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "maitre_de_guerre",
+  "nom": "Maître de guerre",
+  "classe": "Guerrier",
+  "niveaux": [
+   3,
+   7,
+   10,
+   15
+  ]
+ },
+ {
+  "id": "maitre_des_betes",
+  "nom": "Maître des bêtes",
+  "classe": "Rôdeur",
+  "niveaux": [
+   3,
+   7,
+   11,
+   15
+  ]
+ },
+ {
+  "id": "maitrise_du_savoir",
+  "nom": "Maîtrise du savoir",
+  "classe": "Magicien",
+  "niveaux": [
+   2,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "mistheos",
+  "nom": "Mistheos",
+  "classe": "Roublard",
+  "niveaux": [
+   3,
+   9,
+   13,
+   17
+  ]
+ },
+ {
+  "id": "mort_vivant",
+  "nom": "Mort-vivant",
+  "classe": "Occultiste",
+  "niveaux": [
+   1,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "mortifie",
+  "nom": "Mortifié",
+  "classe": "Clerc",
+  "niveaux": [
+   1,
+   2,
+   6,
+   8,
+   17
+  ]
+ },
+ {
+  "id": "necromancie",
+  "nom": "Nécromancie",
+  "classe": "Magicien",
+  "niveaux": [
+   2,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "nomade",
+  "nom": "Nomade",
+  "classe": "Rôdeur",
+  "niveaux": [
+   3,
+   7,
+   11,
+   15
+  ]
+ },
+ {
+  "id": "officier",
+  "nom": "Officier",
+  "classe": "Guerrier",
+  "niveaux": [
+   3,
+   7,
+   10,
+   15,
+   18
+  ]
+ },
+ {
+  "id": "ombrelame",
+  "nom": "Ombrelame",
+  "classe": "Roublard",
+  "niveaux": [
+   3,
+   9,
+   13,
+   17
+  ]
+ },
+ {
+  "id": "ombrelin",
+  "nom": "Ombrelin",
+  "classe": "Rôdeur",
+  "niveaux": [
+   3,
+   7,
+   11,
+   15
+  ]
+ },
+ {
+  "id": "onomancie",
+  "nom": "Onomancie",
+  "classe": "Magicien",
+  "niveaux": [
+   2,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "oracle",
+  "nom": "Oracle",
+  "classe": "Clerc",
+  "niveaux": [
+   1,
+   2,
+   6,
+   8,
+   17
+  ]
+ },
+ {
+  "id": "ordre_de_l_ame_profane",
+  "nom": "Ordre de l'âme profane",
+  "classe": "Chasseur de sang",
+  "niveaux": [
+   3,
+   7,
+   11,
+   15,
+   18
+  ]
+ },
+ {
+  "id": "ordre_des_chasseurs_de_spectres",
+  "nom": "Ordre des chasseurs de spectres",
+  "classe": "Chasseur de sang",
+  "niveaux": [
+   3,
+   7,
+   11,
+   15,
+   18
+  ]
+ },
+ {
+  "id": "ordre_des_lycans",
+  "nom": "Ordre des lycans",
+  "classe": "Chasseur de sang",
+  "niveaux": [
+   3,
+   7,
+   11,
+   15,
+   18
+  ]
+ },
+ {
+  "id": "ordre_des_mutants",
+  "nom": "Ordre des mutants",
+  "classe": "Chasseur de sang",
+  "niveaux": [
+   3,
+   7,
+   11,
+   15,
+   18
+  ]
+ },
+ {
+  "id": "ordre_des_mutants_refonte",
+  "nom": "Ordre des mutants refonte",
+  "classe": "Chasseur de sang",
+  "niveaux": [
+   3,
+   7,
+   11,
+   18
+  ]
+ },
+ {
+  "id": "ordre_techno_chimiste",
+  "nom": "Ordre techno-chimiste",
+  "classe": "Chasseur de sang",
+  "niveaux": [
+   3,
+   7,
+   11,
+   15,
+   18
+  ]
+ },
+ {
+  "id": "parjure",
+  "nom": "Parjure",
+  "classe": "Paladin",
+  "niveaux": [
+   3,
+   7,
+   15,
+   20
+  ]
+ },
+ {
+  "id": "passeur",
+  "nom": "Passeur",
+  "classe": "Rôdeur",
+  "niveaux": [
+   3,
+   7,
+   11,
+   15
+  ]
+ },
+ {
+  "id": "phantome",
+  "nom": "Phantôme",
+  "classe": "Roublard",
+  "niveaux": [
+   3,
+   9,
+   13,
+   17
+  ]
+ },
+ {
+  "id": "philaxien",
+  "nom": "Philaxien",
+  "classe": "Guerrier",
+  "niveaux": [
+   3,
+   7,
+   10,
+   15,
+   18
+  ]
+ },
+ {
+  "id": "pisteur",
+  "nom": "Pisteur",
+  "classe": "Rôdeur",
+  "niveaux": [
+   3,
+   15
+  ]
+ },
+ {
+  "id": "pretre",
+  "nom": "Prêtre",
+  "classe": "Clerc",
+  "niveaux": [
+   1,
+   2,
+   6,
+   8,
+   17
+  ]
+ },
+ {
+  "id": "samourai",
+  "nom": "Samouraï",
+  "classe": "Guerrier",
+  "niveaux": [
+   3,
+   7,
+   10,
+   15,
+   18
+  ]
+ },
+ {
+  "id": "scribe",
+  "nom": "Scribe",
+  "classe": "Magicien",
+  "niveaux": [
+   2,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "seigneur_de_l_ombre",
+  "nom": "Seigneur de l'ombre",
+  "classe": "Occultiste",
+  "niveaux": [
+   1,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "serment_d_alienation",
+  "nom": "Serment d'aliénation",
+  "classe": "Paladin",
+  "niveaux": [
+   3,
+   7,
+   15,
+   20
+  ]
+ },
+ {
+  "id": "serment_d_heroisme",
+  "nom": "Serment d'héroïsme",
+  "classe": "Paladin",
+  "niveaux": [
+   3,
+   7,
+   15,
+   20
+  ]
+ },
+ {
+  "id": "serment_d_obedience",
+  "nom": "Serment d'obédience",
+  "classe": "Paladin",
+  "niveaux": [
+   3,
+   7,
+   15,
+   20
+  ]
+ },
+ {
+  "id": "serment_de_conquete",
+  "nom": "Serment de conquête",
+  "classe": "Paladin",
+  "niveaux": [
+   3,
+   7,
+   15,
+   20
+  ]
+ },
+ {
+  "id": "serment_de_devotion",
+  "nom": "Serment de dévotion",
+  "classe": "Paladin",
+  "niveaux": [
+   3,
+   7,
+   15,
+   20
+  ]
+ },
+ {
+  "id": "serment_de_gloire",
+  "nom": "Serment de gloire",
+  "classe": "Paladin",
+  "niveaux": [
+   3,
+   7,
+   15,
+   20
+  ]
+ },
+ {
+  "id": "serment_de_justice",
+  "nom": "Serment de justice",
+  "classe": "Paladin",
+  "niveaux": [
+   3,
+   7,
+   15,
+   20
+  ]
+ },
+ {
+  "id": "serment_de_la_mer_ouverte",
+  "nom": "Serment de la mer ouverte",
+  "classe": "Paladin",
+  "niveaux": [
+   3,
+   7,
+   15,
+   20
+  ]
+ },
+ {
+  "id": "serment_de_perfection",
+  "nom": "Serment de perfection",
+  "classe": "Paladin",
+  "niveaux": [
+   3,
+   7,
+   15,
+   20
+  ]
+ },
+ {
+  "id": "serment_de_piete",
+  "nom": "Serment de piété",
+  "classe": "Paladin",
+  "niveaux": [
+   3,
+   7,
+   15,
+   20
+  ]
+ },
+ {
+  "id": "serment_de_redemption",
+  "nom": "Serment de rédemption",
+  "classe": "Paladin",
+  "niveaux": [
+   3,
+   7,
+   15,
+   20
+  ]
+ },
+ {
+  "id": "serment_de_traitrise",
+  "nom": "Serment de traîtrise",
+  "classe": "Paladin",
+  "niveaux": [
+   3,
+   7,
+   15,
+   20
+  ]
+ },
+ {
+  "id": "serment_de_vengeance",
+  "nom": "Serment de vengeance",
+  "classe": "Paladin",
+  "niveaux": [
+   3,
+   7,
+   15,
+   20
+  ]
+ },
+ {
+  "id": "serment_des_anciens",
+  "nom": "Serment des anciens",
+  "classe": "Paladin",
+  "niveaux": [
+   3,
+   7,
+   15,
+   20
+  ]
+ },
+ {
+  "id": "serment_des_guetteurs",
+  "nom": "Serment des guetteurs",
+  "classe": "Paladin",
+  "niveaux": [
+   3,
+   7,
+   15,
+   20
+  ]
+ },
+ {
+  "id": "soldat_psi",
+  "nom": "Soldat psi",
+  "classe": "Guerrier",
+  "niveaux": [
+   3,
+   7,
+   10,
+   15,
+   18
+  ]
+ },
+ {
+  "id": "sorcelame",
+  "nom": "Sorcelame",
+  "classe": "Guerrier",
+  "niveaux": [
+   3,
+   7,
+   10,
+   15,
+   18
+  ]
+ },
+ {
+  "id": "sorcellerie_de_la_mer",
+  "nom": "Sorcellerie de la mer",
+  "classe": "Ensorceleur",
+  "niveaux": [
+   1,
+   6,
+   14,
+   18
+  ]
+ },
+ {
+  "id": "sorcellerie_de_la_pierre",
+  "nom": "Sorcellerie de la pierre",
+  "classe": "Ensorceleur",
+  "niveaux": [
+   1,
+   6,
+   14,
+   18
+  ]
+ },
+ {
+  "id": "sorcellerie_des_tempetes",
+  "nom": "Sorcellerie des tempêtes",
+  "classe": "Ensorceleur",
+  "niveaux": [
+   1,
+   6,
+   14,
+   18
+  ]
+ },
+ {
+  "id": "sorcellerie_du_phoenix",
+  "nom": "Sorcellerie du phoenix",
+  "classe": "Ensorceleur",
+  "niveaux": [
+   1,
+   6,
+   14,
+   18
+  ]
+ },
+ {
+  "id": "theurge",
+  "nom": "Théurge",
+  "classe": "Clerc",
+  "niveaux": [
+   1,
+   2,
+   6,
+   8,
+   17
+  ]
+ },
+ {
+  "id": "tireur_d_elite",
+  "nom": "Tireur d'élite",
+  "classe": "Guerrier",
+  "niveaux": [
+   3,
+   7,
+   10,
+   15,
+   18
+  ]
+ },
+ {
+  "id": "tradition_de_l_ame_de_cobalt",
+  "nom": "Tradition de l'âme de Cobalt",
+  "classe": "Moine",
+  "niveaux": [
+   3,
+   6,
+   11,
+   17
+  ]
+ },
+ {
+  "id": "transmutation",
+  "nom": "Transmutation",
+  "classe": "Magicien",
+  "niveaux": [
+   2,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "traqueur",
+  "nom": "Traqueur",
+  "classe": "Rôdeur",
+  "niveaux": [
+   3,
+   7,
+   11,
+   15
+  ]
+ },
+ {
+  "id": "traqueur_des_tenebres",
+  "nom": "Traqueur des ténèbres",
+  "classe": "Rôdeur",
+  "niveaux": [
+   3,
+   7,
+   11,
+   15
+  ]
+ },
+ {
+  "id": "tueur_de_monstres",
+  "nom": "Tueur de monstres",
+  "classe": "Rôdeur",
+  "niveaux": [
+   3,
+   7,
+   11,
+   15
+  ]
+ },
+ {
+  "id": "vagabond_feerique",
+  "nom": "Vagabond féérique",
+  "classe": "Rôdeur",
+  "niveaux": [
+   3,
+   7,
+   11,
+   15
+  ]
+ },
+ {
+  "id": "voie_de_l_acier",
+  "nom": "Voie de l'acier",
+  "classe": "Barbare",
+  "niveaux": [
+   3,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "voie_de_l_ame_sauvage",
+  "nom": "Voie de l'âme sauvage",
+  "classe": "Barbare",
+  "niveaux": [
+   3,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "voie_de_l_ame_solaire",
+  "nom": "Voie de l'âme solaire",
+  "classe": "Moine",
+  "niveaux": [
+   3,
+   6,
+   11,
+   17
+  ]
+ },
+ {
+  "id": "voie_de_l_astre_interieur",
+  "nom": "Voie de l'astre intérieur",
+  "classe": "Moine",
+  "niveaux": [
+   3,
+   6,
+   11,
+   17
+  ]
+ },
+ {
+  "id": "voie_de_l_illumination",
+  "nom": "Voie de l'illumination",
+  "classe": "Moine",
+  "niveaux": [
+   3,
+   6
+  ]
+ },
+ {
+  "id": "voie_de_l_ombre",
+  "nom": "Voie de l'ombre",
+  "classe": "Moine",
+  "niveaux": [
+   3,
+   6,
+   11,
+   17
+  ]
+ },
+ {
+  "id": "voie_de_la_bete",
+  "nom": "Voie de la bête",
+  "classe": "Barbare",
+  "niveaux": [
+   3,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "voie_de_la_faim_rassasiee",
+  "nom": "Voie de la faim rassasiée",
+  "classe": "Moine",
+  "niveaux": [
+   3,
+   6,
+   11,
+   17
+  ]
+ },
+ {
+  "id": "voie_de_la_magie_sauvage",
+  "nom": "Voie de la magie sauvage",
+  "classe": "Barbare",
+  "niveaux": [
+   3,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "voie_de_la_misericorde",
+  "nom": "Voie de la miséricorde",
+  "classe": "Moine",
+  "niveaux": [
+   3,
+   6,
+   11,
+   17
+  ]
+ },
+ {
+  "id": "voie_de_la_paume",
+  "nom": "Voie de la paume",
+  "classe": "Moine",
+  "niveaux": [
+   3,
+   6,
+   11,
+   17
+  ]
+ },
+ {
+  "id": "voie_de_la_souplesse",
+  "nom": "Voie de la souplesse",
+  "classe": "Moine",
+  "niveaux": [
+   3,
+   6,
+   11,
+   17
+  ]
+ },
+ {
+  "id": "voie_des_cinq_animaux",
+  "nom": "Voie des cinq animaux",
+  "classe": "Moine",
+  "niveaux": [
+   3,
+   6,
+   11,
+   17
+  ]
+ },
+ {
+  "id": "voie_des_esprits",
+  "nom": "Voie des esprits",
+  "classe": "Barbare",
+  "niveaux": [
+   3,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "voie_des_fleurs",
+  "nom": "Voie des fleurs",
+  "classe": "Moine",
+  "niveaux": [
+   3,
+   6,
+   11,
+   17
+  ]
+ },
+ {
+  "id": "voie_des_glaces",
+  "nom": "Voie des glaces",
+  "classe": "Barbare",
+  "niveaux": [
+   3,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "voie_des_hurlements",
+  "nom": "Voie des hurlements",
+  "classe": "Barbare",
+  "niveaux": [
+   3,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "voie_des_quatre_elements",
+  "nom": "Voie des quatre éléments",
+  "classe": "Moine",
+  "niveaux": [
+   3
+  ]
+ },
+ {
+  "id": "voie_des_steppes",
+  "nom": "Voie des steppes",
+  "classe": "Barbare",
+  "niveaux": [
+   3,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "voie_du_berserker",
+  "nom": "Voie du Berserker",
+  "classe": "Barbare",
+  "niveaux": [
+   3,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "voie_du_dragon_ascendant",
+  "nom": "Voie du dragon ascendant",
+  "classe": "Moine",
+  "niveaux": [
+   3,
+   6,
+   11,
+   17
+  ]
+ },
+ {
+  "id": "voie_du_gardien_ancestral",
+  "nom": "Voie du gardien ancestral",
+  "classe": "Barbare",
+  "niveaux": [
+   3,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "voie_du_guerrier_totem",
+  "nom": "Voie du guerrier totem",
+  "classe": "Barbare",
+  "niveaux": [
+   3,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "voie_du_heraut",
+  "nom": "Voie du héraut",
+  "classe": "Barbare",
+  "niveaux": [
+   3,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "voie_du_heraut_des_tempetes",
+  "nom": "Voie du héraut des tempêtes",
+  "classe": "Barbare",
+  "niveaux": [
+   3,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "voie_du_kensei",
+  "nom": "Voie du Kensei",
+  "classe": "Moine",
+  "niveaux": [
+   3,
+   6,
+   11,
+   17
+  ]
+ },
+ {
+  "id": "voie_du_maitre_ivre",
+  "nom": "Voie du maître ivre",
+  "classe": "Moine",
+  "niveaux": [
+   3,
+   6,
+   11,
+   17
+  ]
+ },
+ {
+  "id": "voie_du_mastodonte",
+  "nom": "Voie du mastodonte",
+  "classe": "Barbare",
+  "niveaux": [
+   3,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "voie_du_zelote",
+  "nom": "Voie du zélote",
+  "classe": "Barbare",
+  "niveaux": [
+   3,
+   6,
+   10,
+   14
+  ]
+ },
+ {
+  "id": "voleur",
+  "nom": "Voleur",
+  "classe": "Roublard",
+  "niveaux": [
+   3,
+   9,
+   13,
+   17
+  ]
+ }
+]

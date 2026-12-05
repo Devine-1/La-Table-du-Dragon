@@ -1,0 +1,67 @@
+{
+  "id": "hiboulin",
+  "nom": "Hiboulin",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Distants cousins des hiboux géants, les hiboulins, ou homme-hibou, prennent diverses formes qui peuvent varier de la petite boule de duvet à la majestueuse créature aux ailes d'une envergure imposante. Les hiboulins disposent de bras et de jambes comme les autres humanoïdes. Ils sont également dotés d'ailes qui s'étendent depuis le haut de leur dos. Comme ils ont un lien ancestral avec la Féerie, les hiboulins peuvent percevoir, de manière innée, la magie qui les entoure."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Comme les hiboux, les hiboulins portent des plumes qui demeurent silencieuses lorsqu'ils se déplacent, au sol comme en vol, ce qui leur permet de se faufiler pour surprendre quelqu'un. Votre personnage hiboulin pourrait être nocturne ou simplement préférer se lever tard, incarnant ainsi l'expression commune « oiseau de nuit »."
+    }
+  ],
+  "augmentation_caracteristiques": null,
+  "age": null,
+  "alignement": null,
+  "taille": "Votre taille est Moyenne (M) ou Petite (P). Vous choisissez cette taille à la création.",
+  "vitesse": "Votre vitesse de base est de 9 mètres.",
+  "langues": null,
+  "type_creature": "Vous êtes un humanoïde.",
+  "traits": [
+    {
+      "id": "vision-dans-le-noir",
+      "ordre": 1,
+      "titre": "Vision dans le noir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez voir à 27 mètres dans une lumière faible comme vous verriez avec une lumière vive, et dans les ténèbres comme vous verriez avec une lumière faible. Dans les ténèbres, vous ne discernez pas les couleurs, uniquement des nuances de gris."
+        }
+      ]
+    },
+    {
+      "id": "perception-de-la-magie",
+      "ordre": 2,
+      "titre": "Perception de la magie",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vos sens aiguisés se concentrent pour voir la présence de magie. Vous obtenez la capacité de lancer le sort détection de la magie, mais seulement en rituel. Votre caractéristique d'incantation pour ces sorts est au choix l'Intelligence, la Sagesse ou le Charisme. Vous pouvez également lancer ce sort si vous disposez d'un emplacement de sort."
+        }
+      ]
+    },
+    {
+      "id": "vol-agile",
+      "ordre": 3,
+      "titre": "Vol agile",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Grâce à vos ailes, vous êtes doté d'une vitesse de vol égale à votre vitesse de base. Lorsque vous tombez, vous pouvez utiliser votre réaction pour tenter un jet de sauvegarde de Dextérité (DD 10). En cas de réussite, vous cessez de tomber et vous volez sur place jusqu'au début de votre prochain tour."
+        }
+      ]
+    },
+    {
+      "id": "plumage-silencieux",
+      "ordre": 4,
+      "titre": "Plumage silencieux",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous maîtrisez la compétence Discrétion."
+        }
+      ]
+    }
+  ]
+}

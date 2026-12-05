@@ -1,0 +1,1262 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Le Bazar d'Adhraal</title>
+    <style>
+      @font-face {
+        font-family: "Cinzel Deco";
+        src: url("Asset/Font/CinzelDecorative-Bold.ttf");
+        font-weight: 700;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "IM Fell";
+        src: url("Asset/Font/IMFellEnglish-Regular.ttf");
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "IM Fell";
+        src: url("Asset/Font/IMFellEnglish-Italic.ttf");
+        font-style: italic;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "Cormorant";
+        src: url("Asset/Font/CormorantGaramond-Regular.ttf");
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "Medieval";
+        src: url("Asset/Font/MedievalSharp-Regular.ttf");
+        font-display: swap;
+      }
+      :root {
+        --ink: #2a1a10;
+        --soft: #5b4331;
+        --blood: #5e1914;
+        --blood-d: #3d0f0b;
+        --gold: #9c7a1e;
+        --gold-l: #c9a227;
+        --parch: rgba(246, 234, 208, 0.88);
+        --solid: #f4e7c8;
+        --line: rgba(94, 25, 20, 0.28);
+        --title: "Cinzel Deco", Georgia, serif;
+        --name: "IM Fell", Georgia, serif;
+        --body: "Cormorant", Georgia, serif;
+        --label: "Medieval", Georgia, serif;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+      }
+      body {
+        background: #e8d6ac url("Asset/image/Fond-DND.jpg") center/cover fixed;
+        color: var(--ink);
+        font: 18px/1.45 var(--body);
+        overflow: hidden;
+      }
+      button,
+      input,
+      select,
+      textarea {
+        font: inherit;
+        color: inherit;
+      }
+      button {
+        cursor: pointer;
+      }
+      :focus-visible {
+        outline: 2px solid var(--blood);
+        outline-offset: 2px;
+      }
+      .app {
+        display: grid;
+        grid-template-rows: auto minmax(0, 1fr) auto;
+        height: 100dvh;
+      }
+      header.bar {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        padding: 10px 18px;
+        background: linear-gradient(180deg, var(--blood), var(--blood-d));
+        color: #f6ead0;
+        box-shadow: 0 2px 10px #0006;
+        border-bottom: 2px solid var(--gold-l);
+      }
+      h1 {
+        font: 700 clamp(1.1rem, 2.2vw, 1.65rem) var(--title);
+        margin: 0;
+        white-space: nowrap;
+        letter-spacing: 0.03em;
+      }
+      .bar p {
+        margin: 0;
+        flex: 1;
+        font: 0.85rem var(--label);
+        opacity: 0.8;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .btn {
+        min-height: 40px;
+        padding: 4px 13px;
+        border: 1px solid var(--blood);
+        border-radius: 8px;
+        background: transparent;
+        font: 0.9rem var(--label);
+      }
+      .btn:hover {
+        background: #5e19141a;
+      }
+      .btn.primary {
+        background: var(--blood);
+        color: #f6ead0;
+      }
+      .btn.primary:hover {
+        background: var(--blood-d);
+      }
+      .bar .btn {
+        border-color: #f6ead099;
+        color: #f6ead0;
+      }
+      .headerbtn {
+        display: none;
+      }
+      #count {
+        font: 0.9rem var(--label);
+        white-space: nowrap;
+      }
+      main {
+        display: grid;
+        grid-template-columns: 290px minmax(300px, 390px) 1fr;
+        gap: 14px;
+        padding: 14px;
+        min-height: 0;
+        position: relative;
+      }
+      .pane {
+        min-height: 0;
+        overflow: auto;
+        overscroll-behavior: contain;
+        background: var(--parch);
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        box-shadow:
+          0 2px 10px #3c1e0a33,
+          inset 0 0 40px #966e321f;
+      }
+      #filters {
+        padding: 14px;
+      }
+      .fg {
+        margin-bottom: 15px;
+      }
+      .fg > label,
+      .lbl {
+        display: block;
+        font: 0.95rem var(--label);
+        color: var(--blood);
+        margin-bottom: 6px;
+      }
+      #q,
+      select,
+      .field input,
+      .field select,
+      .field textarea {
+        width: 100%;
+        min-height: 40px;
+        padding: 5px 10px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: #fffcf0e8;
+      }
+      .chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+      .chip {
+        min-height: 36px;
+        padding: 3px 11px;
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        background: #fffcf0b3;
+        font: 1rem var(--name);
+      }
+      .chip[aria-pressed="true"] {
+        background: var(--blood);
+        border-color: var(--blood);
+        color: #f6ead0;
+      }
+      .deep {
+        display: flex;
+        gap: 7px;
+        align-items: center;
+        margin-top: 7px;
+        color: var(--soft);
+        font-size: 0.95rem;
+      }
+      .deep input {
+        width: 18px;
+        height: 18px;
+        accent-color: var(--blood);
+      }
+      .reset {
+        width: 100%;
+      }
+      .grp {
+        position: sticky;
+        top: 0;
+        z-index: 2;
+        padding: 6px 14px;
+        background: #5e1914eb;
+        color: #f6ead0;
+        font: 0.9rem var(--title);
+        letter-spacing: 0.05em;
+      }
+      .rowitem {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        width: 100%;
+        min-height: 58px;
+        padding: 8px 14px;
+        border: 0;
+        border-bottom: 1px solid #5e191423;
+        background: transparent;
+        text-align: left;
+      }
+      .rowitem:hover {
+        background: #c9a2272e;
+      }
+      .rowitem[aria-current="true"] {
+        background: #5e191424;
+        box-shadow: inset 4px 0 var(--blood);
+      }
+      .seal {
+        flex: none;
+        width: 34px;
+        height: 34px;
+        border-radius: 50%;
+        display: grid;
+        place-items: center;
+        background: var(--blood);
+        color: #f6ead0;
+        font: 0.85rem var(--title);
+        box-shadow: inset 0 0 0 2px #c9a227b3;
+      }
+      .rtxt {
+        flex: 1;
+        min-width: 0;
+      }
+      .rname {
+        display: block;
+        font: 1.12rem var(--name);
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .rmeta {
+        display: block;
+        font: 0.9rem var(--body);
+        color: var(--soft);
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .empty {
+        padding: 30px 18px;
+        text-align: center;
+        color: var(--soft);
+        font: 1.15rem var(--name);
+      }
+      #detail {
+        padding: 18px;
+        background: transparent;
+        border: 0;
+        box-shadow: none;
+        overflow: auto;
+      }
+      .sheet {
+        max-width: 820px;
+        margin: 0 auto;
+        padding: 26px 34px 30px;
+        background: var(--solid);
+        border: 1px solid var(--blood);
+        border-radius: 6px;
+        box-shadow:
+          0 4px 18px #3c1e0a47,
+          inset 0 0 60px #966e322e;
+        position: relative;
+      }
+      .sheet:before {
+        content: "";
+        position: absolute;
+        inset: 7px;
+        border: 1px solid var(--gold);
+        border-radius: 3px;
+        pointer-events: none;
+      }
+      .sheet h2 {
+        font: 700 clamp(1.5rem, 2.6vw, 2.2rem)/1.15 var(--title);
+        color: var(--blood);
+        text-align: center;
+        margin: 6px 0 2px;
+      }
+      .en {
+        text-align: center;
+        color: var(--soft);
+        font: 1rem var(--label);
+        margin: 0;
+      }
+      .sub {
+        text-align: center;
+        font: italic 1.15rem var(--name);
+        margin: 8px 0;
+      }
+      .orn {
+        height: 18px;
+        margin: 12px 0;
+        position: relative;
+      }
+      .orn:before {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 50%;
+        height: 1px;
+        background: linear-gradient(
+          90deg,
+          transparent,
+          var(--gold),
+          transparent
+        );
+      }
+      .orn:after {
+        content: "";
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        width: 9px;
+        height: 9px;
+        background: var(--blood);
+        transform: translate(-50%, -50%) rotate(45deg);
+        box-shadow: 0 0 0 3px var(--solid);
+      }
+      .stats {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px 24px;
+      }
+      .stat .k {
+        font: 0.9rem var(--label);
+        color: var(--blood);
+      }
+      .stat .v {
+        font: 1.15rem/1.3 var(--name);
+        overflow-wrap: anywhere;
+      }
+      .wide {
+        grid-column: 1/-1;
+      }
+      .body p {
+        font: 1.22rem/1.5 var(--body);
+        margin: 0 0 0.75em;
+        white-space: pre-wrap;
+      }
+      .tagrow {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 7px;
+        margin: 10px 0;
+      }
+      .tag {
+        border: 1px solid var(--blood);
+        border-radius: 14px;
+        padding: 2px 11px;
+        font: 1rem var(--name);
+      }
+      .src {
+        text-align: right;
+        margin-top: 16px;
+        color: var(--soft);
+        font: italic 0.95rem var(--name);
+      }
+      .note {
+        margin-top: 14px;
+        padding: 10px 14px;
+        border-left: 3px solid var(--gold);
+        background: #c9a2271f;
+        font: 1rem/1.5 var(--label);
+        white-space: pre-wrap;
+      }
+      .pact {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+        margin-top: 16px;
+      }
+      .welcome {
+        margin: 12vh auto 0;
+        max-width: 450px;
+        text-align: center;
+        color: var(--soft);
+        font: 1.2rem/1.7 var(--name);
+      }
+      .welcome strong {
+        display: block;
+        color: var(--blood);
+        font: 2rem var(--title);
+        margin-bottom: 10px;
+      }
+      dialog {
+        max-width: 850px;
+        width: 94vw;
+        max-height: 90vh;
+        overflow: auto;
+        background: var(--solid);
+        border: 2px solid var(--gold);
+        border-radius: 10px;
+        color: var(--ink);
+        font: 18px var(--body);
+      }
+      dialog::backdrop {
+        background: #1e0f05a6;
+      }
+      dialog h2 {
+        font: 1.4rem var(--title);
+        color: var(--blood);
+        margin-top: 0;
+      }
+      .fgrid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+        gap: 10px;
+      }
+      .field {
+        display: block;
+        font: 0.9rem var(--label);
+        color: var(--blood);
+      }
+      .field input,
+      .field select,
+      .field textarea {
+        display: block;
+        margin-top: 3px;
+        font: 1rem var(--body);
+        color: var(--ink);
+      }
+      .field textarea {
+        min-height: 95px;
+        resize: vertical;
+      }
+      .checks {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin: 8px 0;
+      }
+      .checks label {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+      }
+      #boot {
+        position: fixed;
+        inset: 0;
+        z-index: 50;
+        display: grid;
+        place-items: center;
+        background: #e8d6acee;
+        padding: 20px;
+      }
+      .bootbox {
+        max-width: 540px;
+        background: var(--solid);
+        border: 1px solid var(--blood);
+        border-radius: 8px;
+        padding: 24px;
+        text-align: center;
+        box-shadow: 0 6px 24px #0005;
+      }
+      .bootbox h3 {
+        font: 1.3rem var(--title);
+        color: var(--blood);
+      }
+      .scrim {
+        display: none;
+        position: fixed;
+        inset: 0;
+        background: #1e0f0573;
+        z-index: 20;
+      }
+      @media (max-width: 1179px) {
+        main {
+          grid-template-columns: minmax(300px, 380px) 1fr;
+        }
+        .bar p {
+          display: none;
+        }
+        .headerbtn {
+          display: inline-flex;
+        }
+        #filters {
+          position: fixed;
+          z-index: 30;
+          left: 0;
+          top: 0;
+          bottom: 0;
+          width: min(340px, 88vw);
+          border-radius: 0 12px 12px 0;
+          transform: translateX(-102%);
+          transition: transform 0.22s;
+          background: var(--solid);
+        }
+        body.fopen #filters {
+          transform: none;
+        }
+        body.fopen .scrim {
+          display: block;
+        }
+      }
+      @media (max-width: 759px) {
+        main {
+          grid-template-columns: 1fr;
+        }
+        #detail {
+          position: fixed;
+          z-index: 25;
+          inset: 0;
+          background: var(--solid);
+          transform: translateX(102%);
+          transition: transform 0.22s;
+          padding: 10px;
+        }
+        body.dopen #detail {
+          transform: none;
+        }
+        .sheet {
+          padding: 20px 18px 24px;
+        }
+        .stats {
+          grid-template-columns: 1fr;
+        }
+        header.bar {
+          gap: 8px;
+          padding: 8px;
+        }
+        h1 {
+          font-size: 1rem;
+        }
+        .actions {
+          gap: 5px;
+        }
+        .actions .btn {
+          font-size: 0.75rem;
+          padding: 3px 7px;
+          min-height: 36px;
+        }
+        #count {
+          display: none;
+        }
+      }
+      header.top .hr {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        gap: 6px;
+      }
+      header.top .hr .btn {
+        min-height: 34px;
+        padding: 2px 11px;
+        font-size: 0.85rem;
+        white-space: nowrap;
+        background: var(--solid);
+        color: var(--ink);
+        border: 1px solid var(--gold-l);
+      }
+      header.top .hr .btn:hover {
+        background: #fff3d2;
+      }
+      header.top .hr .btn.primary {
+        background: var(--blood);
+        color: #f6ead0;
+      }
+      header.top .hr .btn.primary:hover {
+        background: var(--blood-d);
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * {
+          transition: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="app">
+      <header class="top">
+        <div class="hl" id="hnav"></div>
+        <div class="ht" id="hct"></div>
+        <div class="hr">
+          <button class="btn headerbtn" id="ftog" type="button">Filtres</button>
+          <button class="btn primary" id="bnew" type="button">✚ Créer</button>
+          <button class="btn" id="bman" type="button">Mes objets</button>
+        </div>
+      </header>
+      <main>
+        <aside class="pane" id="filters" aria-label="Filtres"></aside>
+        <section class="pane" id="list" aria-label="Liste des objets"></section>
+        <article class="pane" id="detail" aria-live="polite"></article>
+      </main>
+    </div>
+    <div class="scrim" id="scrim"></div>
+    <div id="boot">
+      <div class="bootbox">
+        <h3>Ouverture du bazar…</h3>
+        <p>Chargement des objets magiques.</p>
+      </div>
+    </div>
+    <script src="Asset/JS/entete.js"></script>
+    <script>
+      "use strict";
+      window.addEventListener("load", () => {
+        const t = document.querySelector("#hct");
+        if (t && !t.textContent.trim()) t.textContent = document.title;
+      });
+      const DATA_URL = "Asset/DATA/Grimoire/objets_magiques_dnd.json";
+      const CATEGORIES = [
+        "Anneau",
+        "Arme",
+        "Armure",
+        "Baguette",
+        "Bâton",
+        "Objet merveilleux",
+        "Parchemin",
+        "Sceptre",
+      ];
+      const RARETES = [
+        "Commun",
+        "Peu courant",
+        "Rare",
+        "Très rare",
+        "Légendaire",
+        "Artefact",
+      ];
+      const $ = (s) => document.querySelector(s);
+      const esc = (s) =>
+        String(s ?? "").replace(
+          /[&<>"']/g,
+          (c) =>
+            ({
+              "&": "&amp;",
+              "<": "&lt;",
+              ">": "&gt;",
+              '"': "&quot;",
+              "'": "&#39;",
+            })[c],
+        );
+      const norm = (s) =>
+        String(s ?? "")
+          .normalize("NFD")
+          .replace(/[\u0300-\u036f]/g, "")
+          .toLowerCase()
+          .trim();
+      const uid = () =>
+        "obj-" +
+        Date.now().toString(36) +
+        "-" +
+        Math.random().toString(36).slice(2, 7);
+      const storeKey = "grimoire_objets_perso_v1";
+      const getPerso = () => {
+        try {
+          return JSON.parse(localStorage.getItem(storeKey) || "[]");
+        } catch {
+          return [];
+        }
+      };
+      const setPerso = (a) => localStorage.setItem(storeKey, JSON.stringify(a));
+      const S = {
+        official: [],
+        all: [],
+        view: [],
+        selected: null,
+        q: "",
+        deep: false,
+        cats: new Set(),
+        rarities: new Set(),
+        attune: "",
+        special: new Set(),
+        source: "",
+        sort: "nom",
+      };
+      const consumableTypes = new Set(["Parchemin"]); // Les consommables explicitement marqués le sont aussi.
+      function isConsumable(o) {
+        return o.consommable === true;
+      }
+      function itemName(o) {
+        return o.nom || "Objet sans nom";
+      }
+      function rebuild() {
+        S.all = [
+          ...S.official.map((o, i) => ({
+            ...o,
+            _id: "off-" + i,
+            _perso: false,
+          })),
+          ...getPerso().map((o) => ({ ...o, _id: o.uid, _perso: true })),
+        ];
+      }
+      async function load() {
+        try {
+          const r = await fetch(DATA_URL, { cache: "no-cache" });
+          if (!r.ok) throw Error("HTTP " + r.status);
+          const j = await r.json();
+          if (!j || !Array.isArray(j.items))
+            throw Error(
+              "Le JSON doit contenir une propriété « items » sous forme de liste.",
+            );
+          S.official = j.items;
+          rebuild();
+          buildFilters();
+          bind();
+          apply();
+          showDetail(null);
+          $("#boot").remove();
+        } catch (e) {
+          $("#boot").innerHTML =
+            `<div class="bootbox"><h3>Base de données introuvable</h3><p>Le fichier JSON n'a pas pu être chargé :</p><p><b>${esc(DATA_URL)}</b></p><p>${esc(e.message)}. Ouvre cette page depuis un serveur local ou GitHub Pages, ou charge le JSON ci-dessous.</p><input type="file" id="fallback" accept=".json,application/json"></div>`;
+          $("#fallback").onchange = async (e) => {
+            try {
+              const j = JSON.parse(await e.target.files[0].text());
+              if (!Array.isArray(j.items)) throw Error("Format JSON incorrect");
+              S.official = j.items;
+              rebuild();
+              buildFilters();
+              bind();
+              apply();
+              showDetail(null);
+              $("#boot").remove();
+            } catch (x) {
+              alert(x.message);
+            }
+          };
+        }
+      }
+      function chip(k, v, t) {
+        return `<button type="button" class="chip" data-k="${k}" data-v="${esc(v)}" aria-pressed="false">${esc(t)}</button>`;
+      }
+      function buildFilters() {
+        const sources = [
+          ...new Set(S.all.map((o) => o.source).filter(Boolean)),
+        ].sort((a, b) => a.localeCompare(b, "fr"));
+        $("#filters").innerHTML = `
+ <div class="fg"><label for="q">Rechercher</label><input id="q" type="search" placeholder="Nom de l'objet…" autocomplete="off"><label class="deep"><input type="checkbox" id="deep"> Chercher aussi dans la description</label></div>
+ <div class="fg"><span class="lbl">Catégorie</span><div class="chips">${CATEGORIES.map((x) => chip("cat", x, x)).join("")}</div></div>
+ <div class="fg"><span class="lbl">Rareté</span><div class="chips">${RARETES.map((x) => chip("rarity", x, x)).join("")}</div></div>
+ <div class="fg"><span class="lbl">Harmonisation</span><div class="chips">${chip("attune", "oui", "Requise")}${chip("attune", "non", "Non requise")}</div></div>
+ <div class="fg"><span class="lbl">Particularités</span><div class="chips">${chip("special", "maudit", "Maudit")}${chip("special", "intelligent", "Intelligent")}${chip("special", "charges", "Charges")}${chip("special", "consommable", "Consommable")}</div></div>
+ <div class="fg"><label for="src">Source principale</label><select id="src"><option value="">Toutes les sources</option>${sources.map((x) => `<option value="${esc(x)}">${esc(x)}</option>`).join("")}</select></div>
+ <div class="fg"><label for="sort">Trier par</label><select id="sort"><option value="nom">Nom (A → Z)</option><option value="categorie">Catégorie</option><option value="rarete">Rareté</option></select></div>
+ <button type="button" class="btn reset" id="reset">Réinitialiser les filtres</button>`;
+      }
+      function bind() {
+        $("#filters").addEventListener("click", (e) => {
+          const b = e.target.closest(".chip");
+          if (!b) return;
+          const { k, v } = b.dataset;
+          if (k === "attune") {
+            S.attune = S.attune === v ? "" : v;
+            $("#filters")
+              .querySelectorAll('[data-k="attune"]')
+              .forEach((x) =>
+                x.setAttribute(
+                  "aria-pressed",
+                  String(x === b && S.attune === v),
+                ),
+              );
+          } else {
+            const set =
+              k === "cat" ? S.cats : k === "rarity" ? S.rarities : S.special;
+            set.has(v) ? set.delete(v) : set.add(v);
+            b.setAttribute("aria-pressed", String(set.has(v)));
+          }
+          apply();
+        });
+        $("#q").addEventListener("input", (e) => {
+          S.q = e.target.value;
+          apply();
+        });
+        $("#q").addEventListener("keydown", (e) => {
+          if (e.key === "Enter" && S.view[0]) select(S.view[0]._id);
+          if (e.key === "Escape") {
+            e.target.value = "";
+            S.q = "";
+            apply();
+          }
+        });
+        $("#deep").onchange = (e) => {
+          S.deep = e.target.checked;
+          apply();
+        };
+        $("#src").onchange = (e) => {
+          S.source = e.target.value;
+          apply();
+        };
+        $("#sort").onchange = (e) => {
+          S.sort = e.target.value;
+          apply();
+        };
+        $("#reset").onclick = reset;
+        $("#list").addEventListener("click", (e) => {
+          const b = e.target.closest(".rowitem");
+          if (b) select(b.dataset.id, true);
+        });
+        $("#detail").addEventListener("click", (e) => {
+          const nav = e.target.closest("[data-nav]");
+          if (nav) {
+            if (nav.dataset.nav === "back")
+              document.body.classList.remove("dopen");
+            else step(+nav.dataset.nav);
+            return;
+          }
+          const act = e.target.closest("[data-act]");
+          if (act) detailAction(act.dataset.act);
+        });
+        $("#ftog").onclick = () => document.body.classList.toggle("fopen");
+        $("#scrim").onclick = () => document.body.classList.remove("fopen");
+        $("#bnew").onclick = () => form(null);
+        $("#bman").onclick = manager;
+        document.addEventListener("keydown", (e) => {
+          const typing = /INPUT|SELECT|TEXTAREA/.test(
+            document.activeElement.tagName,
+          );
+          if (e.key === "/" && !typing) {
+            e.preventDefault();
+            document.body.classList.add("fopen");
+            $("#q").focus();
+          } else if (
+            !typing &&
+            (e.key === "ArrowDown" || e.key === "ArrowUp")
+          ) {
+            e.preventDefault();
+            step(e.key === "ArrowDown" ? 1 : -1);
+          } else if (e.key === "Escape")
+            document.body.classList.remove("fopen", "dopen");
+        });
+      }
+      function reset() {
+        Object.assign(S, { q: "", deep: false, attune: "", source: "" });
+        S.cats.clear();
+        S.rarities.clear();
+        S.special.clear();
+        $("#q").value = "";
+        $("#deep").checked = false;
+        $("#src").value = "";
+        document
+          .querySelectorAll(".chip")
+          .forEach((b) => b.setAttribute("aria-pressed", "false"));
+        apply();
+      }
+      const rarityOrder = Object.fromEntries(RARETES.map((x, i) => [x, i]));
+      function apply() {
+        const q = norm(S.q);
+        S.view = S.all.filter((o) => {
+          const text = norm(
+            [o.nom, o.nom_en, o.sous_categorie, o.description].join(" "),
+          );
+          return (
+            (!q ||
+              norm([o.nom, o.nom_en].join(" ")).includes(q) ||
+              (S.deep && text.includes(q))) &&
+            (!S.cats.size || S.cats.has(o.categorie)) &&
+            (!S.rarities.size || S.rarities.has(o.rarete)) &&
+            (!S.attune ||
+              (S.attune === "oui" ? !!o.harmonisation : !o.harmonisation)) &&
+            (!S.source || o.source === S.source) &&
+            (!S.special.size ||
+              [...S.special].every((k) =>
+                k === "charges"
+                  ? Number(o.charges_max) > 0
+                  : k === "consommable"
+                    ? isConsumable(o)
+                    : !!o[k],
+              ))
+          );
+        });
+        S.view.sort((a, b) =>
+          S.sort === "categorie"
+            ? (a.categorie || "").localeCompare(b.categorie || "", "fr") ||
+              itemName(a).localeCompare(itemName(b), "fr")
+            : S.sort === "rarete"
+              ? (rarityOrder[a.rarete] ?? 99) - (rarityOrder[b.rarete] ?? 99) ||
+                itemName(a).localeCompare(itemName(b), "fr")
+              : itemName(a).localeCompare(itemName(b), "fr"),
+        );
+        renderList();
+        $("#list").setAttribute(
+          "aria-label",
+          "Liste des objets : " + S.view.length + " sur " + S.all.length,
+        );
+      }
+      function renderList() {
+        if (!S.view.length) {
+          $("#list").innerHTML =
+            '<div class="empty">Aucun objet ne correspond aux filtres.</div>';
+          return;
+        }
+        let last = "",
+          html = "";
+        for (const o of S.view) {
+          const group =
+            S.sort === "categorie"
+              ? o.categorie || "Sans catégorie"
+              : S.sort === "rarete"
+                ? o.rarete || "Rareté inconnue"
+                : (itemName(o)[0] || "#").toLocaleUpperCase("fr");
+          if (group !== last) {
+            last = group;
+            html += `<div class="grp">${esc(group)}</div>`;
+          }
+          const tags = [
+            o.maudit ? "Maudit" : "",
+            isConsumable(o) ? "Consommable" : "",
+          ]
+            .filter(Boolean)
+            .join(" · ");
+          html += `<button type="button" class="rowitem" data-id="${esc(o._id)}" ${S.selected === o._id ? 'aria-current="true"' : ""}><span class="seal">${esc((o.categorie || "Objet").slice(0, 1))}</span><span class="rtxt"><span class="rname">${esc(itemName(o))}</span><span class="rmeta">${esc([o.categorie, o.rarete, tags].filter(Boolean).join(" · "))}</span></span></button>`;
+        }
+        $("#list").innerHTML = html;
+      }
+      function select(id) {
+        S.selected = id;
+        document
+          .querySelectorAll(".rowitem[aria-current]")
+          .forEach((x) => x.removeAttribute("aria-current"));
+        const r = [...document.querySelectorAll(".rowitem")].find(
+          (x) => x.dataset.id === id,
+        );
+        if (r) {
+          r.setAttribute("aria-current", "true");
+          const L = $("#list");
+          if (r.offsetTop < L.scrollTop) L.scrollTop = r.offsetTop;
+          else if (r.offsetTop + r.offsetHeight > L.scrollTop + L.clientHeight)
+            L.scrollTop = r.offsetTop + r.offsetHeight - L.clientHeight;
+        }
+        showDetail(S.all.find((o) => o._id === id));
+        if (matchMedia("(max-width:759px)").matches)
+          document.body.classList.add("dopen");
+        $("#detail").scrollTop = 0;
+      }
+      function step(d) {
+        if (!S.view.length) return;
+        const i = S.view.findIndex((o) => o._id === S.selected);
+        select(
+          S.view[
+            Math.max(
+              0,
+              Math.min(
+                S.view.length - 1,
+                i < 0 ? (d > 0 ? 0 : S.view.length - 1) : i + d,
+              ),
+            )
+          ]._id,
+        );
+      }
+      function stat(k, v, wide = false) {
+        return v !== undefined && v !== null && v !== ""
+          ? `<div class="stat ${wide ? "wide" : ""}"><div class="k">${k}</div><div class="v">${esc(v)}</div></div>`
+          : "";
+      }
+      function showDetail(o) {
+        if (!o) {
+          $("#detail").innerHTML =
+            '<div class="welcome"><strong>Bazar</strong>Choisis un objet magique dans la liste pour consulter sa fiche.<br>Tu peux aussi créer tes propres objets ou importer une base JSON.</div>';
+          return;
+        }
+        const att = o.harmonisation
+          ? typeof o.harmonisation === "string"
+            ? o.harmonisation
+            : "Requise"
+          : "Non requise";
+        const desc = Array.isArray(o.description)
+          ? o.description
+          : [o.description || ""];
+        const specific = [];
+        if (o.bonus_attaque !== undefined && o.bonus_attaque !== "")
+          specific.push(
+            stat("Bonus à l’attaque et aux dégâts", o.bonus_attaque),
+          );
+        if (o.proprietes) specific.push(stat("Propriétés", o.proprietes));
+        if (o.type_armure) specific.push(stat("Type d’armure", o.type_armure));
+        if (o.bonus_ca !== undefined && o.bonus_ca !== "")
+          specific.push(stat("Bonus à la CA", o.bonus_ca));
+        if (o.charges_max) specific.push(stat("Charges", o.charges_max));
+        if (o.recuperation)
+          specific.push(stat("Récupération des charges", o.recuperation));
+        if (o.effets) specific.push(stat("Effets / sorts", o.effets, true));
+        if (o.sort_contenu) specific.push(stat("Sort contenu", o.sort_contenu));
+        if (o.niveau_sort !== undefined && o.niveau_sort !== "")
+          specific.push(stat("Niveau du sort", o.niveau_sort));
+        if (o.conditions_utilisation)
+          specific.push(
+            stat("Conditions d’utilisation", o.conditions_utilisation, true),
+          );
+        $("#detail").innerHTML = `<div class="sheet">
+ <div class="pact" style="margin-top:0"><button class="btn" data-nav="back" type="button">← Liste</button><button class="btn" data-nav="-1" type="button">◀</button><button class="btn" data-nav="1" type="button">▶</button></div>
+ ${o._perso ? '<div class="tagrow"><span class="tag">Objet personnalisé</span></div>' : ""}
+ <h2>${esc(itemName(o))}</h2>${o.nom_en ? `<p class="en">${esc(o.nom_en)}</p>` : ""}
+ <p class="sub">${esc([o.categorie, o.sous_categorie].filter(Boolean).join(" · "))}</p>
+ <div class="tagrow">${o.rarete ? `<span class="tag">${esc(o.rarete)}</span>` : ""}${o.maudit ? '<span class="tag">Maudit</span>' : ""}${o.intelligent ? '<span class="tag">Intelligent</span>' : ""}${isConsumable(o) ? '<span class="tag">Consommable</span>' : ""}</div>
+ <div class="orn"></div><div class="stats">
+ ${stat("Harmonisation", att)}${stat("Prix", o.prix_po !== undefined && o.prix_po !== "" ? o.prix_po + " po" : "")}
+ ${stat("Poids", o.poids_kg !== undefined && o.poids_kg !== "" ? o.poids_kg + " kg" : "")}
+ ${stat("Charges maximales", o.charges_max)}${stat("Bonus d’attaque / dégâts", o.bonus_attaque)}
+ ${stat("Bonus à la CA", o.bonus_ca)}${specific.join("")}
+ </div><div class="orn"></div><div class="body">${
+   desc
+     .filter(Boolean)
+     .map((p) => `<p>${esc(p)}</p>`)
+     .join("") || "<p>Aucune description renseignée.</p>"
+ }</div>
+ ${o.conditions_harmonisation ? `<div class="note"><b>Conditions d’harmonisation</b><br>${esc(o.conditions_harmonisation)}</div>` : ""}
+ ${o.notes ? `<div class="note"><b>Notes personnelles</b><br>${esc(o.notes)}</div>` : ""}
+ ${o.source ? `<div class="src">Source principale : ${esc(o.source)}</div>` : ""}
+ <div class="pact">${o._perso ? '<button class="btn primary" data-act="edit">Modifier</button><button class="btn" data-act="export">Exporter</button><button class="btn" data-act="delete">Supprimer</button>' : '<button class="btn primary" data-act="duplicate">Créer une copie personnalisée</button>'}</div>
+ </div>`;
+      }
+      function detailAction(action) {
+        const o = S.all.find((x) => x._id === S.selected);
+        if (!o) return;
+        if (action === "duplicate")
+          form({
+            ...o,
+            _perso: false,
+            uid: null,
+            nom: o.nom + " (copie)",
+            notes: "",
+          });
+        if (action === "edit") form(o);
+        if (action === "export")
+          download([clean(o)], "objet_magique_perso.json");
+        if (
+          action === "delete" &&
+          confirm("Supprimer « " + itemName(o) + " » ?")
+        ) {
+          setPerso(getPerso().filter((x) => x.uid !== o.uid));
+          refreshAfter(o.uid);
+        }
+      }
+      function clean(o) {
+        const x = { ...o };
+        delete x._id;
+        delete x._perso;
+        return x;
+      }
+      function refreshAfter(uid) {
+        rebuild();
+        buildFilters();
+        S.selected = null;
+        apply();
+        showDetail(null);
+      }
+      function field(label, name, value = "", type = "text", extra = "") {
+        return `<label class="field">${label}<input name="${name}" type="${type}" value="${esc(value ?? "")}" ${extra}></label>`;
+      }
+      function form(base) {
+        const o = base || {
+          nom: "",
+          categorie: "Objet merveilleux",
+          rarete: "",
+          description: "",
+          harmonisation: false,
+          consommable: false,
+          source: "",
+          prix_po: "",
+          poids_kg: "",
+          notes: "",
+        };
+        const isEdit = !!(base && base._perso),
+          oldUid = isEdit ? o.uid : "";
+        const d = document.createElement("dialog");
+        d.innerHTML = `<form id="itemform"><h2>${isEdit ? "Modifier mon objet" : base ? "Créer une copie personnalisée" : "Créer un objet personnalisé"}</h2>
+ <div class="fgrid">
+ ${field("Nom français", "nom", o.nom, "text", "required")}
+ ${field("Nom anglais", "nom_en", o.nom_en)}
+ <label class="field">Catégorie<select name="categorie">${CATEGORIES.map((x) => `<option ${o.categorie === x ? "selected" : ""}>${x}</option>`).join("")}</select></label>
+ ${field("Sous-catégorie", "sous_categorie", o.sous_categorie)}
+ <label class="field">Rareté<select name="rarete"><option value="">Non renseignée</option>${RARETES.map((x) => `<option ${o.rarete === x ? "selected" : ""}>${x}</option>`).join("")}</select></label>
+ ${field("Prix (po)", "prix_po", o.prix_po, "number", 'min="0" step="0.01"')}
+ ${field("Poids (kg)", "poids_kg", o.poids_kg, "number", 'min="0" step="0.01"')}
+ ${field("Bonus attaque / dégâts", "bonus_attaque", o.bonus_attaque)}
+ ${field("Bonus à la CA", "bonus_ca", o.bonus_ca)}
+ ${field("Type d’armure", "type_armure", o.type_armure)}
+ ${field("Propriétés", "proprietes", o.proprietes)}
+ ${field("Charges maximales", "charges_max", o.charges_max, "number", 'min="0" step="1"')}
+ ${field("Récupération des charges", "recuperation", o.recuperation)}
+ ${field("Effets / sorts", "effets", o.effets)}
+ ${field("Sort contenu (parchemin)", "sort_contenu", o.sort_contenu)}
+ ${field("Niveau du sort", "niveau_sort", o.niveau_sort, "number", 'min="0" max="9" step="1"')}
+ </div>
+ <div class="checks">
+ <label><input type="checkbox" name="harmonisation" ${o.harmonisation ? "checked" : ""}> Harmonisation requise</label>
+ <label><input type="checkbox" name="maudit" ${o.maudit ? "checked" : ""}> Maudit</label>
+ <label><input type="checkbox" name="intelligent" ${o.intelligent ? "checked" : ""}> Intelligent</label>
+ <label><input type="checkbox" name="consommable" ${isConsumable(o) ? "checked" : ""}> Consommable</label>
+ </div>
+ <div class="fgrid">
+ <label class="field">Conditions d’harmonisation<textarea name="conditions_harmonisation">${esc(o.conditions_harmonisation || "")}</textarea></label>
+ <label class="field">Conditions d’utilisation<textarea name="conditions_utilisation">${esc(o.conditions_utilisation || "")}</textarea></label>
+ <label class="field">Description complète<textarea name="description">${esc(Array.isArray(o.description) ? o.description.join("\\n\\n") : o.description || "")}</textarea></label>
+ <label class="field">Notes personnelles<textarea name="notes">${esc(o.notes || "")}</textarea></label>
+ ${field("Source principale", "source", o.source)}
+ </div>
+ <p style="font-size:.95rem;color:var(--soft)">Les champs non pertinents peuvent rester vides. Pour un consommable, le prix saisi est le prix final : la réduction de moitié doit être appliquée lors de la saisie si le prix de référence est connu.</p>
+ <div class="pact"><button class="btn" type="button" id="cancel">Annuler</button><button class="btn primary" type="submit">Enregistrer</button></div></form>`;
+        document.body.append(d);
+        d.showModal();
+        $("#cancel").onclick = () => d.close();
+        $("#itemform").onsubmit = (e) => {
+          e.preventDefault();
+          const f = new FormData(e.target),
+            v = (n) => (f.get(n) || "").toString().trim(),
+            num = (n) => (v(n) === "" ? "" : Number(v(n)));
+          const raw = {
+            uid: oldUid || uid(),
+            perso: true,
+            nom: v("nom"),
+            nom_en: v("nom_en"),
+            categorie: v("categorie"),
+            sous_categorie: v("sous_categorie"),
+            rarete: v("rarete"),
+            harmonisation: f.has("harmonisation"),
+            conditions_harmonisation: v("conditions_harmonisation"),
+            maudit: f.has("maudit"),
+            intelligent: f.has("intelligent"),
+            consommable: f.has("consommable"),
+            prix_po: num("prix_po"),
+            poids_kg: num("poids_kg"),
+            bonus_attaque: v("bonus_attaque"),
+            bonus_ca: v("bonus_ca"),
+            type_armure: v("type_armure"),
+            proprietes: v("proprietes"),
+            charges_max: num("charges_max"),
+            recuperation: v("recuperation"),
+            effets: v("effets"),
+            sort_contenu: v("sort_contenu"),
+            niveau_sort: num("niveau_sort"),
+            conditions_utilisation: v("conditions_utilisation"),
+            description: v("description"),
+            notes: v("notes"),
+            source: v("source"),
+          };
+          const a = getPerso(),
+            i = a.findIndex((x) => x.uid === raw.uid);
+          if (i < 0) a.push(raw);
+          else a[i] = raw;
+          setPerso(a);
+          d.close();
+          d.remove();
+          rebuild();
+          buildFilters();
+          S.selected = raw.uid;
+          apply();
+          select(raw.uid);
+        };
+        d.addEventListener("close", () => d.remove(), { once: true });
+      }
+      function download(obj, name) {
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(
+          new Blob([JSON.stringify(obj, null, 2)], {
+            type: "application/json",
+          }),
+        );
+        a.download = name;
+        a.click();
+        URL.revokeObjectURL(a.href);
+      }
+      function manager() {
+        const a = getPerso(),
+          d = document.createElement("dialog");
+        d.innerHTML = `<h2>Mes objets personnalisés (${a.length})</h2>${a.length ? a.map((o) => `<label style="display:flex;gap:8px;align-items:center;border-bottom:1px dotted var(--line);padding:5px"><input type="checkbox" class="pick" value="${esc(o.uid)}"><b>${esc(o.nom)}</b><span>${esc(o.categorie || "")}</span></label>`).join("") : "<p>Aucun objet personnel pour le moment.</p>"}
+ <div class="pact"><button class="btn" id="exportSel">Exporter la sélection</button><button class="btn" id="exportAll">Exporter tout</button><button class="btn" id="import">Importer JSON</button><button class="btn" id="deleteSel">Supprimer la sélection</button><button class="btn" id="close">Fermer</button></div><input type="file" id="importfile" accept=".json,application/json" hidden>`;
+        document.body.append(d);
+        d.showModal();
+        const selected = () =>
+          [...d.querySelectorAll(".pick:checked")].map((x) => x.value);
+        $("#close").onclick = () => d.close();
+        $("#exportSel").onclick = () => {
+          const ids = selected();
+          if (!ids.length) return alert("Sélectionne au moins un objet.");
+          download(
+            a.filter((x) => ids.includes(x.uid)),
+            "objets_perso_selection.json",
+          );
+        };
+        $("#exportAll").onclick = () =>
+          a.length
+            ? download(a, "objets_perso.json")
+            : alert("Aucun objet personnel à exporter.");
+        $("#deleteSel").onclick = () => {
+          const ids = selected();
+          if (!ids.length) return alert("Sélectionne au moins un objet.");
+          if (confirm("Supprimer " + ids.length + " objet(s) ?")) {
+            setPerso(a.filter((x) => !ids.includes(x.uid)));
+            d.close();
+            refreshAfter();
+          }
+        };
+        $("#import").onclick = () => $("#importfile").click();
+        $("#importfile").onchange = async (e) => {
+          try {
+            let j = JSON.parse(await e.target.files[0].text());
+            let incoming = Array.isArray(j) ? j : j.items;
+            if (!Array.isArray(incoming))
+              throw Error("Le JSON doit contenir une liste d’objets.");
+            const cur = getPerso();
+            let n = 0;
+            for (const o of incoming) {
+              if (!o || !o.nom) continue;
+              o.perso = true;
+              o.uid = o.uid || uid();
+              const i = cur.findIndex(
+                (x) => x.uid === o.uid || norm(x.nom) === norm(o.nom),
+              );
+              if (i < 0) cur.push(o);
+              else cur[i] = { ...o, uid: cur[i].uid };
+              n++;
+            }
+            setPerso(cur);
+            d.close();
+            refreshAfter();
+            alert(
+              n +
+                " objet(s) importé(s). Les objets de même nom ont été remplacés.",
+            );
+          } catch (err) {
+            alert("Import impossible : " + err.message);
+          }
+        };
+        d.addEventListener("close", () => d.remove(), { once: true });
+      }
+      if (typeof Entete !== "undefined") Entete.init();
+      load();
+    </script>
+  </body>
+</html>

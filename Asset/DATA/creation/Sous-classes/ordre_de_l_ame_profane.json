@@ -1,0 +1,115 @@
+{
+  "id": "ordre_de_l_ame_profane",
+  "nom": "Ordre de l'âme profane",
+  "classe": null,
+  "niveaux": [
+    3,
+    7,
+    11,
+    15,
+    18
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les chasseurs de sang appartenant à l'Ordre de l'âme profane ont repoussé les limites de l'hémoartisanat pour l'utiliser contre certaines des créatures les plus terrifiantes qui corrompent le monde. Les démons anciens et les utilisateurs de magie cruels comptent depuis longtemps sur leur capacité à se fondre dans le décor et à échapper à ceux qui les chassent, à disparaître dans les cours nobles sans laisser de trace ou à faire plier l'esprit des guerriers les plus fidèles d'un simple regard."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Ainsi, les chasseurs de sang qui ont fondé cet ordre ont fait confiance à leur résilience alors qu'ils fouillaient dans le même puits de corruption des connaissances arcaniques, concluant des pactes avec des maux moindres pour mieux combattre les plus grandes menaces. Et bien qu'ils aientpeut-être échangé une partie d'eux-mêmes contre leur pouvoir, les membres de cet ordre savent que les avantages de ce pouvoir l'emportent largement sur le prix."
+    }
+  ],
+  "traits": [
+    {
+      "id": "pacte-magique",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Pacte magique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous atteignez le 3ème niveau, vous pouvez augmenter vos techniques de combat avec la possibilité de lancer des sorts de Sorcier. Voir le chapitre 10 (Phb) pour les règles générales de lancement de sorts et le chapitre 11 (Phb) pour la liste des sorts de Sorcier. / Sort mineur. Vous apprenez deux tours de magie de votre choix à partir de la liste des sorts de Sorcier. Vous apprenez un sort mineur de Sorcier supplémentaire de votre choix au 10ème niveau. / Emplacements de sorts. Le tableau du lanceur de sorts pour âme profane montre le nombre d'emplacements de sorts dont vous disposez. Le tableau montre également quel est le niveau de ces emplacements ; tous vos emplacements de sorts sont au même niveau. Pour lancer l'un de vos sorts de sorcier de niveau 1 ou plus, vous devez dépenser un emplacement de sort. Vous regagnez toutes les emplacements de sort dépensés lorsque vous terminez un court ou long repos. Par exemple, lorsque vous êtes au niveau 8, vous avez deux emplacements de sorts de niveau 2. Pour lancer le sort de premier niveau Ondes du tonnerre, vous devez dépenser un de ces emplacements, et vous le lancez comme un sort de 2ème niveau"
+        }
+      ]
+    },
+    {
+      "id": "concentration-letale",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Concentration létale",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du 3ème niveau, votre arme devient un noyau de votre pacte avec votre sombre parrain. Vous pouvez utiliser votre arme comme focaliseur magique (voir chapitre 5, manuel du joueur) pour vos sorts de sorcier."
+        }
+      ]
+    },
+    {
+      "id": "frenesie-mystique",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 7,
+      "titre": "Frénésie mystique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "A partir du 7ème niveau, lorsque vous utilisez votre action pour lancer un sort mineur, vous pouvez faire une attaque avec une arme en bonus."
+        }
+      ]
+    },
+    {
+      "id": "canal-diabolique",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 11,
+      "titre": "Canal diabolique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au 10ème niveau, vous pouvez temporairement infuser votre arme avec la graine d'un sort puissant. Dans le cadre d'une action, vous pouvez imprégner votre arme ou un élément d'une munition d'un sort que vous pouvez lancer, puis lancer une unique attaque avec cette arme. Si cette attaque touche, la cible subit les dégâts de l'arme et est sujette aux effets du sort, dépensant ainsi un emplacement de sort en conséquence. Si l'attaque manque, le sort lui aussi manque. Si l'attaque est réussie, tous les jets d'attaque de sorts pour le sort imprégné contre la cible touchent automatiquement. Si l'attaque a un avantage, le jet de sauvegarde initial de la cible contre le sort a un désavantage. Le sort doit être de niveau 1 ou plus, et avoir un temps d'incantation de 1 action, ou nécessiter une action pour activer un sort de concentration déjà actif."
+        }
+      ]
+    },
+    {
+      "id": "rite-de-liaison",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 11,
+      "titre": "Rite de liaison",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "A partir du 10ème niveau, chaque fois que vous avez un rite pourpre actif sur l'une de vos armes, vous gagnez de la résistance au type de dommage que vous avez choisi pour votre dé de dégâts de rite. Si vous avez deux rites actifs avec des types de dégâts différents, vous gagnez de la résistance pour les deux."
+        }
+      ]
+    },
+    {
+      "id": "impulsion-arcanique",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 15,
+      "titre": "Impulsion arcanique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "En atteignant le 15ème niveau, vous apprenez à utiliser l'erreur d'un ennemi comme une opportunité de riposter avec une magie vicieuse. Si une attaque ennemie vous manque, vous pouvez utiliser votre réaction pour lancer immédiatement un sort sur cette créature. Le sort doit avoir un temps d'incantation de 1 action et ne doit cibler que cette créature. Une fois que vous utilisez cette caractéristique, vous devez terminer un court ou long repos avant de pouvoir l'utiliser à nouveau."
+        }
+      ]
+    },
+    {
+      "id": "siphon-de-l-ame",
+      "ordre": 7,
+      "code": 7,
+      "niveau": 18,
+      "titre": "Siphon de l'âme",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous atteignez le 18ème niveau, vous apprenez à sacrifier les âmes de puissants ennemis à votre sombre parrain en échange d'un pouvoir immédiat. Lorsque vous réduisez une créature à 0 points de dommage avec une attaque, que vous tuez la créature et qu'elle a un facteur de puissance de 15 ou plus, vous récupérez un emplacement de sort dépensé."
+        }
+      ]
+    }
+  ]
+}

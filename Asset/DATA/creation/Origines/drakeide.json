@@ -1,0 +1,127 @@
+{
+  "id": "drakeide",
+  "nom": "Drakéide",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Nés de dragons, comme leur nom le laisse entendre, les drakéides marchent fièrement dans un monde qui les accueille avec une incompréhension craintive. Façonnés par les dieux draconiques ou les dragons eux-mêmes, à l'origine les drakéides ont éclos d'oeufs de dragons pour ensuite former une race à part entière qui combine les meilleurs attributs des dragons et des humanoïdes. Certains drakéides sont de fidèles serviteurs des vrais dragons, d'autres forment les rangs des soldats dans de grandes guerres, et d'autres encore se trouvent à la dérive, sans vocation claire dans la vie."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Fiers parents des dragons"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les drakéides ressemblent beaucoup à des dragons sous forme humanoïde, bien qu'ils leurs manquent des ailes et une queue. Les premiers drakéides avaient des écailles de teintes vives correspondant aux couleurs de leurs parents draconiques, mais des générations de croisements ont créé une apparence plus uniforme. Leurs petites écailles fines sont généralement de la couleur du cuivre ou du bronze, tirant parfois vers l'écarlate, le brun-rouille, l'or ou le vert-de-gris. Ils sont grands et solidement bâti, faisant souvent près de 1,95 mètre et pesant plus de 150 kg. Leurs mains et leurs pieds sont puissants, semblables à des serres griffues dotées de trois doigts et d'un pouce sur chaque main. Le sang d'un type particulier de dragon coule très fortement dans certains clans drakéides. Ceux-ci leur offrent souvent des écailles qui correspondent davantage à celles de leur ancêtre dragon - rouge vif, vert, bleu ou blanc, noir brillant ou d'étincelant éclats d'or, d'argent, d'étain, de cuivre ou de bronze."
+    }
+  ],
+  "augmentation_caracteristiques": "Vous avez une ascendance draconique. Choisissez un type de dragon dans la table ci-dessous. Votre souffle et votre résistance aux dégâts sont déterminés par le type de dragon, comme indiqué dans la table.",
+  "age": "Les jeunes drakéides grandissent rapidement. Ils marchent juste quelques heures après l'éclosion, atteignent la taille et le développement d'un enfant humain de dix ans à l'âge de 3 ans, et sont adultes à 15 ans. Ils vivent environ 80 ans.",
+  "alignement": null,
+  "taille": "Les drakéides sont plus grands et plus lourds que les humains, mesurant plus de 1,80 mètre pour un poids moyen de près de 125 kg. Votre taille est Moyenne (M).",
+  "vitesse": "Votre vitesse de base est de 9 mètres.",
+  "langues": "Vous pouvez parler, lire et écrire le commun et le draconique. Le draconique passe pour être l'une des plus anciennes langues et est souvent utilisé dans l'étude de la magie. La langue semble cassante pour la plupart des autres créatures, et comprend de nombreuses consonnes dures et sifflantes.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "ascendance-draconique",
+      "ordre": 1,
+      "titre": "Ascendance draconique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez une ascendance draconique. Choisissez un type de dragon dans la table ci-dessous. Votre souffle et votre résistance aux dégâts sont déterminés par le type de dragon, comme indiqué dans la table."
+        }
+      ]
+    },
+    {
+      "id": "souffle",
+      "ordre": 2,
+      "titre": "Souffle",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez utiliser votre action pour libérer un souffle d'énergie destructrice. Votre ascendance draconique détermine la taille, la forme et le type de dégâts de votre souffle. Lorsque vous utilisez votre souffle, toute créature dans la zone de l'expiration doit faire un jet de sauvegarde, dont le type est déterminé par votre ascendance draconique. Le DD de ce jet de sauvegarde est égal à 8 + votre modificateur de Constitution + votre bonus de maîtrise. En cas d'échec, la créature subit 2d6 dégâts, ou la moitié de ces dégâts en cas de réussite. Les dégâts augmentent à 3d6 au niveau 6, 4d6 au niveau 11, et 5d6 au niveau 16. Après avoir utilisé votre souffle, vous devez terminer un repos court ou long pour pouvoir l'utiliser à nouveau."
+        }
+      ]
+    },
+    {
+      "id": "resistance-aux-degats",
+      "ordre": 3,
+      "titre": "Résistance aux dégâts",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous obtenez la résistance au type de dégâts associé à votre ascendance draconique."
+        }
+      ]
+    },
+    {
+      "id": "origine-draconique",
+      "ordre": 4,
+      "titre": "Origine draconique",
+      "contenu": [
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Dragon",
+            "Type de dégâts",
+            "Souffle"
+          ],
+          "lignes": [
+            [
+              "Blanc",
+              "Froid",
+              "cône de 4,50 m (JdS de Con.)"
+            ],
+            [
+              "Bleu",
+              "Foudre",
+              "ligne de 1,50 x 9 m (JdS de Dex.)"
+            ],
+            [
+              "Noir",
+              "Acide",
+              "ligne de 1,50 x 9 m (JdS de Dex.)"
+            ],
+            [
+              "Rouge",
+              "Feu",
+              "cône de 4,50 m (JdS de Dex.)"
+            ],
+            [
+              "Vert",
+              "Poison",
+              "cône de 4,50 m (JdS de Con.)"
+            ],
+            [
+              "Airain",
+              "Feu",
+              "ligne de 1,50 x 9 m (JdS de Dex.)"
+            ],
+            [
+              "Argen",
+              "Froid",
+              "cône de 4,50 m (JdS de Con.)"
+            ],
+            [
+              "Bronze",
+              "Foudre",
+              "ligne de 1,50 x 9 m (JdS de Dex.)"
+            ],
+            [
+              "Cuivre",
+              "Acide",
+              "ligne de 1,50 x 9 m (JdS de Dex.)"
+            ],
+            [
+              "Or",
+              "Feu",
+              "cône de 4,50 m (JdS de Dex.)"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

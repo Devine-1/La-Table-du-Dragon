@@ -1,0 +1,28 @@
+{
+  "id": "guide",
+  "nom": "Guide",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vous connaissez les terres sauvages comme votre poche et savez toujours trouver un abri. Vos talents de survie et votre autonomie font de vous un compagnon précieux. Vous repérez les plantes médicinales et les champignons comestibles sans effort. Loin des villes, vous êtes chez vous et vous y menez les autres."
+    }
+  ],
+  "competences": "Athlétisme, Survie",
+  "outils": "Véhicules (terrestres), un type de jeu au choix",
+  "langues": null,
+  "equipement": "Tenue de voyageur, sac contenant tente et couverture, boîte à amadou, bourse contenant 15 po",
+  "traits": [
+    {
+      "id": "besoin-de-personne",
+      "ordre": 1,
+      "code": 4,
+      "titre": "Besoin de personne",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez appris à vous débrouiller seul. Vous savez toujours où trouver un abri discret où se reposer et faire du feu la nuit tombée. De plus, vous repérez facilement les zones contenant des herbes médicinales ou des champignons comestibles."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "serviteur",
+  "nom": "Serviteur",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Domestique dans une grande maison, vous avez appris les secrets du service. Vous connaissez les rouages des maisons nobles et les noms des personnes influentes. Votre discrétion et votre perspicacité font de vous un observateur invisible. Vous savez tout sans que personne ne sache que vous savez."
+    }
+  ],
+  "competences": "Discrétion, Perspicacité.",
+  "outils": "Outils de tisserand",
+  "langues": "Une langue au choix",
+  "equipement": "Vêtements de bonne qualité, 2 bougies, morceau de savon, colifichet signe de l'affection que vous portait votre employeur, bourse contenant 15 po.",
+  "traits": [
+    {
+      "id": "origine-sociale-de-l-employeur",
+      "ordre": 1,
+      "code": 5,
+      "titre": "Origine sociale de l'employeur",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Les serviteurs tirent une grande fierté de l'origine et de la classe sociale de leur maître ou de leur maîtresse. Déterminez la classe sociale de la personne que vous serviez avec votre MJ, ou déterminez-la aléatoirement grâce à la table suivante."
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "1D6",
+            "Employeur"
+          ],
+          "lignes": [
+            [
+              "1",
+              "Chevalier ouNoblesse d'épée"
+            ],
+            [
+              "2",
+              "Fonctionnaire ou Noblesse de robe"
+            ],
+            [
+              "3",
+              "Prêtre, Clergé"
+            ],
+            [
+              "4",
+              "Marchand, Négoce"
+            ],
+            [
+              "5",
+              "Artisan"
+            ],
+            [
+              "6",
+              "Artiste"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "domesticite",
+      "ordre": 2,
+      "code": 6,
+      "titre": "Domesticité",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez l'habitude du fonctionnement général des maisons avec domestiques. De ce fait, vous êtes capable de dénicher facilement certaines informations à propos de la maîtresse ou du maître de maison sans alerter qui que ce soit sur vos intentions. De plus, dans votre région d'origine et le milieu social dans lequel vous travailliez, vous connaissez la plupart des individus importants, au moins de nom."
+        }
+      ]
+    }
+  ]
+}

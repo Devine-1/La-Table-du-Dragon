@@ -1,0 +1,93 @@
+{
+  "id": "elfe_des_sylves",
+  "nom": "Elfe des sylves",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les elfes des sylves sont les plus communs des elfes. Ils vivent dans de petits villages forestiers, perchés dans les arbres, mais apprécient de vivre dans les villes humaines, en particulier celles possédant de grands parcs. De leur nature elfe, ils gardent le goût pour la beauté, mais sont ouverts à toutes les cultures humaines, jusqu'aux vêtements, et se métissent souvent avec eux. Ils adoptent volontiers la culture du pays ou de leur région d'adoption, bien qu'ils conservent certaines spécificités."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Ils occupent communément des métiers intellectuels ou de commerce dans les villes humaines, et ceux qui s'orientent vers le voyage embrassent des carrières d'archer ou de roublard. Ceux qui continuent à vivre dans les forêts entretiennent un rapport très profond avec la nature. Ils se considèrent comme les plus purs des elfes des sylves et revendiquent l'appellation de Sylves »."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Ils restent amicaux et proches des humains. Ils occupent des métiers de rôdeurs, druides, ou élémentalistes. Leurs yeux et cheveux sont de toutes les couleurs, bien qu'ils soient généralement clairs et tirent vers le vert ou marron. Ils font d'excellents archers et de très bons artisans."
+    }
+  ],
+  "augmentation_caracteristiques": "Votre valeur de Dextérité augmente de 2. Votre valeur de sagesse augmente de 1.",
+  "age": "Bien que les elfes atteignent leur maturité physique environ au même âge que les humains, ils considèrent qu'être un adulte dépasse ce simple aspect et prend en compte l'expérience de la vie. Un elfe se déclare généralement adulte vers 100 ans et choisit à ce moment-là son nom d'adulte. Les elfes peuvent vivre jusqu'à 750 ans.",
+  "alignement": "Les elfes sont épris de liberté, de diversité et d'expression individuelle. C'est pourquoi ils tendent fortement vers les aspects les plus modérés du chaos. La liberté des autres a autant de valeur à leurs yeux que la leur et ils sont plutôt enclins à faire le bien. Les elfes de sang sont une exception. Leur exil les a rendus vicieux et dangereux et, en ce qui les concerne, ils sont plutôt enclins à faire le mal.",
+  "taille": "Les elfes mesurent généralement entre 1,50 et 1,80 mètre, et sont minces. Ils sont de taille moyenne.",
+  "vitesse": "Votre vitesse au sol de base est de 9 mètres.",
+  "langues": "Vous pouvez parler, lire et écrire en commun et en elfe. Le langage des elfes est fluide, avec des intonations subtiles et une grammaire élaborée. La littérature elfique est riche et variée, et leurs chansons et poèmes sont populaires parmi les autres races. De nombreux bardes apprennent à parler elfe afin de pouvoir ajouter des ballades elfiques à leur répertoire.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "vision-dans-le-noir",
+      "ordre": 1,
+      "titre": "Vision dans le noir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Habitué à la pénombre des forêts et au ciel nocturne, vous jouissez d'une vision supérieure dans l'obscurité et dans la lumière faible. Dans un rayon de 18 mètres, vous pouvez voir dans une zone de lumière faible comme s'il s'agissait d'une lumière vive et dans l'obscurité comme s'il s'agissait d'une lumière faible. Par contre, vous ne distinguez pas les couleurs dans l'obscurité, seulement des nuances de gris."
+        }
+      ]
+    },
+    {
+      "id": "sens-aiguises",
+      "ordre": 2,
+      "titre": "Sens aiguisés",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous maîtrisez la compétence Perception."
+        }
+      ]
+    },
+    {
+      "id": "ascendance-feerique",
+      "ordre": 3,
+      "titre": "Ascendance féerique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous obtenez un avantage sur les jets de sauvegarde contre l'effet charmé et un effet magique ne peut pas vous plonger dans le sommeil."
+        }
+      ]
+    },
+    {
+      "id": "transe",
+      "ordre": 4,
+      "titre": "Transe",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Les elfes n'ont pas besoin de dormir. À la place, ils passent 4 heures par jour dans un état de méditation profonde, tout en restant semi-conscients. Le mot qui décrit cette méditation en langage commun est « transe ». Pendant cette méditation, vous pouvez avoir un équivalent de rêves. De tels rêves sont en réalité des exercices mentaux qui sont devenus des réflexes au bout de plusieurs années de pratique. En vous reposant ainsi, vous obtenez les mêmes bénéfices que ceux d'un sommeil de 8 heures pour un humain. Toutefois, il faut toujours 8 heures à un elfe pour obtenir les effets d'un repos long."
+        }
+      ]
+    },
+    {
+      "id": "entrainement-aux-armes-elfiques",
+      "ordre": 5,
+      "titre": "Entraînement aux armes elfiques",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous maîtrisez les cimeterres, les sarbacanes, les arcs longs et les arcs courts."
+        }
+      ]
+    },
+    {
+      "id": "resistant-comme-la-roche",
+      "ordre": 6,
+      "titre": "Résistant comme la roche",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous êtes résistant aux dégâts contondants et aux dégâts d'acide."
+        }
+      ]
+    }
+  ]
+}

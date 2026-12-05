@@ -1,0 +1,147 @@
+{
+  "id": "domaine_du_savoir",
+  "nom": "Domaine du savoir",
+  "classe": null,
+  "niveaux": [
+    1,
+    2,
+    6,
+    8,
+    17
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les dieux du savoir (comme Oghma, Boccob, Giléan, Auréon et Thoth) estiment l'apprentissage et la compréhension au-dessus de tout. Certains enseignent que le savoir doit être regroupé et partagé dans des bibliothèques ou des universités, ou encouragent la pratique de la fabrication et l'inventivité."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Certaines divinités accumulent les savoirs et les garde secrètes pour elles-mêmes. D'autres promettent à leurs suivants qu'ils obtiendront une puissance phénoménale en découvrant les secrets du multivers. Les suivants de ces dieux étudient les traditions, collectent de vieux ouvrages, s'aventurent dans les lieux les plus secrets et apprennent tout ce qu'ils peuvent. Certains dieux du savoir qui encouragent la pratique de la fabrication et de l'invention incluent certaines divinités des forgerons telles que Gond, Réorx, Onatar, Moradin, Hephaestus et Goibhniu."
+    }
+  ],
+  "traits": [
+    {
+      "id": "sorts-de-domaine",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 1,
+      "titre": "Sorts de domaine",
+      "contenu": [
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "Sort"
+          ],
+          "lignes": [
+            [
+              "1",
+              "identification, injonction"
+            ],
+            [
+              "3",
+              "augure, suggestion"
+            ],
+            [
+              "5",
+              "antidétection, communication avec les morts"
+            ],
+            [
+              "7",
+              "confusion, oeil magique"
+            ],
+            [
+              "9",
+              "mythes et légendes, scrutation"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "benedictions-du-savoir",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 1,
+      "titre": "Bénédictions du savoir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 1, vous apprenez deux langues de votre choix. Vous obtenez aussi la maîtrise de deux compétences de votre choix parmi les suivantes : Arcanes, Histoire, Nature ou Religion. Votre bonus de maîtrise est doublé pour les jets de caractéristique utilisant une de ces compétences."
+        }
+      ]
+    },
+    {
+      "id": "conduit-divin-savoir-ancestral",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 2,
+      "titre": "Conduit divin : savoir ancestral",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 2, vous pouvez utiliser votre Conduit divin pour tirer profit d'un puits de connaissance divine. Au prix d'une action, vous choisissez une compétence ou un outil. Pendant 10 minutes, vous obtenez la maîtrise de la compétence ou de l'outil choisi."
+        }
+      ]
+    },
+    {
+      "id": "conduit-divin-lecture-des-pensees",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 6,
+      "titre": "Conduit divin : lecture des pensées",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 6, vous pouvez utiliser votre Conduit divin pour lire les pensées d'une créature. Vous pouvez ensuite avoir accès à l'esprit de la créature et la commander. Par une action, choisissez une créature que vous pouvez voir située à 18 mètres ou moins de vous. La créature doit effectuer un jet de sauvegarde de Sagesse. Si la créature le réussi, vous ne pouvez réutiliser cette capacité sur la créature qu'après avoir terminé un repos long. Si la créature échoue, vous pouvez lire la surface de ses pensées (celles les plus en vue dans son esprit, représentant ses émotions et ce à quoi elle pense actuellement) lorsqu'elle est à 18 mètres ou moins de vous. Cet effet dure une minute. Pendant cette durée, vous pouvez utiliser votre action pour mettre fin à cet effet et lancer le sort suggestion à la créature sans consommer d'emplacement de sort. La créature échoue automatiquement son jet de sauvegarde contre ce sort."
+        }
+      ]
+    },
+    {
+      "id": "incantation-puissante",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 8,
+      "titre": "Incantation puissante",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 8, vous ajoutez votre modificateur de Sagesse aux dégâts que vous infligez avec tous sorts mineurs de clerc."
+        }
+      ]
+    },
+    {
+      "id": "visions-du-passe",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 17,
+      "titre": "Visions du passé",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez rappeler les visions du passé en relation avec un objet que vous tenez, ou proche de vous. Vous passez une minute à prier et à méditer et vous recevez sous forme de rêve de vagues aperçus des événements récents. Vous pouvez méditer de cette manière un nombre de minutes égal votre valeur de SAG et devez maintenir votre concentration comme pour lancer un sort."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Une fois que vous avez utilisé cette capacité, vous ne pouvez plus l'utiliser avant d'avoir terminé un repos court ou long:"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Lecture sur un objet.** Si vous tenez un objet lorsque vous méditez, vous pouvez voir des visions de son précédent propriétaire. Après 1 min de méditation, vous apprenez comment son propriétaire a acquis et perdu l'objet, ainsi que les événements importants les plus récents concernant cet objet et la personne."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Si l'objet a appartenu à une autre créature dans un passé récent (un nombre de jours égal à votre valeur de SAG), vous pouvez passer 1 min supplémentaire pour chaque possesseur de l'objet afin d'apprendre les mêmes informations sur ces créatures."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Lecture sur une zone."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pendant que vous méditez, vous observez des visions des environs proches (une salle, une rue, un tunnel, une clairière ou autre, d'une taille maximale d'un cube de 15 mètres d'arête) jusqu'à un nombre de jours passés égal à votre valeur de SAG. Pour chaque minute passée à méditer, vous apprenez des informations sur un événement important, en commençant par le plus récent. Ces événements incluent de fortes émotions telles que des batailles ou des trahisons, mariages ou meurtres, naissances et funérailles. Cependant, ils peuvent aussi inclure des événements sans importance qui sont néanmoins important dans votre situation actuelle."
+        }
+      ]
+    }
+  ]
+}

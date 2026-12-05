@@ -1,0 +1,46 @@
+{
+  "id": "lignee_sur_mesure",
+  "nom": "Lignée sur mesure",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Au lieu de choisir l'une des races du jeu pour votre personnage de niveau l, vous pouvez recourir aux traits suivants pour représenter son ascendance, ce qui vous donne le contrôle total de la manière dont ses origines l'ont façonné :"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Type de créature. Vous êtes un humanoïde. Vous déterminez votre apparence et décidez si vous ressemblez à des membres de votre famille."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Catégorie de taille. Vous êtes de taille Pou M (à votre convenance)."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Vitesse. Votre vitesse de base au sol est de 9 m."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Augmentation de caractéristique. Une valeur de caractéristique de votre choix augmente de 2."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Don. Vous recevez un don de votre choix dont vous remplissez les prérequis."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Trait variable. Vous recevez l'une des options suivantes, au choix : (a) vision dans le noir sur un rayon de 18 m ou (b) maîtrise d'une compétence de votre choix."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Langues. Vous parlez, lisez et écrivez le commun et une autre langue que vous et votre MD estimez adaptée à votre personnage."
+    }
+  ],
+  "augmentation_caracteristiques": null,
+  "age": null,
+  "alignement": null,
+  "taille": null,
+  "vitesse": null,
+  "langues": null,
+  "type_creature": null,
+  "traits": []
+}

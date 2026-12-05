@@ -1,0 +1,93 @@
+{
+  "id": "elfe_du_souffle",
+  "nom": "Elfe du souffle",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Insaisissables, les Lliagath'Traïbh sont une tribu comprenant peu d'individus en comparaison des autres. Une vingtaine de manàn'tir, littéralement « famille étendue » forment autant de clans se déplaçant tout au long de l'année dans des caravanes de quelques centaines d'individus."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les Lliagath sont en effet les seuls à savoir comment élever les fiannahbàn. Ils connaissent leur cycle de reproduction, leurs besoins naturels, et savent surtout qu'on ne peut les enfermer comme des chevaux. En effet, tant qu'un fiannahbàn n'a pas atteint l'âge adulte et n'a pas consenti à être utilisé comme monture, toute tentative de l'enclore se terminera en une longue et lente agonie durant laquelle la bête se laissera mourir. Même après cela, si l'animal accepte de se lier à un elfe (ou autre), il a toujours besoin de liberté et de se mouvoir comme il l'entend. Voilà pourquoi on trouve des représentants elfes du souffle un peu partout en Syl'Gaedrim : ils prennent soin des Fiannahbàn des autres tribus. Une tâche qu'ils prennent au sérieux tant ils considèrent leur lien avec ces bêtes comme sacré, au point qu'ils ne se permettraient jamais de lever la main sur l'animal et que toute mise à mort afin d'abréger ses souffrances revêt elle aussi un caractère sacré."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Ainsi est-il possible d'apercevoir toute l'année en Syl'Gaedrim des manàn'tir se déplaçant au milieu de hardes semblant libres et pourtant parfaitement disciplinées"
+    }
+  ],
+  "augmentation_caracteristiques": "Votre valeur de Dextérité augmente de 2. Votre valeur de sagesse augmente de 1.",
+  "age": "Bien que les elfes atteignent leur maturité physique environ au même âge que les humains, ils considèrent qu'être un adulte dépasse ce simple aspect et prend en compte l'expérience de la vie. Un elfe se déclare généralement adulte vers 100 ans et choisit à ce moment-là son nom d'adulte. Les elfes peuvent vivre jusqu'à 750 ans.",
+  "alignement": "Les elfes sont épris de liberté, de diversité et d'expression individuelle. C'est pourquoi ils tendent fortement vers les aspects les plus modérés du chaos. La liberté des autres a autant de valeur à leurs yeux que la leur et ils sont plutôt enclins à faire le bien. Les elfes de sang sont une exception. Leur exil les a rendus vicieux et dangereux et, en ce qui les concerne, ils sont plutôt enclins à faire le mal.",
+  "taille": "Les elfes mesurent généralement entre 1,50 et 1,80 mètre, et sont minces. Ils sont de taille moyenne.",
+  "vitesse": "Votre vitesse au sol de base est de 9 mètres.",
+  "langues": "Vous pouvez parler, lire et écrire en commun et en elfe. Le langage des elfes est fluide, avec des intonations subtiles et une grammaire élaborée. La littérature elfique est riche et variée, et leurs chansons et poèmes sont populaires parmi les autres races. De nombreux bardes apprennent à parler elfe afin de pouvoir ajouter des ballades elfiques à leur répertoire.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "vision-dans-le-noir",
+      "ordre": 1,
+      "titre": "Vision dans le noir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Habitué à la pénombre des forêts et au ciel nocturne, vous jouissez d'une vision supérieure dans l'obscurité et dans la lumière faible. Dans un rayon de 18 mètres, vous pouvez voir dans une zone de lumière faible comme s'il s'agissait d'une lumière vive et dans l'obscurité comme s'il s'agissait d'une lumière faible. Par contre, vous ne distinguez pas les couleurs dans l'obscurité, seulement des nuances de gris."
+        }
+      ]
+    },
+    {
+      "id": "sens-aiguises",
+      "ordre": 2,
+      "titre": "Sens aiguisés",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous maîtrisez la compétence Perception."
+        }
+      ]
+    },
+    {
+      "id": "ascendance-feerique",
+      "ordre": 3,
+      "titre": "Ascendance féerique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous obtenez un avantage sur les jets de sauvegarde contre l'effet charmé et un effet magique ne peut pas vous plonger dans le sommeil."
+        }
+      ]
+    },
+    {
+      "id": "transe",
+      "ordre": 4,
+      "titre": "Transe",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Les elfes n'ont pas besoin de dormir. À la place, ils passent 4 heures par jour dans un état de méditation profonde, tout en restant semi-conscients. Le mot qui décrit cette méditation en langage commun est « transe ». Pendant cette méditation, vous pouvez avoir un équivalent de rêves. De tels rêves sont en réalité des exercices mentaux qui sont devenus des réflexes au bout de plusieurs années de pratique. En vous reposant ainsi, vous obtenez les mêmes bénéfices que ceux d'un sommeil de 8 heures pour un humain. Toutefois, il faut toujours 8 heures à un elfe pour obtenir les effets d'un repos long."
+        }
+      ]
+    },
+    {
+      "id": "entrainement-aux-armes-elfiques",
+      "ordre": 5,
+      "titre": "Entraînement aux armes elfiques",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous maîtrisez les cimeterres, les fouets, les arcs longs et les arcs courts."
+        }
+      ]
+    },
+    {
+      "id": "murmures-animaux",
+      "ordre": 6,
+      "titre": "Murmures animaux",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez lancer les sorts amitié avec les animaux et communication avec les animaux. Vous devez prendre un repos long avant de pouvoir lancer de nouveau l'un ou l'autre de ces sorts. Si vous optez pour une classe de lanceur de sorts possédant, dans sa liste, ces deux sorts, vous les connaissez alors automatiquement et les considérez comme étant toujours préparés. Vous pouvez alors décider de les lancer grâce à cette capacité, ou en dépensant un emplacement de sort. Votre caractéristique d'incantation est le Charisme. S'ils intègrent vos tours de magie connus grâce à votre classe, elle devient la caractéristique d'incantation de votre classe."
+        }
+      ]
+    }
+  ]
+}

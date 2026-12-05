@@ -1,0 +1,243 @@
+[
+ {
+  "id": "artificier",
+  "nom": "Artificier",
+  "de_vie": 8,
+  "incantation": "int",
+  "sauvegardes": [
+   "con",
+   "int"
+  ],
+  "ameliorations": [
+   4,
+   8,
+   12,
+   16,
+   19
+  ]
+ },
+ {
+  "id": "barbare",
+  "nom": "Barbare",
+  "de_vie": 12,
+  "incantation": null,
+  "sauvegardes": [
+   "for",
+   "con"
+  ],
+  "ameliorations": [
+   4,
+   8,
+   12,
+   16,
+   19
+  ]
+ },
+ {
+  "id": "barde",
+  "nom": "Barde",
+  "de_vie": 8,
+  "incantation": "cha",
+  "sauvegardes": [
+   "dex",
+   "cha"
+  ],
+  "ameliorations": [
+   4,
+   8,
+   12,
+   16,
+   19
+  ]
+ },
+ {
+  "id": "chasseur_de_sang",
+  "nom": "Chasseur de sang",
+  "de_vie": 10,
+  "incantation": null,
+  "sauvegardes": [
+   "dex",
+   "int"
+  ],
+  "ameliorations": [
+   4,
+   8,
+   12,
+   16,
+   19
+  ]
+ },
+ {
+  "id": "clerc",
+  "nom": "Clerc",
+  "de_vie": 8,
+  "incantation": "sag",
+  "sauvegardes": [
+   "sag",
+   "cha"
+  ],
+  "ameliorations": [
+   4,
+   8,
+   12,
+   16,
+   19
+  ]
+ },
+ {
+  "id": "druide",
+  "nom": "Druide",
+  "de_vie": 8,
+  "incantation": "sag",
+  "sauvegardes": [
+   "int",
+   "sag"
+  ],
+  "ameliorations": [
+   4,
+   8,
+   12,
+   16,
+   19
+  ]
+ },
+ {
+  "id": "ensorceleur",
+  "nom": "Ensorceleur",
+  "de_vie": 6,
+  "incantation": "cha",
+  "sauvegardes": [
+   "con",
+   "cha"
+  ],
+  "ameliorations": [
+   4,
+   8,
+   12,
+   16,
+   19
+  ]
+ },
+ {
+  "id": "guerrier",
+  "nom": "Guerrier",
+  "de_vie": 10,
+  "incantation": null,
+  "sauvegardes": [
+   "for",
+   "con"
+  ],
+  "ameliorations": [
+   4,
+   6,
+   8,
+   12,
+   14,
+   16,
+   19
+  ]
+ },
+ {
+  "id": "magicien",
+  "nom": "Magicien",
+  "de_vie": 6,
+  "incantation": "int",
+  "sauvegardes": [
+   "int",
+   "sag"
+  ],
+  "ameliorations": [
+   4,
+   8,
+   12,
+   16,
+   19
+  ]
+ },
+ {
+  "id": "moine",
+  "nom": "Moine",
+  "de_vie": 8,
+  "incantation": null,
+  "sauvegardes": [
+   "for",
+   "dex"
+  ],
+  "ameliorations": [
+   4,
+   8,
+   12,
+   16,
+   19
+  ]
+ },
+ {
+  "id": "occultiste",
+  "nom": "Occultiste",
+  "de_vie": 8,
+  "incantation": "cha",
+  "sauvegardes": [
+   "sag",
+   "cha"
+  ],
+  "ameliorations": [
+   4,
+   8,
+   12,
+   16,
+   19
+  ]
+ },
+ {
+  "id": "paladin",
+  "nom": "Paladin",
+  "de_vie": 10,
+  "incantation": "cha",
+  "sauvegardes": [
+   "sag",
+   "cha"
+  ],
+  "ameliorations": [
+   4,
+   8,
+   12,
+   16,
+   19
+  ]
+ },
+ {
+  "id": "rodeur",
+  "nom": "Rôdeur",
+  "de_vie": 10,
+  "incantation": "sag",
+  "sauvegardes": [
+   "for",
+   "dex"
+  ],
+  "ameliorations": [
+   4,
+   8,
+   12,
+   16,
+   19
+  ]
+ },
+ {
+  "id": "roublard",
+  "nom": "Roublard",
+  "de_vie": 8,
+  "incantation": null,
+  "sauvegardes": [
+   "dex",
+   "int"
+  ],
+  "ameliorations": [
+   4,
+   8,
+   10,
+   12,
+   16,
+   19
+  ]
+ }
+]

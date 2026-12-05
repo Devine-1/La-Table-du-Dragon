@@ -1,0 +1,762 @@
+{
+  "id": "rodeur",
+  "nom": "Rôdeur",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "D'aspect sauvage et rude, un humain traque seul à travers les ombres des arbres, chassant les orcs qu'il sait préparer l'attaque d'une ferme alentour. Armé d'une épée courte dans chaque main il devient une tornade de métal, tranchant les ennemis les uns après les autres. Après avoir fait une roulade loin d'un souffle d'air gelé, une elfe se redresse d'un bond et dégaine son arc, décochant au passage une flèche vers le dragon blanc. S'affranchissant de la vague de terreur qui émane de lui comme la morsure glacée de son souffle, elle fait pleuvoir ses traits les uns après les autres afin de trouver un point faible entre les épaisses écailles du dragon. Levant sa main en l'air, un demi-elfe siffle vers le faucon qui vole en cercle au-dessus de lui, l'appelant à ses côtés. Chuchotant des instructions en elfique, il pointe du doigt l'ours-hibou qu'il traquait et envoie le rapace distraire la créature pendant qu'il bande son arc."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Loin du confort des cités et villages, en avant des haies qui protègent les fermes les plus éloignées des terreurs issues du monde sauvage, au milieu des arbres touffus dans des forêts sans chemin et à travers de vastes plaines désertiques, les rôdeurs continuent leur veille sans fin."
+    }
+  ],
+  "traits": [
+    {
+      "id": "creer-un-rodeur",
+      "ordre": 1,
+      "code": 99,
+      "titre": "Créer un rôdeur",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous créez un rôdeur, considérez la nature de la formation qui vous a donné vos capacités particulières."
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Vous êtes-vous entraîné avec un seul mentor, errant ensemble dans les étendues sauvages jusqu'à ce que vous ayez maîtrisé les voies du rôdeur ?",
+            "Avez-vous quitté votre apprentissage ou votre mentor a-t-il été tué (peut-être par le type de monstre qui est devenu votre ennemi juré) ?",
+            "Ou peut-être avez-vous appris vos compétences en tant que membre d'un groupe de rôdeurs affiliés à un cercle druidique, formé ainsi aux chemins mystiques comme à l'histoire sauvage. Vous pourriez aussi être un autodidacte, un reclus qui a appris les techniques de combat, la traque, et même un lien magique avec la nature par la nécessité de survivre dans la nature. Quelle est la source de votre haine particulière envers un certain type d'ennemi ?",
+            "Ont-ils tué quelqu'un que vous aimiez ou détruit votre village natal ?",
+            "Ou avez-vous trop vu de la destruction que ces monstres provoquent et cela vous a poussé à vous engager à lutter contre leurs déprédations ?",
+            "Votre carrière d'aventurier est-elle une prolongation de votre travail de protection des zones frontalières ou un changement significatif ?",
+            "Qu'est-ce qui vous a poussé à rejoindre un groupe d'aventuriers ?",
+            "Trouvez-vous intéressant d'enseigner à de nouveaux alliés les méthodes de survie dans la nature, ou accueillez vous avec soulagement la compagnie qu'ils offrent ?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "ordre": 2,
+      "code": 1,
+      "titre": "base",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "**Dés de vie:** 1d10 par niveau de rôdeur"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Points de vie au niveau 1 :** 10 + Mod. de CON"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Armures:** armures légères, armures intermédiaires, bouclier /"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Armes:** armes courantes, armes de guerre"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Outils:** aucun"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Jets de sauvegarde :** Force, Dextérité"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Compétences :** choisissez trois compétences parmi Athlétisme, Discrétion, Dressage, Investigation, Nature, Perception, Perspicacité et Survie."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Équipement**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "(a) une armure d'écailles ou (b) une armure de cuir; (a) deux épées courtes ou (b) deux armes courantes de corps à corps; (a) un paquetage d'exploration souterraine ou (p) un paquetage d'explorateur; un arc long et un carquois contenant 20 flèches"
+        }
+      ]
+    },
+    {
+      "id": "ennemi-jure-ou-ennemi-designe",
+      "ordre": 3,
+      "code": 1,
+      "titre": "Ennemi juré Ou Ennemi désigné",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Dès le niveau 1, vous avez une expérience significative quand il s'agit d'étudier, de traquer, de chasser et même de parler à un certain type d'ennemi."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Choisissez un type d'ennemi juré ; **aberrations, bêtes, célestes, créatures artificielles, créatures monstrueuses, dragons, élémentaires, fées, fiélons, géants, morts-vivants, plantes ou vases. Alternativement, vous pouvez choisir deux races d'humanoïdes (comme les gnolls et les ores) comme ennemis jurés.**"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Vous êtes avantagé sur les tests de Sagesse (Survie) pour traquer vos ennemis jurés.",
+            "les tests d'intelligence permettant de se remémorer des informations les concernant.",
+            "Quand vous gagnez cette aptitude, vous apprenez aussi une langue de votre choix qui est parlée par l'un de vos ennemis jurés, dans la mesure où ils savent parler."
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous choisissez un nouvel ennemi juré ainsi qu'une langue qui lui est associée au niveau 6 puis au niveau 14. Ces choix devraient être faits en fonction du type de monstres que vous avez rencontrés pendant vos aventures."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**OU**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "***Aptitude optionnelle TASHA***"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Ennemi désigné**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "*Aptitude de rôdeur de niveau 1, qui remplace l'aptitude Ennemi juré et fonctionne avec l'aptitude Tueur implacable.*"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous touchez une créature avec un jet d'attaque, vous pouvez faire appel à votre lien mystique avec la nature pour désigner la cible comme votre ennemi de prédilection pendant 1 minute (cet effet prend fin prématurément si vous perdez votre concentration comme pour un sort). À chacun de vos tours, la première fois que vous touchez l'ennemi de prédilection et lui infligez des dégâts, y compris à l'instant où vous le désignez comme tel, vous pouvez augmenter ces dégâts de 1d4. Vous pouvez recourir à cette aptitude pour désigner un ennemi autant de fois que votre bonus de maîtrise et vous récupérez ce quota en terminant un repos long. Les dégâts supplémentaires de l'aptitude augmentent à l'acquisition de certains niveaux dans cette classe : 1d6 au niveau 6 et 1d8 au niveau 14."
+        }
+      ]
+    },
+    {
+      "id": "explorateur-ne-ou-fin-explorateur",
+      "ordre": 4,
+      "code": 2,
+      "titre": "Explorateur-né Ou Fin explorateur",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous connaissez bien un certain type d'environnement naturel et vous avez des facilités à voyager et survivre dans ce type de région. Choisissez un terrain de prédilection parmi : **arctique, désert, forêt, littoral, marais, montagne, Outreterre ou plaine.**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Quand vous faites un test d'intelligence ou de Sagesse lié à votre terrain de prédilection, votre bonus de maîtrise est doublé si vous utilisez une compétence que vous maîtrisez."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous voyagez une heure ou plus sur votre terrain de prédilection, vous gagnez les avantages suivants: Les terrains difficiles ne ralentissent pas le déplacement de votre groupe; Votre groupe ne peut pas se perdre, sauf s'il est soumis à un effet magique; Même si vous avez commencé une autre activité pendant votre voyage (comme chercher de la nourriture, naviguer ou pister), vous restez vigilant; Si vous voyagez seul, vous pouvez vous déplacer discrètement tout en conservant une allure normale; Quand vous cherchez de la nourriture, vous trouvez deux fois plus de nourriture que normalement; Si vous pistez d'autres créatures, vous pouvez déterminer leur nombre exact, leur taille et le moment où elles ont traversé la zone que vous examinez."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 6 et au niveau 10 vous pouvez choisir un terrain de prédilection supplémentaire."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**OU**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "***Aptitude optionnelle TASHA***"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Fin explorateur**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "*Aptitude de rôdeur de niveau 1, qui remplace l'aptitude Explorateur-né. Comme indiqué ci-après,*"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "vous recevez le bénéfice Futé et un bénéfice supplémentaire au niveau 6, puis encore un autre au niveau 10."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**FUTÉ (NIVEAU 1):**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Choisissez l'une de vos maîtrises de compétence. Votre bonus de maîtrise est doublé pour tous vos tests de caractéristique associés à cette compétence. En outre, vous parlez, lisez et écrivez deux langues supplémentaires de votre choix."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**ARPENTEUR (NIVEAU 6):**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Votre vitesse au sol augmente de 1,50 met vous gagnez une vitesse d'escalade et une vitesse de nage égales à votre vitesse au sol."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**INFATIGABLE (NIVEAU 10):**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Au prix d'une action, vous pouvez vous octroyer autant de points de vie temporaires que ld8 + votre modificateur de Sagesse (minimum de 1 point de vie temporaire). Vous pouvez jouer cette action autant de fois que votre bonus de maîtrise et récupérez ce quota en terminant un repos long. Par ailleurs, lorsque vous terminez un repos court, votre éventuel niveau d'épuisement diminue de 1."
+        }
+      ]
+    },
+    {
+      "id": "style-de-combat",
+      "ordre": 5,
+      "code": 3,
+      "titre": "Style de combat",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "**ARCHERIE:**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous gagnez un bonus de +2 aux jets d'attaque quand vous attaquez avec des armes à distance. COMBAT À"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**DEUX ARMES:**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Quand vous combattez avec deux armes, vous ajoutez votre modificateur de caractéristique aux dégâts de la deuxième attaque."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**DÉFENSE:**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Quand vous portez une armure, vous gagnez un bonus de +1 à votre CA. DUEL: Quand vous maniez une arme de corps à corps d'une main et aucune autre arme, vous gagnez un bonus de +2 aux jets de dégâts infligés avec cette arme."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "***Aptitude optionnelle TASHA***"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**ARMES DE LANCER:**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous dégainez une arme dotée de la propriétélancer dans le cadre de l'attaque effectuée avec l'arme. Lorsque vous touchez avec une attaque à distance en utilisant une arme de lancer, vous recevez un bonus de +2 au jet de dégâts."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "***Aptitude optionnelle TASHA***"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**COMBAT EN AVEUGLE:**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous disposez de la vision aveugle sur 3 m. Dans ce rayon, vous « voyez » tout ce qui ne bénéficie pas d'un abri total, même si vous êtes aveuglé ou dans les ténèbres. Vous percevez aussi les créatures invisibles dans ce rayon, sauf celles qui parviennent à se cacher de vous."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "***Aptitude optionnelle TASHA***"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**COMBATTANT DRUIDIQUE:**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous apprenez deux sorts mineurs de votre choix issus de la liste du druide. La Sagesse est la caractéristique d'incantation associée. Chaque fois vous gagnez un niveau dans cette classe, vous pouvez remplacer l'un de ces sorts mineurs par un autre sort mineur de la liste de sorts de druide."
+        }
+      ]
+    },
+    {
+      "id": "incantation",
+      "ordre": 6,
+      "code": 4,
+      "titre": "Incantation",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Quand vous arrivez au niveau 2, vous apprenez à utiliser l'essence magique qui se trouve dans la nature pour lancer des sorts."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**EMPLACEMENTS DE SORTS:**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour lancer un sort, vous dépensez un emplacement de sort d'un niveau équivalent ou supérieur. Vous regagnez tous les emplacements de sort que vous avez dépensés après un long repos. Par exemple, si vous connaissez le sort de niveau 1 amitié avec les animaux et que vous avez un emplacement de sort de niveau 1 et un autre de niveau 2, vous pouvez le lancer en utilisant l'un ou l'autre."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**SORTS CONNUS DE NIVEAU 1 ET SUPÉRIEUR:**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous connaissez 2 sorts de niveau 1. Vous ne pouvez apprendre que des sorts que vous êtes en mesure de lancer grâce à vos emplacements de sorts. Par exemple, rôdeur de niveau 5, vous apprenez un nouveau sort de niveau 1 ou 2. De plus, quand vous gagnez un niveau dans cette classe, vous pouvez choisir un sort de rôdeur que vous connaissez et le remplacer par un autre sort de la liste de sorts de rôdeur. Il doit aussi s'agir d'un sort que vous êtes en mesure de lancer."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**CARACTÉRISTIQUE D'INCANTATION:**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La caractéristique d'incantation que vous utilisez est la Sagesse. De plus, vous utilisez votre modificateur de Sagesse afin de définir le DD du jet de sauvegarde de sort et pour faire une attaque avec un sort."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**DD d'un jet de sauvegarde =** 8 + BM + Mod. de SAG"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Modificateur d'attaque de sort =** BM + Mod. de SAG"
+        }
+      ]
+    },
+    {
+      "id": "evolution-du-rodeur",
+      "ordre": 7,
+      "code": 12,
+      "titre": "Évolution du rôdeur",
+      "contenu": [
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "BM",
+            "Aptitudes",
+            "Sort connus",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "lignes": [
+            [
+              "1",
+              "2",
+              "Ennemi juré, Explorateur-né",
+              "—",
+              "—",
+              "—",
+              "—",
+              "—",
+              "—"
+            ],
+            [
+              "2",
+              "2",
+              "Style de combat, Incantation",
+              "2",
+              "2",
+              "—",
+              "—",
+              "—",
+              "—"
+            ],
+            [
+              "3",
+              "2",
+              "Archétype de rôdeur, Vigilance primitive",
+              "3",
+              "3",
+              "—",
+              "—",
+              "—",
+              "—"
+            ],
+            [
+              "4",
+              "2",
+              "Amélioration de caractéristiques",
+              "3",
+              "3",
+              "—",
+              "—",
+              "—",
+              "—"
+            ],
+            [
+              "5",
+              "3",
+              "Attaque supplémentaire",
+              "4",
+              "4",
+              "2",
+              "—",
+              "—",
+              "—"
+            ],
+            [
+              "6",
+              "3",
+              "Amélioration de l'Ennemi juré et de l'Explorateur-né",
+              "4",
+              "4",
+              "2",
+              "—",
+              "—",
+              "—"
+            ],
+            [
+              "7",
+              "3",
+              "Capacité de l'archétype de rôdeur",
+              "5",
+              "4",
+              "3",
+              "—",
+              "—",
+              "—"
+            ],
+            [
+              "8",
+              "3",
+              "Amélioration de caractéristiques, Foulée tellurique",
+              "5",
+              "4",
+              "3",
+              "—",
+              "—",
+              "—"
+            ],
+            [
+              "9",
+              "4",
+              "-",
+              "6",
+              "4",
+              "3",
+              "2",
+              "—",
+              "—"
+            ],
+            [
+              "10",
+              "4",
+              "Amélioration de l'Explorateur-né, Camouflage naturel",
+              "6",
+              "4",
+              "3",
+              "2",
+              "—",
+              "—"
+            ],
+            [
+              "11",
+              "4",
+              "Capacité de l'archétype de rôdeur",
+              "7",
+              "4",
+              "3",
+              "3",
+              "—",
+              "—"
+            ],
+            [
+              "12",
+              "4",
+              "Amélioration de caractéristiques",
+              "7",
+              "4",
+              "3",
+              "3",
+              "—",
+              "—"
+            ],
+            [
+              "13",
+              "5",
+              "-",
+              "8",
+              "4",
+              "3",
+              "3",
+              "1",
+              "—"
+            ],
+            [
+              "14",
+              "5",
+              "Amélioration de l'Ennemi juré, Disparition",
+              "8",
+              "4",
+              "3",
+              "3",
+              "1",
+              "—"
+            ],
+            [
+              "15",
+              "5",
+              "Capacité de l'archétype de rôdeur",
+              "9",
+              "4",
+              "3",
+              "3",
+              "2",
+              "—"
+            ],
+            [
+              "16",
+              "5",
+              "Amélioration de caractéristiques",
+              "9",
+              "4",
+              "3",
+              "3",
+              "2",
+              "—"
+            ],
+            [
+              "17",
+              "6",
+              "-",
+              "10",
+              "4",
+              "3",
+              "3",
+              "3",
+              "1"
+            ],
+            [
+              "18",
+              "6",
+              "Sens sauvages",
+              "10",
+              "4",
+              "3",
+              "3",
+              "3",
+              "1"
+            ],
+            [
+              "19",
+              "6",
+              "Amélioration de caractéristiques",
+              "11",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2"
+            ],
+            [
+              "20",
+              "6",
+              "Tueur implacable",
+              "11",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vigilances",
+      "ordre": 8,
+      "code": 4,
+      "titre": "Vigilances",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "**Vigilance primitive**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 3, vous pouvez utiliser une action et dépenser un emplacement de sort de rôdeur pour exacerber votre vigilance et ouvrir vos sens à la région qui vous entoure. Pendant un nombre de minutes équivalent au niveau de l'emplacement de sort que vous avez dépensé, vous pouvez déterminer si les créatures des types suivants se trouvent dans un rayon de 1,5 kilomètre autour de vous (si vous êtes sur votre terrain de prédilection, cerayon est de 9 kilomètres) : **aberrations, célestes, dragons, élémentaires, fées, fiélons et morts-vivants.** Cette aptitude ne vous permet pas de savoir où se trouvent ces créatures ni combien elles sont"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**OU**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "***Aptitude optionnelle TASHA***"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Vigilance primale**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "*Peut remplace l'aptitude Vigilance primitive.*"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous concentrez vos sens sur les liens de la nature : vous apprenez des sorts supplémentaires lorsque vous atteignez certains niveaux de cette classe, si vous ne les connaissez pas déjà, selon la progression de la table *« Sorts de Vigilance primale »*. Ces sorts ne sont pas décomptés de vos sorts connus de rôdeur."
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "Sort"
+          ],
+          "lignes": [
+            [
+              "3",
+              "communication avec les animaux"
+            ],
+            [
+              "5",
+              "sens animal"
+            ],
+            [
+              "9",
+              "communication avec les plantes"
+            ],
+            [
+              "13",
+              "localisation de créature"
+            ],
+            [
+              "17",
+              "communion avec la nature"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez lancer chacun de ces sorts une fois sans dépenser d'emplacement de sort. Une fois un sort lancé par ce biais, vous devez terminer un repos long pour pouvoir le refaire."
+        }
+      ]
+    },
+    {
+      "id": "amelioration-de-caracteristique-et-polyvalence",
+      "ordre": 9,
+      "code": 5,
+      "titre": "Amélioration de caractéristique et polyvalence",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "**AMÉLIORATION DE CARACTÉRISTIQUES**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Quand vous atteignez les niveaux 4, 8, 12, 16 et 19, vous gagnez un bonus de +2 ou deux bonus de+1 aux valeurs de caractéristiques de votre choix. Cette aptitude ne vous permet pas de dépasser 20 dans une valeur de caractéristique."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "***Aptitude optionnelle TASHA***"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**POLYVALENCE MARTIALE:**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Chaque fois que vous atteignez dans cette classe un niveau qui vous octroie l'aptitude Amélioration de caractéristique, vous pouvez remplacer un style de combat que vous connaissez par un autre style de combat accessible aux rôdeurs. Ce remplacement reflète l'évolution de votre pratique martiale."
+        }
+      ]
+    },
+    {
+      "id": "traversee-des-terrains",
+      "ordre": 10,
+      "code": 6,
+      "titre": "Traversée des terrains",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 8, traverser des terrains difficiles ne vous coûte plus de mouvement supplémentaire. Vous pouvez aussi traverser la végétation non magique sans qu'elle vous ralentisse ou vous inflige des dégâts si elle a des épines ou présente un quelconque risque de ce type."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "En plus de cela, vous êtes avantagé sur les jets de sauvegarde contre les plantes manipulées ou créées par magie afin de gêner les déplacements, comme par exemple celles créées par le sort enchevêtrement."
+        }
+      ]
+    },
+    {
+      "id": "camouflage-naturel-ou-voile-de-la-nature",
+      "ordre": 11,
+      "code": 7,
+      "titre": "Camouflage naturel Ou Voile de la nature",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "**Camouflage naturel**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 10, vous pouvez passer une minute à créer de quoi vous camoufler. Vous devez pour cela avoir accès à de la boue, de la terre, des plantes, de la suie et d'autres matériaux naturels avec lesquels créer votre camouflage. Une fois grimé, vous pouvez tenter de vous cacher en vous plaquant contre une surface solide, comme un arbre ou un mur, qui est au moins aussi grande et large que vous."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous gagnez un bonus de +10 aux tests de Dextérité (Discrétion) tant que vous restez immobile et ne faites pas d'action. Dès que vous bougez ou choisissez de faire une action ou une réaction, vous devez vous camoufler de nouveau pour regagner ce bonus."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**OU**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "***Aptitude optionnelle TASHA***"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Voile de la nature**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "*Peut remplace l'aptitude Camouflage naturel.*"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Aptitude de rôdeur de niveau 10, qui remplace l'aptitude Camouflage naturel. Vous puisez dans les pouvoirs de la nature pour vous dissimuler brièvement. Par une action bonus, vous pouvez magiquement devenir invisible, ainsi que tout l'équipement que vous portez, jusqu'au début de votre tour suivant."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez recourir à cette aptitude autant de fois que votre bonus de maîtrise et vous récupérez ce quota en terminant un repos long."
+        }
+      ]
+    },
+    {
+      "id": "disparition",
+      "ordre": 12,
+      "code": 8,
+      "titre": "DISPARITION",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 14, vous pouvez utiliser l'action se cacher comme action bonus lors de votre tour. Vous arrivez aussi à échapper aux tentatives de pistage par tout moyen non magique, sauf si vous laissez sciemment des traces de votre passage."
+        }
+      ]
+    },
+    {
+      "id": "traversee-des-terrains-2",
+      "ordre": 13,
+      "code": 9,
+      "titre": "Traversée des terrains",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 8, vous pouvez traverser les terrains difficiles sans être ralenti. Vous pouvez également traverser les plantes non magiques sans prendre de dégâts ni être entravé."
+        }
+      ]
+    },
+    {
+      "id": "sens-sauvage",
+      "ordre": 14,
+      "code": 10,
+      "titre": "Sens sauvage",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 18 vous gagnez des sens surnaturels qui vous aident à combattre les créatures que vous ne pouvez pas voir. Quand vous attaquez une créature que vous ne voyez pas, le fait de ne pas la voir ne vous désavantage pas sur vos jets d'attaque contre elle. Vous arrivez aussi à percevoir l'endroit où se trouve toute créature invisible dans un rayon de 9 mètres, dans la mesure où elle n'est pas cachée et que vous n'êtes ni aveuglé ni assourdi."
+        }
+      ]
+    },
+    {
+      "id": "tueur-d-ennemis",
+      "ordre": 15,
+      "code": 11,
+      "titre": "Tueur d'ennemis",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 20, vous avez développé un talent exceptionnel pour chasser vos ennemis. Une fois par tour, vous pouvez utiliser cette aptitude pour ajouter votre modificateur de Sagesse au jet d'attaque ou de dégâts d'une attaque portée contre l'un de vos ennemis jurés. Vous pouvez choisir d'utiliser cette aptitude avant ou après avoir jeté les dés, mais vous devez vous être décidé avant que les effets de ce jet aient été appliqués."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "marin",
+  "nom": "Marin",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vous avez passé votre vie sur les océans, entre vents salés et tempêtes déchaînées. Votre expérience maritime vous permet de trouver un embarquement quand vous le souhaitez. Vous connaissez les superstitions des marins et les secrets des ports. La mer est votre maison et chaque port une nouvelle aventure."
+    }
+  ],
+  "competences": "Athlétisme, Perception",
+  "outils": "outils de navigateur, véhicules (aquatiques)",
+  "langues": null,
+  "equipement": "un cabillot d'amarrage (gourdin), une corde en soie (15 m), un porte bonheur comme une patte de lapin ou une petite pierre avec un trou en son centre (vous pouvez sinon tirer aléatoirement une babiole), des vêtements communs et une bourse contenant 10 po.",
+  "traits": [
+    {
+      "id": "place-a-bord",
+      "ordre": 1,
+      "code": 4,
+      "titre": "Place à bord",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous en avez besoin, vous pouvez vous assurer un embarquement gratuit sur un voilier pour vous-même et vos compagnons. Vous pourriez naviguer sur le navire au bord duquel vous avez servi par le passé. ou sur un autre navire avec lequel vous étiez en bons termes (peut être parce qu'il est dirigé par un ancien coéquipier). Puisqu'il s'agit d'une faveur, vous ne pouvez pas être certain que le moment du départ ou que le trajet du navire correspondra à tous vos besoins. Votre MD déterminera combien de temps cela prendra d'aller là où vous le souhaitez. En compensation de votre passage gratuit, vous et vos compagnons devront assister l'équipage durant la traversée."
+        }
+      ]
+    }
+  ]
+}

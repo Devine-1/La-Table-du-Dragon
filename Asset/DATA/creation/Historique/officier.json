@@ -1,0 +1,73 @@
+{
+  "id": "officier",
+  "nom": "Officier",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vous avez commandé des hommes dans l'armée, portant le poids de la responsabilité. Votre grade vous vaut le respect des soldats et l'écoute des subalternes. Vous savez mobiliser des troupes et réquisitionner des ressources. Le commandement est votre seconde nature et la victoire votre seule ambition."
+    }
+  ],
+  "competences": "Athlétisme ou Dressage, Persuasion.",
+  "outils": "Véhicules (terrestres).",
+  "langues": "Une langue au choix",
+  "equipement": "Monture, habits de bonne qualité, insigne ou emblème de votre unité et de votre rang, bourse contenant 15 po.",
+  "traits": [
+    {
+      "id": "unite",
+      "ordre": 1,
+      "code": 5,
+      "titre": "Unité",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez passé une large part de votre temps dans une unité en particulier. Établissez avec votre MJ le type d'unité et son rôle, ainsi que d'éventuelles batailles ou sièges auxquels vous avez participé. Vous pouvez vous inspirer de la liste suivante:"
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "1D6",
+            "Unité"
+          ],
+          "lignes": [
+            [
+              "1",
+              "Fantassins, Piquiers"
+            ],
+            [
+              "2",
+              "Archers, Arbalétriers"
+            ],
+            [
+              "3",
+              "Ravitaillement, Soutien"
+            ],
+            [
+              "4",
+              "Cavalerie légère"
+            ],
+            [
+              "5",
+              "Irréguliers, Éclaireurs"
+            ],
+            [
+              "6",
+              "Sapeurs, Ingénieurs"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "position-d-autorite",
+      "ordre": 2,
+      "code": 6,
+      "titre": "Position d'autorité",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Les soldats « amis » reconnaissent votre autorité et votre expérience, et ont tendance à accepter tout naturellement vos ordres et vos directives. En cas de nécessité, dans une ville de votre région d'origine, vous êtes capable de réunir rapidement un petit groupe d'anciens soldats prêts à vous rendre service."
+        }
+      ]
+    }
+  ]
+}

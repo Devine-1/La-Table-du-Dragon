@@ -1,0 +1,88 @@
+{
+  "id": "voie_des_glaces",
+  "nom": "Voie des glaces",
+  "classe": null,
+  "niveaux": [
+    3,
+    6,
+    10,
+    14
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "D'après certains érudits impériaux, ce serait dans les lointaines tribus barbares du Grand Nord, les steppes glacées situées au-delà de la civilisation, que de fières guerrières auraient les premières maîtrisé la puissance de la glace pour prendre et garder le pouvoir face à leurs turbulents époux."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Cette voie permet au barbare de survivre dans les étendues glacées. Puis à mesure qu'il avance sur le chemin d'un froid inhumain, il apprend à maîtriser les pouvoirs du givre tandis que le froid de la mort en fait un adversaire redoutable pour tous les morts-vivants."
+    }
+  ],
+  "traits": [
+    {
+      "id": "enfant-des-steppes-glacees",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Enfant des steppes glacées",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 3, vous obtenez l'avantage à tous les jets de sauvegarde contre des attaques infligeant des dégâts de froid. De plus, vous n'êtes pas ralenti par les terrains difficiles lorsqu'ils sont recouverts de neige ou de glace."
+        }
+      ]
+    },
+    {
+      "id": "rage-froide",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Rage froide",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 3 également, vous pouvez maintenir votre rage sur sa durée totale (1 minute) même si vous n'avez pas attaqué de créature ou subi de dégât lors de ce tour. De plus, lorsque vous êtes en rage vous obtenez la résistance à tous les dégâts de froid."
+        }
+      ]
+    },
+    {
+      "id": "lame-de-givre",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 6,
+      "titre": "Lame de givre",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 6, lorsque vous entrez en rage, vous pouvez faire givrer une arme de corps à corps que vous tenez en main. Elle inflige 1d6 dégâts de froid par attaque durant tout le temps où vous êtes en rage. Le dé de dégât passe à 1d8 au niveau 10, puis à 1d10 au niveau 14."
+        }
+      ]
+    },
+    {
+      "id": "froid-comme-la-mort",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 10,
+      "titre": "Froid comme la mort",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 10, votre corps devient si résilient qu'il est capable d'endurer le froid glacial de la mort. Votre résistance au froid (voir Rage froide) s'étend aux dégâts nécrotiques. De plus, les morts-vivants ont des difficultés à vous distinguer des morts et subissent un désavantage pour vous attaquer."
+        }
+      ]
+    },
+    {
+      "id": "souffle-de-givre",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 14,
+      "titre": "Souffle de givre",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 14, vous pouvez mettre fin prématurément à votre rage pour produire un souffle glacial. Toutes les créatures présentes dans un cône de 18 mètres doivent effectuer un jet de sauvegarde de Constitution. Celles qui le ratent subissent 8d8 dégâts de froid, les autres la moitié seulement. À partir du niveau 18, vous infligez 8d10 dégâts de froid au lieu de 8d8."
+        }
+      ]
+    }
+  ]
+}

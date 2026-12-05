@@ -1,0 +1,93 @@
+{
+  "id": "loxodon",
+  "nom": "Loxodon",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Pareil à un éléphant humanoïde, un loxodon est un havre de paix au milieu des rues agitées de Ravnica. Il se meut lentement, en fredonnant ou en chantant, de ce ton étrangement sonore et mélodieux propre à sa race. Quand il ne s'assoit tout simplement pas entre deux courtes marches, en retrait de la cohue et de la frénésie ambiante, dans une attitude de calme absolu. Poussé à l'action, il devient une terreur sacrée, beuglant de rage, barrissant de la trompe et battant des oreilles. Sa robustesse et sa sagesse, ainsi que sa loyauté et sa conviction inébranlables, sont des atouts considérables pour sa guilde."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Géants maladroits"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les loxodons dominent la plupart des autres humanoïdes, toisant le monde de plus de deux mètres vingt de haut. Ils ont la tête (trompe, défenses, oreilles et visage) d'un éléphant, et le reste d'un humanoïde immense, couvert par une peau épaisse et coriace. Leurs mains ont quatre doigts épais, et leurs pieds ont le plat ovale des puissants pachydermes desquels ils semblent apparentés. Comme celle d'un éléphant, la trompe d'un loxodon est un appendice utile qui complète à merveille ses mains. En plus de lui fournir un sens aigu de l'odorat, elle peut être utilisée pour soulever et porter des objets, y compris d'un poids important, et les deux saillies en forme de doigt à son extrémité sont capables de manipulations délicates. La trompe sert aussi pour transporter de la nourriture et des liquides à la bouche et peut même agir comme un tuba."
+    }
+  ],
+  "augmentation_caracteristiques": "Votre Constitution augmente de 2 et votre Sagesse de 1.",
+  "age": "Les loxodons mûrissent physiquement au même rythme que les humains, mais ils vivent environ 450 ans. Ils tiennent en haute valeur le poids des ans et la sagesse qui lui est inhérente, et sont considérés comme jeunes jusqu'à ce qu'ils atteignent l'âge de 60 ans au moins.",
+  "alignement": "La plupart des loxodons sont loyaux, croyant en la valeur d'une vie paisible et ordonnée. Ils ont aussi tendance à être bons.",
+  "taille": "Les loxodons mesurent entre 2,10 et 2,40 mètres de haut. Leurs corps massifs pèsent entre 140 et 180 kg. Votre taille est Moyenne (M).",
+  "vitesse": "Votre vitesse au sol de base est de 9 mètres.",
+  "langues": "Vous parlez, lisez et écrivez le commun.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "armure-naturelle",
+      "ordre": 1,
+      "titre": "Armure naturelle",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez une peau épaisse et coriace. Lorsque vous ne portez pas d'armure, votre CA est de 13 + votre modificateur de Dextérité. Vous pouvez utiliser votre armure naturelle pour déterminer votre CA si l'armure que vous portez vous laisse avec une CA inférieure. Les avantages du bouclier s'appliquent normalement."
+        }
+      ]
+    },
+    {
+      "id": "connaissance-de-la-pierre",
+      "ordre": 2,
+      "titre": "Connaissance de la pierre",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Chaque fois que vous effectuez un jet d'Intelligence (Histoire) en relation avec l'origine d'un travail lié à la pierre, considérez que vous maîtrisez la compétence Histoire et ajoutez le double de votre bonus de maîtrise au jet, au lieu du bonus de maîtrise normal."
+        }
+      ]
+    },
+    {
+      "id": "courage-loxodon",
+      "ordre": 3,
+      "titre": "Courage loxodon",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez un avantage aux jets de sauvegarde effectués pour ne pas être effrayé."
+        }
+      ]
+    },
+    {
+      "id": "macon-competent",
+      "ordre": 4,
+      "titre": "Maçon compétent",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous maîtrisez les outils de maçon."
+        }
+      ]
+    },
+    {
+      "id": "odorat-precis",
+      "ordre": 5,
+      "titre": "Odorat précis",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Grâce à la sensibilité de votre trompe, vous avez un avantage aux jets de Sagesse (Perception) et d'Intelligence (Investigation) basés sur l'odeur."
+        }
+      ]
+    },
+    {
+      "id": "puissamment-batit",
+      "ordre": 6,
+      "titre": "Puissamment bâtit",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous comptez comme une taille plus grande pour déterminer votre capacité de charge et le poids que vous pouvez pousser, traîner ou soulever."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Règles, Dragon Fringant</title>
+    <style>
+/* ═══════════════════════════════════════════════════════════════
+   THÈME - même habillage que Grimoire.html (charte « 1 · Charte DA »)
+   Mêmes variables, polices, barre, cartes, boutons et puces que Grimoire.html
+   (charte « 1 · Charte DA » : parchemin, encre, bordeaux, or terni).
+   Chemins relatifs à Asset/css/ : Asset/Font/ et Asset/image/
+   ═══════════════════════════════════════════════════════════════ */
+
+@font-face { font-family: "Cinzel Deco"; src: url("Asset/Font/CinzelDecorative-Bold.ttf"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "IM Fell"; src: url("Asset/Font/IMFellEnglish-Regular.ttf"); font-style: normal; font-display: swap; }
+@font-face { font-family: "IM Fell"; src: url("Asset/Font/IMFellEnglish-Italic.ttf"); font-style: italic; font-display: swap; }
+@font-face { font-family: "Cormorant"; src: url("Asset/Font/CormorantGaramond-Regular.ttf"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Cormorant"; src: url("Asset/Font/CormorantGaramond-SemiBoldItalic.ttf"); font-weight: 600; font-style: italic; font-display: swap; }
+@font-face { font-family: "Medieval"; src: url("Asset/Font/MedievalSharp-Regular.ttf"); font-display: swap; }
+@font-face { font-family: "Hand"; src: url("Asset/Font/EduNSWACTHandPre-Medium.ttf"); font-display: swap; }
+@font-face { font-family: "Stamp"; src: url("Asset/Font/TopSecretStamp-Regular.ttf"); font-display: swap; }
+
+:root {
+  --ink: #2a1a10;
+  --ink-soft: #5b4331;
+  --blood: #5e1914;
+  --blood-d: #3d0f0b;
+  --gold: #9c7a1e;
+  --gold-l: #c9a227;
+  --parch: rgba(246, 234, 208, 0.86);
+  --parch-solid: #f4e7c8;
+  --line: rgba(94, 25, 20, 0.28);
+  /* statuts des mixtures */
+  --bleu: #1f4f99;        /* potion du règlement */
+  --rouge: #b3261e;       /* potion interdite */
+  --f-title: "Cinzel Deco", "Cinzel", Georgia, serif;
+  --f-name: "IM Fell", "IM Fell English", Georgia, serif;
+  --f-body: "Cormorant", "Cormorant Garamond", Georgia, serif;
+  --f-label: "Medieval", "MedievalSharp", Georgia, serif;
+  --f-hand: "Hand", "Edu NSW ACT Hand Pre", cursive;
+  --f-stamp: "Stamp", "Top Secret Stamp", Impact, sans-serif;
+}
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body {
+  background: #e8d6ac url("Asset/image/Fond-DND.jpg") center / cover fixed;
+  color: var(--ink);
+  font-family: var(--f-body);
+  font-size: 18px;
+  line-height: 1.45;
+  font-variant-numeric: lining-nums;
+  overflow: hidden;
+}
+button, input, select { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--blood); outline-offset: 2px; }
+a { color: var(--blood); }
+
+.app { display: grid; grid-template-rows: auto 1fr; height: 100dvh; }
+
+/* ───────── Barre du haut : mêmes règles que Grimoire.html (le bandeau vient de Asset/JS/entete.js) ───────── */
+header.top {
+  display: flex; align-items: center; gap: 14px; padding: 10px 18px;
+  background: linear-gradient(180deg, var(--blood), var(--blood-d));
+  color: #f6ead0; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+  border-bottom: 2px solid var(--gold-l);
+}
+header.top .btn { border-color: rgba(246, 234, 208, 0.6); color: #f6ead0; display: none; }
+header.top .btn:hover { background: rgba(255, 255, 255, 0.14); }
+#count { margin-left: auto; font-family: var(--f-label); font-size: 0.95rem; white-space: nowrap; }
+#badge { display: none; margin-left: 6px; background: var(--gold-l); color: var(--blood-d); border-radius: 10px; padding: 0 7px; font-size: 0.8rem; }
+
+/* ───────── Boutons et champs ───────── */
+.btn {
+  min-height: 42px; padding: 0 16px; border-radius: 8px; border: 1px solid var(--blood);
+  background: transparent; font-family: var(--f-label); font-size: 0.95rem;
+  display: inline-flex; align-items: center; justify-content: center; text-decoration: none; color: var(--ink);
+}
+.btn:hover { background: rgba(94, 25, 20, 0.1); }
+.btn.primary { background: var(--blood); color: #f6ead0; }
+.btn.primary:hover { background: var(--blood-d); }
+.btn:disabled { opacity: 0.4; cursor: default; }
+
+.fg { margin-bottom: 16px; }
+.fg > label, .fg > .lbl { display: block; font-family: var(--f-label); color: var(--blood); font-size: 0.95rem; margin-bottom: 6px; letter-spacing: 0.03em; }
+.fin {
+  width: 100%; min-height: 44px; padding: 0 12px; border: 1px solid var(--line); border-radius: 8px;
+  background: rgba(255, 252, 240, 0.9); font-size: 1.05rem;
+}
+.fin::placeholder { color: var(--ink-soft); opacity: 0.7; font-style: italic; }
+select { width: 100%; min-height: 42px; padding: 0 10px; border: 1px solid var(--line); border-radius: 8px; background: rgba(255, 252, 240, 0.9); font-size: 1rem; }
+.reset { width: 100%; }
+
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip {
+  min-height: 38px; padding: 0 12px; border: 1px solid var(--line); border-radius: 19px;
+  background: rgba(255, 252, 240, 0.7); font-family: var(--f-name); font-size: 1rem; line-height: 1;
+  display: inline-flex; align-items: center; text-decoration: none; color: var(--ink);
+}
+.chip:hover { border-color: var(--blood); }
+.chip[aria-pressed="true"], .chip[aria-current="page"] { background: var(--blood); border-color: var(--blood); color: #f6ead0; }
+.chip.bleu[aria-pressed="true"] { background: var(--bleu); border-color: var(--bleu); }
+.chip.rouge[aria-pressed="true"] { background: var(--rouge); border-color: var(--rouge); }
+
+.legende { font-size: 0.95rem; color: var(--ink-soft); line-height: 1.7; }
+.legende span { display: block; }
+.legende i { display: inline-block; width: 12px; height: 12px; border-radius: 2px; margin-right: 8px; vertical-align: -1px; }
+.legende .l-b i { background: var(--bleu); }
+.legende .l-r i { background: var(--rouge); }
+.legende .l-n i { background: var(--blood); }
+
+/* ───────── Disposition ───────── */
+main { display: grid; grid-template-columns: 290px minmax(320px, 400px) 1fr; gap: 14px; padding: 14px; min-height: 0; position: relative; }
+main.deux { grid-template-columns: 290px 1fr; }
+.pane {
+  background: var(--parch); border: 1px solid var(--line); border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(60, 30, 10, 0.2), inset 0 0 40px rgba(150, 110, 50, 0.14);
+  min-height: 0; overflow: auto; overscroll-behavior: contain;
+}
+#filters { padding: 14px; }
+.scrim { display: none; position: fixed; inset: 0; background: rgba(30, 15, 5, 0.45); z-index: 20; }
+
+/* ───────── Liste ───────── */
+#list { padding: 0; }
+.grp {
+  position: sticky; top: 0; z-index: 2; padding: 6px 14px; background: rgba(94, 25, 20, 0.92);
+  color: #f6ead0; font-family: var(--f-title); font-size: 0.9rem; letter-spacing: 0.06em;
+}
+.row {
+  display: flex; align-items: center; gap: 12px; width: 100%; min-height: 58px; padding: 8px 14px;
+  border: 0; border-bottom: 1px solid rgba(94, 25, 20, 0.14); background: transparent; text-align: left;
+}
+.row:hover { background: rgba(201, 162, 39, 0.18); }
+.row[aria-current="true"] { background: rgba(94, 25, 20, 0.14); box-shadow: inset 4px 0 0 var(--blood); }
+.row.reglement { box-shadow: inset 4px 0 0 var(--bleu); }
+.row.interdit { box-shadow: inset 4px 0 0 var(--rouge); }
+.row.reglement .rname { color: var(--bleu); }
+.row.interdit .rname { color: var(--rouge); }
+.seal {
+  flex: none; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--blood); color: #f6ead0; font-family: var(--f-title); font-size: 0.8rem;
+  box-shadow: inset 0 0 0 2px rgba(201, 162, 39, 0.7);
+}
+.seal.reglement { background: var(--bleu); }
+.seal.interdit { background: var(--rouge); }
+.rtxt { flex: 1; min-width: 0; }
+.rname { font-family: var(--f-name); font-size: 1.12rem; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: block; }
+.rmeta { font-size: 0.9rem; color: var(--ink-soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: block; }
+.rtags { flex: none; display: flex; gap: 4px; }
+.rtags b {
+  font-family: var(--f-stamp); font-weight: 400; font-size: 0.7rem; color: var(--rouge);
+  border: 1.5px solid var(--rouge); border-radius: 3px; padding: 1px 4px; opacity: 0.9;
+}
+.rtags b.reglement { color: var(--bleu); border-color: var(--bleu); }
+.empty { padding: 30px 18px; text-align: center; font-family: var(--f-hand); color: var(--ink-soft); }
+
+/* ───────── Fiche (carte parchemin à double filet) ───────── */
+#detail, #doc { padding: 18px; background: transparent; border: 0; box-shadow: none; overflow: auto; }
+.sheet {
+  max-width: 820px; margin: 0 auto 18px; padding: 26px 34px 30px; background: var(--parch-solid);
+  border: 1px solid var(--blood); border-radius: 6px;
+  box-shadow: 0 4px 18px rgba(60, 30, 10, 0.28), inset 0 0 60px rgba(150, 110, 50, 0.18);
+  position: relative;
+}
+.sheet::before { content: ""; position: absolute; inset: 7px; border: 1px solid var(--gold); border-radius: 3px; pointer-events: none; }
+.sheet.reglement { border-color: var(--bleu); }
+.sheet.interdit { border-color: var(--rouge); }
+.sheet .nav { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
+.sheet .nav .btn { min-width: 44px; padding: 0 12px; }
+.sheet .nav .pos { flex: 1; text-align: center; font-family: var(--f-label); font-size: 0.9rem; color: var(--ink-soft); }
+#back { display: none; }
+.sheet h2 {
+  font-family: var(--f-title); color: var(--blood); font-size: clamp(1.4rem, 2.5vw, 2.1rem); line-height: 1.15;
+  margin: 6px 0 2px; text-align: center; font-weight: 700; text-wrap: balance;
+}
+.sheet.reglement h2 { color: var(--bleu); }
+.sheet.interdit h2 { color: var(--rouge); }
+.sub { font-family: var(--f-name); font-style: italic; text-align: center; font-size: 1.15rem; margin: 8px 0 0; }
+.en { font-family: var(--f-hand); text-align: center; color: var(--ink-soft); font-size: 1rem; margin: 0; }
+.orn { height: 18px; margin: 12px 0; position: relative; }
+.orn::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: linear-gradient(90deg, transparent, var(--gold), transparent); }
+.orn::after { content: ""; position: absolute; left: 50%; top: 50%; width: 9px; height: 9px; background: var(--blood); transform: translate(-50%, -50%) rotate(45deg); box-shadow: 0 0 0 3px var(--parch-solid); }
+.stamps { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; margin: 8px 0 4px; }
+.stamp {
+  font-family: var(--f-stamp); color: var(--rouge); border: 3px solid var(--rouge); border-radius: 5px;
+  padding: 2px 10px; font-size: 1.05rem; letter-spacing: 0.08em; transform: rotate(-4deg); opacity: 0.85;
+}
+.stamp:nth-child(2) { transform: rotate(3deg); }
+.stamp.reglement { color: var(--bleu); border-color: var(--bleu); }
+.stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 24px; }
+.stat .k { font-family: var(--f-label); color: var(--blood); font-size: 0.9rem; }
+.stat .v { font-family: var(--f-name); font-size: 1.15rem; line-height: 1.25; white-space: pre-line; }
+.stat.wide { grid-column: 1 / -1; }
+.body p { margin: 0 0 0.75em; font-size: 1.22rem; line-height: 1.5; text-wrap: pretty; }
+.sup { margin-top: 14px; padding: 10px 14px; border-left: 3px solid var(--gold); background: rgba(201, 162, 39, 0.12); font-family: var(--f-hand); font-size: 1.02rem; line-height: 1.55; white-space: pre-line; }
+.sup.alerte { border-left-color: var(--rouge); background: rgba(179, 38, 30, 0.08); }
+.cls { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.cls a, .cls span { padding: 3px 12px; border: 1px solid var(--blood); border-radius: 14px; font-family: var(--f-name); font-size: 1rem; color: var(--ink); text-decoration: none; }
+.cls a:hover { background: rgba(94, 25, 20, 0.1); }
+mark { background: rgba(201, 162, 39, 0.45); color: inherit; border-radius: 2px; padding: 0 1px; }
+.welcome { margin: 12vh auto 0; max-width: 420px; text-align: center; font-family: var(--f-hand); font-size: 1.25rem; color: var(--ink-soft); line-height: 1.7; }
+.welcome big { display: block; font-family: var(--f-title); font-size: 2rem; color: var(--blood); margin-bottom: 10px; }
+
+/* ───────── Chargement / erreur ───────── */
+#boot { position: fixed; inset: 0; display: grid; place-items: center; background: rgba(232, 214, 172, 0.9); z-index: 50; padding: 20px; }
+.box { max-width: 520px; background: var(--parch-solid); border: 1px solid var(--blood); border-radius: 8px; padding: 24px 28px; text-align: center; box-shadow: 0 6px 24px rgba(0, 0, 0, 0.3); }
+.box h3 { font-family: var(--f-title); color: var(--blood); margin: 0 0 8px; }
+.box p { margin: 8px 0; }
+.box small { display: block; color: var(--ink-soft); font-size: 0.9rem; word-break: break-all; }
+.drop { margin-top: 14px; border: 2px dashed var(--gold); border-radius: 8px; padding: 16px; }
+.drop.over { background: rgba(201, 162, 39, 0.2); }
+
+/* ───────── Tablette : filtres / sommaire en tiroir ───────── */
+@media (max-width: 1179px) {
+  main { grid-template-columns: minmax(300px, 380px) 1fr; }
+  main.deux { grid-template-columns: 1fr; }
+  header.top .btn.tog { display: inline-flex; align-items: center; }
+  #filters {
+    position: fixed; z-index: 30; left: 0; top: 0; bottom: 0; width: min(340px, 88vw);
+    border-radius: 0 12px 12px 0; transform: translateX(-102%); transition: transform 0.22s ease; background: var(--parch-solid);
+  }
+  body.fopen #filters { transform: none; }
+  body.fopen .scrim { display: block; }
+}
+@media (min-width: 760px) and (max-width: 899px) {
+  main { grid-template-columns: minmax(270px, 320px) 1fr; }
+  .sheet { padding: 22px 22px 26px; }
+}
+/* ───────── Étroit : fiche en plein écran ───────── */
+@media (max-width: 759px) {
+  main { grid-template-columns: 1fr; }
+  #detail {
+    position: fixed; z-index: 25; inset: 0; background: var(--parch-solid);
+    transform: translateX(102%); transition: transform 0.22s ease; padding: 10px;
+  }
+  body.dopen #detail { transform: none; }
+  #back { display: inline-flex; align-items: center; }
+  .sheet { padding: 20px 18px 24px; }
+  .stats { grid-template-columns: 1fr; }
+}
+@media (pointer: coarse) { .chip { min-height: 44px; } .row { min-height: 64px; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+@media print {
+  body { background: #fff; overflow: visible; }
+  header.top, #filters, .scrim, .sheet .nav { display: none !important; }
+  .app { display: block; height: auto; }
+  main { display: block; padding: 0; }
+  .pane { box-shadow: none; border: 0; background: #fff; overflow: visible; }
+  #list { display: none; }
+}
+
+/* ───────── Source de la mixture, bouton Grimoire masqué ───────── */
+.src { margin-top: 16px; text-align: right; font-family: var(--f-name); font-style: italic; font-size: 0.95rem; color: var(--ink-soft); }
+    </style>
+    <style>
+      .tabs { display: flex; flex-direction: column; gap: 6px; }
+      .tabs .chip { justify-content: flex-start; min-height: 42px; border-radius: 8px; }
+      .toc { list-style: none; margin: 0; padding: 0; }
+      .toc a { display: block; padding: 7px 10px; text-decoration: none; color: var(--ink); font-family: var(--f-name); font-size: 1.05rem; line-height: 1.2; border-left: 3px solid transparent; border-radius: 0 6px 6px 0; }
+      .toc a:hover { background: rgba(201, 162, 39, 0.18); border-left-color: var(--blood); }
+      .sheet h2 { margin-bottom: 4px; }
+      .sheet .soustitre { text-align: center; font-family: var(--f-name); font-style: italic; margin: 4px 0 0; color: var(--ink-soft); }
+      .sheet h3 { font-family: var(--f-name); font-weight: 400; font-size: 1.35rem; color: var(--blood); margin: 1.1em 0 0.2em; }
+      .sheet p { margin: 0.45em 0; font-size: 1.2rem; text-wrap: pretty; }
+      .sheet ul, .sheet ol { margin: 0.4em 0 0.8em; padding-left: 1.5em; font-size: 1.2rem; }
+      .sheet li { margin: 0.2em 0; }
+      .sheet li::marker { color: var(--gold); }
+      .sheet li > ul, .sheet li > ol { margin: 0.2em 0; }
+      .tw { overflow-x: auto; margin: 10px 0 14px; }
+      table.tab { border-collapse: collapse; width: 100%; font-size: 1.1rem; background: rgba(255, 252, 240, 0.55); }
+      table.tab caption { text-align: left; font-family: var(--f-label); color: var(--blood); padding-bottom: 4px; }
+      table.tab th, table.tab td { border: 1px solid var(--gold); padding: 6px 10px; text-align: left; vertical-align: top; }
+      table.tab th { background: rgba(94, 25, 20, 0.12); font-family: var(--f-label); font-weight: 400; color: var(--blood); }
+      .formule { text-align: center; margin: 12px 0; padding: 10px 14px; border: 1px solid var(--blood); border-radius: 6px; background: rgba(255, 252, 240, 0.6); font-family: var(--f-name); font-size: 1.2rem; }
+      .formule b { display: block; font-family: var(--f-label); font-weight: 400; color: var(--blood); font-size: 0.95rem; }
+      .defs { display: grid; gap: 10px; margin: 10px 0; }
+      .def { padding: 10px 14px; border: 1px solid var(--line); border-left: 4px solid var(--blood); border-radius: 4px 8px 8px 4px; background: rgba(255, 252, 240, 0.5); }
+      .def h3 { margin: 0 0 2px; font-size: 1.25rem; }
+      .def h3 .tag { font-family: var(--f-hand); font-size: 0.85rem; color: var(--ink-soft); margin-left: 8px; }
+      .def p { font-size: 1.12rem; }
+      .def .source { font-family: var(--f-name); font-style: italic; font-size: 0.95rem; color: var(--ink-soft); text-align: right; }
+      .sup strong:first-child { font-family: var(--f-label); font-weight: 400; color: var(--blood); }
+      .sup.alerte strong:first-child { color: var(--rouge); }
+      #aucun { margin-top: 0; }
+      @media (max-width: 759px) { #doc { padding: 10px; } }
+    </style>
+  </head>
+  <body>
+    <div class="app">
+      <header class="top">
+        <div class="hl" id="hnav"></div>
+        <div class="ht" id="hct"></div>
+        <div class="hr">
+          <button class="btn tog" id="ftog" type="button" aria-controls="filters">Sommaire</button>
+        </div>
+      </header>
+      <main class="deux">
+        <aside class="pane" id="filters" aria-label="Sommaire et recherche">
+          <div class="fg"><span class="lbl">Règles du kit</span>
+            <div class="tabs" id="tabs">
+              <a class="chip" href="regles.html?kit=alchimie" data-kit="alchimie">Alchimie</a>
+              <a class="chip" href="regles.html?kit=empoisonneur" data-kit="empoisonneur">Empoisonneur</a>
+              <a class="chip" href="regles.html?kit=herboristerie" data-kit="herboristerie">Herboristerie</a>
+            </div>
+          </div>
+          <div class="fg"><label for="f-rech">Chercher dans ces règles</label><input class="fin" type="search" id="f-rech" placeholder="Ex. : DD, critique, venin" autocomplete="off" /></div>
+          <div class="fg"><span class="lbl">Sommaire</span><ul class="toc" id="toc"></ul></div>
+          <div class="fg"><a class="btn reset" href="elixirs.html">Retour aux élixirs</a></div>
+        </aside>
+        <article class="pane" id="doc" aria-live="polite"><div class="empty">Chargement des règles…</div></article>
+      </main>
+    </div>
+    <div class="scrim" id="scrim"></div>
+
+    <script src="Asset/JS/entete.js"></script>
+    <script>
+      /* ═════════ Configuration ═════════ */
+      const KITS = { alchimie: "Alchimie", empoisonneur: "Empoisonneur", herboristerie: "Herboristerie" }; // liste blanche
+      const DATA_DIR = "Asset/DATA/Regles/";
+
+      const $ = (s) => document.querySelector(s);
+      const esc = (s) =>
+        String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+      const norm = (s) =>
+        String(s ?? "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/œ/g, "oe").replace(/æ/g, "ae");
+
+      /* Mise en forme légère dans les JSON : **gras**, *italique*, [[ancre|texte]] */
+      const inline = (s) =>
+        esc(s)
+          .replace(/\[\[([a-z0-9-]+)\|([^\]]+)\]\]/g, '<a href="#$1" data-ancre="$1">$2</a>')
+          .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+          .replace(/\*(.+?)\*/g, "<em>$1</em>");
+
+      /* ═════════ Rendu des blocs ═════════ */
+      function liste(items, ordonnee) {
+        const t = ordonnee ? "ol" : "ul";
+        return `<${t}>` + items.map((it) =>
+          typeof it === "string" ? `<li>${inline(it)}</li>` : `<li>${inline(it.texte)}${it.sous ? liste(it.sous, !!it.sous_ordonnee) : ""}</li>`).join("") + `</${t}>`;
+      }
+      function tableau(b) {
+        const tete = b.entetes ? `<thead><tr>${b.entetes.map((h) => `<th scope="col">${inline(h)}</th>`).join("")}</tr></thead>` : "";
+        const corps = `<tbody>${b.lignes.map((l) => `<tr>${l.map((c) => `<td>${inline(c)}</td>`).join("")}</tr>`).join("")}</tbody>`;
+        return `<div class="tw"><table class="tab">${b.titre ? `<caption>${inline(b.titre)}</caption>` : ""}${tete}${corps}</table></div>`;
+      }
+      function bloc(b) {
+        switch (b.t) {
+          case "p": return `<p>${inline(b.texte)}</p>`;
+          case "h3": return `<h3${b.id ? ` id="${esc(b.id)}"` : ""}>${inline(b.texte)}</h3>`;
+          case "ul": return liste(b.items, false);
+          case "ol": return liste(b.items, true);
+          case "table": return tableau(b);
+          case "note": return `<div class="sup">${inline(b.texte)}</div>`;
+          case "alerte": return `<div class="sup alerte"><strong>Attention. </strong>${inline(b.texte)}</div>`;
+          case "formule": return `<div class="formule"><b>${inline(b.label)}</b>${inline(b.texte)}</div>`;
+          case "defs":
+            return `<div class="defs">` + b.items.map((d) => `
+              <article class="def">
+                <h3>${inline(d.nom)}${d.tag ? `<span class="tag">${inline(d.tag)}</span>` : ""}</h3>
+                ${(d.paragraphes || [d.texte]).filter(Boolean).map((p) => `<p>${inline(p)}</p>`).join("")}
+                ${d.table ? tableau(d.table) : ""}
+                ${(d.paragraphes_apres || []).map((p) => `<p>${inline(p)}</p>`).join("")}
+                ${d.source ? `<p class="source">Source : ${inline(d.source)}</p>` : ""}
+              </article>`).join("") + `</div>`;
+          default: return "";
+        }
+      }
+      const section = (s) => `<section class="sheet" id="${esc(s.id)}">
+          <h2>${inline(s.titre)}</h2>
+          ${s.sous_titre ? `<p class="soustitre">${inline(s.sous_titre)}</p>` : ""}
+          <div class="orn"></div>
+          ${s.blocs.map(bloc).join("")}
+        </section>`;
+
+      /* ═════════ Page ═════════ */
+      async function charger() {
+        const demande = new URLSearchParams(location.search).get("kit");
+        const kit = Object.hasOwn(KITS, demande) ? demande : "alchimie";
+        document.querySelectorAll("#tabs .chip").forEach((a) => {
+          if (a.dataset.kit === kit) a.setAttribute("aria-current", "page");
+        });
+        const url = DATA_DIR + kit + ".json";
+        try {
+          const r = await fetch(url, { cache: "no-cache" });
+          if (!r.ok) throw new Error("HTTP " + r.status);
+          rendre(await r.json(), kit);
+        } catch (e) {
+          $("#doc").innerHTML = `<div class="sheet"><h2>Règles introuvables</h2><p>Le fichier <code>${esc(url)}</code> n'a pas pu être chargé (${esc(e.message)}).</p>
+            <p>Ouvrez la page depuis votre serveur local : un double-clic sur le fichier HTML bloque la lecture des JSON.</p></div>`;
+        }
+      }
+      function rendre(d, kit) {
+        const titre = d.titre || KITS[kit];
+        document.title = titre + " - Règles - Dragon Fringant";
+        $("#doc").innerHTML = d.sections.map(section).join("");
+        $("#toc").innerHTML = d.sections.map((s) => `<li data-s="${esc(s.id)}"><a href="#${esc(s.id)}" data-ancre="${esc(s.id)}">${inline(s.titre)}</a></li>`).join("");
+        document.querySelectorAll("#doc .sheet").forEach((el) => (el.dataset.n = norm(el.textContent)));
+        if (location.hash) aller(decodeURIComponent(location.hash.slice(1)));
+      }
+      function aller(id) {
+        const cible = document.getElementById(id);
+        if (cible) cible.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+
+      /* Ancres : défilement dans le volet, fermeture du tiroir */
+      document.addEventListener("click", (ev) => {
+        const a = ev.target.closest("[data-ancre]");
+        if (!a) return;
+        ev.preventDefault();
+        history.replaceState(null, "", "#" + a.dataset.ancre);
+        document.body.classList.remove("fopen");
+        aller(a.dataset.ancre);
+      });
+
+      /* Recherche : masque les sections qui ne contiennent pas tous les mots */
+      $("#f-rech").addEventListener("input", (ev) => {
+        const ts = norm(ev.target.value).split(/\s+/).filter(Boolean);
+        let visibles = 0;
+        document.querySelectorAll("#doc .sheet").forEach((el) => {
+          if (el.id === "aucun") return;
+          const ok = ts.every((t) => el.dataset.n.includes(t));
+          el.hidden = !ok;
+          const li = document.querySelector(`#toc li[data-s="${CSS.escape(el.id)}"]`);
+          if (li) li.hidden = !ok;
+          if (ok) visibles++;
+        });
+        let v = $("#aucun");
+        if (!visibles && !v) {
+          v = document.createElement("div"); v.id = "aucun"; v.className = "empty";
+          v.textContent = "Aucune section ne contient tous ces mots.";
+          $("#doc").appendChild(v);
+        } else if (visibles && v) v.remove();
+      });
+
+      $("#ftog").onclick = () => document.body.classList.toggle("fopen");
+      $("#scrim").onclick = () => document.body.classList.remove("fopen");
+      document.addEventListener("keydown", (e) => { if (e.key === "Escape") document.body.classList.remove("fopen"); });
+
+      /* ═════════ Démarrage ═════════ */
+      try { Entete.init(); } catch (e) { console.warn("Bandeau indisponible : " + e.message); }
+      charger();
+    </script>
+  </body>
+</html>

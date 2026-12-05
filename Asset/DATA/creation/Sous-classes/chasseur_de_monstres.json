@@ -1,0 +1,101 @@
+{
+  "id": "chasseur_de_monstres",
+  "nom": "Chasseur de monstres",
+  "classe": null,
+  "niveaux": [
+    3,
+    9,
+    13,
+    17
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "L'archétype pourfendeur de monstres désigne une personne experte pour vaincre des menaces surnaturelles."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Vous avez généralement un mentor qui est un ancien pourfendeur de monstres, expérimenté, et vous avez appris à surmonter de nombreuses et diverses défenses et attaques non-naturelles, comme celles des morts-vivants, des lycanthropes et autres créatures horrifiques."
+    }
+  ],
+  "traits": [
+    {
+      "id": "maitrises-supplementaires",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Maîtrises supplémentaires",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous choisissez cet archétype au niveau 3, vous gagnez la maîtrise de deux compétences de votre choix parmi les suivantes : Arcanes, Histoire, Intuition, Investigation, Nature ou Perception. Vous pouvez également acquérir la maîtrise d'un outil de votre choix à la place d'une compétence."
+        }
+      ]
+    },
+    {
+      "id": "superiorite-au-combat",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Supériorité au combat",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous gagnez différentes capacités qui utilisent des dés spéciaux nommés « dés de supériorité »: Vous avez 4 dés, qui sont des d8. Il est dépensé quand vous l'utilisez. Vous regagnez tous vos dés dépensés lorsque vous terminez un repos court ou long. Vous en gagnez un supplémentaire au niveau 7 ainsi qu'au niveau 15. / Lorsque vous effectuez une attaque avec une arme contre une créature, vous pouvez dépenser un dé pour l'ajouter au jet. Vous pouvez utiliser cette capacité avant ou après avoir lancé le jet, mais vous devez le décider avant que les effets de l'attaque ne soient appliqués. / Lorsque vous infligez des dégâts à une créature lors d'une attaque avec une arme, vous pouvez dépenser un dé de supériorité pour l'ajouter au jet de dégâts. Vous pouvez utiliser cette capacité après avoir lancé le jet de dégâts. Si l'attaque oblige la cible à faire un JDS de CON pour maintenir sa concentration, celle-ci a un désavantage à son JDS. / Lorsque vous faites un JDS d'INT, de SAG ou de CHA, vous pouvez dépenser un dé pour l'ajouter au jet. Vous pouvez utiliser cette capacité avant ou après de savoir si la sauvegarde a réussi ou échoué. / Lorsque vous faites un jet de Perception pour détecter une créature ou un objet caché, ou un jet d'Intuition pour déterminer si quelqu'un est en train de vous mentir, vous pouvez dépenser un dé de supériorité pour l'ajouter au jet. Vous pouvez utiliser cette capacité après avoir lancé le jet, mais vous devez le décider avant de savoir si le jet a réussi ou échoué."
+        }
+      ]
+    },
+    {
+      "id": "mysticisme-du-chasseur",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 3,
+      "titre": "Mysticisme du chasseur",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 3, vos études sur le surnaturel vous donnent une capacité limitée d'utilisation de la magie. Vous pouvez lancer détection de la magie en tant que rituel. Vous pouvez aussi lancer protection contre le mal et le bien, mais vous devez terminer un repos long avant de pouvoir le lancer à nouveau grâce à cette capacité. La Sagesse est votre caractéristique d'incantation. pour ces sorts De plus, vous gagnez la capacité de parler l'une des langues suivantes de votre choix : abyssal, céleste ou infernal."
+        }
+      ]
+    },
+    {
+      "id": "pourfendeur-de-monstres",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 9,
+      "titre": "Pourfendeur de monstres",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 7, chaque fois que vous dépensez un dé de supériorité pour l'ajouter à un jet de dégâts, vous pouvez dépenser deux dés au lieu d'un seul, ajoutant les deux résultats au jet de dégâts initial. Les deux dés sont dépensés normalement. Si la cible de votre attaque est une aberration, une fée, un fiélon ou un mort-vivant, vous infligez les dégâts maximums de chacun des dés, au lieu de les lancer."
+        }
+      ]
+    },
+    {
+      "id": "superiorite-au-combat-amelioree",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 13,
+      "titre": "Supériorité au combat améliorée",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 10, vos dés de supériorité deviennent des d10. À partir du niveau 18 ils deviennent des d12."
+        }
+      ]
+    },
+    {
+      "id": "implacable",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 17,
+      "titre": "Implacable",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 15, si lorsque vous lancez votre jet d'initiative vous n'avez plus de dés de supériorité disponibles, vous en regagnez un."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "sang_maudit",
+  "nom": "Sang Maudit",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Lorsque vos souhaits ne s'exaucent pas, une ancienne magie peut offrir à votre coeur ce qu'il désire, du moins pour un temps. Les sangs maudits sont des individus imprégnés de magie occulte, d'énergie féerique ou de sorcellerie mystérieuse. Certains qui ont conclu des marchés avec des guenaudes obtiennent la réalisation de leurs souhaits les plus inavoués mais s'en retrouvent transformés. Ces changements témoignent de l'influence d'une guenaude : des oreilles qui se fendent en pointes fourchues, une peau aux nuances étranges, de longs cheveux qui repoussent si on les coupe et une couronne vivante inamovible. En plus de ces marques, les sangs maudits présentent des traits semblables à ceux des guenaudes, tels qu'une longue vie, la vision dans le noir et une variété de capacités magiques pour tromper les sens et éviter de l'être à son tour. Alors que de nombreux sangs maudits gagnent leur lignée après avoir conclu un accord avec une guenaude, d'autres révèlent leur nature à mesure qu'ils vieillissent, en particulier si une guenaude les a influencés tôt dans la vie ou même avant leur naissance. De nombreux sangs maudits se tournent vers des vies d'aventurier, cherchant à découvrir les mystères de leur magie, à établir un lien avec leur nature de fée ou à éviter une guenaude qui les obsède."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Héritage des guenaudes"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "L'une des façons utilisées par les guenaudes pour perpétuer leur lignée est la création de sangs maudits. Chaque sang maudit présente des caractéristiques évoquant la guenaude dont la magie a inspiré leurs pouvoirs. Cela inclut une couronne inhabituelle, souvent appelée « croix des aînés » ou « tour de guenaude ». Cette partie vivante du corps d'un sang maudit, semblable à une guirlande, d'un sang maudit s'étend depuis leurs tempes et s'enroule derrière la tête, servant de marque visible du marché conclu entre la guenaude et le sang maudit, une dette due ou un changement à venir."
+    }
+  ],
+  "augmentation_caracteristiques": null,
+  "age": null,
+  "alignement": null,
+  "taille": "Votre taille est Moyenne (M) ou Petite (P). Vous choisissez la taille lorsque vous sélectionnez cette race.",
+  "vitesse": "Votre vitesse de base est de 9 mètres",
+  "langues": null,
+  "type_creature": "Fée et humanoïde",
+  "traits": [
+    {
+      "id": "vision-dans-le-noir",
+      "ordre": 1,
+      "titre": "Vision dans le noir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez voir à 18 mètres dans une lumière faible comme vous verriez avec une lumière vive, et dans le noir comme vous verriez avec une lumière faible."
+        }
+      ]
+    },
+    {
+      "id": "ascendance-feerique",
+      "ordre": 2,
+      "titre": "Ascendance féerique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez un avantage aux jets de sauvegarde contre les effets de charme et la magie ne peut pas vous endormir."
+        }
+      ]
+    },
+    {
+      "id": "magie-maudite",
+      "ordre": 3,
+      "titre": "Magie maudite",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez lancer les sorts déguisement et maléfice avec ce trait. L'Intelligence, la Sagesse ou le Charisme est votre capacité d'incantation pour ces sorts (choisissez quand vous obtenez cette lignée). Vous pouvez lancer ces sorts une fois avec ce trait et devez terminer un repos long pour pouvoir lancer ces sorts à nouveau. Vous pouvez également lancer ces sorts en utilisant un des emplacements de sorts dont vous disposez."
+        }
+      ]
+    },
+    {
+      "id": "gage-magique",
+      "ordre": 4,
+      "titre": "Gage magique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez utiliser votre action pour retirer sans danger l'un de vos ongles, une dent ou une mèche de cheveux. Ce gage est imprégné de magie jusqu'à ce que vous finissiez un repos long. Tant que le gage est imprégné de cette manière, vous pouvez utiliser une action pour envoyer un message télépathique à la créature qui le détient, tant que vous êtes sur le même plan d'existence et que vous êtes à moins de 15 kilomètres de celle-ci. Le message peut contenir jusqu'à vingt-cinq mots. De plus, tant que vous êtes à moins de 15 kilomètres du gage, vous pouvez utiliser une action pour entrer en transe pendant 1 minute, au cours de laquelle vous pouvez voir et entendre le porteur du gage comme si vous vous trouviez là où il se trouve."
+        }
+      ]
+    }
+  ]
+}

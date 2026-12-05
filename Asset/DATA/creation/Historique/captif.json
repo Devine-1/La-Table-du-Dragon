@@ -1,0 +1,90 @@
+{
+  "id": "captif",
+  "nom": "Captif",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vous avez passé des années en captivité chez une tribu hostile, forcé de travailler pour eux. Vous avez appris leur langue, leurs coutumes et leurs faiblesses. Cette épreuve vous a forgé un connaisseur insoupçonné de vos anciens geôliers. Votre liberté retrouvée est un cadeau que vous ne gaspillerez pas."
+    }
+  ],
+  "competences": "Nature, Survie",
+  "outils": "un type d'outil d'artisan (en relation avec le travail que l'on vous a forcé à faire)",
+  "langues": "La langue de la tribu de votre captivité (voir ci-dessous)",
+  "equipement": "Des vêtements communs, un jeu d'outil d'artisan (ceux que vous aviez pour réaliser votre labeur), une bougie, une gamelle, une couverture et 5 po.",
+  "traits": [
+    {
+      "id": "tribu-de-captivite",
+      "ordre": 1,
+      "code": 5,
+      "titre": "Tribu de captivité",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Choisissez ou tirez au hasard la race des créatures qui vous ont retenu captif toutes ces longues années. Ce choix déterminera la langue que vous avez apprise, laquelle est indiquée entre parenthèses."
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "1D8",
+            "Geôlier",
+            "langue"
+          ],
+          "lignes": [
+            [
+              "1",
+              "Kobold",
+              "draconique"
+            ],
+            [
+              "2",
+              "Gobelin",
+              "gobelin"
+            ],
+            [
+              "3",
+              "Gnoll",
+              "gnoll"
+            ],
+            [
+              "4",
+              "Homme-lézard",
+              "draconique"
+            ],
+            [
+              "5",
+              "Orc",
+              "orc"
+            ],
+            [
+              "6",
+              "Hobgobelin",
+              "gobelin"
+            ],
+            [
+              "7",
+              "Elfe noir",
+              "elfique ou commun des profondeurs"
+            ],
+            [
+              "8",
+              "Gobelours",
+              "gobelin"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "connaisseur",
+      "ordre": 2,
+      "code": 6,
+      "titre": "Connaisseur",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "S'il y a une chose de bénéfique que vous pouvez tirer de votre expérience, c'est que vous avez vécu au contact de ces créatures un long moment, et avez pu apprendre de nombreuses choses sur leurs us et coutumes, le tout vu de l'intérieur. Vous êtes donc maintenant un fin connaisseur de cette race. En plus de maîtriser leur langue, vous connaissez leurs manières de vivre, leurs techniques de combat, leurs points forts et leurs points faibles."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+ "_aide": "Organisation de la page Matos.html : une liste de colonnes, chaque colonne contient des blocs. 'categories' = noms exacts des catégories de equipement_dnd.json (une catégorie peut être déplacée d'un bloc à l'autre). 'special' : 'sacs' affiche sacs_dnd.json, 'armures_speciales' affiche armures_speciales.json.",
+ "colonnes": [
+  [
+   { "titre": "Armes", "categories": ["Armes courantes de corps à corps", "Armes courantes à distance", "Armes de guerre de corps à corps", "Armes de guerre à distance", "Armes de moine"] },
+   { "titre": "Armes à feu et explosifs", "categories": ["Armes à feu à distance , Renaissance", "Armes à feu à distance , Moderne", "Armes à feu à distance , Futuriste", "Munitions d'armes à feu", "Explosifs"] }
+  ],
+  [
+   { "titre": "Instruments de musique", "categories": ["Instruments de musique"] },
+   { "titre": "Jeux", "categories": ["Jeux"] },
+   { "titre": "Kits et outils", "categories": ["Kits & Outils", "Outils d'artisan"] },
+   { "titre": "Sacs d'équipement", "special": "sacs" }
+  ],
+  [
+   { "titre": "Armures", "categories": ["Armures légères", "Armures intermédiaires", "Armures lourdes", "Bouclier"], "special": "armures_speciales" },
+   { "titre": "Montures", "categories": ["Montures"] },
+   { "titre": "Objets divers", "categories": ["Objets divers", "Focaliseurs arcaniques", "Focaliseurs druidiques", "Munitions", "Symboles sacrés"] }
+  ]
+ ]
+}

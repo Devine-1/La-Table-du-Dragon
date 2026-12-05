@@ -1,0 +1,101 @@
+{
+  "id": "enfant_des_runes",
+  "nom": "Enfant des runes",
+  "classe": null,
+  "niveaux": [
+    1,
+    6,
+    14,
+    18
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Un enfant des runes est un ensorceleur dont le corps collectionne et stocke arcanique énergie sous forme de runes naturelles, appelée essence runes: qui sont invisibles sous la peau lorsqu'ils ne sont pas utilisés. À mesure que les enfants des runedeviennent plus puissants, davantage de runes se manifestent sur leur corps et la première se trouve généralement sur le front."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Lorsqu'un runechild charge ou utilise le pouvoir de ces runes, elles jettent une lumière vive.Ce pouvoir peut être transmis via une lignée."
+    }
+  ],
+  "traits": [
+    {
+      "id": "runes-d-essence",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 1,
+      "titre": "Runes d'essence",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 1, votre corps commence à exprimer vos énergies magiques innées sous forme de runes naturelles dissimulées sous votre peau. Vous débutez avec 1 Rune d'Essence et en gagnez une supplémentaire à chaque niveau dans cette classe. Les runes peuvent se manifester n'importe où sur votre corps, bien que la première apparaisse généralement sur le front. Elles restent invisibles lorsqu'elles sont inertes. À la fin d'un tour où vous avez dépensé des points de sorcellerie pour utiliser l'une de vos capacités de classe, un nombre égal de runes d'essence s'illumine de l'énergie accumulée et devient une rune chargée. Si vous dépensez une rune chargée pour utiliser l'une de vos capacités d'Enfant des Runes, elle redevient une rune d'essence inerte. Par une action bonus, vous pouvez dépenser autant de points de sorcellerie que vous le souhaitez pour convertir un nombre égal de runes d'essence en runes chargées. Si vous n'avez ni points de sorcellerie ni runes chargées, vous pouvez convertir une seule rune d'essence en rune chargée par une action. Si vous possédez 5 runes chargées ou plus, vous émettez une lumière vive dans un rayon de 1,5 mètre et une lumière faible dans un rayon supplémentaire de 1,5 mètre. Après un repos long, les runes chargées redeviennent des runes d'essence inertes."
+        }
+      ]
+    },
+    {
+      "id": "glyphes-de-l-egide",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 1,
+      "titre": "Glyphes de l'Égide",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Dès le niveau 1, vous pouvez libérer le pouvoir arcanique emmagasiné dans vos runes pour absorber ou dévier les attaques menaçantes. Lorsque vous subissez des dégâts d'une attaque, d'un danger ou d'un sort, vous pouvez utiliser une réaction pour dépenser autant de runes chargées que vous le souhaitez, en lançant 1d6 par rune chargée. Vous soustrayez le total obtenu des dégâts infligés par l'attaque, le danger ou le sort. Au niveau 6, vous pouvez utiliser une action pour dépenser une rune chargée, transférant temporairement un Glyphe d'Égide à une créature que vous touchez. Une créature ne peut porter qu'un seul glyphe, et celui-ci dure 1 heure, ou jusqu'à ce que la créature subisse des dégâts d'une attaque, d'un danger ou d'un sort. La prochaine fois que cette créature subit des dégâts de l'une de ces sources, lancez 1d6 et soustrayez le résultat du jet de dégâts. Le glyphe est alors perdu."
+        }
+      ]
+    },
+    {
+      "id": "augmentation-sigilique",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 6,
+      "titre": "Augmentation sigilique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 6, vous pouvez canaliser vos runes pour renforcer temporairement vos capacités physiques. Vous pouvez dépenser une rune chargée par une action bonus pour améliorer votre Force, votre Dextérité ou votre Constitution, ce qui vous confère un avantage aux jets de caractéristique avec la caractéristique choisie jusqu'au début de votre prochain tour. Vous pouvez prolonger cet avantage en dépensant une rune chargée au début de chacun de vos tours suivants."
+        }
+      ]
+    },
+    {
+      "id": "inscriptions-manifestes",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 6,
+      "titre": "Inscriptions manifestes",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 6, vous pouvez révéler les glyphes et enchantements cachés qui vous entourent. Par une action, vous pouvez dépenser une rune chargée pour faire apparaître, pendant 1 round, une lueur pendant 1 round, toute marque magique, rune, protection ou glyphe caché dans un rayon de 4,5 mètres autour de vous. Cette lueur est considérée comme une faible lumière dans un rayon de 1,5 mètre autour de la marque ou du glyphe."
+        }
+      ]
+    },
+    {
+      "id": "torrent-runique",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 14,
+      "titre": "Torrent runique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 14, vous pouvez canaliser votre énergie runique accumulée pour conférer à vos sorts une puissance arcanique dévastatrice, capable de contourner même les défenses les plus impénétrables. Lorsque vous lancez un sort, vous pouvez dépenser un nombre de runes chargées égal au niveau du sort pour ignorer toute résistance ou immunité au type de dégâts dont les cibles pourraient bénéficier."
+        }
+      ]
+    },
+    {
+      "id": "forme-exemplaire-arcanique",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 18,
+      "titre": "Forme exemplaire arcanique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 18, vous pouvez utiliser une action bonus et dépenser 6 runes chargées ou plus pour vous transformer temporairement en un être d'énergie magique pure. Cette nouvelle forme dure 3 rounds, plus 1 round par rune chargée dépensée au-delà de 6. Sous cette forme exemplaire, vous bénéficiez des avantages suivants : Votre vitesse de vol est de 12 mètres. Le DD de vos jets de sauvegarde contre les sorts est augmenté de 2. Vous êtes résistant aux dégâts des sorts. Lorsque vous lancez un sort de niveau 1 ou supérieur, vous récupérez un nombre de points de vie égal au niveau du sort. Lorsque votre forme Exemplaire Arcanique prend fin, vous ne pouvez ni vous déplacer ni agir jusqu'à votre prochain tour, le temps que votre corps récupère de la transformation. Une fois cette capacité utilisée, vous devez effectuer un repos long avant de pouvoir l'utiliser à nouveau."
+        }
+      ]
+    }
+  ]
+}

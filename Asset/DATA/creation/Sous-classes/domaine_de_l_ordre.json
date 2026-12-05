@@ -1,0 +1,140 @@
+{
+  "id": "domaine_de_l_ordre",
+  "nom": "Domaine de l'ordre",
+  "classe": null,
+  "niveaux": [
+    1,
+    2,
+    6,
+    8,
+    17
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Le Domaine de !'Ordre représente la discipline, ainsi que le dévouement envers les lois qui régissent une société, une institution ou une philosophie. Les clercs de !'Ordre méditent sur la logique et la justice au service de leurs déités, dont vous trouverez des exemples dans la table « Divinités de !'Ordre »."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Ces clercs sont convaincus que des lois bien faites fondent des hiérarchies légitimes et que l'on doit obéir à celles et ceux que la justice désigne comme meneurs. Il convient pour les autres de se soumettre à leurs instructions de leur mieux. Quand les chefs échouent à sauvegarder la loi, il est temps de les remplacer. Ainsi, la loi tisse une toile d'obligations qui assurent l'ordre et la sécurité en ce multivers chaotique."
+    }
+  ],
+  "traits": [
+    {
+      "id": "sorts-de-domaine",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 1,
+      "titre": "Sorts de domaine",
+      "contenu": [
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "Sort"
+          ],
+          "lignes": [
+            [
+              "1",
+              "injonction, héroïsme"
+            ],
+            [
+              "3",
+              "amélioration de caractéristique, immobilisation de personne"
+            ],
+            [
+              "5",
+              "mot de guérison de groupe, lenteur"
+            ],
+            [
+              "7",
+              "compulsion, localisation de créature"
+            ],
+            [
+              "9",
+              "communion, domination de personne"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maitrise-supplementaire",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 1,
+      "titre": "Maîtrise supplémentaire",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 1, vous gagnez la maîtrise des armures lourdes."
+        }
+      ]
+    },
+    {
+      "id": "voix-d-autorite",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 1,
+      "titre": "Voix d'autorité",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 1, vous pouvez faire appel au pouvoir de la loi pour inciter un allié à attaquer. Immédiatement après que vous ayez lancé un sort utilisant un emplacement de niveau 1 ou supérieur sur un allié, cet allié peut utiliser sa réaction pour effectuer un jet d'attaque avec une arme contre une cible de votre choix que vous pouvez voir. Si le sort cible plus d'un seul allié, vous choisissez l'allié qui effectue l'attaque."
+        }
+      ]
+    },
+    {
+      "id": "conduit-divin-besoin-d-ordre",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 2,
+      "titre": "Conduit divin : besoin d'ordre",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 2, vous pouvez utiliser votre Conduit divin pour faire ressentir votre présence intimidante aux autres. En utilisant une action, vous brandissez votre symbole sacré, et chaque créature de votre choix qui peut vous voir ou vous entendre dans un rayon de 9 mètres autour de vous doit réussir un jet de sauvegarde de Sagesse sous peine d'être charmée jusqu'à la fin de votre prochain tour ou jusqu'à ce qu'elle subisse des dégâts. Vous pouvez également décider qu'une créature charmée tombe à terre si elle rate son jet de sauvegarde."
+        }
+      ]
+    },
+    {
+      "id": "suprematie-de-l-ordre",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 6,
+      "titre": "Suprématie de l'ordre",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 6, votre capacité à manier l'énergie divine pour contraindre les autres s'est formidablement améliorée. Lorsque vous lancez un sort de l'école d'enchantement en utilisant un emplacement de sort de niveau 2 ou supérieur, vous récupérez un emplacement de sort dépensé. L'emplacement de sort que vous récupérez doit être d'un niveau inférieur à celui du sort que vous venez de lancer et ne peut pas être supérieur au niveau 5."
+        }
+      ]
+    },
+    {
+      "id": "frappe-divine",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 8,
+      "titre": "Frappe divine",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 8, vous obtenez la capacité d'imprégner votre arme d'énergie divine. Une fois à chacun de vos tours lorsque vous touchez une créature lors d'une attaque avec une arme, vous pouvez décider que cette attaque inflige 1d8 dégâts de force supplémentaire à cette cible. Lorsque vous atteignez le niveau 14, les dégâts supplémentaires passent à 2d8."
+        }
+      ]
+    },
+    {
+      "id": "courroux-de-l-ordre",
+      "ordre": 7,
+      "code": 7,
+      "niveau": 17,
+      "titre": "Courroux de l'ordre",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 17, les ennemis que vous condamnez à la destruction succombent sous les efforts combinés de vos alliés et de vous-même. Si vous infligez les dégâts de votre Frappe divine à une créature, cette créature subit 2d8 dégâts de force supplémentaires la première fois de chaque tour qu'un de vos alliés la touche lors d'une attaque avec une arme. Cet effet dure jusqu'au début de votre prochain tour."
+        }
+      ]
+    }
+  ]
+}

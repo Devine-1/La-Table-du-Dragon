@@ -1,0 +1,91 @@
+{
+  "id": "voie_du_kensei",
+  "nom": "Voie du Kensei",
+  "classe": null,
+  "niveaux": [
+    3,
+    6,
+    11,
+    17
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les moines de la voie du kensei s'entraînent sans relâche avec leurs armes, au point que celles-ci deviennent une extension de leur corps. Cette tradition, qui se base sur la maîtrise du combat à l'épée, s'est depuis étendue à de nombreuses autres armes."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Un kensei a le même rapport avec son arme qu'un calligraphe avec sa plume ou un peintre avec son pinceau. Quelle que soit l'arme que le kensei choisit, elle est à ses yeux un outil qu'il utiliser pour exprimer la beauté et la précision des arts martiaux. Qu'une telle maîtrise fasse d'un kensei un guerrier hors pair n'est qu'un effet secondaire de l'extrême dévotion dont il fait preuve dans la pratique et l'étude de sa voie."
+    }
+  ],
+  "traits": [
+    {
+      "id": "voie-du-kensei",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Voie du kensei",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous choisissez cette tradition au niveau 3, votre formation spéciale en arts martiaux vous amène à maîtriser l'utilisation de certaines armes. Cette voie vous forme également aux traits habiles de la calligraphie ou de la peinture. Vous obtenez les avantages suivants :"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Armes de kensei. Choisissez deux types d'armes qui seront vos armes de kensei : une arme de corps à corps et une arme à distance. Chacune de ces armes peut être une arme courante ou une arme de guerre qui n'a pas la propriété lourde ni spéciale. L'arc long est également un choix valable. Vous obtenez la maîtrise de ces armes si vous ne l'avez pas déjà. Vous considérez les armes choisies comme des armes de moine. De nombreuses capacités de cette tradition monastique ne fonctionnent qu'avec vos armes de kensei. Lorsque vous atteignez les niveaux 6, 11 et 17 dans cette classe, vous pouvez choisir un autre type d'armes (de corps à corps ou à distance) qui sera une nouvelle arme kensei pour vous, toujours selon les critères ci-dessus."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Parade agile. Si vous réalisez une attaque à mains nues durant l'action Attaquer à votre tour et que vous tenez en main une arme de kensei, vous pouvez utiliser cette arme pour vous défendre si c'est une arme de corps à corps. Vous gagnez un bonus de +2 à la CA jusqu'au début de votre prochain tour tant que vous n'êtes pas incapable d'agir et que l'arme est dans votre main."
+        }
+      ]
+    },
+    {
+      "id": "uni-avec-la-lame",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 6,
+      "titre": "Uni avec la lame",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 6, vous étendez votre ki à vos armes de kensei, ce qui vous donne les avantages suivants."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Armes de kensei magiques. Vos attaques réalisées avec vos armes de kensei comptent comme étant magiques pour ce qui est de surmonter la résistance et l'immunité aux attaques et dégâts non magiques."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Frappe habile. Lorsque vous touchez une cible avec une arme de kensei, vous pouvez dépenser 1 point de ki pour que l'arme inflige à la cible des dégâts supplémentaires égaux à votre dé d'Arts martiaux. Vous ne pouvez utiliser cette capacité qu'une seule fois à chacun de vos tours."
+        }
+      ]
+    },
+    {
+      "id": "lame-affutee",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 11,
+      "titre": "Lame affûtée",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 11, vous gagnez la capacité d'améliorer l'efficacité de vos armes avec votre ki. Par une action bonus, vous pouvez dépenser jusqu'à 3 points de ki pour accorder à une arme de kensei que vous touchez un bonus aux jets d'attaque et de dégâts lorsque vous attaquez avec. Ce bonus est égal au nombre de points ki que vous dépensez. Il dure 1 minute ou jusqu'à ce que vous utilisiez cette capacité de nouveau. Cette capacité n'a pas d'effet sur une arme magique qui possède déjà un bonus à l'attaque et aux dégâts."
+        }
+      ]
+    },
+    {
+      "id": "precision-infaillible",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 17,
+      "titre": "Précision infaillible",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 17, votre maîtrise des armes vous octroie une précision extraordinaire. Si vous faites un jet d'attaque avec une arme de moine à votre tour et que vous manquez, vous pouvez relancer le jet. Vous ne pouvez utiliser cette capacité qu'une seule fois à chacun de vos tours."
+        }
+      ]
+    }
+  ]
+}

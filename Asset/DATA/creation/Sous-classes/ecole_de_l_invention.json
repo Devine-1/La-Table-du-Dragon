@@ -1,0 +1,207 @@
+{
+  "id": "ecole_de_l_invention",
+  "nom": "Ecole de l'invention",
+  "classe": null,
+  "niveaux": [
+    2,
+    6,
+    10,
+    14
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "L'école de l'invention se targue d'avoir inventé toutes les autres écoles de magie, affirmation que les autres magiciens trouvent absurde. Les magiciens de cette école tentent de repousser les limites de la magie. Ils étirent les lois de la puissance arcanique et s'efforcent de percer les mystères du multivers. Les membres de cette école croient que l'innovation n'existe que par l'expérimentation. Ils ont la réputation d'agir d'abord et de penser ensuite. La plupart des magiciens sont des érudits qui ont atteint une grande maîtrise de leur art grâce à une étude minutieuse, une pratique rigoureuse et d'innombrables heures d'entraînement. Ces magiciens sont connus pour lancer plusieurs sorts simultanément et observer ensuite ce qu'il s'est passé. La plupart des adeptes de cette tradition arcanique sont des gnomes ou des alchimistes, fiers de l'armure magique qu'ils portent. Celle-ci ne leur apporte pas seulement une protection supplémentaire, mais leur permet aussi de canaliser la magie d'une manière inattendue. Les inventeurs sont perçus comme de grands savants, mais les autres magiciens les voient plutôt comme des lunatiques."
+    }
+  ],
+  "traits": [
+    {
+      "id": "outils-de-l-inventeur",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 2,
+      "titre": "Outils de l'inventeur",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 2, vous gagnez la maîtrise de deux outils de votre choix."
+        }
+      ]
+    },
+    {
+      "id": "armure-arcanomecanique",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 2,
+      "titre": "Armure arcanomécanique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "L'innovation est une pratique dangereuse, du moins lorsqu'elle est pratiquée à la manière des inventeurs. Afin de vous protéger des risques que cela entraîne, vous avez développé une armure arcanique. Au niveau 2, vous gagnez la maîtrise des armures légères ainsi qu'une armure arcanomécanique qui a la particularité de ne pouvoir être liée qu'avec vous. Tant que vous êtes lié à l'armure et que vous la portez, elle vous confère une résistance aux dégâts de force. C'est une armure légère conférant une CA de 12 + votre modificateur de Dextérité. Elle pèse 4 kg. Vous pouvez créer une nouvelle armure après avoir terminé un repos long en touchant une armure de cuir clouté non magique, ce qui lui confère des pouvoirs magiques. L'ancienne armure arcanomécanique perd alors son énergie magique."
+        }
+      ]
+    },
+    {
+      "id": "magie-insouciante",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 2,
+      "titre": "Magie insouciante",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 2, vous pouvez tenter de lancer un sort que vous n'avez pas préparé. Lorsque vous utilisez cette capacité, vous utilisez une action et choisissez une des options suivantes : Utiliser la table des sorts mineurs et lancez le sort correspondant."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Dépenser un emplacement de sort et utiliser deux fois la table du niveau de cet emplacement (la table du niveau 5 si le sort est de niveau 6 ou supérieur). Vous choisissez ensuite un des deux résultats et lancez le sort correspondant."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le sort lancé de cette manière est considéré comme un sort de magicien, qu'il soit ou non un sort de magicien."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Sort mineur:"
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "D10",
+            "Sort"
+          ],
+          "lignes": [
+            [
+              "1",
+              "Aspersion d'acide"
+            ],
+            [
+              "2",
+              "Contact glacial"
+            ],
+            [
+              "3",
+              "Trait de feu"
+            ],
+            [
+              "4",
+              "Lumière"
+            ],
+            [
+              "5",
+              "Bouffée de poison"
+            ],
+            [
+              "6",
+              "Rayon de froid"
+            ],
+            [
+              "7",
+              "Poigne électrique"
+            ],
+            [
+              "8",
+              "Flamme sacrée"
+            ],
+            [
+              "9",
+              "Fouet épineux"
+            ],
+            [
+              "10",
+              "Lancer 2d10 et lancer les deux sorts"
+            ]
+          ]
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "D10",
+            "Sort"
+          ],
+          "lignes": [
+            [
+              "1",
+              "Mains brûlantes"
+            ],
+            [
+              "2",
+              "Orbe chromatique"
+            ],
+            [
+              "3",
+              "Couleurs dansantes"
+            ],
+            [
+              "4",
+              "Lueurs féériques"
+            ],
+            [
+              "5",
+              "Simulacre de vie"
+            ],
+            [
+              "6",
+              "Nappe de brouillard"
+            ],
+            [
+              "7",
+              "Saut"
+            ],
+            [
+              "8",
+              "Projectile magique"
+            ],
+            [
+              "9",
+              "Vague tonnante"
+            ],
+            [
+              "10",
+              "Un nouveau résultat de 10 vous empêche de lancer un sort lors de cette action."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alchimie-magique",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 6,
+      "titre": "Alchimie magique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 6, vous apprenez à canaliser la magie à travers votre armure arcanomécanique pour accroître les sorts de différentes manières. Lorsque vous lancez un sort en portant votre armure magique et en étant lié à elle, vous pouvez dépenser un emplacement de sort de niveau 1 ou 2 supplémentaire afin de modifier le sort choisi. L'effet dépend de l'emplacement choisi.- Emplacement de niveau 1 : l'énergie du sort peut être manipulée. Lorsque vous lancez un sort qui inflige des dégâts d'acide, de froid, de feu, de foudre ou de tonnerre, vous pouvez substituer un de ces types de dégâts par un autre de cette liste.- Emplacement de sort de niveau 2 : la force brute du sort est augmentée. Si le sort inflige des dégâts, augmentez ceux-ci de 2d10 dégâts de force contre une des cibles du sort (selon votre choix) lors de ce tour."
+        }
+      ]
+    },
+    {
+      "id": "inspiration-prodigieuse",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 10,
+      "titre": "Inspiration prodigieuse",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 10, vous avez atteint une grande maîtrise dans la préparation des sorts. Vous pouvez utiliser une action bonus pour remplacer un des sorts préparés par un de ceux présents dans votre grimoire. Vous ne pouvez pas utiliser cette capacité à nouveau avant d'avoir terminé un repos court ou long."
+        }
+      ]
+    },
+    {
+      "id": "maitrise-du-chaos",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 14,
+      "titre": "Maîtrise du chaos",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 14, votre capacité à improviser avec la magie gagne en puissance. Lorsque vous utilisez votre capacité Magie insouciante, vous pouvez utiliser la table correspondant au niveau supérieur à l'emplacement de sort que vous souhaitez utiliser, sauf dans le cas des sorts mineurs."
+        }
+      ]
+    }
+  ]
+}

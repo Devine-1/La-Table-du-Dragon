@@ -1,0 +1,123 @@
+{
+  "id": "kehay_kheun",
+  "nom": "Kehay-kheun",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Sang dragon"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les fils de l'air sont, eux, un peu plus rares : à peine un individu sur trois. Ils ne possèdent aucun souffle car les glandes qui les produisent sont, chez eux, atrophiées. Mais leur nature draconique s'exprime autrement. Ils possèdent une incroyable paire d'ailes leur permettant de s'élever dans les airs, même si leur vitesse atteint rarement des sommets."
+    }
+  ],
+  "augmentation_caracteristiques": "Votre valeur de Force augmente de 2. Votre valeur de Sagesse augmente de 1.",
+  "age": "Les sangdragons grandissent vite. Une fois qu'ils ont éclos, il ne leur faut que quelques heures pour savoir marcher. Ils atteignent une taille et un niveau de développement équivalents à un humain de 10 ans en seulement trois ans. Ils atteignent l'âge adulte vers 15 ans et vivent environ 80 ans.",
+  "alignement": null,
+  "taille": "Les sangdragons sont plus grands et lourds que les humains. Ils dépassent facilement 1,80 mètre et pèsent en moyenne 125 kg. Ils sont de taille moyenne.",
+  "vitesse": "Votre vitesse au sol de base est de 9 mètres.",
+  "langues": "Vous pouvez parler, lire et écrire le Thetoleung. Vous parlez aussi le commercial.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "ascendance",
+      "ordre": 1,
+      "titre": "Ascendance",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez des ancêtres draconiques. Choisissez un type de dragon dans le tableau des ascendances. Votre choix détermine votre souffle et votre résistance aux dégâts, ou votre talent inné comme indiqué"
+        }
+      ]
+    },
+    {
+      "id": "tableau-ascendance",
+      "ordre": 2,
+      "titre": "Tableau Ascendance",
+      "contenu": [
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Dragon",
+            "Type de dégâts",
+            "Souffle"
+          ],
+          "lignes": [
+            [
+              "Blanc",
+              "Froid",
+              "cône de 4,50 m (JdS de Con.)"
+            ],
+            [
+              "Bleu",
+              "Foudre",
+              "ligne de 1,50 x 9 m (JdS de Dex.)"
+            ],
+            [
+              "Noir",
+              "Acide",
+              "ligne de 1,50 x 9 m (JdS de Dex.)"
+            ],
+            [
+              "Rouge",
+              "Feu",
+              "cône de 4,50 m (JdS de Dex.)"
+            ],
+            [
+              "Vert",
+              "Poison",
+              "cône de 4,50 m (JdS de Con.)"
+            ],
+            [
+              "Airain",
+              "Feu",
+              "ligne de 1,50 x 9 m (JdS de Dex.)"
+            ],
+            [
+              "Argen",
+              "Froid",
+              "cône de 4,50 m (JdS de Con.)"
+            ],
+            [
+              "Bronze",
+              "Foudre",
+              "ligne de 1,50 x 9 m (JdS de Dex.)"
+            ],
+            [
+              "Cuivre",
+              "Acide",
+              "ligne de 1,50 x 9 m (JdS de Dex.)"
+            ],
+            [
+              "Or",
+              "Feu",
+              "cône de 4,50 m (JdS de Dex.)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ailes-du-dragon",
+      "ordre": 3,
+      "titre": "Ailes du dragon",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous possédez une paire d'ailes vous permettant des déplacements aériens limités. Quand vous chutez, tant que vous n'êtes ni inconscient, paralysé, neutralisé, entravé ou empoigné, vous êtes capables de contrôler votre chute et ne subissez aucun dégât dus à celle-ci. De plus, vous pouvez utiliser vos ailes pour vous élever légèrement au-dessus du sol jusqu'à une hauteur égale à votre bonus de maîtrise et vous déplacer à l'horizontale à une vitesse maximale égale à votre bonus de maîtrise (exprimé pour l'occasion en mètres)."
+        }
+      ]
+    },
+    {
+      "id": "talent-inne",
+      "ordre": 4,
+      "titre": "Talent inné",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre ascendance vous a procuré un talent inné pour certaines tâches et vous êtes habité par la force de vos ancêtres. Vous augmentez d'un point l'une de vos caractéristiques en fonction de votre ascendance"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "id": "voie_du_heraut_des_tempetes",
+  "nom": "Voie du héraut des tempêtes",
+  "classe": null,
+  "niveaux": [
+    3,
+    6,
+    10,
+    14
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Leur rage leur confère une force, une résistance et une vitesse exceptionnelles. Les barbares qui suivent la voie du héraut des tempêtes apprennent à transformer cette rage en un voile de magie primitive qui tourbillonne autour d'eux. Quand un tel barbare libère sa furie, il peut puiser dans les forces de la nature pour créer de puissants effets magiques."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les hérauts des tempêtes sont généralement des guerriers d'élite formés par des druides, des rôdeurs ou d'autres individus qui se sont juré de protéger la nature. D'autres hérauts des tempêtes perfectionnent leur art dans des chalets situés dans des régions battues par les tempêtes, dans les plaines gelées du bout du monde ou au coeur des déserts à la chaleur écrasante."
+    }
+  ],
+  "traits": [
+    {
+      "id": "aura-de-tempete",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Aura de tempête",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous émanez une aura magique de tempête pendant que vous êtes en rage. L'aura s'étend de vous sur 3 mètres de rayon, mais est bloquée par un abri total. Votre aura possède un effet qui s'active lorsque vous entrez en rage, et vous pouvez réactiver l'effet à chacun de vos tours par une action bonus. Choisissez entre le désert, la mer et la toundra. L'effet de votre aura dépend de l'environnement choisi, comme détaillé ci-dessous. Vous pouvez changer votre choix d'environnement chaque fois que vous gagnez un niveau dans cette classe. En cas de JDS, le DD est égal à 8 + votre BM + votre mod. de CON:"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**- Désert.** Toutes les autres créatures dans votre aura subissent chacune 2 dégâts de feu. Les dégâts augmentent lorsque vous atteignez certains niveaux dans cette classe, passant à 3 au niveau 5, 4 au niveau 10, 5 au niveau 15 et 6 au niveau 20."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**- Mer.** Vous pouvez choisir une créature à l'intérieur de votre aura, autre que vous-même. La cible doit faire un JDS de Dextérité et subit 1d6 dégâts de foudre en cas d'échec, ou seulement la moitié en cas de succès. Les dégâts augmentent lorsque vous atteignez certains niveaux dans cette classe, passant à 2d6 au niveau 10, 3d6 au niveau 15 et 4d6 au niveau 20."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**- Toundra.** Toutes les créatures de votre choix dans votre aura gagnent 2 PV temporaires. Les points de vie temporaires augmentent lorsque vous atteignez certains niveaux dans cette classe, passant à 3 au niveau 5, 4 au niveau 10, 5 au niveau 15 et 6 au niveau 20."
+        }
+      ]
+    },
+    {
+      "id": "ame-des-tempetes",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 6,
+      "titre": "Âme des tempêtes",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 6, la tempête vous confère des avantages même lorsque votre aura n'est pas active. Les avantages sont basés sur l'environnement que vous avez choisi pour votre Aura de tempête."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**- Désert.** Vous gagnez la résistance aux dégâts de feu et ne souffrez plus d'effets dus à de très hautes températures. De plus, au prix d'une action, vous pouvez toucher un objet inflammable qui n'est pas porté ou transporté par quelqu'un d'autre et y mettre le feu."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**- Mer.** Vous gagnez la résistance aux dégâts de foudre et vous pouvez respirer sous l'eau. Vous gagnez également une vitesse de nage de 9 mètres."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**- Toundra.** Vous gagnez la résistance aux dégâts de froid et ne souffrez plus d'effets dus à de très basses températures. De plus, au prix d'une action, vous pouvez toucher de l'eau et transformer un cube de 1,50 mètre de côté en glace, qui fondra au bout d'une minute. L'action échoue si une créature se trouve dans le cube."
+        }
+      ]
+    },
+    {
+      "id": "tempete-protectrice",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 10,
+      "titre": "Tempête protectrice",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 10, vous apprenez à utiliser votre maîtrise de la tempête pour protéger vos alliés. Toutes les créatures de votre choix situées dans votre Aura de tempête obtiennent la résistance aux dégâts que vous avez acquis grâce à la capacité Âme des tempêtes."
+        }
+      ]
+    },
+    {
+      "id": "tempete-dechainee",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 14,
+      "titre": "Tempête déchaînée",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 14, la puissance de la tempête que vous canalisez devient plus puissante et s'en prend à vos ennemis. L'effet est basé sur l'environnement que vous avez choisi pour votre Aura de tempête."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Désert. Immédiatement après qu'une créature dans votre aura vous ait touché lors d'une attaque, vous pouvez utiliser votre réaction pour forcer cette créature à faire un jet de sauvetage de Dextérité. En cas d'échec, la créature subit des dégâts de feu équivalant à la moitié de votre niveau de barbarie."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Mer. Lorsque vous touchez une créature dans votre aura lors d'une attaque, vous pouvez utiliser votre réaction pour forcer cette créature à faire un jet de sauvegarde de Force. En cas d'échec, la créature tombe à terre, comme si elle avait été frappée par une vague."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Toundra. Chaque fois que l'effet de votre Aura de tempête est activé, vous pouvez choisir une créature que vous pouvez voir dans l'aura. Cette créature doit réussir un jet de sauvegarde de Force pour ne pas voir sa vitesse réduite à 0 jusqu'au début de votre prochain tour, suite à un givre magique qui la recouvre."
+        }
+      ]
+    }
+  ]
+}

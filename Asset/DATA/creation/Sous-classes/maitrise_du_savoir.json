@@ -1,0 +1,84 @@
+{
+  "id": "maitrise_du_savoir",
+  "nom": "Maîtrise du savoir",
+  "classe": null,
+  "niveaux": [
+    2,
+    6,
+    10,
+    14
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "La maîtrise du savoir est une tradition arcanique dédiée à la compréhension des mécanismes fondamentaux de la magie. Il s'agit de la plus théorique des traditions arcaniques. Une promesse de découvrir de nouvelles connaissances ou une opportunité de confirmer une théorie sont des motifs suffisants pour extirper les disciples de cette tradition hors de leur laboratoire, de leur académie ou de leur salle d'archives vers la poursuite d'une vie d'aventurier. Aussi nommé savants, les initiés de cette tradition sont des intellectuels qui apprécient la beauté et le mystère de l'application de la magie. Le résultat d'un sort les intéresse moins que la manière employée pour le créer. Certains savants regardent de haut ceux qui suivent une tradition basée sur une seule école de magie. Ils les perçoivent comme des provinciaux démunis de la sophistication requise à la maîtrise de la magie véritable. D'autres savants sont de généreux enseignants qui pallient à l'ignorance et au mensonge par la connaissance et la bonne humeur."
+    }
+  ],
+  "traits": [
+    {
+      "id": "maitre-du-savoir",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 2,
+      "titre": "Maître du savoir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 2, vous incarnez un savoir encyclopédique touchant à de nombreux domaines de connaissance. Votre bonus de maîtrise est doublé pour tout jet de caractéristique qui utilise les compétences Arcanes, Histoire, Nature ou Religion, tant que vous maîtrisez ces compétences. De plus, votre faculté d'analyse est telle que votre initiative en combat profite de votre agilité mentale plutôt que de votre agilité physique. Lorsque vous lancez votre initiative, le jet est d'Intelligence ou de Dextérité (au choix)."
+        }
+      ]
+    },
+    {
+      "id": "sorts-secrets",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 2,
+      "titre": "Sorts secrets",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 2, vous maîtrisez les premiers d'une série de secrets arcaniques révélés lors de vos études approfondies. Lorsque vous incantez un sort requérant un emplacement de sort dont les dégâts sont de type acide, feu, foudre, force, froid, nécrotique, radiant ou tonnerre, vous pouvez substituer ce type de dégâts par un autre de cette liste. Vous ne pouvez modifier qu'un seul type de dégâts par incantation. Vous remplacez un type d'énergie pour un autre en adaptant la formulation du sort au moment de l'incantation. Lorsque vous incantez un sort requérant un emplacement de sort et un jet de sauvegarde, vous pouvez changer la caractéristique du jet par une autre de votre choix. Une fois que vous avez changé un jet de sauvegarde de cette manière, vous devez attendre la fin d'un repos court ou long pour pouvoir le faire à nouveau."
+        }
+      ]
+    },
+    {
+      "id": "incantation-alchimique",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 6,
+      "titre": "Incantation alchimique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 6, vous apprenez à renforcer vos sorts de manières variées. Lorsque vous incantez un sort requérant un emplacement de sort, vous pouvez utiliser un emplacement supplémentaire pour renforcer les effets de cette incantation en y intégrant judicieusement des parcelles de magie brute. L'effet dépend de l'emplacement de sort que vous avez choisi de sacrifier: Un emplacement de sort de niveau 1 supplémentaire permet d'augmenter la force brute du sort. Si vous lancez des dés de dégâts grâce au sort que vous incantez, augmentez les dégâts de 2d10 dégâts de force pour chaque cible. Si le sort peut infliger des dégâts sur plus d'un tour, les dégâts de force supplémentaires s'ajoutent seulement lors du tour où le sort a été lancé. / Un emplacement de sort de niveau 2 supplémentaire permet d'augmenter la portée du sort. Si la portée du sort est d'au moins 9 mètres, elle passe à 1,5 kilomètre. / Un emplacement de sort de niveau 3 supplémentaire permet d'augmenter la puissance du sort. Augmentez le DD de sauvegarde du sort de 2."
+        }
+      ]
+    },
+    {
+      "id": "memoire-prodigieuse",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 10,
+      "titre": "Mémoire prodigieuse",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 10, vous avez atteint une maîtrise supérieure dans la préparation de vos sorts. Au prix d'une action bonus, vous pouvez remplacer un sort préparé par un autre sort de votre grimoire. Vous ne pouvez utiliser cette capacité que lorsque vous aurez terminé un repos court ou long."
+        }
+      ]
+    },
+    {
+      "id": "maitre-de-la-magie",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 14,
+      "titre": "Maître de la magie",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 14, votre connaissance de la magie vous permet de répliquer presque tous les sorts. Au prix d'une action bonus, vous vous remémorez la capacité d'incanter un sort de votre choix parmi toutes les listes de sorts, toutes classes confondues. Le sort doit être d'un niveau pour lequel vous disposez d'un emplacement de sort. Vous ne devez pas l'avoir déjà préparé et vous suivez les règles habituelles pour l'incantation, incluant l'utilisation d'un emplacement de sort. Si le sort n'est pas issu de la liste du magicien, il est tout de même considéré comme un sort de magicien au moment de l'incantation. La capacité de lancer ce sort se dissipe de votre esprit dès que vous l'avez lancé ou lorsque votre tour actuel prend fin. Vous ne pouvez utiliser cette capacité de nouveau avant d'avoir terminé un repos long."
+        }
+      ]
+    }
+  ]
+}

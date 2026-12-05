@@ -1,0 +1,121 @@
+{
+  "id": "conclave_des_profondeurs",
+  "nom": "Conclave des profondeurs",
+  "classe": null,
+  "niveaux": [
+    3,
+    7,
+    11,
+    15
+  ],
+  "description": [],
+  "traits": [
+    {
+      "id": "eclaireur-de-l-outreterre",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Éclaireur de l'Outreterre",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 3, vous maîtrisez l'art de l'embuscade. Lors de votre premier tour d'un combat, vous gagnez un bonus de +3 à votre vitesse, et si vous utilisez l'action Attaquer, vous pouvez effectuer une attaque supplémentaire. Vous êtes aussi habile à éviter les créatures qui dépendent de la vision dans le noir. Ces créatures n'acquièrent pas d'avantage lorsqu'elles tentent de vous détecter dans des conditions de lumières faibles ou de ténèbres. En outre, lorsque le MD détermine si vous pouvez vous cacher d'une créature, celle-ci n'obtient pas un avantage pour sa vision dans le noir."
+        }
+      ]
+    },
+    {
+      "id": "magie-des-profondeurs",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Magie des profondeurs",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 3, vous gagnez la vision dans le noir à 27 mètres. Si vous possédiez déjà vision dans le noir, vous augmentez sa portée de 9 mètres. Vous gagnez aussi l'accès à des sorts supplémentaires aux niveaux 3, 5, 9, 13 et 15. Lorsque vous gagnez un sort des profondeurs, celui-ci compte comme un sort de rôdeur pour vous, mais ne compte pas pour le nombre de sorts de rôdeurs que vous connaissez."
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "Sort"
+          ],
+          "lignes": [
+            [
+              "3",
+              "déguisement"
+            ],
+            [
+              "5",
+              "corde enchantée"
+            ],
+            [
+              "9",
+              "glyphe de protection"
+            ],
+            [
+              "13",
+              "invisibilité supérieure"
+            ],
+            [
+              "17",
+              "apparence trompeuse"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "attaque-supplementaire",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 7,
+      "titre": "Attaque supplémentaire",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 5, vous pouvez attaquer deux fois, au lieu d'une seule, chaque fois que vous réalisez l'action Attaquer durant votre tour."
+        }
+      ]
+    },
+    {
+      "id": "esprit-d-acier",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 7,
+      "titre": "Esprit d'acier",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 7, vous gagnez la maîtrise des jets de sauvegarde de Sagesse."
+        }
+      ]
+    },
+    {
+      "id": "rafale-du-traqueur",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 11,
+      "titre": "Rafale du traqueur",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir de niveau 11, une fois à chacun de vos tours lorsque vous manquez une attaque, vous pouvez réaliser une autre attaque."
+        }
+      ]
+    },
+    {
+      "id": "esquive-du-traqueur",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 15,
+      "titre": "Esquive du traqueur",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 15, chaque fois qu'une créature vous attaque et n'a pas un avantage, vous pouvez utiliser votre réaction pour imposer un désavantage au jet d'attaque de la créature contre vous. Vous pouvez utiliser cette capacité avant ou après que le jet d'attaque soit fait, mais avant que le résultat du jet soit déterminé."
+        }
+      ]
+    }
+  ]
+}

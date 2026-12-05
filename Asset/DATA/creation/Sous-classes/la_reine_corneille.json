@@ -1,0 +1,84 @@
+{
+  "id": "la_reine_corneille",
+  "nom": "La Reine Corneille",
+  "classe": null,
+  "niveaux": [
+    1,
+    6,
+    10,
+    14
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Votre patron est la Reine corneille, un être mystérieux qui gouverne la Gisombre depuis un palais de glace situé dans les profondeurs de ce royaume effrayant. La Reine corneille surveille le monde, anticipant la mort de chaque créature et s'assurant qu'elle finisse sa vie au moment précis qui était prévu. En tant que dirigeante de Gisombre, elle demeure dans un reflet sombre et perverti du monde. Sa capacité à atteindre le monde est limité, c'est la raison pour laquelle elle se tourne vers des occultistes mortels pour servir ses dessins. Les occultistes jurent allégeance à la Reine corneille et reçoivent des visions et des murmures de sa part dans leurs rêves, les envoyant en quêtes et les avertissant des dangers imminents. La Reine corneille s'attend à ce que ses serviteurs servent sa volonté à travers le monde. Elle veille à ce que ceux dont le destin est de mourir, passent l'arme à gauche comme prévu, et demande à ses agents de vaincre ceux qui cherchent à tromper la mort en devenant des morts-vivants ou autres imitations de l'immortalité. Elle déteste les morts-vivants intelligents et attend de ses serviteurs qu'ils les abattent, alors que les morts-vivants sans esprit comme les squelettes et les zombies sont à peine plus que des automates trébuchant au hasard à ses yeux."
+    }
+  ],
+  "traits": [
+    {
+      "id": "liste-de-sorts-etendue",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 1,
+      "titre": "Liste de sorts étendue",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "La Reine corneille vous permet de choisir parmi une liste étendue de sorts lorsque vous apprenez un sort d'occultiste. Vous ajoutez les sorts suivants à la liste de sorts d'occultiste.Sorts1 sanctuaire, simulacre de vie2 arme spirituelle, silence3 communication avec les morts, mort simulée4 localisation de créature, tempête de grêle5 communion, cône de froid"
+        }
+      ]
+    },
+    {
+      "id": "corbeau-sentinelle",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 1,
+      "titre": "Corbeau sentinelle",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 1, vous gagnez le service d'un esprit envoyé par la Reine corneille pour vous protéger. L'esprit prend la forme et les caractéristiques d'un corbeau qui obéit toujours à vos ordres, donnés par télépathie tant qu'il est à 30 mètres ou moins de vous. Tant que le corbeau est perché sur votre épaule, vous gagnez la capacité de voir dans le noir jusqu'à 9 mètres ainsi qu'un bonus à votre valeur de Sagesse (Perception) passive et à vos jets de Sagesse (Perception). Ce bonus est égal à votre modificateur de Charisme. Tant qu'il est perché sur votre épaule, le corbeau ne peut être la cible d'aucune attaque ou effet nocif, vous seul pouvez lancer des sorts le prenant pour cible et il ne peut prendre de dégâts. Il est incapable d'agir. Vous pouvez voir à travers les yeux du corbeau et entendre ce qu'il entend, tant qu'il est situé à 30 mètres ou moins de vous. En combat, vous lancez l'initiative pour lui et contrôlez ses actes. S'il est tué par une créature, vous gagnez un avantage aux jets d'attaque contre cette créature durant les prochaines 24 heures. Le corbeau n'a pas besoin de dormir. Tant qu'il est à 30 mètres ou moins de vous, il peut vous réveiller par une simple action bonus. Le corbeau disparaît s'il meurt, si vous mourrez, ou si vous êtes séparés de plus de 7,5 kilomètres. À la fin d'un repos court ou long, vous pouvez rappeler le corbeau à vous, peu importe où il se trouvait ou s'il était mort, et il réapparaît dans un rayon de 1,50 mètre autour de vous."
+        }
+      ]
+    },
+    {
+      "id": "ame-du-corbeau",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 6,
+      "titre": "Âme du corbeau",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 6, vous obtenez la possibilité de fusionner avec l'esprit du corbeau. Par une action bonus lorsque votre corbeau est perché sur votre épaule, votre corps épouse la forme de votre corbeau. Dans ce cas, votre taille devient TP, votre vitesse est celle du corbeau, et vous ne pouvez utiliser votre action que pour Foncer, Se désengager, Esquiver, Aider ou Se cacher. Pendant ce temps, vous bénéficiez des avantages de votre corbeau lorsqu'il est perché sur votre épaule. Par une action, vous et le corbeau revenez à la normalité."
+        }
+      ]
+    },
+    {
+      "id": "protection-du-corbeau",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 10,
+      "titre": "Protection du corbeau",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 10, la Reine corneille vous accorde une bénédiction de protection. Vous gagnez un avantage aux jets de sauvegarde contre la mort, l'immunité contre l'état effrayé et la résistance aux dommages nécrotiques."
+        }
+      ]
+    },
+    {
+      "id": "main-droite-de-la-reine",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 14,
+      "titre": "Main droite de la Reine",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 14, vous pouvez canaliser le pouvoir de la Reine corneille pour tuer une créature. Vous pouvez lancer doigt de mort. Après avoir lancé le sort par cette capacité, vous ne pouvez plus le faire à nouveau jusqu'à ce que vous ayez terminé un repos long."
+        }
+      ]
+    }
+  ]
+}

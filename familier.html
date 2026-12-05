@@ -1,0 +1,780 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Familier, compagnon et forme sauvage</title>
+    <style>
+      @font-face { font-family: "Cinzel Deco"; src: url("Asset/Font/CinzelDecorative-Bold.ttf"); font-weight: 700; }
+      @font-face { font-family: "Cinzel"; src: url("Asset/Font/CinzelDecorative-Bold.ttf"); font-weight: 700; }
+      @font-face { font-family: "IM Fell English"; src: url("Asset/Font/IMFellEnglish-Regular.ttf"); }
+      @font-face { font-family: "IM Fell English"; src: url("Asset/Font/IMFellEnglish-Italic.ttf"); font-style: italic; }
+      @font-face { font-family: "Cormorant Garamond"; src: url("Asset/Font/CormorantGaramond-Regular.ttf"); }
+      @font-face { font-family: "Medieval"; src: url("Asset/Font/MedievalSharp-Regular.ttf"); }
+      @font-face { font-family: "MedievalSharp"; src: url("Asset/Font/MedievalSharp-Regular.ttf"); }
+      :root { --ink: #2b1f17; --blood: #5e1914; --gold: #c9a227; --line: rgba(94, 25, 20, 0.3); --p: rgba(246, 234, 208, 0.9); --ok: #2f6b2f; --ko: #a11a1a; }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: #e8d6ac url("Asset/image/Fond-DND.jpg") center/cover fixed; color: var(--ink); font: 17px/1.4 "Cormorant Garamond", Georgia, serif; }
+      button, input, select { font: inherit; color: inherit; }
+      .b { min-height: 38px; padding: 0 12px; border: 1px solid var(--blood); border-radius: 8px; background: transparent; color: var(--blood); font: 0.9rem Medieval, Georgia, serif; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
+      .b:hover { background: rgba(94, 25, 20, 0.1); }
+      .b.on { background: var(--blood); color: #f6ead0; }
+      .b.sm { min-height: 30px; padding: 0 8px; font-size: 0.8rem; }
+      .b:disabled { opacity: 0.4; cursor: not-allowed; }
+      .app { display: grid; grid-template-columns: 320px minmax(0, 1fr) 340px; gap: 12px; padding: 12px; align-items: start; }
+      .app.sans-liste { grid-template-columns: minmax(0, 1fr) 340px; }
+      .app.sans-liste #liste { display: none; }
+      .pn { background: var(--p); border: 2px solid var(--blood); border-radius: 10px; padding: 10px 12px; box-shadow: 0 4px 14px rgba(40, 25, 10, 0.25); }
+      .rgt { display: flex; flex-direction: column; gap: 12px; }
+      @media (max-width: 1180px) { .app { grid-template-columns: 300px minmax(0, 1fr); } .app.sans-liste { grid-template-columns: minmax(0, 1fr); } .rgt { grid-column: 1 / -1; } }
+      @media (max-width: 760px) { .app, .app.sans-liste { grid-template-columns: minmax(0, 1fr); } #centre { order: -1; } .lst { max-height: 40vh; } }
+      h1 { font: 700 1.4rem "Cinzel Deco", Georgia, serif; color: var(--blood); margin: 0; }
+      h2 { font: 700 1rem "Cinzel Deco", Georgia, serif; color: var(--blood); margin: 0 0 8px; }
+      h3 { font: 1rem Medieval, Georgia, serif; color: var(--blood); margin: 0 0 6px; }
+      .sub { font-style: italic; color: #5b4331; margin: 2px 0 8px; }
+      .m { color: #5b4331; font-size: 0.9rem; }
+      .r { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+      .tabs { display: flex; gap: 6px; margin-bottom: 10px; flex-wrap: wrap; }
+      input[type="text"], input[type="search"], input[type="number"], select { width: 100%; min-height: 38px; padding: 0 8px; border: 1px solid var(--line); border-radius: 6px; background: #fffcf0; }
+      input[type="number"] { width: 90px; }
+      .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 10px; }
+      .chip { border: 1px solid var(--line); border-radius: 16px; padding: 2px 10px; background: rgba(255, 253, 248, 0.7); font-size: 0.95rem; }
+      .chip b { color: var(--blood); font-weight: 700; }
+      .row { display: flex; gap: 8px; align-items: center; padding: 6px; border-bottom: 1px solid var(--line); cursor: pointer; }
+      .row:hover { background: rgba(201, 162, 39, 0.18); }
+      .row.cur { background: rgba(94, 25, 20, 0.14); box-shadow: inset 3px 0 0 var(--blood); }
+      .row.no { opacity: 0.55; }
+      .row .rt { flex: 1; min-width: 0; }
+      .row .rt b { display: block; font: 1.02rem "IM Fell English", Georgia, serif; }
+      .row small { color: #5b4331; }
+      .row .ko { color: var(--ko); }
+      .row .okk { color: var(--ok); }
+      .lst { max-height: 62vh; overflow: auto; margin-top: 6px; }
+      .fl { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin: 6px 0; }
+      .cbx { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; font-size: 0.95rem; }
+      .cbx input { width: 18px; height: 18px; }
+      .msg { padding: 8px 12px; border-left: 4px solid var(--gold); background: rgba(201, 162, 39, 0.16); margin: 0 0 10px; }
+      .msg.ko { border-color: var(--ko); background: rgba(161, 26, 26, 0.1); }
+      .pvbar { height: 16px; border: 1px solid var(--blood); border-radius: 8px; background: rgba(94, 25, 20, 0.12); overflow: hidden; margin: 4px 0; }
+      .pvbar i { display: block; height: 100%; background: linear-gradient(90deg, #7a1c15, #b3452f); }
+      .big { font: 700 1.6rem "Cinzel Deco", serif; color: var(--blood); }
+      .trk { display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 8px; margin-bottom: 8px; }
+      .trk > div { text-align: center; border: 1px solid var(--line); border-radius: 8px; padding: 4px; background: rgba(255, 253, 248, 0.6); }
+      .trk span { display: block; font: 0.78rem Medieval, serif; color: var(--blood); }
+      .pip { display: inline-block; width: 16px; height: 16px; border: 2px solid var(--blood); border-radius: 50%; margin: 0 2px; vertical-align: middle; }
+      .pip.u { background: var(--blood); }
+      table.rs { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+      table.rs th, table.rs td { border-bottom: 1px solid var(--line); padding: 4px 4px; text-align: center; }
+      table.rs th { font: 0.8rem Medieval, serif; color: var(--blood); }
+      table.rs tr.cur td { background: rgba(201, 162, 39, 0.22); }
+      table.rs select { min-height: 32px; width: 74px; }
+      details { border-bottom: 1px solid var(--line); padding: 4px 0; }
+      details summary { cursor: pointer; font: 0.95rem Medieval, serif; color: var(--blood); min-height: 30px; }
+      details p, details li { margin: 4px 0; }
+      details ul { margin: 4px 0 4px 18px; padding: 0; }
+      details table { border-collapse: collapse; font-size: 0.9rem; }
+      details table td, details table th { border: 1px solid var(--line); padding: 2px 6px; }
+      .seg { display: flex; gap: 4px; }
+      .seg .b { flex: 1; }
+      .jr { padding: 4px 0; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+      .jr b { font: 700 1.15rem "Cinzel Deco", serif; color: var(--blood); }
+      .jr.crit b { color: var(--ok); }
+      .jr.fumble b { color: var(--ko); }
+      #fiche .fgsb { display: block; }
+      #fiche .fgsb .fg-comb { width: 100%; flex-wrap: wrap; }
+      #fiche .fgsb .fg-tw { flex: 1 1 320px; min-width: 0; }
+      #fiche .fgsb .fg-ill { flex: 0 0 auto; min-height: 220px; }
+      #fiche .fgsb .fg-ill img { width: 100%; height: 100%; object-fit: cover; display: block; }
+      #fiche .fgsb .stat-block { width: 100%; min-width: 0; font-size: 0.95rem; }
+      #fiche .fgsb .stat-block-col2 { display: none; }
+      #fiche .fgsb a.rl { cursor: pointer; }
+      .edg { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 6px; }
+      .ed span { display: block; font: 0.78rem Medieval, serif; color: var(--blood); }
+      .edg input, .edg select, .ed-box textarea { width: 100%; }
+      .ed-box { margin: 8px 0; background: rgba(255, 253, 248, 0.7); }
+      .ed-box textarea { min-height: 150px; padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px; background: #fffcf0; font: 0.9rem/1.35 monospace; }
+      .bar { margin: 8px 0; padding: 8px; border: 1px dashed var(--line); border-radius: 8px; }
+      .memo { margin: 6px 0 10px; }
+      .vide { text-align: center; padding: 30px 10px; color: #5b4331; }
+    </style>
+  </head>
+  <body>
+    <header class="top">
+      <div class="hl" id="hnav"></div>
+      <div class="ht" id="hct"></div>
+      <div class="hr"><button class="btn" id="b-raz" type="button">Réinitialiser cette page</button></div>
+    </header>
+    <div class="app" id="app">
+      <aside class="pn" id="liste"></aside>
+      <main class="pn" id="centre"></main>
+      <aside class="rgt">
+        <section class="pn" id="jets"></section>
+        <section class="pn" id="droite"></section>
+      </aside>
+    </div>
+    <footer id="ft"></footer>
+    <script src="Asset/JS/entete.js"></script>
+    <script src="Asset/JS/forge.js"></script>
+    <script>
+      const B = "Asset/DATA/", F = Forge, $ = (s) => document.querySelector(s), esc = F.esc;
+      const KEY = "fiche_dnd", mod = (v) => Math.floor(((parseInt(v) || 10) - 10) / 2), sg = (n) => (n >= 0 ? "+" : "") + n;
+      const nz = (s) => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+      const g = (u) => fetch(B + u).then((r) => { if (!r.ok) throw Error(u + " : HTTP " + r.status); return r.json(); });
+      const ABK = { for: "str", dex: "dex", con: "con", int: "int", sag: "wis", cha: "cha" }, ABN = { str: "FOR", dex: "DEX", con: "CON", int: "INT", wis: "SAG", cha: "CHA" };
+      const SZ = ["TP", "P", "M", "G", "TG", "Gig"];
+      const fpv = (c) => { c = String(c); if (c.includes("/")) { const [a, b] = c.split("/"); return a / b; } return parseFloat(c) || 0; };
+      const fpTxt = (v) => (v == 0.125 ? "1/8" : v == 0.25 ? "1/4" : v == 0.5 ? "1/2" : String(v));
+      const FPL = ["0", "1/8", "1/4", "1/2", ...Array.from({ length: 30 }, (_, i) => String(i + 1))];
+      const MOVL = { marche: "Marche", nage: "Nage", vol: "Vol" };
+
+      let EDIT = false, S, CFG, MODES = [], MODE, STARTERS = [], COMP = [], BETES = [], TYPES = new Map(), CLS = [], APT = {}, SORT = null, SEL = null, MSG = null, SANSFICHE = false;
+      const UI = { q: "", src: "", vues: false, autor: true, fpmax: "", type: "" };
+      /* Filtre par défaut : familier = bêtes de FP 1/2 maximum ; autres modes = les règles du mode (« Autorisées seulement ») font le tri */
+      const defFiltres = (m) => (m == "familier" ? { type: "bete", fpmax: "1/2" } : { type: "", fpmax: "" });
+      const MAXL = 120;
+      const RS = { etat: "normal", crit: false }, JOURNAL = [];
+
+      /* ───────── fiche : lecture / écriture ───────── */
+      function lire() { try { return JSON.parse(localStorage.getItem(KEY)); } catch (e) { return null; } }
+      function sauver() { if (SANSFICHE) return; try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { MSG = { ko: 1, t: "Sauvegarde impossible : exportez la fiche en JSON depuis la page Fiche." }; } }
+      const niv = () => Math.max(1, +S.niv || 1), BM = () => 2 + Math.floor((niv() - 1) / 4);
+      const MP = (k) => mod((S.c || {})[k]);
+      const cfgM = () => CFG.modes[MODE];
+      const RULE = {},
+        LIE = () => !!(CFG && CFG.modes[MODE] && CFG.modes[MODE].profil),
+        mcN = () => ((S.mc && S.mc.classe && S.mc.niveaux) || []).filter((l) => l >= 2 && l <= Math.max(1, +S.niv || 1)).length,
+        ownerOf = (r) => (r && mcN() && ((r.classe && r.classe == S.mc.classe) || (r.sc && r.sc == S.mc.sc)) ? 2 : 1),
+        nvM = () => (RULE[MODE] ? (ownerOf(RULE[MODE]) == 2 ? mcN() : niv() - mcN()) : niv()),
+        scM = () => (ownerOf(RULE[MODE]) == 2 ? (S.mc && S.mc.sc) || "" : S.sc),
+        fm1 = (n) => String(n).replace(".", ",");
+      function ev(expr, V) {
+        const e = String(expr).replace(/[A-Za-z_][A-Za-z_0-9]*/g, (id) => {
+          if (!(id in V)) throw Error("variable inconnue : " + id);
+          return "(" + V[id] + ")";
+        });
+        if (!/^[0-9+\-*\/().<>=!&|?:\s]+$/.test(e)) throw Error("expression refusée : " + expr);
+        return Function('"use strict";return (' + e + ")")();
+      }
+      function tpl(t, V, essence) {
+        return String(t)
+          .replace(/\{si ([^}]+)\}([\s\S]*?)\{\/si\}/g, (a, c, b) => (ev(c, V) ? b : ""))
+          .replace(/\{d=([^}]+)\}/g, (a, x) => { const n = ev(x, V); return n ? (n > 0 ? " + " + n : " − " + -n) : ""; })
+          .replace(/\{\+=([^}]+)\}/g, (a, x) => sg(ev(x, V)))
+          .replace(/\{=([^}]+)\}/g, (a, x) => String(ev(x, V)))
+          .replace(/\{essence\}/g, essence || "du type de l’Essence draconique");
+      }
+      const FAM = () => ((S.fam = S.fam || {}), (S.fam.m = S.fam.m || {}), S.fam);
+      const ST = () => (FAM().m[MODE] = FAM().m[MODE] || {});
+
+      /* ───────── créatures ───────── */
+      const snap = (m) => { const o = JSON.parse(JSON.stringify(m)); delete o.sbIllust; delete o.sbBg; delete o.thumb; return o; };
+      const crOf = (m) => fpv(m.cr || 0);
+      const isBete = (m) => ["bete", "beast"].includes(nz(m.type));
+      function mouv(m) {
+        const s = m.speeds || {}, n = (k) => parseFloat(s[k]) || 0, seuil = CFG.seuil_marche_m || 6, c = [];
+        if (n("walk") >= seuil || n("climb") > 0 || n("burrow") > 0) c.push("marche");
+        if (n("swim") > 0) c.push("nage");
+        if (n("fly") > 0) c.push("vol");
+        if (!c.length && n("walk") > 0) c.push("marche");
+        return c;
+      }
+      async function chargerBetes() {
+        /* Source principale : Asset/DATA/Monstres/ListeMonstres.json (+ créatures du Compendium) */
+        let comp = [];
+        try { comp = await F.Store.all("monstres"); } catch (e) { /* Compendium indisponible : on garde la liste de base */ }
+        comp.forEach((m) => { m.src = "compendium"; });
+        let site = [];
+        try {
+          F.normalise(await g("Monstres/ListeMonstres.json")).monstres.forEach((m) => { m.src = "liste"; site.push(m); });
+        } catch (e) { MSG = { ko: 1, t: "Liste de monstres illisible : " + e.message }; }
+        const noms = new Set(comp.map((m) => nz(m.name)));
+        site = site.filter((m) => !noms.has(nz(m.name)));
+        BETES = [...comp, ...site].sort((a, b) => crOf(a) - crOf(b) || (a.name || "").localeCompare(b.name || "", "fr"));
+        TYPES = new Map();
+        BETES.forEach((m) => { const k = nz(m.type); if (k && !TYPES.has(k)) TYPES.set(k, String(m.type).replace(/^./, (c) => c.toUpperCase())); });
+      }
+      const refOf = (m) => m.uid;
+      const trouver = (id) => BETES.find((m) => m.uid == id);
+
+      /* ───────── forme sauvage : restrictions ───────── */
+      function fsCfg() {
+        const FAMm = FAM();
+        if (!FAMm.fs) FAMm.fs = { profil: "standard", p: CFG.modes.forme_sauvage.paliers.map((p) => ({ niv: p.niv, fp: p.fp, ok: [...p.autorise] })) };
+        const fs = FAMm.fs, PR = CFG.modes.forme_sauvage.profils;
+        if (fs.profil != "perso" && PR[fs.profil]) fs.p.forEach((p, i) => { p.ok = [...PR[fs.profil].paliers[i]]; p.fp = CFG.modes.forme_sauvage.paliers[i].fp; });
+        return fs;
+      }
+      function palier() { let c = null; fsCfg().p.forEach((p) => { if (nvM() >= p.niv) c = p; }); return c; }
+      function fpMax() {
+        const sc = CFG.modes.forme_sauvage.sous_classes[scM()];
+        if (sc) { let v = null; sc.fp.forEach((x) => { if (nvM() >= x.niv) v = x.fp == "niv/3" ? Math.floor(nvM() / 3) : fpv(x.fp); }); if (v != null) return v; }
+        const p = palier();
+        return p ? fpv(p.fp) : -1;
+      }
+      const vues = () => ((FAM().vues = FAM().vues || []), FAM().vues);
+      const estVue = (m) => vues().includes(nz(m.name));
+
+      const elemCfg = () => CFG.modes.forme_sauvage.sous_classes[scM()] && CFG.modes.forme_sauvage.sous_classes[scM()].element;
+      const isElem = (m) => { const e = MODE == "forme_sauvage" && elemCfg(); return !!(e && nvM() >= e.niv && e.types.includes(nz(m.type))); };
+      const coutDe = (m) => (isElem(m) ? elemCfg().cout : 1);
+      /* ───────── éligibilité ───────── */
+      function elig(m) {
+        const why = [];
+        if (isElem(m)) return { ok: true, why };
+        if (MODE == "forme_sauvage") {
+          if (!isBete(m)) why.push("pas une bête");
+          const mx = fpMax();
+          if (mx < 0) why.push("niveau 2 requis");
+          else if (crOf(m) > mx) why.push("FP " + fpTxt(crOf(m)) + " > " + fpTxt(mx));
+          const p = palier(), ok = p ? p.ok : [];
+          mouv(m).forEach((c) => { if (!ok.includes(c)) why.push(c == "marche" ? "déplacement terrestre interdit" : c == "nage" ? "nage interdite" : "vol interdit"); });
+        } else if (MODE == "compagnon") {
+          const k = cfgM().contraintes;
+          if (!isBete(m)) why.push("pas une bête");
+          if (crOf(m) > fpv(k.fp_max)) why.push("FP > " + k.fp_max);
+          if (SZ.indexOf(m.size || "M") > SZ.indexOf(k.taille_max)) why.push("trop grande");
+        }
+        return { ok: !why.length, why };
+      }
+
+      /* ───────── calculs d'une créature selon le mode ───────── */
+      function adjTexte(t, bm) {
+        t = t.replace(/([+\-−–]\d+)(\s+pour toucher)/gi, (a, v, s) => sg(parseInt(v.replace(/[−–]/g, "-")) + bm) + s);
+        t = t.replace(/(\d+)\s*\((\d+)d(\d+)(?:\s*([+\-−–])\s*(\d+))?\)/g, (a, avg, n, d, sn, z) => {
+          const b = (sn ? (sn == "+" ? 1 : -1) * +z : 0) + bm;
+          return Math.floor((n * (+d + 1)) / 2 + b) + " (" + n + "d" + d + (b ? (b > 0 ? " + " + b : " − " + -b) : "") + ")";
+        });
+        return t.replace(/(Touché\s*:_\s*)(\d+)(\s+dégâts?)/g, (a, p, n, w) => p + (+n + bm) + w);
+      }
+      function calcul(m) {
+        const d = F.derive(m), bm = BM(), o = { nom: m.name, meta: d.meta, P: d.P, abil: d.abil.map((a) => ({ ...a })), saves: d.saves.map((s) => ({ ...s })), skills: d.skills.map((s) => ({ ...s })), speed: d.speed, senses: d.senses, langs: d.langs, ac: parseInt(m.ac) || 10, acTxt: d.ac, pvMax: parseInt(m.hp) || 1, hpExpr: d.hpExpr, texte: m.abilitiesText || "", cr: d.cr, crLabel: "Dangerosité", notes: [] };
+        if (m.alias) { o.nom = m.alias; o.meta = m.name + " - " + o.meta; }
+        const SK = CFG.competences;
+        if (MODE == "compagnon") {
+          o.ac += bm; o.acTxt = o.ac + (d.ac.includes("(") ? " " + d.ac.slice(d.ac.indexOf("(")) : "");
+          o.saves.forEach((s) => (s.t += bm));
+          o.skills.forEach((s) => (s.t += bm));
+          const perc = o.skills.find((s) => s.id == "perception"), pp = (parseInt((m.senses || {}).pp) || 10) + (perc ? bm : 0);
+          o.senses = o.senses.replace(/Perception passive \d+/, "Perception passive " + pp);
+          o.texte = adjTexte(o.texte, bm);
+          const pvn = cfgM().pv_min_par_niveau * nvM();
+          if (pvn > o.pvMax) { o.hpExpr = d.hpExpr + " normal ; mini. " + cfgM().pv_min_par_niveau + " × niveau"; o.pvMax = pvn; }
+          o.notes.push("Bonus de maîtrise du rôdeur (+" + bm + ") ajouté à la CA, aux jets d'attaque et de dégâts, et aux sauvegardes et compétences maîtrisées. PV maximum : le plus haut de " + (parseInt(m.hp) || 1) + " et 4 × niveau (" + 4 * nvM() + ").");
+        } else if (MODE == "forme_sauvage") {
+          const A = m.abilities || {}, val = (k) => (k == "int" || k == "sag" || k == "cha" ? (S.c || {})[k] || 10 : A[ABK[k]]);
+          o.abil = ["for", "dex", "con", "int", "sag", "cha"].map((k) => ({ k: ABK[k], n: ABN[ABK[k]], v: parseInt(val(k)) || 10, m: mod(val(k)) }));
+          const M = (k) => mod(val(k)), cl = CLS.find((c) => c.id == S.classe) || {}, sv = cl.sauvegardes || [];
+          o.saves = [];
+          ["for", "dex", "con", "int", "sag", "cha"].forEach((k) => {
+            const dr = sv.includes(k) || (S.sv || {})[k], be = (m.saves || {})[ABK[k]];
+            if (!dr && !be) return;
+            o.saves.push({ k: ABK[k], n: ABN[ABK[k]], t: M(k) + Math.max(dr ? bm : -99, be ? d.P : -99) });
+          });
+          o.skills = [];
+          SK.forEach((s) => {
+            const pl = (S.comp || {})[s.nom] || 0, bl = (m.skills || {})[s.id] || 0, mk = M(s.carac);
+            const drT = pl ? mk + pl * bm : null, beT = bl ? mk + (bl == 1 ? Math.ceil(d.P / 2) : bl == 2 ? d.P : d.P * 2) : null;
+            const t = drT != null && beT != null ? Math.max(drT, beT) : drT != null ? drT : beT;
+            if (t != null) o.skills.push({ id: s.id, ab: ABK[s.carac], n: s.nom, t });
+          });
+          const perc = o.skills.find((s) => s.id == "perception");
+          o.senses = o.senses.replace(/Perception passive \d+/, "Perception passive " + (10 + (perc ? perc.t : M("sag"))));
+          o.notes.push("Force, Dextérité et Constitution viennent de la bête ; Intelligence, Sagesse et Charisme restent les vôtres. Maîtrises : les vôtres plus celles de la bête (le meilleur bonus l'emporte si les deux maîtrisent).");
+        }
+        return o;
+      }
+      function calculLie() {
+        const mc = cfgM(), c0 = mc.profil, P = ST().perso || {}, bm = BM(), nv = nvM(), nb = (v) => +v || 0, ess = ST().essence || "";
+        const carac = { ...c0.carac };
+        Object.entries(P.carac || {}).forEach(([k, v]) => { if (v !== "" && v != null) carac[k] = +v; });
+        const KS = ["for", "dex", "con", "int", "sag", "cha"], MC = (k) => mod(carac[k]);
+        const V = { niv: nv, NT: niv(), BM: bm, a_perso: nb(P.att), d_perso: nb(P.dmg), ca_perso: nb(P.ca), pv_perso: nb(P.pv) };
+        KS.forEach((k) => { V["mod_" + k] = MP(k); V["mod_c_" + k] = MC(k); });
+        const ic = mc.incantation;
+        V.dd = ic ? 8 + bm + MP(ic) : 0; V.att_sort = ic ? bm + MP(ic) : 0;
+        V.ca = ev(c0.ca, V) + V.ca_perso; V.pv = ev(c0.pv, V) + V.pv_perso;
+        const tt = c0.taille.filter((x) => nv >= x[1]).pop() || c0.taille[0];
+        const ab = KS.map((k) => ({ k: ABK[k], n: ABN[ABK[k]], v: carac[k], m: MC(k) }));
+        const sv = Object.entries(c0.sauvegardes || {}).map(([k, e]) => ({ k: ABK[k], n: ABN[ABK[k]], t: ev(e, { ...V, mod: MC(k) }) }));
+        const sk = CFG.competences.filter((x) => (c0.competences || {})[x.id]).map((x) => ({ id: x.id, ab: ABK[x.carac], n: x.nom, t: ev(c0.competences[x.id], { ...V, mod: MC(x.carac) }) }));
+        const perc = sk.find((x) => x.id == "perception");
+        const walk = nb(P.vitesse) || nb(((c0.vitesses || []).find((x) => x.t == "marche") || {}).m);
+        const NM = { marche: "", vol: "vol ", nage: "nage ", escalade: "escalade ", fouissement: "fouissement " }, KEYS = { marche: "walk", vol: "fly", nage: "swim", escalade: "climb", fouissement: "burrow" };
+        const spd = { walk: "0", climb: "0", burrow: "0", swim: "0", fly: "0", hover: false };
+        const vit = (c0.vitesses || []).filter((x) => nv >= (x.niv || 1)).map((x) => {
+          const m = x.m == "marche" || x.t == "marche" ? walk : x.m;
+          spd[KEYS[x.t]] = String(m);
+          if (x.stationnaire) spd.hover = true;
+          return NM[x.t] + fm1(m) + " m" + (x.stationnaire ? " (stationnaire)" : "");
+        }).join(", ");
+        let t = tpl(mc.texte, V, ess);
+        if ((P.texteExtra || "").trim()) t += "\n\n## Ajouts personnalisés\n" + P.texteExtra.trim();
+        if ((P.apparence || "").trim()) t = "_" + P.apparence.trim() + "_\n\n" + t;
+        return { nom: P.nom || c0.nom, meta: c0.type.replace(/^./, (c) => c.toUpperCase()) + " de taille " + tt[0] + (c0.alignement ? ", " + c0.alignement : "") + (c0.pattes && P.pattes ? ", " + P.pattes + " pattes" : ""), size: tt[0], P: bm, abil: ab, saves: sv, skills: sk, speed: vit, speeds: spd, senses: (c0.sens ? c0.sens + ", " : "") + "Perception passive " + (10 + (perc ? perc.t : MC("sag"))), langs: c0.langues, ac: V.ca, acTxt: V.ca + (c0.ca_type ? " (" + c0.ca_type + ")" : ""), pvMax: V.pv, hpExpr: c0.dv ? nv + "d" + c0.dv : "", texte: t, cr: "- (bonus de maîtrise égal au vôtre : " + sg(bm) + ")", crLabel: "Puissance", imm: tpl(c0.imm_degats || "", V, ess), immE: c0.imm_etats || "", notes: (mc.notes || []).map((n) => tpl(n, V, ess)).filter(Boolean), calc: (mc.calcul || []).map((x) => tpl(x, V, ess)) };
+      }
+      function pvMaxDe(mode, c) {
+        const sv = MODE; MODE = mode; let v;
+        if (CFG.modes[mode].profil) v = calculLie().pvMax;
+        else if (c) v = calcul(c).pvMax;
+        MODE = sv; return v || 1;
+      }
+      const illOf = (m) => (LIE() ? (ST().perso || {}).sbIllust : m && (m.sbIllustPerso || (trouver(m.uid) || {}).sbIllust)) || "";
+      /* ───────── rendu du bloc de stats (même mise en forme que le Compendium) ───────── */
+      function bloc(m, o) {
+        const FX = "'IM Fell English', Georgia, serif", FT = "'Cinzel', serif";
+        const ln = (l, v) => (v ? `<div class="ln"><strong>${l}</strong> ${v}</div>` : "");
+        const L = (a, id) => a.map((x) => `<a class="rl" data-r="${id}" data-k="${x.k || x.ab}" data-v="${x.t}" data-lb="${esc(x.n)}">${esc(x.n)} ${sg(x.t)}</a>`).join(", ");
+        const ab = o.abil.map((a) => `<div class="ac rl" data-r="ab" data-k="${a.k}" data-v="${a.m}" data-lb="${a.n}"><strong>${a.n}</strong><span>${a.v} (${sg(a.m)})</span></div>`).join("");
+        const mm = m || {};
+        return `<div class="fgsb" style="--sb-title:#9c2b1b;--sb-text:#2b1f17;--ft:${FT}"><div class="fg-comb">${o.ill ? `<div class="fg-ill" style="width:230px"><img src="${o.ill}" alt="" style="object-position:50% 20%"></div>` : ""}<div class="fg-tw"><div class="stat-block" style="font-family:${FX}"><h2 class="fg-name" style="font-family:${FT}">${esc(o.nom)}</h2><div class="meta">${esc(o.meta)}</div><div class="dv"></div>
+${ln("Classe d'armure", esc(o.acTxt))}${ln("Points de vie", esc(o.pvMax) + (o.hpExpr ? " (" + esc(o.hpExpr) + ")" : ""))}${ln("Vitesse", esc(o.speed))}<div class="dv"></div><div class="ar">${ab}</div><div class="dv"></div>
+${ln("Jets de sauvegarde", L(o.saves, "save"))}${ln("Compétences", L(o.skills, "skill"))}${ln("Vulnérabilité aux dégâts", esc(mm.vuln))}${ln("Résistance aux dégâts", esc(mm.res))}${ln("Immunité aux dégâts", esc(o.imm || mm.imm))}${ln("Immunité aux états", esc(o.immE || mm.cond))}${ln("Sens", esc(o.senses))}${ln("Langues", esc(o.langs))}${ln(o.crLabel, esc(o.cr))}<div class="dv"></div><div class="fgc" style="font-family:${FX}">${F.md(String(o.texte).replace(/\|\|COLONNE\|\|/g, "\n"), true)}</div></div></div></div></div>`;
+      }
+
+      /* ───────── suivi : PV ───────── */
+      function pvMaxCourant() { const s = ST(); return LIE() ? calculLie().pvMax : s.c ? calcul(s.c).pvMax : 1; }
+      function normaliserPV() {
+        const s = ST();
+        if (LIE()) { if (s.pv == null) s.pv = pvMaxCourant(); }
+        else if (s.c && s.pv == null) s.pv = pvMaxCourant();
+        if (s.pv != null) s.pv = Math.max(0, Math.min(s.pv, pvMaxCourant()));
+      }
+      function reporter(n) {
+        const t = Math.min(+S.pvt || 0, n), r = n - t, av = S.pvc;
+        S.pvt = (+S.pvt || 0) - t;
+        if (S.pvc != null) S.pvc = Math.max(0, S.pvc - r);
+        let msg = "Dégâts excédentaires (" + n + ") reportés sur votre forme normale" + (S.pvc != null ? " : " + av + " → " + S.pvc + " PV" : "") + ".";
+        if (S.pvc === 0) msg += " Vous tombez à 0 PV : ouvrez la fiche pour les jets de sauvegarde contre la mort.";
+        if (S.conc && n > 0) msg += " Concentration sur « " + S.conc + " » : jet de Constitution DD " + Math.max(10, Math.floor(n / 2)) + ".";
+        return msg;
+      }
+      function degats(n) {
+        const s = ST(), av = s.pv;
+        s.pv = Math.max(0, av - n);
+        if (MODE == "forme_sauvage" && s.actif && s.pv == 0) {
+          s.actif = false;
+          const reste = n - av;
+          MSG = { ko: 1, t: "Votre forme de bête tombe à 0 PV : vous reprenez votre forme normale. " + (reste > 0 ? reporter(reste) : "Aucun dégât excédentaire.") };
+        } else if (s.pv == 0) {
+          MSG = { ko: 1, t: LIE() ? cfgM().msg_zero || "L'invocation tombe à 0 point de vie." : "Les points de vie tombent à 0." };
+        }
+      }
+      function soins(n) { const s = ST(); s.pv = Math.min(pvMaxCourant(), (s.pv || 0) + n); }
+
+      /* ───────── jets de dés ───────── */
+      function log(titre, total, detail, cls) { JOURNAL.unshift({ titre, total, detail, cls }); if (JOURNAL.length > 14) JOURNAL.pop(); rendreJets(); }
+      function lancerLien(a) {
+        const r = a.dataset.r, v = a.dataset.v, lb = a.dataset.lb || "";
+        if (r == "dmg" || r == "hp") {
+          const x = F.rollExpr(v, r == "dmg" && RS.crit);
+          if (x) log((r == "hp" ? "PV " : "Dégâts ") + v + (RS.crit && r == "dmg" ? " (critique)" : ""), x.total, x.dice.map((d) => (d.f ? "d" + d.f + " : " + d.v.join(" + ") : d.v[0])).join(" · "));
+          return;
+        }
+        const m = parseInt(v) || 0, x = F.d20(m, RS.etat);
+        const nom = r == "atk" ? "Attaque" : r == "save" ? "Sauvegarde " + lb : r == "skill" ? lb : "Test " + lb;
+        log(nom + " " + sg(m), x.total, x.b == null ? "d20 : " + x.a : "d20 : " + x.a + " / " + x.b + " → " + x.nat, x.nat == 20 ? "crit" : x.nat == 1 ? "fumble" : "");
+      }
+      function rendreJets() {
+        $("#jets").innerHTML = `<h2>Lancer de dés</h2><div class="seg"><button class="b sm ${RS.etat == "adv" ? "on" : ""}" data-a="etat-adv">Avantage</button><button class="b sm ${RS.etat == "normal" ? "on" : ""}" data-a="etat-normal">Normal</button><button class="b sm ${RS.etat == "dis" ? "on" : ""}" data-a="etat-dis">Désavantage</button></div>
+<div class="r" style="margin:8px 0"><label class="cbx"><input type="checkbox" id="crit" ${RS.crit ? "checked" : ""}>Coup critique (double les dés de dégâts)</label></div>
+<div class="r"><input id="ex" type="text" placeholder="ex. 2d6+3" style="flex:1;width:auto"><button class="b on" data-a="ex">Lancer</button></div>
+<div style="margin-top:8px">${JOURNAL.map((j) => `<div class="jr ${j.cls || ""}"><b>${j.total}</b> ${esc(j.titre)}<br><span class="m">${esc(j.detail)}</span></div>`).join("") || '<div class="m">Cliquez sur une caractéristique, une sauvegarde, une compétence, un bonus d\'attaque ou des dégâts dans la fiche de la créature.</div>'}</div>`;
+      }
+
+      /* ───────── texte des règles / aptitudes ───────── */
+      const fm = (t) => esc(t).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/\*(.+?)\*/g, "<i>$1</i>");
+      function contenuHTML(c) {
+        return (c || []).map((x) => x.type == "paragraphe" ? `<p>${fm(x.texte)}</p>` : x.type == "liste" ? `<ul>${x.elements.map((e) => `<li>${fm(e)}</li>`).join("")}</ul>` : x.type == "tableau" ? `<div style="overflow-x:auto"><table><tr>${x.colonnes.map((h) => `<th>${esc(h)}</th>`).join("")}</tr>${x.lignes.map((l) => `<tr>${l.map((v) => `<td>${esc(v)}</td>`).join("")}</tr>`).join("")}</table></div>` : "").join("");
+      }
+      const blocsHTML = (b) => b.map((x) => (x.t == "ul" ? `<ul>${x.items.map((i) => `<li>${fm(i)}</li>`).join("")}</ul>` : `<p>${fm(x.texte)}</p>`)).join("");
+      async function chargerAptitudes() {
+        if (APT[MODE + scM()] !== undefined) return;
+        APT[MODE + scM()] = [];
+        const re = { forme_sauvage: /forme|sauvage|animale|bete|compagnon/i, compagnon: /./, defenseur: /defenseur|decharge/i, esprit_fournaises: /invocation/ }[MODE];
+        if (!re || !scM()) return;
+        try {
+          const j = await g("creation/Sous-classes/" + scM() + ".json");
+          APT[MODE + scM()] = (j.traits || []).filter((t) => re.test(nz(t.id + " " + t.titre)) && !/-2$/.test(t.id) && (t.niveau || 0) <= nvM()).map((t) => ({ titre: t.titre, niveau: t.niveau, contenu: t.contenu }));
+        } catch (e) { /* facultatif */ }
+      }
+      async function chargerSort() {
+        if (SORT !== null) return;
+        SORT = false;
+        try { const l = await g("Grimoire/grimoire_dnd.json"); SORT = l.find((s) => s.nom == CFG.modes.familier.sort_regle) || false; } catch (e) { SORT = false; }
+      }
+
+      /* ───────── rendu : liste ───────── */
+      function listeHTML() {
+        if (LIE()) return "";
+        const q = nz(UI.q), vf = MODE == "forme_sauvage", defl = defFiltres(MODE);
+        const txt = (m) => nz(m.name + " " + (m.nameEn || "") + " " + m.type);
+        const base = BETES.filter((m) => (!q || txt(m).includes(q)) && (!UI.src || m.src == UI.src));
+        const L = base.filter((m) => (!UI.type || nz(m.type) == UI.type) && (!UI.fpmax || crOf(m) <= fpv(UI.fpmax)));
+        const E = L.map((m) => ({ m, e: elig(m) }));
+        const F2 = E.filter((x) => (!UI.autor || x.e.ok || MODE == "familier") && (!UI.vues || estVue(x.m)));
+        if (q) F2.sort((a, b) => (nz(a.m.name).startsWith(q) ? 0 : 1) - (nz(b.m.name).startsWith(q) ? 0 : 1));
+        const actif = !!(UI.type || UI.fpmax), masque = base.length - L.length, aff = F2.slice(0, MAXL);
+        const optType = [...TYPES.entries()].sort((a, b) => a[1].localeCompare(b[1], "fr")).map(([k, v]) => `<option value="${esc(k)}" ${UI.type == k ? "selected" : ""}>${esc(v)}</option>`).join("");
+        const btnF = actif ? `<button class="b sm" data-rz="1">Tout afficher (tous FP et types)</button>` : defl.type || defl.fpmax ? `<button class="b sm" data-rz="1">Bêtes de FP 1/2 maximum seulement</button>` : "";
+        const hint = actif && masque > 0 && (q || !F2.length) ? `<div class="m" style="margin:4px 0">${masque} autre(s) résultat(s) masqué(s) par le filtre type / FP.</div>` : "";
+        return `<h2>${MODE == "forme_sauvage" ? "Bêtes connues" : MODE == "compagnon" ? "Bêtes possibles" : "Créatures"}</h2>${cfgM().memo_liste ? `<div class="msg" style="font-size:0.95rem">${esc(cfgM().memo_liste)}</div>` : ""}
+<input id="q" type="search" placeholder="Rechercher une créature (nom français ou anglais)…" value="${esc(UI.q)}" autocomplete="off">
+<div class="fl"><select id="fty" title="Type de créature"><option value="">Tous les types</option>${optType}</select><select id="ff" title="FP maximum"><option value="">Tous les FP</option>${FPL.map((c) => `<option ${UI.fpmax == c ? "selected" : ""} value="${c}">FP ≤ ${c}</option>`).join("")}</select></div>
+<div class="fl" style="grid-template-columns:1fr"><select id="fs" title="Source"><option value="">Toutes sources</option><option value="liste" ${UI.src == "liste" ? "selected" : ""}>Liste de base (ListeMonstres)</option><option value="compendium" ${UI.src == "compendium" ? "selected" : ""}>Mes créatures (Compendium)</option></select></div>
+<div class="r" style="margin-bottom:4px">${MODE == "familier" ? "" : `<label class="cbx"><input type="checkbox" data-f="autor" ${UI.autor ? "checked" : ""}>Autorisées seulement</label>`}${vf ? `<label class="cbx"><input type="checkbox" data-f="vues" ${UI.vues ? "checked" : ""}>Formes vues seulement</label>` : ""}${btnF}</div>${hint}
+<div class="lst">${aff.map(({ m, e }) => `<div class="row ${SEL == m.uid ? "cur" : ""} ${e.ok ? "" : "no"}" data-sel="${esc(m.uid)}"><div class="rt"><b>${esc(m.name)}</b><small>${UI.type ? "" : esc(m.type || "") + " · "}FP ${esc(m.cr || "0")} · ${esc(m.size || "M")} · ${mouv(m).map((c) => MOVL[c]).join(", ")}${m.src == "compendium" ? " · Compendium" : ""}</small>${e.ok ? "" : `<small class="ko"><br>${esc(e.why.join(", "))}</small>`}</div>${vf ? `<button class="b sm ${estVue(m) ? "on" : ""}" data-vue="${esc(m.uid)}" title="Bête que vous avez déjà vue">${estVue(m) ? "Vue ✓" : "Vue"}</button>` : ""}</div>`).join("") || '<div class="vide">Aucune créature pour cette recherche et ces filtres.</div>'}</div>
+<div class="m" style="margin-top:6px">${F2.length > aff.length ? aff.length + " affichées sur " + F2.length + " (précisez la recherche) · " : ""}${F2.length} sur ${BETES.length} créature(s).</div>`;
+      }
+
+      /* ───────── rendu : centre ───────── */
+      function centreHTML() {
+        const mc = cfgM(), s = ST(), nm = S.nom || "Personnage";
+        let h = "";
+        if (MODES.length > 1) h += `<div class="tabs">${MODES.map((x) => `<button class="b ${x == MODE ? "on" : ""}" data-mode="${x}">${esc(CFG.modes[x].titre)}</button>`).join("")}</div>`;
+        if (MSG) h += `<div class="msg ${MSG.ko ? "ko" : ""}">${esc(MSG.t)} <button class="b sm" data-a="msg-ok">OK</button></div>`;
+        if (SANSFICHE) h += `<div class="msg">Aucune fiche de personnage trouvée dans ce navigateur : ouvrez d'abord la page Fiche. Les valeurs utilisent un personnage de niveau 1.</div>`;
+        h += `<h1>${esc(mc.titre)}</h1><div class="sub">${esc(mc.sous_titre)} - ${esc(nm)}, niveau ${nvM()}${nvM() != niv() ? " (niveau total " + niv() + ")" : ""}</div>`;
+        if (nvM() < mc.niveau_min && MODE != "familier") h += `<div class="msg">Cette capacité arrive au niveau ${mc.niveau_min}${mcN() ? " de la classe" : ""}.</div>`;
+        h += LIE() ? lieHTML() : fiche();
+        return `<div id="fiche">${h}</div>`;
+      }
+      function suiviHTML(o, extra) {
+        const s = ST(), mx = o.pvMax, pc = Math.round((100 * (s.pv || 0)) / mx);
+        return `<div class="trk"><div><span>CLASSE D'ARMURE</span><div class="big">${o.ac}</div></div><div><span>POINTS DE VIE</span><div class="big">${s.pv}/${mx}</div></div><div><span>VITESSE</span><div class="big" style="font-size:1.15rem">${esc(o.speed)}</div></div></div>
+<div class="pvbar"><i style="width:${pc}%"></i></div>
+<div class="r" style="margin:6px 0"><input id="dm" type="number" min="0" value="1" aria-label="Montant"><button class="b" data-a="dmg">Dégâts</button><button class="b" data-a="heal">Soins</button>${extra || ""}</div>`;
+      }
+      function fiche() {
+        const s = ST(), courant = s.c, m = SEL ? (courant && courant.uid == SEL ? courant : trouver(SEL)) : null, shown = m || courant;
+        let h = "";
+        if (MODE == "forme_sauvage") {
+          const p = palier(), R = S.res || {}, auto = R.auto == "forme_sauvage", reste = auto ? (R.inf ? "illimitée" : R.max - (R.u || 0) + "/" + R.max) : "-", sc = CFG.modes.forme_sauvage.sous_classes[scM()];
+          h += `<div class="chips"><span class="chip">Utilisations : <b>${reste}</b></span><span class="chip">Durée max. : <b>${Math.floor(niv() / cfgM().duree_heures_div)} h</b></span><span class="chip">FP max. : <b>${fpMax() < 0 ? "-" : fpTxt(fpMax())}</b></span><span class="chip">Déplacements : <b>${p ? p.ok.map((c) => MOVL[c]).join(", ") : "-"}</b></span>${s.actif ? '<span class="chip"><b>Transformé</b></span>' : ""}</div>${memoFS()}${memoLune()}`;
+        }
+        if (!shown) {
+          h += `<div class="vide">Choisissez une créature dans la liste de gauche${MODE == "compagnon" || MODE == "familier" ? ", ou créez la vôtre." : "."}</div>`;
+          if (MODE == "compagnon" || MODE == "familier") h += `<div class="r" style="justify-content:center"><button class="b on" data-a="perso">Créer un ${MODE == "compagnon" ? "compagnon" : "familier"} personnalisé</button></div>`;
+          return h;
+        }
+        const o = calcul(shown), estCourant = courant && courant.uid == shown.uid, e = elig(shown);
+        o.ill = illOf(shown);
+        if (estCourant) normaliserPV();
+        let boutons = "";
+        if (MODE == "forme_sauvage") {
+          const R = S.res || {}, auto = R.auto == "forme_sauvage", cout = coutDe(shown), plus = auto && !R.inf && R.max - (R.u || 0) < cout;
+          if (!s.actif || !estCourant) boutons += `<button class="b on" data-a="transformer" ${!e.ok || plus || niv() < 2 ? "disabled" : ""}>${s.actif ? "Changer de forme" : "Se transformer"} (${cout} utilisation${cout > 1 ? "s" : ""}${CFG.modes.forme_sauvage.sous_classes[scM()] ? ", action bonus" : ""})</button>`;
+          if (s.actif) boutons += `<button class="b" data-a="reprendre">Reprendre ma forme (action bonus)</button>`;
+          if (plus && !s.actif) boutons += `<span class="m">Plus d'utilisation : repos court ou long.</span>`;
+          if (!e.ok) boutons += `<span class="m ko">Interdite : ${esc(e.why.join(", "))}</span>`;
+        } else if (MODE == "compagnon") {
+          if (!estCourant) boutons += `<button class="b on" data-a="adopter" ${!e.ok ? "disabled" : ""}>Choisir comme compagnon</button>`;
+          else boutons += `<button class="b" data-a="nouveau">Nouveau compagnon (8 h de lien)</button>`;
+          if (!e.ok) boutons += `<span class="m ko">Impossible : ${esc(e.why.join(", "))}</span>`;
+        } else if (!estCourant) boutons += `<button class="b on" data-a="adopter">Choisir comme familier</button>`;
+        else boutons += `<button class="b" data-a="nouveau">Changer de familier</button>`;
+        if (MODE == "compagnon" || MODE == "familier") boutons += estCourant ? `<button class="b ${EDIT ? "on" : ""}" data-a="edit">Personnaliser</button>` : `<button class="b" data-a="perso">Créer un ${MODE == "compagnon" ? "compagnon" : "familier"} personnalisé</button>`;
+        h += `<div class="r" style="margin-bottom:8px">${boutons}</div>`;
+        if (estCourant && MODE != "forme_sauvage") h += `<div class="edg" style="margin-bottom:6px">${ed("Nom de votre " + (MODE == "compagnon" ? "compagnon" : "familier"), "c.alias", shown.alias, "text")}</div>` + barreHTML();
+        if (EDIT && estCourant && MODE != "forme_sauvage") h += editeurHTML();
+        if (estCourant && (MODE != "forme_sauvage" || s.actif)) {
+          let extra = "";
+          if (MODE == "compagnon") { const hd = +shown.hdCount || 1, hs = +shown.hdSize || 8; extra = `<span class="chip">Dés de vie : <b>${Math.max(0, hd - (s.dvu || 0))}/${hd}</b> (d${hs})</span><button class="b" data-a="dv" ${hd - (s.dvu || 0) <= 0 ? "disabled" : ""}>Dépenser un dé de vie</button>`; }
+          if (MODE == "forme_sauvage" && CFG.modes.forme_sauvage.sous_classes[scM()]) extra = `<span class="m">Soin d'emplacement :</span><select id="emp" style="width:70px"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select><button class="b" data-a="empl">1d8 par niveau</button>`;
+          h += suiviHTML(o, extra);
+          if (MODE == "forme_sauvage") h += `<div class="m" style="margin-bottom:6px">Sous cette forme, vous ne lancez pas de sorts. Si les PV de la bête tombent à 0, l'excédent de dégâts passe sur votre forme normale.</div>`;
+        } else if (!estCourant) h += `<div class="m" style="margin-bottom:6px">Aperçu : valeurs calculées avec votre niveau (${niv()}) et votre bonus de maîtrise (${sg(BM())}).</div>`;
+        if (o.notes.length) h += `<div class="m" style="margin-bottom:8px">${o.notes.map(esc).join("<br>")}</div>`;
+        return h + bloc(shown, o);
+      }
+      const cptUsed = (id) => (ST().cpt || {})[id] || 0;
+      function lieHTML() {
+        const s = ST(), mc = cfgM(), o = calculLie(), nv = nvM();
+        if (!s.cpt) { s.cpt = {}; if (s.rep) s.cpt.rep = s.rep; }
+        o.ill = illOf(null);
+        normaliserPV();
+        const reparer = MODE === "defenseur";
+        let h = suiviHTML(o, reparer ? `<button class="b" data-a="reparation" ${cptUsed("rep") >= 3 || s.pv <= 0 ? "disabled" : ""}>Réparation 2d8 + ${BM()}</button><button class="b" data-a="sortrep">Sort réparation (2d6)</button>` : "");
+        const cp = (mc.compteurs || []).filter((c) => nv >= (c.niv || 1));
+        h += `<div class="r" style="margin:6px 0">${cp.map((c) => { const u = cptUsed(c.id); return `<span class="chip">${esc(c.nom)} : ${Array.from({ length: c.max }, (_, i) => `<span class="pip ${i < u ? "u" : ""}"></span>`).join("")} <b>${c.max - u}/${c.max}</b> <button class="b sm" data-a="cpt-use-${c.id}" ${u >= c.max ? "disabled" : ""}>Utiliser</button><button class="b sm" data-a="cpt-rst-${c.id}" ${u == 0 ? "disabled" : ""}>Recharger</button></span>`; }).join("")}${reparer ? `<button class="b" data-a="reanimer" ${s.pv > 0 ? "disabled" : ""}>Réanimer (emplacement niv. 1+)</button>` : ""}<button class="b" data-a="nouveau">${esc(mc.libelle_nouveau || "Nouvelle invocation")}</button><button class="b ${EDIT ? "on" : ""}" data-a="edit">Personnaliser</button></div>`;
+        if (mc.essence) h += `<div class="edg" style="margin-bottom:6px">${edSel("Essence draconique", "essence", s.essence || "", [["", "À choisir"], ...mc.essence.map((x) => [x, x.replace(/^./, (c) => c.toUpperCase())])])}</div>`;
+        h += `<div class="edg" style="margin-bottom:6px">${ed("Nom de la créature", "perso.nom", (s.perso || {}).nom, "text")}</div>` + barreHTML();
+        if (EDIT) h += editeurDefHTML();
+        if (o.notes.length) h += `<div class="m" style="margin-bottom:8px">${o.notes.map(esc).join("<br>")}</div>`;
+        return h + `<div class="m" style="margin-bottom:8px">Elle joue juste après vous. Seule action sans ordre : Esquiver. Pour lui donner une autre action, utilisez votre action bonus.</div>` + bloc(null, o);
+      }
+      /* ───────── rendu : colonne de gauche / de droite ───────── */
+      const ed = (l, path, v, type = "text", n) => `<label class="ed"><span>${l}</span><input data-e="${path}" ${n ? 'data-n="1"' : ""} type="${type}" value="${esc(v ?? "")}"></label>`;
+      const edSel = (l, path, v, opts, n) => `<label class="ed"><span>${l}</span><select data-e="${path}" ${n ? 'data-n="1"' : ""}>${opts.map(([a, b]) => `<option value="${a}" ${String(v ?? "") == String(a) ? "selected" : ""}>${b}</option>`).join("")}</select></label>`;
+      function editeurHTML() {
+        const s = ST(), c = s.c, A = c.abilities || {}, sp = c.speeds || {}, sv = c.saves || {}, se = c.senses || {};
+        return `<div class="pn ed-box"><div class="r" style="justify-content:space-between"><h3 style="margin:0">Personnaliser : ${esc(c.name)}</h3><span class="r"><button class="b sm" data-a="restaurer" ${c.uid && c.uid.startsWith("perso:") ? "disabled" : ""}>Restaurer l'original</button><button class="b sm" data-a="edit">Fermer</button></span></div>
+<div class="m" style="margin:4px 0 8px">Saisissez les valeurs du bloc de la bête : ${MODE == "compagnon" ? "le bonus de maîtrise du rôdeur et les PV minimum (4 × niveau) sont ajoutés automatiquement. " : ""}Ces modifications ne touchent que votre ${MODE == "compagnon" ? "compagnon" : "familier"}, pas le Compendium.</div>
+<div class="edg">${ed("Nom", "c.name", c.name)}${edSel("Taille", "c.size", c.size || "M", SZ.map((x) => [x, x]))}${ed("Type", "c.type", c.type)}${ed("Alignement", "c.alignment", c.alignment)}${ed("FP", "c.cr", c.cr)}${ed("CA de base", "c.ac", c.ac, "number")}${ed("PV de base", "c.hp", c.hp, "number")}${ed("Nombre de dés de vie", "c.hdCount", c.hdCount, "number")}${edSel("Type de dé de vie", "c.hdSize", c.hdSize || "8", [4, 6, 8, 10, 12, 20].map((x) => [x, "d" + x]))}</div>
+<h3 style="margin-top:8px">Vitesses (m)</h3><div class="edg">${ed("Marche", "c.speeds.walk", sp.walk, "number")}${ed("Escalade", "c.speeds.climb", sp.climb, "number")}${ed("Nage", "c.speeds.swim", sp.swim, "number")}${ed("Vol", "c.speeds.fly", sp.fly, "number")}${ed("Fouissement", "c.speeds.burrow", sp.burrow, "number")}</div>
+<h3 style="margin-top:8px">Caractéristiques</h3><div class="edg">${["str", "dex", "con", "int", "wis", "cha"].map((k) => ed(ABN[k], "c.abilities." + k, A[k], "number")).join("")}</div>
+<h3 style="margin-top:8px">Sens et sauvegardes maîtrisées</h3><div class="edg">${ed("Vision dans le noir (m)", "c.senses.darkvision", se.darkvision, "number")}${ed("Vision aveugle (m)", "c.senses.blindsight", se.blindsight, "number")}${ed("Perception passive (bloc)", "c.senses.pp", se.pp, "number")}</div>
+<div class="r" style="margin:6px 0">${["str", "dex", "con", "int", "wis", "cha"].map((k) => `<label class="cbx"><input type="checkbox" data-e="c.saves.${k}" ${sv[k] ? "checked" : ""}>Sauv. ${ABN[k]}</label>`).join("")}</div>
+<details><summary>Compétences maîtrisées</summary><div class="edg" style="margin-top:6px">${CFG.competences.map((x) => edSel(x.nom, "c.skills." + x.id, (c.skills || {})[x.id] || 0, [[0, "-"], [1, "Demi-maîtrise"], [2, "Maîtrise"], [3, "Expertise"]], 1)).join("")}</div></details>
+<h3 style="margin-top:8px">Capacités, actions, réactions</h3><div class="m">Même format que la Forge au monstre : « ## Actions », « _**Nom.**_ texte », « Attaque au corps à corps avec une arme : +4 pour toucher … 7 (2d4 + 2) dégâts ».</div>
+<h3 style="margin-top:8px">Illustration</h3><div class="r"><input type="file" accept="image/*" data-ill="1" style="width:auto"><button class="b sm" data-a="ill-del">Retirer l'illustration</button></div><div class="m">Facultatif. Sans illustration ici, celle de la créature dans le Compendium (Forge au monstre) est utilisée si elle existe.</div>
+<label class="ed"><textarea data-e="c.abilitiesText">${esc(c.abilitiesText || "")}</textarea></label></div>`;
+      }
+      function editeurDefHTML() {
+        const P = ST().perso || {}, C = (P.carac || {}), c0 = cfgM().profil, base = c0.carac;
+        return `<div class="pn ed-box"><div class="r" style="justify-content:space-between"><h3 style="margin:0">Personnaliser : ${esc(c0.nom)}</h3><span class="r"><button class="b sm" data-a="defreset">Valeurs par défaut</button><button class="b sm" data-a="edit">Fermer</button></span></div>
+<div class="m" style="margin:4px 0 8px">Les valeurs ci-dessous s'ajoutent ou remplacent celles du profil de base (infusions, objets magiques, choix du MD). Laissez vide pour garder la valeur d'origine.</div>
+<div class="edg">${ed("Nom", "perso.nom", P.nom)}${c0.pattes ? edSel("Nombre de pattes", "perso.pattes", P.pattes || "", [["", "-"], ["deux", "Deux"], ["quatre", "Quatre"]]) : ""}${ed("Vitesse de marche (m)", "perso.vitesse", P.vitesse, "number")}${ed("Bonus de CA", "perso.ca", P.ca, "number")}${ed("Bonus de PV", "perso.pv", P.pv, "number")}${ed("Bonus à l'attaque", "perso.att", P.att, "number")}${ed("Bonus aux dégâts", "perso.dmg", P.dmg, "number")}</div>
+<h3 style="margin-top:8px">Caractéristiques (remplacent la valeur de base)</h3><div class="edg">${["for", "dex", "con", "int", "sag", "cha"].map((k) => ed(ABN[ABK[k]] + " (base " + base[k] + ")", "perso.carac." + k, C[k], "number")).join("")}</div>
+<h3 style="margin-top:8px">Illustration</h3><div class="r"><input type="file" accept="image/*" data-ill="1" style="width:auto"><button class="b sm" data-a="ill-del">Retirer l'illustration</button></div>
+<label class="ed" style="margin-top:8px"><span>Apparence</span><input data-e="perso.apparence" type="text" value="${esc(P.apparence || "")}" style="width:100%"></label>
+<h3 style="margin-top:8px">Capacités ou actions ajoutées</h3><div class="m">Texte libre, même format que la Forge au monstre (« _**Nom.**_ description »).</div>
+<label class="ed"><textarea data-e="perso.texteExtra">${esc(P.texteExtra || "")}</textarea></label></div>`;
+      }
+      function barreHTML() {
+        return `<div class="bar r"><b class="m">Fiche :</b><button class="b sm" data-a="x-json">Exporter JSON</button><button class="b sm" data-a="x-imp">Charger JSON</button><button class="b sm" data-a="x-pnj">Exporter PNJ (JSON Forge)</button><button class="b sm" data-a="x-comp">Ajouter au Compendium</button><button class="b sm" data-a="x-png">Image PNG</button><button class="b sm" data-a="x-pdf">PDF</button><input type="file" id="imp" accept=".json,application/json" hidden></div>`;
+      }
+      const nomFichier = () => nz((LIE() ? (ST().perso || {}).nom || "defenseur" : (ST().c || {}).alias || (ST().c || {}).name || "creature") + "_" + (S.nom || "perso")).replace(/[^a-z0-9]+/g, "_");
+      function telecharger(nom, texte, type) { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([texte], { type: type || "application/json" })); a.download = nom; document.body.append(a); a.click(); a.remove(); }
+      function pnjForge() {
+        const bm = BM(), ill = illOf(LIE() ? null : ST().c);
+        if (LIE()) {
+          const o = calculLie(), c0 = cfgM().profil, K = Object.fromEntries(o.abil.map((a) => [a.k, String(a.v)])),
+            lvl = (sk) => { const m = o.abil.find((a) => a.k == sk.ab).m, r = (sk.t - m) / bm; return r < 0.75 ? 1 : r < 1.5 ? 2 : 3; };
+          return { version: "2.0", name: o.nom, size: o.size, type: c0.type, subtype: "", alignment: c0.alignement, cr: { 2: "1", 3: "5", 4: "9", 5: "13", 6: "17" }[bm] || "1", swarm: false, author: o.nom + " de " + (S.nom || "personnage") + " (bonus de maîtrise " + sg(bm) + ")", abilities: K, ac: String(o.ac), acType: c0.ca_type || "", shield: false, hdCount: String(nvM()), hdSize: String(c0.dv || 8), hdCustom: o.hpExpr ? "" : "selon votre niveau", hp: String(o.pvMax), speeds: o.speeds, senses: { darkvision: String(c0.vision_noir_m || ""), pp: o.senses.match(/passive (\d+)/)[1] }, saves: Object.fromEntries(o.saves.map((x) => [x.k, true])), skills: Object.fromEntries(o.skills.map((x) => [x.id, lvl(x)])), cond: o.immE, imm: o.imm, vuln: "", res: "", lang: "", customLang: o.langs, telepathy: "", abilitiesText: o.texte, sbIllust: ill || null };
+        }
+        const c = ST().c, o = calcul(c), m = JSON.parse(JSON.stringify(c));
+        delete m.sbIllustPerso; delete m.alias; delete m.src; delete m.uid;
+        Object.assign(m, { name: o.nom, ac: String(o.ac), acType: "", hp: String(o.pvMax), hdCustom: o.hpExpr, abilitiesText: o.texte, author: (MODE == "compagnon" ? "Compagnon" : "Familier") + " de " + (S.nom || "personnage") + (MODE == "compagnon" ? " (valeurs avec le bonus de maîtrise du rôdeur)" : ""), sbIllust: ill || null });
+        return m;
+      }
+      function exporterJSON() {
+        const s = ST();
+        telecharger(nomFichier() + "_" + MODE + ".json", JSON.stringify({ format: "familier-dnd", version: 1, mode: MODE, perso: S.nom || "", c: s.c || null, perso_defenseur: s.perso || null, etat: { pv: s.pv, dvu: s.dvu || 0, rep: s.rep || 0 } }, null, 1));
+      }
+      async function importerJSON(file) {
+        try {
+          const j = JSON.parse(await file.text()), s = ST();
+          if (j.format == "familier-dnd") {
+            if (j.mode != MODE) throw Error("ce fichier est un « " + (CFG.modes[j.mode] || {}).titre + " », pas un « " + cfgM().titre + " ».");
+            if (LIE()) s.perso = j.perso_defenseur || {}; else { s.c = j.c; SEL = j.c && j.c.uid; }
+            s.pv = j.etat ? j.etat.pv : null; s.dvu = j.etat ? j.etat.dvu : 0; s.rep = j.etat ? j.etat.rep : 0;
+          } else {
+            if (LIE()) throw Error("un monstre de la Forge ne peut pas remplacer le défenseur d'acier ; utilisez un fichier exporté depuis cette page.");
+            const m = F.normalise(j).monstres[0];
+            if (!m) throw Error("fichier non reconnu.");
+            const c = snap(m); c.uid = "perso:" + Date.now().toString(36); c.src = "perso";
+            if (m.sbIllust) c.sbIllustPerso = await F.image(m.sbIllust, 600, /^data:image\/png/.test(m.sbIllust) ? "image/png" : "image/jpeg", 0.9).catch(() => "");
+            s.c = c; s.pv = null; s.dvu = 0; SEL = c.uid;
+          }
+          normaliserPV(); MSG = { t: "Fichier chargé." };
+        } catch (e) { MSG = { ko: 1, t: "Chargement impossible : " + e.message }; }
+        vue();
+      }
+      async function ajouterCompendium() {
+        try { const m = pnjForge(); m.uid = F.uid(); m.thumb = await F.thumb(m.sbIllust); m.updated = Date.now(); await F.Store.put("monstres", m); MSG = { t: "« " + m.name + " » ajouté au Compendium (Forge au monstre)." }; }
+        catch (e) { MSG = { ko: 1, t: "Ajout impossible : " + e.message }; }
+        vue();
+      }
+      const lib = (src, ok) => (ok() ? Promise.resolve() : new Promise((res, rej) => { const x = document.createElement("script"); x.src = src; x.onload = res; x.onerror = () => rej(new Error("bibliothèque d'export indisponible (connexion internet requise)")); document.head.append(x); }));
+      async function exporterImage(kind) {
+        try {
+          await lib("https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js", () => window.html2canvas);
+          if (kind == "pdf") await lib("https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js", () => window.jspdf);
+          const clone = $("#fiche .fgsb").cloneNode(true), box = document.createElement("div");
+          box.style.cssText = "position:fixed;top:-9999px;left:-9999px;width:820px;z-index:-1";
+          box.append(clone); document.body.append(box);
+          const cv = await html2canvas(clone, { backgroundColor: "#e8e4dc", scale: 2, useCORS: true, allowTaint: true, logging: false });
+          box.remove();
+          if (kind == "png") { const a = document.createElement("a"); a.href = cv.toDataURL("image/png"); a.download = nomFichier() + "_statblock.png"; document.body.append(a); a.click(); a.remove(); return; }
+          const pdf = new window.jspdf.jsPDF("l", "mm", "a4"), pw = pdf.internal.pageSize.getWidth() - 20, ph = pdf.internal.pageSize.getHeight() - 20, r = cv.width / cv.height;
+          let w = pw, h = w / r; if (h > ph) { h = ph; w = h * r; }
+          pdf.addImage(cv.toDataURL("image/png"), "PNG", (pw + 20 - w) / 2, (ph + 20 - h) / 2, w, h); pdf.save(nomFichier() + "_statblock.pdf");
+        } catch (e) { MSG = { ko: 1, t: "Export impossible : " + e.message }; vue(); }
+      }
+      function setPath(o, path, v) { const k = path.split("."); k.slice(0, -1).forEach((x) => (o = o[x] = o[x] || {})); o[k.at(-1)] = v; }
+      function memoFS() {
+        const mc = cfgM(), fs = fsCfg(), lune = mc.sous_classes[scM()], cur = palier();
+        const nom = { marche: "déplacement terrestre", vol: "vitesse de vol", nage: "vitesse de nage" };
+        const restr = (p) => { const f = ["marche", "vol", "nage"].filter((k) => !p.ok.includes(k)); return f.length ? "Pas de " + f.map((k) => nom[k]).join(" ni de ") : "-"; };
+        return `<details open class="memo"><summary>Mémo : bêtes accessibles en forme sauvage</summary><table class="rs"><tr><th>Niv.</th><th>FP max</th><th style="text-align:left">Restrictions</th></tr>${fs.p.map((p) => `<tr class="${cur == p ? "cur" : ""}"><td>${p.niv}</td><td>${lune ? "ignoré" : p.fp}</td><td style="text-align:left">${esc(restr(p))}</td></tr>`).join("")}</table>
+<p>${lune ? `<b>${esc(lune.nom)} :</b> FP ≤ 1 dès le niveau 2, puis niveau de druide ÷ 3 (arrondi à l'inférieur) à partir du niveau 6. FP maximum actuel : <b>${fpMax() < 0 ? "-" : fpTxt(fpMax())}</b>. ` : `FP maximum actuel : <b>${fpMax() < 0 ? "-" : fpTxt(fpMax())}</b>. `}Ces restrictions se règlent dans le panneau « Restrictions de forme ».</p>
+<p>${esc(mc.memo_utilisations)}</p></details>`;
+      }
+      function memoLune() {
+        const lune = cfgM().sous_classes && cfgM().sous_classes[scM()];
+        if (!lune) return "";
+        return `<details open class="memo"><summary>${esc(lune.nom)} : spécialistes de la forme sauvage</summary>${lune.memo.filter((x) => x.niveau <= niv()).map((x) => `<p><b>${esc(x.titre)}</b> (niv. ${x.niveau}) : ${esc(x.texte)}</p>`).join("")}</details>`;
+      }
+      function calculsHTML() {
+        if (!LIE()) return "";
+        return `<h2>Comment c'est calculé</h2>${calculLie().calc.map((x) => `<p style="margin:4px 0">${esc(x)}</p>`).join("")}`;
+      }
+      function restrictionsHTML() {
+        if (MODE != "forme_sauvage") return "";
+        const fs = fsCfg(), P = CFG.modes.forme_sauvage.profils, cur = palier(), lune = CFG.modes.forme_sauvage.sous_classes[scM()];
+        return `<h2>Restrictions de forme</h2>
+<select id="profil" aria-label="Profil">${Object.entries(P).map(([k, v]) => `<option value="${k}" ${fs.profil == k ? "selected" : ""}>${esc(v.nom)}</option>`).join("")}<option value="perso" ${fs.profil == "perso" ? "selected" : ""}>Personnalisé</option></select>
+<table class="rs" style="margin-top:8px"><tr><th>Niv.</th><th>FP max</th>${Object.values(MOVL).map((x) => `<th>${x}</th>`).join("")}</tr>${fs.p.map((p, i) => `<tr class="${cur == p ? "cur" : ""}"><td>${p.niv}</td><td>${lune ? "ignoré" : `<select data-fp="${i}">${FPL.map((c) => `<option ${c == p.fp ? "selected" : ""}>${c}</option>`).join("")}</select>`}</td>${Object.keys(MOVL).map((k) => `<td><input type="checkbox" data-mv="${i}:${k}" ${p.ok.includes(k) ? "checked" : ""} aria-label="${MOVL[k]} au niveau ${p.niv}"></td>`).join("")}</tr>`).join("")}</table>
+<div class="m" style="margin-top:6px">Une case cochée autorise ce type de déplacement. Réglez-les selon l'origine et le lore du personnage (un druide de la mer apprend les nageurs et les volants avant les terrestres). « Marche » : vitesse au sol d'au moins ${CFG.seuil_marche_m} m, escalade ou fouissement.</div>`;
+      }
+      function droiteHTML() {
+        const mc = cfgM(), apt = APT[MODE + scM()] || [];
+        let h = restrictionsHTML();
+        h += `<h2 style="${h ? "margin-top:12px" : ""}">Rappel des règles</h2>`;
+        h += (mc.regles || []).map((r, i) => `<details ${i == 0 ? "open" : ""}><summary>${esc(r.titre)}</summary>${blocsHTML(r.blocs)}</details>`).join("");
+        if (MODE == "familier") h += SORT ? `<details open><summary>${esc(SORT.nom)} (sort de niveau ${SORT.niveau})</summary>${(SORT.texte || []).map((t) => `<p>${fm(t)}</p>`).join("")}</details>` : `<div class="m">${SORT === null ? "Chargement…" : "Texte du sort introuvable dans le grimoire."}</div>`;
+        if (apt.length) h += `<h2 style="margin-top:12px">Aptitudes liées (niveau ${niv()})</h2>` + apt.map((a) => `<details><summary>${esc(a.titre)} · niv. ${a.niveau}</summary>${contenuHTML(a.contenu)}</details>`).join("");
+        return h;
+      }
+
+      /* ───────── affichage global ───────── */
+      function vue(opt = {}) {
+        $("#app").classList.toggle("sans-liste", LIE());
+        if (!opt.garderListe) {
+          const l = $("#liste"), q = l.querySelector("#q"), foc = document.activeElement == q, pos = q ? q.selectionStart : 0;
+          l.innerHTML = LIE() ? "" : listeHTML();
+          if (foc) { const q2 = l.querySelector("#q"); q2.focus(); q2.setSelectionRange(pos, pos); }
+        }
+        $("#centre").innerHTML = centreHTML();
+        $("#droite").innerHTML = droiteHTML() + (LIE() ? `<div style="margin-top:12px">${calculsHTML()}</div>` : "");
+        rendreJets();
+        sauver();
+      }
+      async function changerMode(m) {
+        MODE = m; SEL = null; FAM().tab = m; MSG = null; EDIT = false; Object.assign(UI, defFiltres(m));
+        if (m == "familier") await chargerSort();
+        await chargerAptitudes();
+        if (!CFG.modes[m].profil && ST().c) SEL = ST().c.uid;
+        vue();
+      }
+      function repos() {
+        const f = FAM(), lies = Object.keys(CFG.modes).filter((k) => CFG.modes[k].profil), t = [];
+        if (f.rc) {
+          delete f.rc;
+          lies.forEach((id) => { const d = f.m && f.m[id]; if (d && d.cpt) (CFG.modes[id].compteurs || []).filter((c) => c.rec == "court").forEach((c) => { if (d.cpt[c.id]) { delete d.cpt[c.id]; t.push(c.nom + " rechargé(e)"); } }); });
+        }
+        if (f.rl) {
+          delete f.rl;
+          const c = f.m && f.m.compagnon, fa = f.m && f.m.familier;
+          if (c && c.c) { c.pv = pvMaxDe("compagnon", c.c); c.dvu = Math.max(0, (c.dvu || 0) - Math.max(1, Math.floor((+c.c.hdCount || 1) / 2))); t.push("compagnon soigné"); }
+          lies.forEach((id) => { const d = f.m && f.m[id]; if (d) { d.pv = null; d.cpt = {}; d.rep = 0; t.push(CFG.modes[id].titre + " remis à neuf, capacités rechargées"); } });
+          if (fa && fa.c) { fa.pv = pvMaxDe("familier", fa.c); t.push("familier soigné"); }
+        }
+        if (t.length) MSG = { t: "Repos pris en compte : " + t.join(", ") + "." };
+      }
+      /* ───────── interactions ───────── */
+      document.addEventListener("click", (ev) => {
+        const t = ev.target, rl = t.closest("a.rl");
+        if (rl) { lancerLien(rl); return; }
+        const md = t.closest("[data-mode]"); if (md) { changerMode(md.dataset.mode); return; }
+        const ve = t.closest("[data-vue]");
+        if (ve) { const m = trouver(ve.dataset.vue), n = nz(m.name), v = vues(), i = v.indexOf(n); i < 0 ? v.push(n) : v.splice(i, 1); vue(); return; }
+        const rz = t.closest("[data-rz]"); if (rz) { if (UI.type || UI.fpmax) Object.assign(UI, { type: "", fpmax: "" }); else Object.assign(UI, defFiltres(MODE)); vue(); return; }
+        const sl = t.closest("[data-sel]"); if (sl) { SEL = sl.dataset.sel; vue(); return; }
+        const a = (t.closest("[data-a]") || {}).dataset; if (!a) return;
+        act(a.a);
+      });
+      function act(a) {
+        const s = ST(), n = Math.abs(+($("#dm") || {}).value || 0);
+        if (a.startsWith("etat-")) { RS.etat = a.slice(5); rendreJets(); return; }
+        if (a == "ex") { const x = F.rollExpr($("#ex").value); if (x) log($("#ex").value, x.total, x.dice.map((d) => (d.f ? "d" + d.f + " : " + d.v.join(" + ") : d.v[0])).join(" · ")); return; }
+        if (a == "msg-ok") MSG = null;
+        else if (a == "edit") EDIT = !EDIT;
+        else if (a == "x-json") { exporterJSON(); return; }
+        else if (a == "x-imp") { $("#imp").click(); return; }
+        else if (a == "x-pnj") { telecharger(nomFichier() + "_pnj.json", JSON.stringify(pnjForge(), null, 2)); return; }
+        else if (a == "x-comp") { ajouterCompendium(); return; }
+        else if (a == "x-png" || a == "x-pdf") { exporterImage(a.slice(2)); return; }
+        else if (a == "ill-del") { if (LIE()) { if (s.perso) delete s.perso.sbIllust; } else if (s.c) delete s.c.sbIllustPerso; }
+        else if (a == "perso") {
+          const u = "perso:" + Date.now().toString(36);
+          s.c = { version: "2.0", uid: u, src: "perso", name: MODE == "familier" ? "Mon familier" : "Mon compagnon", size: "M", type: "bête", alignment: "non aligné", cr: MODE == "compagnon" ? "1/4" : "0", abilities: { str: "10", dex: "10", con: "10", int: "3", wis: "10", cha: "6" }, ac: "10", acType: "", hdCount: "1", hdSize: "8", hp: "5", speeds: { walk: "9", climb: "0", burrow: "0", swim: "0", fly: "0" }, senses: { pp: "10" }, saves: {}, skills: {}, lang: "", abilitiesText: "## Actions\n_**Attaque.**_ Attaque au corps à corps avec une arme : +4 pour toucher, allonge 1,50 m, une cible. _Touché :_ 4 (1d4 + 2) dégâts." };
+          s.pv = null; s.dvu = 0; SEL = u; EDIT = true; normaliserPV();
+        } else if (a == "restaurer") { const o = trouver(s.c.uid); if (o) { const al = s.c.alias, il = s.c.sbIllustPerso; s.c = snap(o); s.c.alias = al; s.c.sbIllustPerso = il; s.pv = null; normaliserPV(); } }
+        else if (a == "defreset") { delete s.perso; s.pv = null; }
+        else if (a.startsWith("cpt-")) { const [, op, id] = a.split("-"); s.cpt = s.cpt || {}; const mx = ((cfgM().compteurs || []).find((c) => c.id == id) || {}).max || 1; s.cpt[id] = op == "use" ? Math.min(mx, (s.cpt[id] || 0) + 1) : 0; }
+        else if (a == "dmg") degats(n);
+        else if (a == "heal") soins(n);
+        else if (a == "adopter" || a == "transformer") {
+          const m = trouver(SEL); if (!m) return;
+          if (a == "transformer") {
+            const R = S.res || {};
+            if (R.auto == "forme_sauvage" && !R.inf) R.u = (R.u || 0) + coutDe(m);
+            s.actif = true;
+          }
+          s.c = snap(m); s.pv = null; s.dvu = 0; SEL = m.uid; EDIT = false; normaliserPV();
+        } else if (a == "reprendre") { s.actif = false; MSG = { t: "Vous reprenez votre forme normale. Vos points de vie sont ceux de la fiche." }; }
+        else if (a == "nouveau") {
+          if (LIE()) { s.pv = null; if (cfgM().nouveau_reset) s.cpt = {}; MSG = { t: cfgM().msg_nouveau || "Nouvelle invocation." }; }
+          else { delete s.c; s.pv = null; SEL = null; }
+        } else if (a == "dv") {
+          const hs = +s.c.hdSize || 8, r = F.rnd(hs), c = mod((s.c.abilities || {}).con), h = Math.max(0, r + c);
+          s.dvu = (s.dvu || 0) + 1; soins(h);
+          log("Dé de vie du compagnon (d" + hs + " " + sg(c) + ")", h, "d" + hs + " : " + r);
+        } else if (a == "empl") {
+          const lv = +$("#emp").value, x = F.rollExpr(lv + "d8"); soins(x.total);
+          log("Soin d'emplacement niv. " + lv + " (1d8 × " + lv + ")", x.total, "Pensez à cocher l'emplacement dépensé sur la fiche");
+        } else if (a == "reparation") {
+          const x = F.rollExpr("2d8+" + BM()); s.cpt = s.cpt || {}; s.cpt.rep = (s.cpt.rep || 0) + 1; soins(x.total); log("Réparation du défenseur", x.total, "2d8 + " + BM());
+        } else if (a == "sortrep") { const x = F.rollExpr("2d6"); soins(x.total); log("Sort réparation sur le défenseur", x.total, "2d6"); }
+        else if (a == "reanimer") { s.pv = pvMaxCourant(); MSG = { t: "Défenseur réanimé (emplacement de niveau 1 ou supérieur à cocher sur la fiche) : tous ses PV sont restaurés." }; }
+        if (a != "ex") vue({ garderListe: a == "ill-del" || a == "edit" || a == "perso" || a == "restaurer" || a == "defreset" || a == "dmg" || a == "heal" || a == "dv" || a == "reparation" || a == "sortrep" || a == "empl" });
+      }
+      document.addEventListener("input", (ev) => {
+        const t = ev.target;
+        if (t.id == "q") { UI.q = t.value; vue(); }
+      });
+      document.addEventListener("change", (ev) => {
+        const t = ev.target;
+        if (t.id == "imp") { if (t.files[0]) importerJSON(t.files[0]); }
+        else if (t.dataset.ill) {
+          const f = t.files[0];
+          if (f) F.illust(f, 600).then((d) => { if (LIE()) setPath(ST(), "perso.sbIllust", d); else ST().c.sbIllustPerso = d; vue({ garderListe: true }); }).catch((e) => { MSG = { ko: 1, t: "Image illisible : " + e.message }; vue({ garderListe: true }); });
+        }
+        else if (t.id == "fs") { UI.src = t.value; vue(); }
+        else if (t.id == "fty") { UI.type = t.value; vue(); }
+        else if (t.id == "ff") { UI.fpmax = t.value; vue(); }
+        else if (t.dataset.f) { UI[t.dataset.f] = t.checked; vue(); }
+        else if (t.id == "crit") RS.crit = t.checked;
+        else if (t.dataset.e) { setPath(ST(), t.dataset.e, t.type == "checkbox" ? t.checked : t.dataset.n ? +t.value : t.value); if (t.dataset.e == "c.name" || t.dataset.e.startsWith("perso.")) ST().pv = ST().pv; vue({ garderListe: !t.dataset.e.startsWith("c.name") }); }
+        else if (t.id == "profil") {
+          const fs = fsCfg(), P = CFG.modes.forme_sauvage.profils;
+          if (t.value != "perso" && P[t.value]) { fs.profil = t.value; fs.p.forEach((p, i) => (p.ok = [...P[t.value].paliers[i]])); } else fs.profil = "perso";
+          vue();
+        } else if (t.dataset.fp != null) { const fs = fsCfg(); fs.p[+t.dataset.fp].fp = t.value; fs.profil = "perso"; vue(); }
+        else if (t.dataset.mv) {
+          const [i, k] = t.dataset.mv.split(":"), fs = fsCfg(), p = fs.p[+i];
+          p.ok = t.checked ? [...new Set([...p.ok, k])] : p.ok.filter((x) => x != k); fs.profil = "perso"; vue();
+        }
+      });
+      $("#b-raz").addEventListener("click", () => {
+        if (!confirm("Effacer la créature et le suivi de PV de « " + CFG.modes[MODE].titre + " » ?")) return;
+        delete FAM().m[MODE]; SEL = null; MSG = null; vue();
+      });
+
+      /* ───────── démarrage ───────── */
+      (async () => {
+        Entete.init();
+        if (location.protocol == "file:") { $("#centre").innerHTML = '<div class="vide">Données non chargées : voir le message en haut de page (le site doit être ouvert depuis un serveur).</div>'; return; }
+        try {
+          const [cfg, cls] = await Promise.all([g("Familier/familier.json"), g("creation/Classe/manifest_classes.json").catch(() => [])]);
+          CFG = cfg; CLS = cls; COMP = cfg.competences;
+        } catch (e) { $("#centre").innerHTML = '<div class="vide">Chargement impossible : ' + esc(e.message) + "</div>"; return; }
+        S = lire();
+        if (S && S.classe == "druide" && !(S.res && S.res.auto == "forme_sauvage")) {
+          const n = Math.max(1, +S.niv || 1);
+          S.res = { n: "Forme sauvage", u: +(S.res && S.res.u) || 0, max: n >= 20 ? 0 : n >= 2 ? 2 : 0, inf: n >= 20, rec: "court", auto: "forme_sauvage", src: "classe", pas: 0 };
+        }
+        if (!S) { SANSFICHE = true; S = { niv: 1, c: {}, comp: {}, sv: {} }; }
+        await chargerBetes();
+        CFG.selon.forEach((x) => (RULE[x.mode] = x));
+        const mcOn2 = mcN() > 0, sel2 = (x) => (x.classe && x.classe == S.classe) || (x.sc && x.sc == S.sc) || (mcOn2 && ((x.classe && x.classe == S.mc.classe) || (x.sc && x.sc == S.mc.sc)));
+        MODES = [...CFG.selon.filter(sel2).map((x) => x.mode), "familier"];
+        const prefere = FAM().tab;
+        await changerMode(MODES.includes(prefere) ? prefere : MODES[0]);
+        repos();
+        vue();
+      })();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,40 @@
+{
+  "id": "gladiateur",
+  "nom": "Gladiateur",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Combattant d'arène, vous avez gagné votre gloire par le sang et le spectacle. Votre art du combat est aussi une forme d'expression dramatique. Vous maîtrisez les armes exotiques et savez captiver un public. Les acclamations de la foule sont votre récompense et votre addiction."
+    }
+  ],
+  "competences": "Acrobaties, Représentation",
+  "outils": "kit de déguisement, une arme au choix",
+  "langues": null,
+  "equipement": "un trident ou un filet, un cadeau d'un admirateur (une lettre d'amour, une mèche de cheveux, une babiole), un costume et une bourse contenant 15 po.",
+  "traits": [
+    {
+      "id": "domaine-artistique",
+      "ordre": 1,
+      "code": 4,
+      "titre": "Domaine artistique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Un bon artiste est versatile, pimentant chacune de ses représentations avec des numéros différents. Choisissez de un à trois domaines de représentation ou tirez au hasard dans la table ci-dessous pour déterminer le ou les domaines artistiques que vous avez le plus développés."
+        }
+      ]
+    },
+    {
+      "id": "a-la-demande-du-public",
+      "ordre": 2,
+      "code": 6,
+      "titre": "À la demande du public",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez toujours trouver un endroit où vous produire, souvent dans une arène ou une cave, mais également dans un cirque, un théâtre ou même dans la cour d'un noble. Dans de tels endroits, on vous offre gratuitement le gîte et le couvert (d'un train de vie modeste ou confortable, selon le type d'établissement), tant que vous faites une représentation chaque nuit. De plus, votre représentation fait de vous une figure locale. Lorsque des étrangers vous reconnaissent dans une ville où vous avez déjà joué, ils se prennent d'amitié pour vous."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "explorateur",
+  "nom": "Explorateur",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "L'aventure est votre vocation et l'inconnu votre terrain de prédilection. Vous savez toujours trouver un moyen de transport vers votre destination. Vos talents d'orientation et votre endurance font de vous un compagnon idéal. Le monde est vaste et vous avez juré d'en voir chaque recoin."
+    }
+  ],
+  "competences": "Athlétisme, Survie",
+  "outils": "Véhicules (terrestres)",
+  "langues": "Une langue au choix",
+  "equipement": "Tenue de voyageur, sac contenant couverture et tente, outre d'eau, corde en soie (15 m), bourse contenant 15 po",
+  "traits": [
+    {
+      "id": "decouvreur",
+      "ordre": 1,
+      "code": 5,
+      "titre": "Découvreur",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Même dans une région qui vous est inconnue, vous êtes capable de déterminer la meilleure route à suivre pour relier un point à un autre, en fonction du climat et du terrain. Toutefois, vos choix ne tiennent pas forcément compte des particularités locales, comme des prédateurs ou des tribus hostiles. Dans un territoire déjà visité, vous êtes capable de dénicher une solution de transport qui vous permet de rallier votre destination. Selon les cas, il peut s'agir d'une caravane, d'un bateau, ou d'un simple chariot emprunté à un paysan. Ce ne sera pas forcément la solution la plus rapide ou la plus confortable, mais elle sera généralement sûre et vous mènera à bon port."
+        }
+      ]
+    }
+  ]
+}

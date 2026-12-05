@@ -1,0 +1,84 @@
+{
+  "id": "mort_vivant",
+  "nom": "Mort-vivant",
+  "classe": null,
+  "niveaux": [
+    1,
+    6,
+    10,
+    14
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Le Mort-vivant est une entité qui réside aux confins obscures du multivers. Votre patron peut être Acererak, Azalin, Lord Soth, Strahd, ou tout autre mort-vivant puissant et ancien. Vous chercher peut-être à obtenir des connaissances auprès de votre patron, connaissances qu'il a acquises de par ses innombrables expériences au cours de son interminable vie, et lui peut voir en vous un pion pour ses plans à long terme."
+    }
+  ],
+  "traits": [
+    {
+      "id": "liste-de-sorts-etendue",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 1,
+      "titre": "Liste de sorts étendue",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Le Mort-vivant vous permet de choisir parmi une liste étendue de sorts lorsque vous apprenez un sort d'occultiste. Vous ajoutez les sorts suivants à la liste de sorts d'occultiste.Sorts1 fléau, simulacre de vie2 cécité/surdité, force fantasmagorique3 communication avec les morts, monture fantôme4 protection contre la mort, invisibilité supérieure5 coquille antivie, brume mortelle"
+        }
+      ]
+    },
+    {
+      "id": "forme-d-effroi",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 1,
+      "titre": "Forme d'effroi",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous manifestez un aspect du pouvoir de crainte de votre patron. Par une action bonus, vous pouvez vous transformer pendant 1 minute. Tant que vous êtes transformé, vous obtenez les avantages suivants :- Vous gagnez des points de vie temporaires égaux à 1d10 + votre niveau d'occultiste.- Une fois au cours de chacun de vos tours, après une attaque réussie contre une créature, vous pouvez l'obliger à effectuer un jet de sauvegarde de Sagesse, et en cas d'échec vous effrayez la cible jusqu'à la fin de votre prochain tour.- Vous êtes immunisé à l'état effrayé.Vous pouvez vous transformer un nombre de fois égal à votre bonus de maîtrise, et vous regagnez toutes les utilisations dépensées lorsque vous terminez un repos long. L'apparence de votre Forme d'effroi reflète un aspect de votre patron. Par exemple, votre forme peut être un linceul d'ombres formant la couronne et les robes de votre patron liche, ou votre visage peut prendre l'apparence de celui d'une chauve-souris à l'instar de votre patron vampire."
+        }
+      ]
+    },
+    {
+      "id": "un-pied-dans-la-tombe",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 6,
+      "titre": "Un pied dans la tombe",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Les pouvoirs de votre patron ont un effet profond sur votre corps et votre magie. Vous n'avez plus besoin de manger, boire et respirer. De plus, quand vous touchez une créature avec une attaque et que vous lancez les dégâts, vous pouvez remplacer le type de dégâts par des dégâts nécrotiques. Tant que vous utilisez votre Forme d'effroi, vous pouvez lancer un dé de dégâts supplémentaire lorsque vous déterminez les dégâts nécrotiques subits par la cible."
+        }
+      ]
+    },
+    {
+      "id": "explosion-mortelle",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 10,
+      "titre": "Explosion mortelle",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre connexion à la non-vie et à l'énergie nécrotique sature maintenant votre corps. Vous avez une résistance aux dégâts nécrotiques, et sous votre Forme d'effroi vous avez une immunité à l'énergie nécrotique. De plus, si vous tombez à 0 point de vie, vous pouvez faire exploser votre corps. Chaque créature dans un rayon de 9 mètres autour de vous subit des dégâts nécrotiques égaux à 2d10 + votre niveau d'occultiste. Vous êtes ensuite réanimé avec 1 point de vie à votre emplacement précédent, avec votre équipement et un niveau d'épuisement supplémentaire. Une fois que vous avez été réanimé ainsi, il vous est impossible de réutiliser cette capacité avant d'avoir terminé 1d4 repos longs."
+        }
+      ]
+    },
+    {
+      "id": "projection-spirituelle",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 14,
+      "titre": "Projection spirituelle",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre corps est maintenant un simple vaisseau pour votre esprit. Par une action, vous pouvez projeter votre esprit hors de votre corps. Votre corps reste inconscient et en état d'animation suspendue. Votre esprit peut demeurer hors de votre corps durant 1 heure ou jusqu'à ce que votre concentration soit brisée (comme si vous vous concentriez sur un sort). Quand votre projection se termine, votre esprit retourne à votre corps ou votre corps est téléporté magiquement à l'emplacement de votre esprit, selon votre convenance. Tant que votre esprit est projeté, vous obtenez les avantages suivants :- Votre esprit et votre corps obtiennent une résistance aux dégâts contondants, perforants et tranchants.- Lorsque vous lancez un sort de l'école de conjuration ou de nécromancie, ce sort ne requiert par de composantes verbales, somatiques ou matérielles (sauf si elles ont un coût en or).- Vous avez une vitesse de vol égale à votre vitesse de marche et la capacité vol stationnaire. Vous pouvez traverser les créatures et les objets comme s'ils étaient un terrain difficile, mais vous subissez 1d10 de dégâts de force si vous terminez votre tour à l'intérieur d'une créature ou d'un objet.- Tant que vous êtes sous votre Forme d'effroi, à chacun de vos tours si vous infligez des dégâts nécrotiques à une créature, vous regagnez un nombre de points de vie égal à la moitié des dégâts nécrotiques que vous infligez.Une fois que vous avez utilisée cette capacité, vous devez terminer un repos long avant de pouvoir l'utiliser à nouveau"
+        }
+      ]
+    }
+  ]
+}

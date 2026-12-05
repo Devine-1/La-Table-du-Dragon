@@ -1,0 +1,75 @@
+{
+  "id": "voie_du_berserker",
+  "nom": "Voie du Berserker",
+  "classe": null,
+  "niveaux": [
+    3,
+    6,
+    10,
+    14
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Pour bon nombre de barbares, la rage est le moyen d'atteindre un but, ce but étant la violence."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "La voie du berserker est une voie de fureur débridée, poisseuse de sang. En entrant en rage de berserker, vous êtes électrisé par le chaos de la bataille, faisant fi de votre sécurité et de votre bien-être."
+    }
+  ],
+  "traits": [
+    {
+      "id": "frenesie",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Frénésie",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Dès que vous choisissez cette voie au niveau 3, vous pouvez choisir de sombrer dans un état de frénésie au cours de votre rage. Si vous le faites, pour la durée de votre rage, vous pouvez effectuer une unique attaque au corps à corps avec une arme en utilisant une action bonus à chacun de vos tours après celui-ci. Lorsque votre rage se termine, vous subissez un niveau d'épuisement."
+        }
+      ]
+    },
+    {
+      "id": "rage-aveugle",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 6,
+      "titre": "Rage aveugle",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 6, vous ne pouvez pas être charmé ou effrayé tant que vous êtes en rage. Si vous êtes déjà charmé ou effrayé lorsque vous entrez en rage, l'effet est suspendu le temps de votre rage."
+        }
+      ]
+    },
+    {
+      "id": "presence-intimidante",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 10,
+      "titre": "Présence intimidante",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 10, vous pouvez utiliser votre action pour effrayer quelqu'un avec votre présence effrayante. Pour ce faire, choisissez une créature que vous pouvez voir à 9 mètres maximum de vous. Si la créature peut vous voir ou vous entendre, elle doit réussir un jet de sauvegarde de Sagesse (DD égal à 8 + votre bonus de maîtrise + votre modificateur de Charisme) ou vous l'effrayez jusqu'à la fin de votre prochain tour. Aux tours suivants, vous pouvez utiliser votre action pour augmenter d'un tour supplémentaire la durée de cet effet sur la créature effrayée. Cet effet se termine si la créature finit son tour hors de votre ligne de vue ou qu'elle se trouve à plus de 18 mètres de vous. Si la créature réussit son jet de sauvegarde, vous ne pouvez plus utiliser cette capacité contre elle durant 24 heures."
+        }
+      ]
+    },
+    {
+      "id": "represailles",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 14,
+      "titre": "Représailles",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 14, lorsque vous subissez des dégâts d'une créature située à 1,50 mètre de vous, vous pouvez utiliser votre réaction pour effectuer une attaque au corps à corps avec une arme contre cette créature."
+        }
+      ]
+    }
+  ]
+}

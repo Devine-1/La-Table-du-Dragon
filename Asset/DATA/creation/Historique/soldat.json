@@ -1,0 +1,77 @@
+{
+  "id": "soldat",
+  "nom": "Soldat",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vous avez servi dans l'armée, connaissant la vie de caserne et le fracas des batailles. Votre grade vous vaut le respect des anciens camarades et des recrues. Vous maîtrisez les codes militaires et savez réquisitionner du matériel. Votre trophée pris sur l'ennemi est le symbole de votre bravoure."
+    }
+  ],
+  "competences": "Athlétisme, Intimidation",
+  "outils": "un type de jeu, véhicules (terrestre)",
+  "langues": null,
+  "equipement": "un insigne de grade, un trophée pris sur un ennemi mort (une dague, une lame brisée, un morceau de bannière), un jeu de dés en os ou un jeu de cartes, des vêtements communs et une bourse contenant 10 po.",
+  "traits": [
+    {
+      "id": "specialite",
+      "ordre": 1,
+      "code": 4,
+      "titre": "Spécialité",
+      "contenu": [
+        {
+          "type": "tableau",
+          "colonnes": [
+            "1D8",
+            "Unités"
+          ],
+          "lignes": [
+            [
+              "1",
+              "Officier"
+            ],
+            [
+              "2",
+              "Éclaireur"
+            ],
+            [
+              "3",
+              "Infanterie"
+            ],
+            [
+              "4",
+              "Cavalerie"
+            ],
+            [
+              "5",
+              "Soigneur"
+            ],
+            [
+              "6",
+              "Intendant"
+            ],
+            [
+              "7",
+              "Porte-étendard"
+            ],
+            [
+              "8",
+              "Soutien (cuisinier, forgeron, etc.)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grade-militaire",
+      "ordre": 2,
+      "code": 5,
+      "titre": "Grade militaire",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez obtenu un grade durant votre carrière en tant que soldat. Les soldats fidèles à votre ancienne organisation militaire reconnaissent encore votre autorité et votre influence, et ils s'en remettent à vous s'ils sont d'un grade inférieur. Vous pouvez invoquer votre grade pour influencer d'autres soldats et réquisitionner des équipements simples ou des chevaux pour une utilisation temporaire. Vous pouvez aussi généralement avoir accès à des campements militaires et des forteresses amis là où votre grade est reconnu."
+        }
+      ]
+    }
+  ]
+}

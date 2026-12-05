@@ -1,0 +1,177 @@
+{
+  "id": "serment_d_heroisme",
+  "nom": "Serment d'héroïsme",
+  "classe": null,
+  "niveaux": [
+    3,
+    7,
+    15,
+    20
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Le serment d'héroïsme est l'affirmation d'un destin tracé par les mains d'une divinité. Pour une raison, un dieu ou un groupe de dieux vous ont inclus dans leurs machinations. Vous n'êtes pas un héros réticent, vous êtes un héros convaincu de devoir réaliser de grandes choses."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Vous vous entraînez avec diligence, sculptez votre corps et affinez vos compétences afin d'être prêt quand le destin vous appellera."
+    }
+  ],
+  "traits": [
+    {
+      "id": "principes-de-l-heroisme",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Principes de l'héroïsme",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Les principes du serment d'héroïsme reflètent l'engagement du paladin à remplir sa vocation à devenir un héros de légende."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "L'action plus que les mots. Il faut s'efforcer d'être connu pour ses faits, pas pour ses mots."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les défis ne sont que des tests. Chaque épreuve sert à tester vos capacités et à endurcir votre résolution."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Embrasser le destin. Vous n'avez pas choisi ce chemin, mais il vous revient de l'emprunter. Et il fera de vous une légende."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Aiguiser le corps. Comme une pierre brute, le corps doit être travaillé pour pouvoir libérer son potentiel."
+        }
+      ]
+    },
+    {
+      "id": "sorts-de-serment",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Sorts de serment",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous gagnez des sorts de serment aux niveaux de paladin indiqués."
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "Sort"
+          ],
+          "lignes": [
+            [
+              "3",
+              "repli expéditif, éclair guidant"
+            ],
+            [
+              "5",
+              "amélioration de caractéristique, discours captivant"
+            ],
+            [
+              "9",
+              "hâte, protection contre une énergie"
+            ],
+            [
+              "13",
+              "compulsion, liberté de mouvement"
+            ],
+            [
+              "17",
+              "communion, invocation de volée"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conduit-divin",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 3,
+      "titre": "Conduit divin",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Quand vous prêtez votre serment au niveau 3, vous gagnez les deux options suivantes de Conduit divin."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Athlète hors pair.** Vous pouvez utiliser votre Conduit divin pour augmenter votre athlétisme par une faveur divine. Par une action bonus, vous gagnez un avantage à tous vos jets de Force (Athlétisme) et Dextérité (Acrobaties) durant les 10 prochaines minutes."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Frappe légendaire.** Vous pouvez utiliser votre Conduit divin par une action bonus pour guider vos attaques : durant 1 minute, vos attaques avec une arme infligent un coup critique pour un résultat de 19 ou 20 sur le d20."
+        }
+      ]
+    },
+    {
+      "id": "action-puissante",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 7,
+      "titre": "Action puissante",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 7, vos actions sur le champ de bataille peuvent surnaturellement soutenir vos alliés et démoraliser vos ennemis. Chaque fois que vous infligez un coup critique ou réduisez une créature à 0 point de vie, vous pouvez choisir une ou plusieurs créatures que vous pouvez voir dans un rayon de 9 mètres autour de vous, jusqu'à un nombre égal à votre modificateur de Charisme (minimum une créature). Toutes les créatures choisies sont affectées par l'un des effets suivants de votre choix :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "La créature gagne des points de vie temporaires égaux à 1d6 + votre modificateur de Charisme (minimum 1 point de vie temporaire).",
+            "La créature doit réussir un jet de sauvegarde de Sagesse contre le DD de vos sorts ou être effrayée jusqu'au début de votre prochain tour."
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Une fois que vous avez utilisé cette capacité, vous ne pouvez plus l'utiliser avant le début de votre prochain tour."
+        }
+      ]
+    },
+    {
+      "id": "defense-glorieuse",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 15,
+      "titre": "Défense glorieuse",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 15, votre éclat béni sur le champ de bataille peut faire rater une attaque. Quand une créature que vous pouvez voir vous touche avec un jet d'attaque, vous pouvez utiliser votre réaction pour gagner un bonus à la CA contre cette attaque, ce qui peut finalement faire échouer l'attaque. Le bonus est égal à votre modificateur de Charisme (minimum +1). Si l'attaque rate, vous pouvez réaliser une attaque avec une arme contre l'attaquant dans le cadre de cette réaction."
+        }
+      ]
+    },
+    {
+      "id": "mythe-vivant",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 20,
+      "titre": "Mythe vivant",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 20, vous pouvez maintenant gagner les pouvoirs que vous prêtent les légendes, qu'elles soient vraies ou exagérées, suite à vos grandes réalisations. Par une action bonus, vous gagnez les avantages suivants pendant 10 minutes :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Vous êtes béni d'un charme d'Outremonde et avez un avantage à tous vos jets de Charisme.",
+            "Une fois lors de chacun de vos tours, lorsque vous effectuez une attaque avec une arme et ratez, vous pouvez faire en sorte que l'attaque touche.",
+            "Si vous échouez à un jet de sauvegarde, vous pouvez utiliser votre réaction pour réussir ce jet."
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Une fois que vous avez utilisé cette capacité, vous devez terminer un repos court ou long avant de pouvoir l'utiliser à nouveau."
+        }
+      ]
+    }
+  ]
+}

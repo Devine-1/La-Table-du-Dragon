@@ -1,0 +1,76 @@
+{
+  "id": "hybride_simic",
+  "nom": "Hybride Simic",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Ce cartel utilise la magie pour fusionner différentes formes de vie ensemble. Ces dernières années, ils ont étendu cette recherche aux sujets humanoïdes, transférant par magie les traits de divers animaux aux humains, elfes et vedalkens. Aujourd'hui, l'objectif du projet Gardiens est de construire une armée simic de soldats supérieurs, parfaitement adaptés à toute variété de situation de combat. Ces spécimens hyper-évolués s'appellent des hybrides simics, bien qu'on les nomme parfois du nom du projet, des Gardiens."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Adaptation approfondie"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les hybrides simics partagent de nombreuses caractéristiques avec leur race d'origine, y compris leur forme physique de base. Les hybrides humains sont les plus polyvalents, remplissant une grande variété de rôles simultanément. Les agiles hybrides elfes conservent les capacités perceptives de leur race, ce qui fait d'eux les espions idéals, quand ils ne servent pas d'éclaireurs ou ne sont pas employés comme infiltrés. Et les hybrides vedalkens jouissent du même intellect calculateur que ceux dont ils sont issus, ce qui fait d'eux des tacticiens supérieurs, des stratèges ou des lanceurs de sorts hors-pairs. Les améliorations biologiques des hybrides peuvent changer leur apparence radicalement : tous les hybrides possèdent certaines caractéristiques physiques issues des animaux, principalement des créatures aquatiques et reptiliennes. Ceux-ci incluent des pinces de crabe, des tentacules de calmar, des ailes qui ressemblent à des membranes ou à des nageoires, une peau translucide ou capable de mimétisme, des gueules de requin remplies de dents acérées."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les hybrides sont le produit de la magie Simic. Il n'est pas impossible pour un hybride de quitter l'organisation et de rejoindre une autre guilde, mais le cartel considérerait alors l'hybride comme un déserteur, tandis que la nouvelle guilde pourrait ne jamais accueillir pleinement un hybride qui risquerait toujours d'être un espion simic."
+    }
+  ],
+  "augmentation_caracteristiques": "Votre Constitution augmente de 2, et une autre caractéristique de votre choix augmente de 1.",
+  "age": "Les hybrides commencent leur vie en tant qu'adultes humains, elfes ou vedalkens (choisissez dès à présent votre origine raciale). Ils présentent des signes de vieillissement légèrement accéléré, donc leur durée de vie maximale est probablement quelque peu réduite, mais le projet Gardiens est trop récent pour que l'on ait des informations suffisantes sur ce phénomène étrange.",
+  "alignement": "La plupart des hybrides partagent la perspective neutre du cartel de simic. Ils sont plus intéressés par la recherche scientifique et la position de leur guilde que par les questions morales ou éthiques. Cependant, ceux qui quittent l'organisation le font souvent parce que leurs idées philosophiques et leurs positions quant au bien et au mal sont plus en adéquation avec celles d'une autre guilde.",
+  "taille": "Votre taille est Moyenne (M), dans la normale de votre race humanoïde de base.",
+  "vitesse": "Votre vitesse de base est de 9 mètres.",
+  "langues": "Vous parlez, lisez et écrivez le commun et l'elfique.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "vision-dans-le-noir",
+      "ordre": 1,
+      "titre": "Vision dans le noir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez voir à 18 mètres dans une lumière faible comme vous verriez avec une lumière vive, et dans le noir comme vous verriez avec une lumière faible. Dans le noir, vous ne discernez pas les couleurs, uniquement des nuances de gris."
+        }
+      ]
+    },
+    {
+      "id": "ameliorations-animales",
+      "ordre": 2,
+      "titre": "Améliorations animales",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre corps a été modifié pour incorporer certaines caractéristiques animales. Choisissez une amélioration animale maintenant."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Adaptation aquatique. Vous pouvez respirer de l'air ou de l'eau, et vous avez une vitesse de nage égale à votre vitesse de marche."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Glissade de la raie manta. Vos ailes de raie peuvent ralentir votre chute vous permettre de glisser. Quand vous tombez et n'êtes pas neutralisé, vous pouvez soustraire jusqu'à 30 mètres de la hauteur de chute lors du calcul des dégâts subis, et vous pouvez vous déplacer jusqu'à 2 mètres horizontalement pour chaque mètre que vous descendez."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Grimpeur Agile. Vous avez une vitesse d'escalade égale à votre vitesse de marche."
+        }
+      ]
+    },
+    {
+      "id": "ameliorations-animales-nv-5",
+      "ordre": 3,
+      "titre": "Améliorations animales Nv 5",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Appendices de lutte. Un appendice spécial pousse à côté de chacun de vos bras, vous donnant l'apparence d'un être pourvu de quatre membres supérieurs. Ils sont capables d'infliger des blessures et de saisir vos adversaires. Choisissez s'il s'agit d'une paire de griffes chitineuses, ou d'une paire de tentacules. Ces appendices sont des armes naturelles pouvant faire des attaques à mains nues. Si vous touchez, la cible subit des dégâts contondants ou tranchants: 1d6 + votre modif. de Force. Après avoir frappé, vous pouvez essayer d'empoigner la cible sur une action bonus. Les appendices sont incapables d'une manipulation précise, et ne peuvent pas utiliser des armes, des objets magiques, ou autres équipements spécialisés."
+        }
+      ]
+    }
+  ]
+}

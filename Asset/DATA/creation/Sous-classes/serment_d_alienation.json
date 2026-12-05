@@ -1,0 +1,162 @@
+{
+  "id": "serment_d_alienation",
+  "nom": "Serment d'aliénation",
+  "classe": null,
+  "niveaux": [
+    3,
+    7,
+    15,
+    20
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Le serment d'aliénation est un concept proche du serment de rédemption (cf. HD Manuel des règles, p. 190) car dans les deux cas, il est très rarement l'objet d'un choix. Le monde est rempli d'objets étranges, et parmi eux certains sont habités d'un pouvoir terrifiant, d'un esprit si puissant que certains le confondent avec celui d'une divinité. Ces objets, ces esprits désincarnés, connaissent l'art de la tentation et de la séduction. Ils choisissent alors leur porteur comme hérault afin que celui-ci devienne l'instrument de leur volonté, parfois bonne, parfois mauvaise, souvent incompréhensible des mortels."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "La plupart des êtres vivants se lient avec ces objets sans y prendre gare. Mais parfois, il arrive que des paladins aillent beaucoup plus loin. Leur nature et leur mode de pensée poussent en effet certains à s'unir par un serment qu'ils ne pourront plus jamais rompre avec un objet qu'ils appellent désormais « sire », ou « objet sire ». Leur esprit particulier, voué à respecter promesses et principes quel qu'en soit le prix, en font des cibles privilégiées pour ces objets Sire qui voient là un moyen d'agir sur le monde.Un paladin entré en possession d'un artefact intelligent à la personnalité puissante et capable de communiquer peut, au niveau 3, choisir le serment d'aliénation plutôt qu'un serment classique. Il se lie alors intimement à l'objet et à son esprit, ne faisant plus qu'un avec lui, adoptant en partie ses valeurs et partageant ses obsessions. Mais en échange, l'artefact protégera le paladin, lui offrant des pouvoirs lui permettant à la fois de se prémunir de dangers, mais aussi de profiter de la sagesse et d'une partie des connaissances de l'objet."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Le serment d'aliénation peut être sélectionné à n'importe quel niveau de paladin après le niveau 3, pour peu que le paladin ait noué une relation avec son artefact intelligent et qu'il ait décidé de se lier avec lui. Il abandonne alors son serment et les capacités spéciales qu'elles lui procuraient pour les remplacer par celles associées au serment d'aliénation. Il n'existe qu'un seul moyen de briser le serment d'aliénation : détruire l'artefact lié. Si cela devait se produire, le paladin pourrait soit décider d'abandonner sa voie de paladin et devenir un simple guerrier, soit adopter le serment de la rédemption. Il devra tenir ce dernier un nombre de niveau(x) au moins équivalent au nombre de niveaux passés sous le serment d'aliénation avant d'espérer pouvoir renouer un autre serment (peut-être celui d'origine)"
+    }
+  ],
+  "traits": [
+    {
+      "id": "preceptes-d-alienation",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Préceptes d'aliénation",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Les valeurs portées par le serment d'aliénation varient en fonction de l'objet Sire. Toutefois, on peut observer les constances suivantes :"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Fidélité. Ne trahissez jamais votre Sire."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Intransigeance. Les valeurs de votre Sire sont les vôtres. Nul ne saurait les remettre en question. Ses ennemis sont vos ennemis."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Protection. Ceux qui partagent les valeurs de votre Sire doivent être protégés. Ses alliés sont vos alliés."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Courage. Vous ne connaîtrez pas la peur, car votre Sire vous protège."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Abnégation. Vous ne connaîtrez pas le doute, car votre Sire vous porte."
+        }
+      ]
+    },
+    {
+      "id": "sorts-de-serment",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Sorts de serment",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous gagnez des sorts de serment aux niveaux de paladin indiqués."
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "Sort"
+          ],
+          "lignes": [
+            [
+              "3",
+              "bouclier, compréhension des langues"
+            ],
+            [
+              "5",
+              "briser, localiser un objet"
+            ],
+            [
+              "9",
+              "contresort, non-détection"
+            ],
+            [
+              "13",
+              "confusion, sanctuaire privé"
+            ],
+            [
+              "17",
+              "communion, jugement dernier"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "canalisation-d-energie-divine",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 3,
+      "titre": "Canalisation d'énergie divine",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Quand vous prêtez votre serment au niveau 3, vous accédez aux deux options de canalisation d'énergie divine suivantes. Si vous choisissez ce serment après le niveau 3, elles remplacent celles que vous possédez déjà par ces mêmes options:"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Fusion.** En utilisant votre action ainsi qu'une canalisation d'énergie divine, vous pouvez fusionner l'objet avec lequel vous êtes lié par ce serment avec votre corps. Vous choisissez quelle partie du corps est concernée et l'objet l'intègre, ne laissant aucune trace de sa présence. La fusion peut durer jusqu'à un nombre d'heures égal à votre bonus de maîtrise. En utilisant une réaction, vous pouvez rappeler votre Sire, qui s'extirpe alors de votre corps et peut immédiatement être tenu en main."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Ennemi mortel.** En utilisant votre action bonus et en dépensant votre canalisation d'énergie divine, vous pouvez désigner une cible que vous voyez située au plus à 9 mètres et en faire l'ennemi mortel de votre Sire. Vous avez désormais l'avantage à toutes vos attaques contre cette créature. Ce pouvoir prend fin au bout d'une minute, si vous tombez à 0 point de vie ou inconscient."
+        }
+      ]
+    },
+    {
+      "id": "frappe-galvanisee",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 7,
+      "titre": "Frappe galvanisée",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 7, vous pouvez invoquer la puissance de votre Sire afin qu'il vous donne la force de vaincre vos ennemis. Quand vous utilisez votre châtiment divin, vous pouvez décider de dépenser votre canalisation d'énergie divine dans le but de canaliser la puissance de votre lien dans une attaque dévastatrice. Dépensez jusqu'au quart de vos points d'imposition des mains. Vous les ajoutez alors aux dégâts de votre attaque."
+        }
+      ]
+    },
+    {
+      "id": "inseparables",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 15,
+      "titre": "Inséparables",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 15, si vous laissez votre Sire quelque part, vous pouvez utiliser une action pour lancer un sort de clairvoyance centré sur votre Sire en dépensant un emplacement de sort de niveau 3. De plus, vous pouvez utiliser une action bonus pour rappeler votre Sire dans votre main à tout moment. Alternativement, vous pouvez dépenser une canalisation divine et votre action pour vous téléporter auprès de votre Sire (sur son emplacement ou à 1,50 m au maximum). Vous ne pouvez pas utiliser les différentes versions de cette aptitude si votre Sire est emprisonné dans une masse solide d'au moins 1,50 m de diamètre, ou s'il est plongé dans un volume d'eau le séparant de vous et s'étendant sur au moins 6 mètres autour de lui"
+        }
+      ]
+    },
+    {
+      "id": "avatar",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 20,
+      "titre": "Avatar",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 20, vous ne faite plus qu'un avec votre Sire. Vous devenez son avatar, c'est-à-dire la manifestation physique de son esprit. Si vous mourez, votre corps disparaît au round suivant. Huit heures plus tard, vous apparaissez aux côtés de votre Sire, à moins que l'objet n'ait été détruit entre-temps ou qu'un sort de souhait soit utilisé pour vous en empêcher. Vous revenez à la vie avec tous vos PV et en ayant complété un repos long. Toutes les mutilations qui ont pu être infligées à votre corps ou à votre cadavre depuis votre dernière réincarnation disparaissent."
+        }
+      ]
+    }
+  ]
+}

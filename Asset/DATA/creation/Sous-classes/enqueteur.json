@@ -1,0 +1,101 @@
+{
+  "id": "enqueteur",
+  "nom": "Enquêteur",
+  "classe": null,
+  "niveaux": [
+    3,
+    9,
+    13,
+    17
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Tout comme le prototype de l'enquêteur, vous êtes passé maître dans l'art de découvrir des secrets et élucider des mystères."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Vous pouvez compter sur votre oeil d'aigle pour remarquer le moindre détail, mais également sur votre esprit acéré pour lire entre les lignes et interpréter les actions des autres créatures afin de déterminer leurs intentions véritables. Vous avez un talent pour vaincre les créatures prédatrices qui se dissimulent au milieu du commun des mortels, des menaces secrètes que vous réussissez à démasquer et à éliminer grâce à la somme de votre savoir alliée à la finesse de vos déductions."
+    }
+  ],
+  "traits": [
+    {
+      "id": "ouie-de-la-tromperie",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Ouïe de la tromperie",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous choisissez cet archétype au niveau 3, vous développez votre sens auditif pour détecter les mensonges. Chaque fois que vous faites un jet de Sagesse (Intuition) pour détecter si une créature vous ment, vous utilisez le résultat de votre jet ou 8 + votre modificateur de Sagesse, selon le plus élevé. Si vous maîtriser la compétence Intuition, vous ajoutez votre bonus de maîtrise au résultat. Si vous avez choisi Intuition comme compétence de la capacité Expertise, ajoutez le double de votre bonus de maîtrise."
+        }
+      ]
+    },
+    {
+      "id": "vue-du-detail",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Vue du détail",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 3, vous pouvez utiliser l'action bonus accordée par votre capacité Ruse pour faire un jet de Sagesse (Perception) et repérer une créature ou un objet caché, faire un jet d'Intelligence (Investigation) pour découvrir et déchiffrer des indices, ou pour utiliser Combat perspicace (voir ci-dessous)."
+        }
+      ]
+    },
+    {
+      "id": "combat-perspicace",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 3,
+      "titre": "Combat perspicace",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 3, vous gagnez la capacité de déchiffrer les tactiques de l'adversaire et de développer des parades contre elles. Par une action (ou une action bonus en utilisant Vue du détail), vous effectuez un jet de Sagesse (Intuition) contre une créature que vous pouvez voir et qui n'est pas incapable d'agir, opposé à un jet de Charisme (Tromperie) de la cible. Si vous réussissez, vous pouvez utiliser Attaque sournoise contre cette créature, même si vous ne disposez pas d'un avantage contre elle ou si aucun ennemi de la cible n'est à 1,50 mètre ou moins de celle-ci. Vous pouvez utiliser Attaque sournoise de cette façon même si vous avez un désavantage contre la cible. Cet avantage dure 1 minute ou jusqu'à ce que vous utilisiez avec succès Combat perspicace contre une cible différente."
+        }
+      ]
+    },
+    {
+      "id": "vue-solide",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 9,
+      "titre": "Vue solide",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 9, vous obtenez un avantage à tous vos jets de Sagesse (Perception) réalisés lors de votre tour pour trouver une créature ou un objet caché si vous ne bougez pas pendant ce tour. Si vous utilisez cette capacité avant de bouger, vous ne pouvez pas vous déplacer ou préparer un mouvement pendant votre tour."
+        }
+      ]
+    },
+    {
+      "id": "vue-infaillible",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 13,
+      "titre": "Vue infaillible",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 13, vous gagnez la capacité de détecter la tromperie magique. Par une action, vous sentez la présence d'illusions, de créatures métamorphes qui n'ont pas leur vraie forme et d'autres magies conçues pour tromper les sens dans un rayon de 9 mètres. Bien que vous déterminiez qu'un effet essaye de vous tromper, vous n'avez aucune idée particulière de ce qui est caché ou de sa vraie nature."
+        }
+      ]
+    },
+    {
+      "id": "vue-de-la-faiblesse",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 17,
+      "titre": "Vue de la faiblesse",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 17, vous apprenez à exploiter les faiblesses d'une créature en étudiant soigneusement ses tactiques et ses mouvements. Lorsque votre capacité de Combat perspicace applique à une créature, vos dégâts d'Attaque sournoise contre cette créature augmentent de 2d6."
+        }
+      ]
+    }
+  ]
+}

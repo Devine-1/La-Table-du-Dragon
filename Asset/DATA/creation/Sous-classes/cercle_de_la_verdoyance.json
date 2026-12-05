@@ -1,0 +1,215 @@
+{
+  "id": "cercle_de_la_verdoyance",
+  "nom": "Cercle de la Verdoyance",
+  "classe": null,
+  "niveaux": [
+    2,
+    6,
+    10,
+    14
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les druides du Cercle de la Verdoyance se consacrent aux plantes et aux choses verdoyantes du monde, reconnaissant le rôle des plantes dans le don de la vie."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Par une communion continue avec la vie végétale, ils croient se rapprocher de ce qu'ils appellent « Le Vert », un fil cosmique qui lie toute vie végétale. Les druides de ce cercle croient qu'ils acquièrent leurs capacités en puisant dans le Vert, et ils utilisent cette connexion pour invoquer un esprit de celui-ci."
+    }
+  ],
+  "traits": [
+    {
+      "id": "sorts-de-cercle",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 2,
+      "titre": "Sorts de cercle",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous rejoignez ce cercle au niveau 2, vous formez un lien avec un esprit végétal, une créature de la Verdoyance. Votre lien avec cet esprit vous donne accès à certains sorts lorsque vous atteignez certains niveaux dans cette classe, comme indiqué dans le tableau ci-dessous. Une fois que vous avez accès à l'un de ces sorts, il est toujours préparé et il ne compte pas dans le nombre de sorts que vous pouvez préparer chaque jour."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Si vous avez accès à un sort qui ne figure pas dans la liste des sorts de druide, considérez-le quand même comme un sort de druide:"
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "Sort"
+          ],
+          "lignes": [
+            [
+              "2",
+              "baies nourricières, enchevêtrement"
+            ],
+            [
+              "3",
+              "croissance d'épines, peau d'écorce"
+            ],
+            [
+              "5",
+              "communication avec les plantes, tapis de lianes"
+            ],
+            [
+              "7",
+              "rêvevin, terrain hallucinatoire"
+            ],
+            [
+              "9",
+              "floraison enchantée, passage par les arbres"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "invocation-d-esprit-verdoyant",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 2,
+      "titre": "Invocation d'esprit verdoyant",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez invoquer un esprit de la Verdoyance, une manifestation de la vie végétale primordiale. Par une action, vous pouvez dépenser une utilisation de votre capacité Forme sauvage pour invoquer l'esprit verdoyant au lieu de prendre une forme bestiale. L'esprit apparaît dans un espace inoccupé de votre choix que vous pouvez voir dans un rayon de 9m autour de vous. Lorsque l'esprit apparaît, la zone dans un rayon de 3m autour de lui devient enchevêtrée de lianes et d'autres plantes, devenant un terrain difficile jusqu'au début de votre prochain tour."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "L'esprit est amical envers vous et vos compagnons et obéit à vos ordres. Vous déterminez l'apparence de l'esprit."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Certains prennent la forme d'une figure humanoïde faite de branches noueuses et de feuilles, tandis que d'autres ressemblent à des créatures au corps feuillu et à la tête faite de calebasses ou de fruits."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "D'autres encore ressemblent à des bêtes, mais entièrement composées de végétaux. En combat, l'esprit partage votre score d'initiative, mais il prend son tour immédiatement après le vôtre. L'esprit verdoyant peut se déplacer et utiliser ses réactions seul, mais si vous ne lui donnez aucun ordre, il utilise l'action Esquiver par défaut. Vous pouvez utiliser votre action bonus pour lui ordonner d'entreprendre une action. Si vous êtes neutralisé, l'esprit peut entreprendre n'importe quelle action de son choix, pas seulement Esquiver."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "L'esprit persiste pendant 1H, jusqu'à ce qu'il soit réduit à 0 PV, jusqu'à ce que vous utilisiez cette capacité pour l'invoquer à nouveau, ou jusqu'à ce que vous mouriez. Lorsqu'il se manifeste, l'esprit porte 10 fruits imprégnés de magie. Chaque fruit fonctionne comme une baie nourricières:"
+        }
+      ]
+    },
+    {
+      "id": "esprit-de-la-verdoyance",
+      "ordre": 3,
+      "code": 2,
+      "niveau": 2,
+      "titre": "Esprit de la Verdoyance",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "*Plante de taille TP, Neutre*"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Classe d'armure** 13 (armure naturelle),"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Points de vie** 5 + 5 x votre niveau de druide,"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Vitesse** 9 m, escalade 9 m"
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "FOR",
+            "DEX",
+            "CON",
+            "INT",
+            "SAG",
+            "CHA"
+          ],
+          "lignes": [
+            [
+              "12 (+1)",
+              "12 (+1)",
+              "14 (+2)",
+              "13 (+1)",
+              "15 (+2)",
+              "11 (+0)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Sens vision** dans le noir 18 m, **Perception passive** 12,"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Langues** comprend la langue que vous parlez,"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "*Dangerosité —*"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Capacités**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Camouflage végétal.** L'esprit verdoyant a l'avantage sur les tests de Dextérité (Discrétion) effectués pour se cacher dans un terrain où la végétation est abondante."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Verdoyance.** Les terrains difficiles composés de plantes magiques ou non magiques et de sous-bois ne coûtent pas de déplacement supplémentaire à l'esprit verdoyant. De plus, l'esprit verdoyant peut traverser des plantes non magiques sans être ralenti par elles et sans subir de dégâts si elles ont des épines ou un danger similaire."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**ACTION**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Attaque d'épine.** Attaque d'arme à distance : votre modificateur d'attaque de sort pour toucher, portée 6 mètres, une cible visible. Touché : 1d8 + BM dégâts perforants."
+        }
+      ]
+    },
+    {
+      "id": "don-de-la-verdoyance",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 6,
+      "titre": "Don de la Verdoyance",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 6, le lien avec votre esprit verdoyant améliore vos sorts de restauration et vous donne le pouvoir de lancer des sorts supplémentaires. Une fois avant la fin de la durée de l'esprit, vous pouvez lancer l'un des sorts suivants sans dépenser d'emplacement de sort ou de composante matérielle : communication avec les plantes, croissance végétale, localiser des animaux ou des plantes ou passage sans trace (uniquement dans les environnements où la vie végétale est abondante). Vous ne pouvez plus lancer l'un de ces sorts de cette façon jusqu'à la prochaine fois que vous invoquez votre esprit verdoyant. Chaque fois que vous lancez un sort qui redonne des points de vie pendant que votre esprit verdoyant est invoqué, lancez un d8 et ajoutez le résultat au total des points de vie restaurés. De plus, lorsque vous lancez un sort avec une portée autre que personnelle, le sort peut provenir de vous ou de votre esprit verdoyant."
+        }
+      ]
+    },
+    {
+      "id": "interferance-verdoyante",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 10,
+      "titre": "Interférance verdoyante",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 10, quand une créature que vous pouvez voir à moins de 9 mètres de vous ou de votre esprit verdoyant est attaquée, vous pouvez utiliser votre réaction pour faire jaillir des lianes et de la végétation du sol et les agripper à l'attaquant, ce qui lui donne un désavantage aux jets d'attaque jusqu'au début de votre prochain tour. Vous pouvez utiliser cette caractéristique un nombre de fois égal à votre bonus de maîtrise. Vous récupérez toutes vos utilisations à la fin d'un long repos."
+        }
+      ]
+    },
+    {
+      "id": "symbiose-spirituelle",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 14,
+      "titre": "Symbiose spirituelle",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 14, quand votre esprit verdoyant se trouve à moins de 9m de vous, vous pouvez utiliser une action pour vous unir avec lui, laissant sa matière végétale pousser autour de vous. Tant que vous êtes ainsi unis, vous bénéficiez des avantages suivants : Vous gagnez un nombre de points de vie temporaires égal à celui de votre esprit vert. Vous gagnez une vitesse d'escalade de 9 mètres. Vous avez l'avantage sur les jets de sauvegarde de Constitution. Le sol à moins de 3 mètres de vous est un terrain difficile pour les créatures qui vous sont hostiles. Vous pouvez utiliser une action bonus à chacun de vos tours pour effectuer une attaque de vrille contre une créature que vous pouvez voir et qui se trouve à moins de 3 mètres de vous. Effectuez une attaque de sort au corps-à-corps. Si vous touchez, la cible subit des dégâts contondants égaux à 2d8 + votre modificateur de Sagesse. Cette capacité dure jusqu'à ce que les points de vie temporaires que vous avez gagnés soient réduits à 0, jusqu'à ce que la durée de l'esprit prenne fin, ou jusqu'à ce que vous utilisiez une action pour vous séparer de lui. Si vous vous séparez, l'esprit verdoyant a autant de points de vie qu'il vous restait de points de vie temporaires. Si cet effet prend fin parce que vos points de vie temporaires sont réduits à 0, l'esprit verdoyant disparaît jusqu'à ce que vous l'invoquiez à nouveau."
+        }
+      ]
+    }
+  ]
+}

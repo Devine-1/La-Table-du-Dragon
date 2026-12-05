@@ -1,0 +1,142 @@
+{
+  "id": "voie_de_la_misericorde",
+  "nom": "Voie de la miséricorde",
+  "classe": null,
+  "niveaux": [
+    3,
+    6,
+    11,
+    17
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les moines de la Voie de la Miséricorde apprennent à manipuler la force vitale d'autrui pour porter assistance aux nécessiteux. Ils sont les médecins itinérants des pauvres et des accidentés. Et quand plus rien ne peut aider leurs sujets, ils peuvent abréger leurs souffrances."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Celles et ceux qui empruntent la Voie de la Miséricorde sont parfois membres d'un ordre religieux qui veillent sur les indigents et prennent de sinistres décisions guidées par le réalisme plutôt que l'idéalisme. Certains, guérisseurs à la voix douce, sont adorés par la communauté, d'autres se présentent masqués comme porteurs d'une charité macabre."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Ces moines portent souvent des toges à lourd capuchon et dissimulent leurs traits derrière un masque, apparaissant comme les messagers sans visage de la vie et de la mort."
+    }
+  ],
+  "traits": [
+    {
+      "id": "instruments-de-misericorde",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Instruments de miséricorde",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous maîtrisez les compétences Intuition et Médecine, ainsi que le kit d'herboriste."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous obtenez également un masque spécial, que vous portez souvent lorsque vous utilisez les capacités de cette sous-classe. Vous choisissez son apparence, ou vous la déterminez au hasard avec la table suivante."
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "1d6",
+            "apparence du masque"
+          ],
+          "lignes": [
+            [
+              "1",
+              "Corbeau"
+            ],
+            [
+              "2",
+              "Blanc et noir"
+            ],
+            [
+              "3",
+              "Visage qui pleure"
+            ],
+            [
+              "4",
+              "Visage qui rie"
+            ],
+            [
+              "5",
+              "Crâne"
+            ],
+            [
+              "6",
+              "Papillon"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "main-guerisseuse",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Main guérisseuse",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre toucher mystique peut soigner les blessures. Au prix d'une action, vous pouvez dépenser 1 point de ki pour toucher une créature et lui restaurer un nombre de points de vie égal à un jet de votre dé d'Arts martiaux + votre modificateur de Sagesse. Si vous utilisez Déluge de coups, vous pouvez remplacer l'une des frappes à mains nues par une utilisation de cette capacité sans dépenser un point de ki pour guérir."
+        }
+      ]
+    },
+    {
+      "id": "main-contaminante",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 3,
+      "titre": "Main contaminante",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous utilisez votre ki pour infliger des blessures. Lorsque vous touchez une créature lors d'une attaque à mains nues, vous pouvez dépenser 1 point de ki pour infliger un nombre de dégâts nécrotiques égal à un jet de votre dé d'Arts martiaux + votre modificateur de Sagesse. Vous ne pouvez utiliser cette capacité qu'une seule fois à chacun de vos tours."
+        }
+      ]
+    },
+    {
+      "id": "toucher-du-medecin",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 6,
+      "titre": "Toucher du médecin",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez administrer des remèdes encore plus puissants par le toucher mais, si vous le jugez nécessaire, vous pouvez aussi utiliser vos connaissances pour nuire. Lorsque vous utilisez Main guérisseuse sur une créature, vous pouvez également mettre fin à une maladie ou à l'une des conditions suivantes qui affectent la créature : aveuglé, assourdi, paralysé, empoisonné ou étourdi. Lorsque vous utilisez Main contaminante sur une créature, vous pouvez infliger à la créature la condition empoisonnée jusqu'à la fin de votre prochain tour."
+        }
+      ]
+    },
+    {
+      "id": "deluge-de-guerison-et-de-contamination",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 11,
+      "titre": "Déluge de guérison et de contamination",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez maintenant provoquer un déluge de réconfort ou de souffrance. Lorsque vous utilisez Déluge de coups, vous pouvez désormais remplacer chacune des frappes à mains nues par une utilisation de votre Main guérisseuse, sans dépenser un point de ki pour guérir. De plus, lorsque vous frappez à mains nues avec Déluge de coups, vous pouvez utiliser Main contaminante avec cette frappe sans dépenser le point de ki de Main contaminante. Vous ne pouvez toujours utiliser Main contaminante qu'une seule fois par tour."
+        }
+      ]
+    },
+    {
+      "id": "main-de-l-ultime-misericorde",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 17,
+      "titre": "Main de l'ultime miséricorde",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre maîtrise de l'énergie vitale ouvre la porte de l'ultime miséricorde. Au prix d'une action, vous pouvez toucher le corps d'une créature morte dans les dernières 24 heures et dépenser 5 points de ki. La créature revient alors à la vie, récupérant un nombre de points de vie égal à 4d10 + votre modificateur de Sagesse. Si la créature est morte alors qu'elle était soumise à l'une des conditions suivantes, elle ressuscite sans celles-ci : aveuglé, assourdi, paralysé, empoisonné et étourdi. Une fois que vous avez utilisé cette capacité, vous devez terminer un repos long avant de pouvoir l'utiliser à nouveau."
+        }
+      ]
+    }
+  ]
+}

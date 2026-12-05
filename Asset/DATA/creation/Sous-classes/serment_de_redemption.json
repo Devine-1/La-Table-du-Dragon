@@ -1,0 +1,165 @@
+{
+  "id": "serment_de_redemption",
+  "nom": "Serment de rédemption",
+  "classe": null,
+  "niveaux": [
+    3,
+    7,
+    15,
+    20
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Le serment de rédemption met un paladin sur un chemin difficile, qui exige du guerrier saint qu'il n'utilise la violence qu'en dernier recours. Les paladins qui prêtent ce serment ont la conviction que tout individu peut être racheté et que le chemin de la bienveillance et de la justice est ouvert à tous. Quand ces paladins affrontent des créatures maléfiques, ils nourrissent l'espoir de convaincre ces ennemis de se tourner vers la lumière, et ils ne se résolvent à les tuer que si cela leur permet de sauver des vies. Les paladins qui suivent cette voie sont appelés les rédempteurs."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Si les rédempteurs sont des idéalistes, ils ne sont pas pour autant des imbéciles. Ils savent bien que les morts-vivants, les diables et d'autres menaces surnaturelles peuvent être intrinsèquement mauvais. Contre de tels ennemis, les paladins qui ont prêté ce serment libèrent toute leur fureur à l'aide de leurs armes et de leurs sorts. Cependant, les rédempteurs prient encore pour qu'un jour, même ces créatures chez qui le mal est profondément enraciné cherchent la rédemption."
+    }
+  ],
+  "traits": [
+    {
+      "id": "principes-de-redemption",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Principes de Rédemption",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Les principes du serment de rédemption porte un paladin à un haut niveau de paix et de justice."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Paix. La violence est l'arme du dernier recours. La diplomatie et la compréhension sont la voie pour une paix durable."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Innocence. Tout le monde débute dans la vie en étant innocent, et c'est l'environnement ou l'influence des forces obscures qui conduit vers le Mal. En montrant l'exemple, et en travaillant afin de guérir les plaies d'un monde profondément blessé, vous pouvez remettre n'importe qui sur le droit chemin."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Patience. Changer prend du temps. Ceux qui ont emprunté des chemins malfaisants doivent être rappelés à l'ordre pour redevenir honnêtes et bons. Une fois que la graine de la justice est semée dans une créature, vous devez travailler jour après jour pour lui permettre de survivre et ensuite de s'épanouir."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Sagesse. Votre coeur et votre esprit doivent rester éveillés, car il est possible que vous soyez obligé d'admettre la défaite. Si toute créature peut être réhabilitée, certaines sont allées si loin sur le chemin du mal que vous n'aurez d'autre choix que de mettre fin à leur vie. Une telle action doit être soigneusement pensée et ses conséquences bien comprises, mais une fois la décision prise, suivez la en sachant que votre chemin est juste."
+        }
+      ]
+    },
+    {
+      "id": "sorts-de-serment",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Sorts de serment",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous gagnez des sorts de serment aux niveaux de paladin indiqués."
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "Sort"
+          ],
+          "lignes": [
+            [
+              "3",
+              "sanctuaire, sommeil"
+            ],
+            [
+              "5",
+              "apaisement des émotions, rayon affaiblissant"
+            ],
+            [
+              "9",
+              "contresort, motif hypnotique"
+            ],
+            [
+              "13",
+              "peau de pierre, sphère résiliente d'Otiluke"
+            ],
+            [
+              "17",
+              "immobilisation de monstre, mur de force"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conduit-divin",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 3,
+      "titre": "Conduit divin",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Quand vous prêtez votre serment au niveau 3, vous gagnez les deux options suivantes de Conduit divin:"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Émissaire de paix.** Vous pouvez utiliser votre Conduit divin pour augmenter votre présence grâce à la puissance divine. Par une action bonus, vous vous accordez un bonus de +5 à votre prochain jet de Charisme (Persuasion) dans les prochaines 10 minutes."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Blâme du violent.** Vous pouvez utiliser votre Conduit divin pour réprimander ceux qui utilisent la violence. Par une réaction lorsqu'un ennemi dans un rayon de 9 mètres autour de vous inflige des dégâts avec une attaque au corps à corps à une créature autre que vous-même, vous forcez cet attaquant à faire un jet de sauvegarde de Sagesse. En cas d'échec, l'attaquant subit un nombre de dégâts radiants égal aux dégâts qu'il vient d'infliger. En cas de sauvegarde réussie, il ne prend que la moitié des dommages."
+        }
+      ]
+    },
+    {
+      "id": "aura-du-gardien",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 7,
+      "titre": "Aura du gardien",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 7, vous pouvez protéger les autres des dommages au prix de votre propre santé. Par une réaction lorsqu'une créature dans un rayon de 3 mètres autour de vous subit des dégâts, vous pouvez prendre par magie ces dégâts à la place de la créature. Cette capacité ne transfère aucun autre effet qui pourrait accompagner les dégâts, et ces dégâts ne peuvent être réduits en aucune façon. Au niveau 18, la portée de cette aura passe à 9 mètres."
+        }
+      ]
+    },
+    {
+      "id": "esprit-protecteur",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 15,
+      "titre": "Esprit protecteur",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 15, une présence sacrée soigne vos blessures au combat. Vous récupérez un nombre de points de vie égal à 1d6 + la moitié de votre niveau de paladin si vous terminez votre tour au combat avec moins de la moitié de vos points de vie et que vous n'êtes pas incapable d'agir."
+        }
+      ]
+    },
+    {
+      "id": "emissaire-de-la-redemption",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 20,
+      "titre": "Émissaire de la rédemption",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 20, vous devenez un avatar de la paix, ce qui vous donne deux avantages :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Vous obtenez la résistance à tous les dégâts infligés par d'autres créatures (leurs attaques, leurs sorts et autres effets).",
+            "Chaque fois qu'une créature vous touche, elle prend des dégâts radiants égaux à la moitié de la quantité qu'elle vous a infligée."
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Si vous attaquez une créature, lui lancez un sort ou lui infligez des dégâts par tout autre moyen que par cette capacité, aucun de ces deux avantages ne fonctionne contre cette créature jusqu'à ce que vous ayez terminé un repos long."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "magie_des_ombres",
+  "nom": "Magie des ombres",
+  "classe": null,
+  "niveaux": [
+    1,
+    6,
+    14,
+    18
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vous êtes une créature d'ombres, car la magie qui vous habite vient directement du Gisombre. Vous pouvez peutêtre retracer votre lignée jusqu'à une entité provenant de cet endroit, ou alors une de ces entités vous a exposé à sa sinistre énergie et vous avez été transformé par celle-ci."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Le pouvoir de la magie de l'ombre a d'étranges effets sur votre apparence physique. I.:étincelle de vie qui vous anime semble en effet étouffée, comme si elle conservait difficilement sa vivacité face à l'énergie sombre qui imprègne votre âme. Vous pouvez, au choix, lancer un dé ou choisir une bizarrerie pour votre personnage dans la table des Bizarreries d'ensorceleur des ombres."
+    }
+  ],
+  "traits": [
+    {
+      "id": "oeil-de-l-obscurite",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 1,
+      "titre": "oeil de l'obscurité",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 1, vous obtenez la vision dans le noir à 18 mètres. Vous pouvez lancer ténèbres en dépensant 1 point de la sorcellerie. Vous pouvez voir à travers tout sort de ténèbres que vous avez lancé en utilisant cette capacité."
+        }
+      ]
+    },
+    {
+      "id": "force-de-la-tombe",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 1,
+      "titre": "Force de la tombe",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 1, votre existence dans un état crépusculaire entre la vie et la mort vous rend difficile à vaincre. Chaque fois que des dommages vous réduisent à 0 point de vie, vous pouvez faire un jet de sauvegarde de Constitution (DD 5 + les dégâts subis). En cas de réussite, vous passez à 1 point de vie. Vous ne pouvez pas utiliser cette capacité si vous êtes réduit à 0 point de vie par des dégâts radiants ou par un coup critique."
+        }
+      ]
+    },
+    {
+      "id": "chien-de-mauvaises-augures",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 6,
+      "titre": "Chien de mauvaises augures",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 6, vous gagnez la possibilité d'appeler une créature hurlante des ténèbres pour harceler vos adversaires. Par une action bonus, vous pouvez dépenser 3 points de sorcellerie pour convoquer un chien de mauvaise augure [hound of ill omen] et cibler une créature que vous pouvez voir. Le chien utilise les statistiques du loup sanguinaire avec les modifications suivantes : Le chien est de taille Moyenne. Il peut se déplacer à travers d'autres créatures et objets comme s'ils étaient en terrain difficile. Le chien prend 5 points de dégâts de force s'il finit son tour à l'intérieur d'un objet. Au début de son tour, le chien connait automatiquement l'emplacement de sa cible. Si la cible été cachée, elle ne l'est plus vis-à-vis du chien. Le chien apparaît dans un espace inoccupé de votre choix à 9 mètres ou moins de la cible. Jettez l'initiative pour le chien. À son tour, il ne peut que se déplacer vers sa cible par le chemin le plus court, et ne peut utiliser son action que pour attaquer sa cible. Le chien fait des attaques d'opportunité, mais seulement contre sa cible. En outre, la cible a un désavantage à tous les jets de sauvegarde contre les sorts tant que le chien est à 1,50 mètre ou moins d'elle. Le chien disparaît s'il est réduit à 0 point de vie, si sa cible est réduite à 0 point de vie, ou après 5 minutes."
+        }
+      ]
+    },
+    {
+      "id": "marche-dans-l-ombre",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 14,
+      "titre": "Marche dans l'ombre",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 14, vous gagnez la possibilité de passer d'une ombre à une autre. Lorsque vous êtes dans une zone de lumière faible ou de ténèbres, vous pouvez par une action bonus vous téléporter jusqu'à 36 mètres dans un espace inoccupé que vous pouvez voir et qui se trouve également dans une zone de lumière faible ou de ténèbres."
+        }
+      ]
+    },
+    {
+      "id": "forme-d-ombre",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 18,
+      "titre": "Forme d'ombre",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 18, vous pouvez dépenser de 3 points de sorcellerie pour vous transformer en une forme d'ombre par une action bonus. Sous cette forme, vous obtenez une résistance à tous les dégâts, sauf ceux de force, et pouvez vous déplacer à travers d'autres créatures et objets comme s'ils étaient en terrain difficile. Vous prenez 5 points de dégâts de force si vous finissez votre tour à l'intérieur d'un objet. Vous restez sous cette forme pendant 1 minute."
+        }
+      ]
+    }
+  ]
+}

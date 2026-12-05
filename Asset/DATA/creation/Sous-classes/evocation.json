@@ -1,0 +1,84 @@
+{
+  "id": "evocation",
+  "nom": "Evocation",
+  "classe": null,
+  "niveaux": [
+    2,
+    6,
+    10,
+    14
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vous concentrez vos études sur la magie qui crée des effets élémentaires puissants telles qu'un froid glacial, une flamme brûlante, un roulement de tonnerre, une foudre qui crépite ou bien encore de l'acide brûlant. Certains évocateurs se font employer par les forces militaires, servant d'artillerie pour faire sauter les armées ennemies de loin. D'autres utilisent leurs pouvoirs spectaculaires pour protéger les faibles, tandis que d'autres servent leur propre intérêt comme des bandits, des aventuriers ou des tyrans en herbe."
+    }
+  ],
+  "traits": [
+    {
+      "id": "evocateur-erudit",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 2,
+      "titre": "Évocateur érudit",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 2, l'or et le temps que vous devez passer pour copier un sort d'évocation dans votre grimoire sont réduits de moitié."
+        }
+      ]
+    },
+    {
+      "id": "faconneur-de-sorts",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 2,
+      "titre": "Façonneur de sorts",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 2, vous pouvez créer des poches de relative sécurité dans les effets de vos sorts d'évocation. Lorsque vous lancez un sort d'évocation qui affecte d'autres créatures que vous pouvez voir, vous pouvez choisir un nombre d'entre elles égal à 1 + le niveau du sort. Les créatures choisies réussissent automatiquement leur jet de sauvegarde contre le sort, et ne prennent pas de dégâts si elles devraient normalement prendre la moitié des dégâts sur un jet de sauvegarde réussi."
+        }
+      ]
+    },
+    {
+      "id": "sort-mineur-puissant",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 6,
+      "titre": "Sort mineur puissant",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 6, vos sorts mineurs qui provoquent des dégâts affectent même les créatures qui évitent leurs effets. Quand une créature réussit un jet de sauvegarde contre un de vos sorts mineurs, la créature prend la moitié des dégâts du sort (le cas échéant), mais ne souffre pas d'effet supplémentaire du sort."
+        }
+      ]
+    },
+    {
+      "id": "evocation-amelioree",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 10,
+      "titre": "Évocation améliorée",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 10, si vous lancez un sort de magicien d'évocation, vous pouvez ajouter votre modificateur d'Intelligence à un (et un seul) jet de dégâts."
+        }
+      ]
+    },
+    {
+      "id": "surcharge-magique",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 14,
+      "titre": "Surcharge magique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 14, vous pouvez augmenter la puissance de vos sorts les plus simples. Lorsque vous lancez un sort de magicien d'un niveau compris entre 1 et 5 qui inflige des dégâts, vous pouvez infliger le maximum de dégâts avec ce sort. La première fois que vous le faites, vous ne souffrez d'aucun effet indésirable. Si vous utilisez à nouveau cette capacité avant la fin d'un repos long, vous subissez 2d12 dégâts nécrotiques pour chaque niveau du sort, immédiatement après l'avoir lancé. Et chaque fois que vous utilisez à nouveau cette capacité avant d'avoir terminé un repos long, les dégâts nécrotiques par niveau des sorts augmentent de 1d12. Ces dégâts ignorent la résistance et l'immunité."
+        }
+      ]
+    }
+  ]
+}

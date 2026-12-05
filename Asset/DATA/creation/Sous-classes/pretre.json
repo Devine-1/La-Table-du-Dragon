@@ -1,0 +1,194 @@
+{
+  "id": "pretre",
+  "nom": "Prêtre",
+  "classe": null,
+  "niveaux": [
+    1,
+    2,
+    6,
+    8,
+    17
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Le prêtre est un clerc qui prie une seule divinité et se met à son service corps et âme. Il n'a pas obligatoirement fait des études religieuses, mais il a été touché par la grâce divine en raison de sa foi et de sa valeur morale."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "C'est un élu qu'un dieu ou une déesse a choisi pour répandre sa parole sacrée et sa magie, un légat chargé d'étendre sa religion par ses actions et son exemple. Certains remplissent cette mission à travers le développement de l'institution religieuse, tandis que d'autres mènent une vie d'aventurier à l'extérieur des murs des temples en quête d'exploits et d'ennemis de la foi."
+    }
+  ],
+  "traits": [
+    {
+      "id": "enseignement-religieux",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 1,
+      "titre": "Enseignement religieux",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 1, le clerc peut choisir le type d'enseignement qu'il a reçu dans son ordre en accord avec le MJ :"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**-Enseignement théorique.** Vous développez une compétence en accord avec les principes religieux de votre divinité. Vous obtenez la maîtrise de cette compétence. Si vous maîtrisiez déjà cette compétence, le bonus est doublé. Le MJ détermine cette compétence en s'inspirant du domaine religieux de votre divinité (par exemple, Nature pour une divinité de la forêt). Si aucune compétence ne semble pas évidente, vous obtenez la maîtrise de la compétence Médecine."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**-Enseignement martial.** Cette variante est adaptée à un dieu de la guerre, du métal, de la force, de la justice ou de la noblesse, par exemple. Vous gagnez au choix la maîtrise des armes martiales ou des armures lourdes. Si votre divinité ne vous donne accès qu'à un seul domaine, vous gagnez la maîtrise à la fois des armes martiales et des armures lourdes. En revanche vous ne bénéficiez pas de canalisation d'énergie divine supplémentaire aux niveaux 4 et 8"
+        }
+      ]
+    },
+    {
+      "id": "canalisation-d-energie-divine-aptitude-de-domaine",
+      "ordre": 2,
+      "code": 3,
+      "niveau": 2,
+      "titre": "Canalisation d'énergie divine : Aptitude de domaine",
+      "contenu": [
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Canalisation",
+            "Description"
+          ],
+          "lignes": [
+            [
+              "Asphyxie (Air)",
+              "Cette aptitude a exactement les mêmes effets que si vous lanciez le sort dessiccation, mais la victime s'asphyxie au lieu de perdre l'eau contenue dans son corps. Vous lancez ce sort comme si vous utilisiez un emplacement de sort d'un niveau égal à votre bonus de maîtrise (vous affectez donc une cible au niveau 2, deux cibles au niveau 5, etc.)."
+            ],
+            [
+              "Inspiration divine (Arts)",
+              "Vous chantez pendant un nombre de round égal à votre bonus de maîtrise. Pendant cette durée, vous pouvez utiliser une réaction à chacun de vos tours pour permettre à un allié situé à moins de 18 mètres et capable de vous entendre de relancer un dé de son choix (test de caractéristique, jet d'attaque, de sauvegarde ou de dégâts). Votre modificateur de Charisme est ajouté au résultat du nouveau jet."
+            ],
+            [
+              "Splendeur céleste (Charme)",
+              "Pendant un nombre de round égal à votre bonus de maîtrise, vous imposer un désavantage à toutes les sauvegardes des sorts d'enchantement que vous lancez et vous obtenez un avantage aux tests de Charisme."
+            ],
+            [
+              "nom secret (Connaissance)",
+              "Choisissez une cible située dans votre champ de vision et à moins de 18 mètres de vous. Vous apprenez son nom secret et, pendant un nombre de rounds égal à votre bonus de maîtrise, elle subit un désavantage à ses jets de sauvegarde contre tous vos sorts. À la fin de cet effet, vous oubliez ce nom magique."
+            ],
+            [
+              "Dédoublement (Duperie)",
+              "Vous créez un double illusoire de vous-même pendant un nombre de round égal à votre BM. Ce double désoriente vos adversaires, et vous bénéficiez d'un avantage à vos attaques au CàC. Lorsqu'une créature réussit une attaque contre vous (hors attaque de zone), lancez 1d6. Sur un résultat de 1 à 3, l'attaque affecte l'illusion ; sur 4 à 6, vous subissez les dégâts. Un attaquant est immunisé à cette aptitude s'il n'utilise pas le sens de la vue, comme avec Vision aveugle, ou s'il peut voir à travers les illusions comme avec le sort vision suprême."
+            ],
+            [
+              "Forme liquide (Eau)",
+              "Pendant un nombre de rounds égal à votre BM, vous obtenez une résistance aux dégâts tranchants, perçants et contondants non magiques. Vous pouvez déformer votre corps pour passer à travers un espace étroit (par le trou d'une serrure, sous une porte, etc.) au prix d'une action."
+            ],
+            [
+              "Armes enflammées (Feu)",
+              "Vous touchez une arme et elle inflige 1d6 dégâts de feu supplémentaires pendant 1 min (10 rounds). Vous pouvez affecter 2 armes au niveau 9 et jusqu'à 3 armes au niveau 17."
+            ],
+            [
+              "Puissance divine (Force)",
+              "Vous augmentez votre force pendant un nombre de round égal à votre BM. Pendant cette durée, vous bénéficiez d'un avantage à tous vos tests et JDS de FOR et à vos attaques de CàC avec des armes dotées de la propriété lourde. Vous ajoutez 1d4 aux dégâts de vos attaques de CàC ou 1d6 avec les armes lourdes. Pendant la durée de cette aptitude, vous maîtrisez toutes les armes lourdes."
+            ],
+            [
+              "Cercueil de glace (Froid)",
+              "Choisissez une cible de votre choix par point de BM, situées à - de 9m de vous et dans votre champ de vision. Chaque cible doit réussir un JDS de FOR, sans quoi elle est entravée pendant 1 min. À la fin de chacun de vos tours, chaque cible a droit à un nouveau JDS de FOR. Si elle le réussit, les effets de la canalisation d'énergie divine se terminent."
+            ],
+            [
+              "Transe guerrière (Guerre)",
+              "Vous êtes habité par l'expertise guerrière de votre divinité pendant 1 min. Vous pouvez répartir à votre guise votre BM entre le jet d'attaque ou de dégâts d'une attaque de CàC à chaque round. Vous annoncez quelle partie du bonus vous ajoutez après avoir lancé le dé, mais avant d'avoir pris connaissance du résultat de l'action."
+            ],
+            [
+              "Jugement de dieu (Justice)",
+              "Pendant 1 min, 1 X par round, lorsque vous réussissez une attaque avec une arme, vous ajoutez 1d4 dégâts du même type que l'arme. Ce dé de dégât passe au d6 au niveau 5, au d8 au niveau 9, au d10 au niveau 13 et au d12 au niveau 17."
+            ],
+            [
+              "Explosion de lumière (Lumière)",
+              "Un rayon lumineux part de votre doigt et s'étend vers un point de votre choix situé à - de 30m et dans votre champ de vision, où il explose dans une lumière aveuglante. Chaque créature située dans une sphère de 6m de rayon centrée sur ce point doit faire un JDS de DEX. Celles qui échouent subissent 1d10 dégâts radiants par point de BM et sont aveuglées à leur prochain tour. Celles qui réussissent ne subissent que la moitié des dégâts et ne sont pas aveuglées."
+            ],
+            [
+              "Magie profane (Magie)",
+              "Vous priez pendant 10 min pour préparer un sort de la liste de magicien de votre choix, le niveau doit être strictement inférieur à votre BM (pas de dépense de canalisation d'énergie divine). Désormais, vous pouvez le lancer en utilisant une canalisation. Vous devez terminer un repos long pour pouvoir choisir un autre sort. Vous oubliez alors le précédent."
+            ],
+            [
+              "Arme infectée (Maladie)",
+              "Pendant 1 min, à chaque attaque réussie avec une arme, la cible subit 1d4 points de dégâts supplémentaires de poison par point de BM et l'état empoisonné pour 1 round. Si elle réussit un JDS de CON, elle divise par 2 les dégâts de poison et ignore l'état empoisonné."
+            ],
+            [
+              "Connexion mortelle (Mort)",
+              "Vous canalisez l'énergie de la mort à travers vous pour une durée égale à 1 round par point de BM. Vous pouvez lancer le tour de magie contact glacial en action bonus et vous bénéficiez d'un avantage aux jets d'attaque pour ce sort."
+            ],
+            [
+              "Légion des bêtes (Nature)",
+              "Vous lancez le sort invoquer des animaux, la somme des indices de dangerosité des bêtes que vous invoquez doit être strictement inférieure à votre BM."
+            ],
+            [
+              "Vision des ténèbres (Nuit)",
+              "Vous obtenez la vision aveugle et vous êtes immunisé à l'état spécial aveuglé pendant un nombre de rounds égal à votre BM."
+            ],
+            [
+              "Résistance (Protection)",
+              "Vous obtenez une résistance à tous les types de dégâts pendant 1 round par point de BM. Vous pouvez aussi utiliser cette aptitude sur un allié situé dans votre champ de vision à - de 9m en même temps que vous-même."
+            ],
+            [
+              "Repli du temps (temps)",
+              "Vous utilisez une réaction pour activer votre canalisation d'énergie divine. En la dépensant, vous agissez 1 tour complet en + de votre tour normal. Ce tour en + ne vous octroie pas de nouvelle réaction. Vous ne pouvez pas utiliser, dans le même round, une aptitude ou un sort vous octroyant une action, une action bonus et/ou une réaction supplémentaire. Si vous êtes sous l'effet d'un sort de hâte, il cesse immédiatement. Vous devez terminer un repos court ou long avant de pouvoir réutiliser cette capacité."
+            ],
+            [
+              "Enfouissement (Terre)",
+              "Vous vous déplacez à travers la pierre ou la terre d'un sol ou d'une paroi, s'ils sont naturels, à la moitié de votre vitesse normale pendant un nombre de rounds égal à votre BM. Lorsque l'aptitude se termine, si vous restez prisonnier dans la matière, vous êtes éjecté vers l'espace libre le + proche, vous subissez 1d6 dégâts contondants par mètre traversée, et vous êtes étourdi pendant 1 round."
+            ],
+            [
+              "Sous tension (Tempête)",
+              "Pendant 1 min, à chaque fois qu'une créature réussit une attaque de CàC contre vous, elle subit 1d4 dégâts de foudre. Les dégâts passent à 2d4 au niveau 9 et à 3d4 au niveau 17."
+            ],
+            [
+              "Salve de guérison (Vie)",
+              "Vous et jusqu'à 5 alliés dans votre champ de vision, dans un rayon de 9 m, récupérez 1d6 PV par point de BM."
+            ],
+            [
+              "Marche des brumes (Voyage)",
+              "Vous lancez Pas brumeux en dépensant au choix une action bonus ou une réaction (sans utiliser d'emplacement de sort) 1 X par tour pendant un nombre de rounds = à votre BM."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "canalisation-d-energie-divine-sort-de-domaine",
+      "ordre": 3,
+      "code": 4,
+      "niveau": 6,
+      "titre": "Canalisation d'énergie divine : Sort de domaine",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 6, vous pouvez lancer un sort de domaine en utilisant votre aptitude de canalisation d'énergie divine sans dépenser d'emplacement de sort. Lorsque vous lancez le sort de cette façon, s'il nécessite normalement une action pour être lancé, vous pouvez le lancer au prix d'une action bonus."
+        }
+      ]
+    },
+    {
+      "id": "canalisation-d-energie-divine-aptitude-de-domaine-2",
+      "ordre": 4,
+      "code": 5,
+      "niveau": 8,
+      "titre": "Canalisation d'énergie divine : Aptitude de domaine",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 8, vous obtenez la canalisation d'énergie divine qui dépend de votre second domaine, celui que vous n'avez pas choisi au niveau 2. Quel que soit le domaine, vous devez utiliser une action pour déclencher cette aptitude. Bien que les effets des canalisations d'énergie divine ne comptent pas comme une concentration, vous ne pouvez pas bénéficier des effets des deux aptitudes de domaine à la fois."
+        }
+      ]
+    },
+    {
+      "id": "aspect-de-l-avatar",
+      "ordre": 5,
+      "code": 6,
+      "niveau": 17,
+      "titre": "Aspect de l'avatar",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous atteignez le niveau 17, vous incarnez, au sens littéral, la puissance de votre divinité. Vous pouvez utiliser une canalisation d'énergie divine pour prendre l'aspect d'un avatar de votre dieu pendant 1 minute. Votre taille augmente d'une catégorie (de moyenne à grande, par exemple) et vous dégagez une aura de puissance quasi palpable. Votre voix porte sans peine à 100 mètres autour de vous et toutes les créatures qui vous entendent comprennent vos paroles, même celles qui n'ont pas habituellement de langage parlé. Vous bénéficiez d'un avantage à tous les tests de Force et de Charisme, et les dégâts de vos attaques avec des armes augmentent d'1d4. Enfin, pendant toute la durée de la transformation, vous pouvez lancer une seule fois chacun de vos sorts de domaine (à leur niveau normal) sans utiliser d'emplacement de sort. Pour lancer un sort de domaine de cette façon, vous devez utiliser votre action à ce tour. Si vous n'avez qu'un seul domaine, vous pouvez lancer chaque sort deux fois. Accueillir dans le corps d'un simple mortel ne serait-ce qu'une infime partie de l'énergie d'un dieu est une épreuve épuisante. À la fin de cette transformation, vous subissez un niveau de fatigue et vous ne pouvez pas réutiliser Aspect de l'avatar avant d'avoir terminé un repos long"
+        }
+      ]
+    }
+  ]
+}

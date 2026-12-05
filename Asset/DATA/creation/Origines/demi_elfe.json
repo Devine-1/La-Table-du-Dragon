@@ -1,0 +1,64 @@
+{
+  "id": "demi_elfe",
+  "nom": "Demi-Elfe",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Fréquentant deux mondes, mais n'appartenant vraiment à aucun des deux, les demi-elfes combinent ce que certains disent être les meilleures qualités de leurs parents elfes et humains : la curiosité et la créativité humaine, et une ambition tempérée par des sens raffinés, l'amour de la nature et les goûts artistiques des elfes."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Certains demi-elfes vivent parmi les humains, un peu en marge de par leurs différences physiques et émotionnelles, en regardant vieillir leurs amis et leurs proches alors que le temps les touche à peine. D'autres vivent chez les elfes, devenant adultes alors que leurs pairs continuent de vivre comme des enfants, s'agitant de plus en plus dans ces royaumes elfiques intemporels. Beaucoup d'autres demi-elfes, incapables de s'intégrer dans quelle société que ce soit, choisissent une vie d'errance solitaire, ou rejoignent d'autres marginaux et exclus pour partager une vie d'aventures."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Issus de deux mondes"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Pour les humains, un demi-elfe ressemble à un elfe, et pour un elfe il paraît humain. Bien qu'ils soient par la taille proche de leurs parents, ils ne sont jamais aussi sveltes que les elfes ou aussi robustes que les humains. Leur taille varie entre 1,50 et 1,80 mètre, avec un poids situé entre 50 et 90 kg, les hommes étant légèrement plus grands et plus lourds que les femmes. Les hommes demi-elfes possèdent une pilosité faciale, et se laissent parfois pousser la barbe pour dissimuler leur héritage elfique. La complexion et les caractéristiques physiques d'un demi-elfe sont un mélange entre celles de leurs parents humains et elfes, montrant ainsi une variété encore plus prononcée que celle observée chez les deux espèces. Ils ont généralement les yeux de leur parent elfe."
+    }
+  ],
+  "augmentation_caracteristiques": "Votre Charisme augmente de 2 et deux autres caractéristiques de votre choix augmentent de 1.",
+  "age": "Les demi-elfes vieillissent au même rythme que les humains, et atteignent l'âge adulte vers leurs 20 ans. Ils vivent cependant beaucoup plus longtemps que les humains, dépassant souvent les 180 ans.",
+  "alignement": null,
+  "taille": "Les demi-elfes ont plus ou moins la même taille que les humains, de 1,50 à 1,85 m. Votre taille est Moyenne (M).",
+  "vitesse": "Votre vitesse de base est de 9 mètres.",
+  "langues": "Vous pouvez parler, lire et écrire le commun, l'elfique, et une langue supplémentaire de votre choix.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "ascendance-feerique",
+      "ordre": 1,
+      "titre": "Ascendance féerique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez un avantage aux jets de sauvegarde contre les effets de charme et la magie ne peut pas vous endormir."
+        }
+      ]
+    },
+    {
+      "id": "vision-dans-le-noir",
+      "ordre": 2,
+      "titre": "Vision dans le noir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Grâce à votre sang elfe, vous avez une vision supérieure dans le noir et les conditions de faible éclairage. Vous pouvez voir à 18 mètres dans une lumière faible comme vous verriez avec une lumière vive, et dans le noir comme vous verriez avec une lumière faible. Dans le noir, vous ne discernez pas les couleurs, uniquement des nuances de gris."
+        }
+      ]
+    },
+    {
+      "id": "polyvalence",
+      "ordre": 3,
+      "titre": "Polyvalence",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous gagnez la maîtrise de deux compétences de votre choix."
+        }
+      ]
+    }
+  ]
+}

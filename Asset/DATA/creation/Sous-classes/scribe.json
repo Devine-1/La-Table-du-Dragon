@@ -1,0 +1,84 @@
+{
+  "id": "scribe",
+  "nom": "Scribe",
+  "classe": null,
+  "niveaux": [
+    2,
+    6,
+    10,
+    14
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "La magie des livres; c'est ainsi que beaucoup qualifient l'art des magiciens. Le terme convient certes, au vu du temps passé par les magiciens à éplucher des tomes et rédiger des théories sur la nature de la magie. Il est rare qu'un magicien voyage sans livres ni parchemins -débordant de ses sacs et la plupart se démèneront pour pouvoir sonder des archives d'un temps révolu. Mais de toutes les traditions arcaniques, !'Ordre des Scribes reste la plus livresque. Il prend diverses formes en bien des mondes, mais sa mission première demeure la même partout : consigner les découvertes magiques pour enrichir et favoriser le développement du grand art. Si tous les magiciens prisent les grimoires, un représentant de !'Ordre des Scribes éveille magiquement le sien, pour en faire un fidèle compagnon. Tous les magiciens se plongent dans l'étude des livres, mais un Scribe de !'Ordre parle directement au sien !"
+    }
+  ],
+  "traits": [
+    {
+      "id": "plume-magique",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 2,
+      "titre": "Plume magique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au prix d'une action bonus, vous pouvez créer magiquement une plume de taille TP dans votre main libre. La plume magique a les propriétés suivantes :- La plume ne requiert pas d'encre. Quand vous écrivez avec, elle produit une encre de la couleur de votre choix sur la surface sur laquelle vous écrivez.- L'or et le temps que vous devez dépenser pour copier un sort dans votre grimoire sont réduits de moitié si vous utilisez cette plume pour la transcription.- Vous pouvez effacer tout ce que vous écrivez avec la plume si vous la balayez sur le texte avec une action bonus, à condition que le texte soit à 1,50 m ou moins de vous.La plume disparaît si vous en créez une nouvelle ou si vous mourez."
+        }
+      ]
+    },
+    {
+      "id": "grimoire-eveille",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 2,
+      "titre": "Grimoire éveillé",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À l'aide d'encres spéciales et d'anciennes incantations transmises au sein de votre ordre, vous avez éveillé une forme de conscience arcanique dans votre grimoire. Tant que vous tenez le grimoire, vous avez les avantages suivants :- Vous pouvez utiliser le livre comme un focaliseur d'incantation pour vos sorts de magicien.- Quand vous lancez un sort de magicien avec un emplacement de sort, vous pouvez remplacer temporairement son type de dégât par celui d'un autre sort dans votre grimoire, le grimoire altérant magiquement la formule du sort pour ce lancer.- Quand vous lancez un sort de magicien en tant que rituel, vous pouvez utiliser le temps d'incantation normal au lieu d'ajouter 10 minutes. Une fois que vous avez utilisé cet avantage, vous ne pouvez plus l'utiliser avant d'avoir terminé un repos long.Si nécessaire, vous pouvez remplacer le grimoire pendant un repos court en utilisant votre Plume magique pour écrire des symboles arcaniques sur un livre vierge ou un grimoire magique avec lequel vous êtes lié. À la fin du repos, la conscience de votre grimoire est invoquée dans le nouveau livre et le transforme en votre nouveau grimoire, avec tous les sorts qui vont avec. Si l'ancien grimoire existe encore quelque part, tous les sorts disparaissent de ses pages."
+        }
+      ]
+    },
+    {
+      "id": "maitre-scribe",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 6,
+      "titre": "Maître scribe",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Quand vous terminez un repos long, vous pouvez créer un parchemin magique en touchant un papier vierge ou un parchemin avec votre Plume magique, copiant un sort de votre Grimoire éveillé dessus. Le grimoire doit être à 1,50 m ou moins de vous lorsque vous faites le parchemin. Le sort choisi doit être de niveau 1 ou 2 et doit avoir un temps d'incantation de 1 action. Une fois sur le parchemin, le pouvoir du sort est renforcé, il est considéré un niveau au-dessus du niveau normal. Vous pouvez lancer le sort depuis le parchemin en le lisant au prix d'une action. Le parchemin est inintelligible pour quiconque autre que vous, et le sort disparaît du parchemin quand vous le lancez ou quand vous terminez un repos long. Vous maîtrisez aussi la création de parchemins de sorts, tel que décrit dans le Guide du Maître. L'or et le temps nécessaires pour fabriquer un parchemin sont réduits de moitié si vous utilisez votre Plume magique."
+        }
+      ]
+    },
+    {
+      "id": "manifestation-d-esprit",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 10,
+      "titre": "Manifestation d'esprit",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez évoquer l'esprit de votre Grimoire éveillé. Par une action bonus, tant que le livre est sur vous, vous pouvez manifester l'esprit sous la forme d'un artificiel spectral de taille TP, en lévitation dans un espace inoccupé dans un rayon de 18 m autour de vous. Cette présence est intangible et génère une lumière faible dans un rayon de 3 m. Elle ressemble à un livre fantomatique, une cascade de lettres, ou à un savant du passé. L'esprit spectral a un nombre de PV égal à votre niv. de magicien + votre mod. d'INT, et il utilise votre CA et vos modificateurs de JDS. Tant que l'esprit spectral est présent, il peut voir et entendre, et a une vision dans le noir jusqu'à 18 m. Par une action, vous pouvez entendre et voir en utilisant les sens de l'esprit à la place des vôtres, et ce jusqu'à la fin de votre concentration. Quand vous lancez un sort de magicien à votre tour, vous pouvez le lancer comme si vous étiez à l'emplacement de l'esprit spectral et en utilisant ses sens. Vous pouvez utiliser cette capacité un nombre de fois par jour égal à votre BM, et vous regagnez toutes les utilisations quand vous terminez un repos long. Par une action bonus, vous pouvez amener l'esprit spectral à se déplacer jusqu'à 18 m vers un espace inoccupé que vous ou l'esprit pouvez voir. Il peut passer à travers les créatures mais pas à travers les objets. L'esprit spectral disparaît s'il se trouve à plus de 90 m de vous, s'il tombe à 0 PV, si vous mourez, ou si vous le faîtes disparaître par une action bonus."
+        }
+      ]
+    },
+    {
+      "id": "maitre-des-mots",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 14,
+      "titre": "Maître des mots",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre connexion avec votre Grimoire éveillé est devenue si profonde que votre âme s'est liée à lui. Tant que vous tenez le grimoire et que son esprit est présent, vous pouvez utiliser une action pour vous téléporter tous les deux, échangeant vos positions. Vous pouvez vous téléporter de cette manière un nombre de fois égal à votre bonus de maîtrise, et vous regagnez toutes les utilisations quand vous terminez un repos long. De plus, si vous mourez mais qu'il reste au moins un sort présent dans votre Grimoire éveillé, vous pouvez revenir à la vie une minute après à une distance maximale de 1,50 m du livre. Vous revenez à la vie avec 1 point de vie. Lancez ensuite 3d6. Le grimoire perd les sorts de votre choix ayant un niveau de sort combiné égal ou supérieur au résultat obtenu. Par exemple, si le résultat obtenu est de 9, les sorts qui disparaissent du grimoire ont un niveau de sort combiné d'au moins 9, ce qui pourrait vouloir dire un sort de niveau 9, trois sorts de niveau 3, ou n'importe quelle autre combinaison. Après cela, vous ne pouvez plus lancer les sorts perdus, même si vous les trouvez sur un parchemin ou dans un autre grimoire. La seule manière de regagner la capacité de lancer un des sorts perdus est d'utiliser le sort souhait, qui peut restaurer un sort au grimoire par utilisation."
+        }
+      ]
+    }
+  ]
+}

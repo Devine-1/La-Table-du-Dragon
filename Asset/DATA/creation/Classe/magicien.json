@@ -1,0 +1,599 @@
+{
+  "id": "magicien",
+  "nom": "Magicien",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vêtue d'une robe d'argent qui dénote son rang, une elfe ferme les yeux pour s'éloigner des distractions du champ de bataille et commence son chant. Les doigts croisés face à elle, elle achève son sort et lance une petite perle de feu vers les rangs ennemis, laquelle éclate lorsqu'elle arrive à son but et engloutit les soldats lors de son explosion. Vérifiant et revérifiant son travail, un humain dessine à la craie sur le sol de pierre un cercle magique intriguant, puis saupoudre le long de chaque ligne et chaque courbe de la limaille de fer. Une fois le travail accompli, il se lance dans une longue incantation."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Un trou s'ouvre alors dans l'espace à l'intérieur du cercle, libérant une bouffée de soufre provenant du plan d'un autre monde. Accroupi au sol à l'intersection de deux couloirs d'un donjon, un gnome jette une poignée de petits os gravés de symboles mystiques, tout en murmurant quelques mots de pouvoir. Il ferme alors ses yeux pour voir les visions plus clairement, hoche la tête lentement, puis ouvre les yeux et pointe le passage à sa gauche."
+    }
+  ],
+  "traits": [
+    {
+      "id": "creer-un-magicien",
+      "ordre": 1,
+      "code": 99,
+      "titre": "Créer un magicien",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Créer un magicien demande un historique dominé par au moins un événement extraordinaire."
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Comment votre personnage est-il entré en contact avec la magie ?",
+            "Comment avez-vous fait pour vous découvrir une aptitude pour la magie ?",
+            "Avez-vous un talent naturel, ou avez-vous tout simplement étudié durement et sans relâche ?",
+            "Avez-vous rencontré une créature magique ou un vieux grimoire qui vous a appris les rudiments de la magie ? Qu'est-ce qui vous a attiré durant vos études ?",
+            "Avez-vous soif de plus de connaissances magiques ? Avez-vous eu vent d’un lieu secret empli de connaissances et jamais pillé par un autre magicien ?",
+            "Mais peut-être êtes-vous simplement désireux de mettre vos nouvelles compétences magiques à l'épreuve du danger."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "creation-rapide",
+      "ordre": 2,
+      "code": 99,
+      "titre": "Création rapide",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez concevoir rapidement un magicien en suivant ces quelques suggestions."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "En premier lieu, **l'Intelligence** devrait être votre plus haute valeur de caractéristique, suivie par la **Constitution ou la Dextérité.**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "*Ensuite, choisissez l'historique sage.*"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "*Enfin, choisissez les sorts mineurs lumière, main de mage et rayon de givre en plus des sorts de niveau 1 armure de mage, bouclier, charme-personne, mains brûlantes, projectile magique et sommeil pour votre grimoire.*"
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "ordre": 3,
+      "code": 1,
+      "titre": "Base",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "**Dés de vie:** 1d6 par niveau de magicien"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Points de vie au niveau 1 :** 6 + Mod. de CON"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Armures:** aucune / **Armes :** dague, fléchette, fronde, bâton, arbalète légère"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Outils:** aucun"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Jets de sauvegarde :** Intelligence, Sagesse"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Compétences:** choisissez deux compétences parmi les suivantes : Arcanes, Histoire, Investigation, Médecine, Perspicacité et Religion."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Équipement:** (a) un bâton ou (b) une dague; (a) une sacoche à composantes ou (b) un focaliseur arcanique; (a) un paquetage d'érudit ou (b) un paquetage d'explorateur; un grimoire"
+        }
+      ]
+    },
+    {
+      "id": "incantations",
+      "ordre": 4,
+      "code": 1,
+      "titre": "Incantations",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "En tant qu'étudiant de la magie des arcanes, les sorts contenus dans votre grimoire vous offrent un aperçu de votre puissance."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**TOURS DE MAGIE:** Au niveau 1, vous connaissez 3 tours de magie de magicien de votre choix. Vous apprenez d'autres tours de magie aux niveaux 4 et 10."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**GRIMOIRE:** Au niveau 1, votre grimoire contient 6 sorts de niveau 1 de votre choix. C'est dans votre grimoire que se trouvent tous les sorts que vous connaissez. Par contre, vous avez mémorisé les tours de magie."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**PRÉPARER ET LANCER DES SORTS:** Pour lancer un sort de magicien, vous dépensez un emplacement d'un niveau équivalent ou supérieur. Vous regagnez tous les emplacements dépensés après un long repos. Choisissez des sorts que vous pouvez lancer afin de les préparer."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous choisissez un nombre de sorts égal à votre **Mod. d'INT + votre niveau** (minimum 1 sort). Vous devez choisir des sorts que vous pouvez lancer."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Par exemple, magicien de niveau 3, vous avez 4 emplacements de sorts de niveau 1 et 2 emplacements de niveau 2. Avec une intelligence de 16, votre liste de sorts compte 6 sorts de niveau 1 ou 2 que vous combinez."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Si vous préparez le sort de niveau 1 projectile magique, vous pouvez le lancer en utilisant un emplacement de niveau 1 ou 2. Vous changez votre liste de sorts préparés à la fin d'un long repos."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**CARACTÉRISTIQUE D'INCANTATION:** La caractéristique d'incantation qui vous permet de lancer vos sorts est l'Intelligence. Vous utilisez votre Intelligence dès qu'un sort de magicien vous demande d'utiliser votre caractéristique d'incantation pour être lancé."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**DD d'un jet de sauvegarde**= 8 + BM + Mod. d'INT"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Modificateur de sort de combat**= BM + Mod. d'INT"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**INCANTATION RITUELLE:** Vous pouvez lancer un sort de magicien que vous connaissez et que vous avez préparé sous la forme d'un rituel. Il n'est pas nécessaire d'avoir préparé ce sort."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**FOCALISEUR D'INCANTATION:** Vous pouvez utiliser un focaliseur arcanique comme focaliseur d'incantation."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**APPRENDRE DES SORTS DE NIVEAU 1 ET SUPÉRIEUR:** Chaque fois que vous gagnez un niveau dans la classe de magicien, vous pouvez ajouter gratuitement 2 sorts de magicien de votre choix dans votre grimoire. Vous ne pouvez cependant choisir que des sorts que vous pouvez lancer grâce à vos emplacements de sorts. Lors de vos aventures,vous trouverez sûrement de nouveaux sorts à copier dans votre grimoire."
+        }
+      ]
+    },
+    {
+      "id": "grimoire",
+      "ordre": 5,
+      "code": 2,
+      "titre": "Grimoire",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "**COPIER UN SORT.** Quand vous trouvez un sort de magicien de niveau 1 ou supérieur, vous pouvez le copier dans votre grimoire si son niveau vous permet de le préparer et si vous avez assez de temps devant vous pour le copier. Vous devez reproduire la forme de ce sort, puis déchiffrer le code unique utilisé par le magicien qui l'a écrit. Vous vous entraînez ensuite à exécuter le sort, puis le retranscrire en utilisant votre propre code. Pour chaque niveau de sort, le processus de transcription vous prend 2 heures et 50 po, correspondant au prix des composantes matérielles que vous utilisez, ainsi que des encres raffinées."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**REMPLACER LE GRIMOIRE.** Vous copiez un sort qui se trouve dans votre grimoire sur un autre. Le processus est le même que quand vous copiez un nouveau sort dans votre grimoire, mais plus rapide et plus simple dans la mesure où le sort est écrit dans votre propre code. Pour chaque niveau de sort, le processus de copie vous demande 1 heure et 10 po. Si vous perdez votre grimoire, vous pouvez utiliser le même processus pour transcrire les sorts que vous avez préparés dans un nouveau grimoire. Afin de compléter votre grimoire, vous devrez trouver de nouveaux sorts en suivant la voie normale. C'est pour cette raison que de nombreux magiciens conservent des copies de leur grimoire dans des endroits sûrs."
+        }
+      ]
+    },
+    {
+      "id": "evolution-du-magicien",
+      "ordre": 6,
+      "code": 8,
+      "titre": "Évolution du magicien",
+      "contenu": [
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "BM",
+            "Aptitudes",
+            "Tours de magie connus",
+            "1er",
+            "2e",
+            "3e",
+            "4e",
+            "5e",
+            "6e",
+            "7e",
+            "8e",
+            "9e"
+          ],
+          "lignes": [
+            [
+              "1",
+              "2",
+              "Incantation, Restauration arcanique",
+              "3",
+              "2",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "2",
+              "2",
+              "Tradition arcanique",
+              "3",
+              "3",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "3",
+              "2",
+              "-",
+              "3",
+              "4",
+              "2",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "4",
+              "2",
+              "Amélioration de caractéristiques",
+              "4",
+              "4",
+              "3",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "5",
+              "3",
+              "-",
+              "4",
+              "4",
+              "3",
+              "2",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "6",
+              "3",
+              "Capacité de la tradition arcanique",
+              "4",
+              "4",
+              "3",
+              "3",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "7",
+              "3",
+              "-",
+              "4",
+              "4",
+              "3",
+              "3",
+              "1",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "8",
+              "3",
+              "Amélioration de caractéristiques",
+              "4",
+              "4",
+              "3",
+              "3",
+              "2",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "9",
+              "4",
+              "-",
+              "4",
+              "4",
+              "3",
+              "3",
+              "3",
+              "1",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "10",
+              "4",
+              "Capacité de la tradition arcanique",
+              "5",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "11",
+              "4",
+              "-",
+              "5",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2",
+              "1",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "12",
+              "4",
+              "Amélioration de caractéristiques",
+              "5",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2",
+              "1",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "13",
+              "5",
+              "-",
+              "5",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2",
+              "1",
+              "1",
+              "-",
+              "-"
+            ],
+            [
+              "14",
+              "5",
+              "Capacité de la tradition arcanique",
+              "5",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2",
+              "1",
+              "1",
+              "-",
+              "-"
+            ],
+            [
+              "15",
+              "5",
+              "-",
+              "5",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2",
+              "1",
+              "1",
+              "1",
+              "-"
+            ],
+            [
+              "16",
+              "5",
+              "Amélioration de caractéristiques",
+              "5",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2",
+              "1",
+              "1",
+              "1",
+              "-"
+            ],
+            [
+              "17",
+              "6",
+              "-",
+              "5",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2",
+              "1",
+              "1",
+              "1",
+              "1"
+            ],
+            [
+              "18",
+              "6",
+              "Maîtrise des sorts",
+              "5",
+              "4",
+              "3",
+              "3",
+              "3",
+              "3",
+              "1",
+              "1",
+              "1",
+              "1"
+            ],
+            [
+              "19",
+              "6",
+              "Amélioration de caractéristiques",
+              "5",
+              "4",
+              "3",
+              "3",
+              "3",
+              "3",
+              "2",
+              "1",
+              "1",
+              "1"
+            ],
+            [
+              "20",
+              "6",
+              "Sorts de prédilection",
+              "5",
+              "4",
+              "3",
+              "3",
+              "3",
+              "3",
+              "2",
+              "2",
+              "1",
+              "1"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "restauration-magique",
+      "ordre": 7,
+      "code": 3,
+      "titre": "Restauration magique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez appris comment regagner une partie de votre énergie magique en étudiant votre grimoire."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Une fois par jour, à la fin d'un court repos, vous pouvez récupérer des emplacements de sorts utilisés. Le niveau total de ces emplacements de sort doit être inférieur ou égal à la moitié de votre niveau de magicien (arrondi à l'entier supérieur) et vous ne pouvez pas récupérer d'emplacement de niveau 6 ou supérieur."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Par exemple, si vous êtes un magicien de niveau 4, vous pouvez récupérer l'équivalent de deux niveaux d'emplacement de sort, soit un emplacement de sort de niveau 2 ou deux emplacements de sort de niveau 1."
+        }
+      ]
+    },
+    {
+      "id": "tradition-arcanique",
+      "ordre": 8,
+      "code": 4,
+      "titre": "Tradition arcanique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous atteignez le niveau 2, vous choisissez une tradition arcanique qui façonne votre pratique de la magie à travers une école de magie."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Votre choix vous confère des capacités aux niveaux 2, 6, 10 et 14."
+        }
+      ]
+    },
+    {
+      "id": "maitrise-des-sorts",
+      "ordre": 9,
+      "code": 5,
+      "titre": "Maîtrise des sorts",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 18, vous avez acquis une telle maîtrise de certains sorts que vous pouvez les lancer à volonté."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Choisissez un sort de magicien de niveau 1 et unsort de magicien de niveau 2 dans votre grimoire. Quand ils sont préparés, vous pouvez lancer ces sorts à leur niveau le plus bas sans avoir à dépenser d'emplacement de sort."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Si vous voulez les lancer à un niveau supérieur, vous devez par contre utiliser un emplacement de sort. Vous pouvez échanger l'un de ces sorts ou les deux contre des sorts de même niveau en passant 8 heures à étudier."
+        }
+      ]
+    },
+    {
+      "id": "sorts-de-predilection",
+      "ordre": 10,
+      "code": 6,
+      "titre": "Sorts de prédilection",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Quand vous atteignez le niveau 20, vous maîtrisez deux puissants sorts que vous pouvez lancer très facilement."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Choisissez deux sorts de niveau 3 dans votre grimoire, qui deviendront vos sorts de prédilection."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Ces sorts sont toujours considérés comme préparés mais ne sont pas comptabilisés dans votre nombre de sorts préparés."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez lancer chacun d'eux une fois au niveau 3 sans utiliser d'emplacement de sort. Une fois que vous avez lancé un de ces sorts ou les deux, vous ne pouvez pas les relancer tant que vous n'avez pas terminé un court repos ou un long repos. Si vous voulez lancer un de ces sorts à un niveau supérieur, vous êtes soumis à la règle normale et devez utiliser un emplacement de sort."
+        }
+      ]
+    },
+    {
+      "id": "formule-de-sort-mineur",
+      "ordre": 11,
+      "code": 7,
+      "titre": "Formule de sort mineur",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "***Aptitude optionnelle TASHA***"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez retranscrit dans votre grimoire un ensemble de formules arcaniques qui vous permettent de fixer un sort mineur dans votre esprit. Chaque fois que vous terminez un repos long et que vous consultez ces formules dans votre grimoire, vous pouvez remplacer l'un des sorts mineurs que vous connaissez par un autre sort mineur issu de la liste de sorts du magicien."
+        }
+      ]
+    }
+  ]
+}

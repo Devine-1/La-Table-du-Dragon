@@ -1,0 +1,3307 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" href="assets/images/Anarchy.png">
+<title>Carte Interactive // CYBERMONDE</title>
+<link rel="icon" type="image/svg+xml" href="assets/Image/onglet.svg">
+<style>
+:root {
+  --bg:#050508;
+  --bg-light:#0a0a12;
+  --bg-lighter:#11111f;
+  --text:#e0f7ff;
+  --text-muted:#5a6a8a;
+  --accent:#00f0ff;
+  --accent-hover:#80f8ff;
+  --accent-secondary:#ff00ff;
+  --accent-tertiary:#f0e800;
+  --border:#1a1a3a;
+  --border-glow:rgba(0,240,255,0.15);
+  --danger:#ff2a6d;
+  --danger-hover:#ff5a8d;
+  --success:#05ffa1;
+  --success-hover:#4dffb8;
+  --glow-cyan:0 0 8px rgba(0,240,255,0.4), 0 0 20px rgba(0,240,255,0.1);
+  --glow-magenta:0 0 8px rgba(255,0,255,0.4), 0 0 20px rgba(255,0,255,0.1);
+  --glow-yellow:0 0 8px rgba(240,232,0,0.4), 0 0 20px rgba(240,232,0,0.1);
+  --map-label-font-size:0.75rem;
+  --marker-icon-size:24px;
+  --font-body:'Segoe UI',system-ui,sans-serif;
+  --font-mono:'Consolas','Courier New',monospace;
+}
+
+/* ==================== THÈMES ==================== */
+[data-theme="medieval"] {
+  --bg:#150f08; --bg-light:#1c140b; --bg-lighter:#251b0f;
+  --text:#ecdfc2; --text-muted:#8a7859;
+  --accent:#c9a13b; --accent-hover:#e6c169;
+  --accent-secondary:#8a1f1f; --accent-tertiary:#5f7a3f;
+  --border:#3a2f1c; --border-glow:rgba(201,161,59,0.15);
+  --danger:#8b1a1a; --danger-hover:#b23030;
+  --success:#5f7a3f; --success-hover:#7fa356;
+  --glow-cyan:0 0 8px rgba(201,161,59,0.4), 0 0 20px rgba(201,161,59,0.1);
+  --glow-magenta:0 0 8px rgba(138,31,31,0.4), 0 0 20px rgba(138,31,31,0.1);
+  --glow-yellow:0 0 8px rgba(95,122,63,0.4), 0 0 20px rgba(95,122,63,0.1);
+  --font-body:'Palatino Linotype','Georgia',serif;
+  --font-mono:'Georgia','Times New Roman',serif;
+}
+[data-theme="horreur"] {
+  --bg:#040303; --bg-light:#0a0505; --bg-lighter:#120808;
+  --text:#d6c6bd; --text-muted:#6b4a47;
+  --accent:#9a1414; --accent-hover:#d13030;
+  --accent-secondary:#4a0d0d; --accent-tertiary:#6a6a3a;
+  --border:#241010; --border-glow:rgba(154,20,20,0.22);
+  --danger:#ff2020; --danger-hover:#ff5252;
+  --success:#4a5a3a; --success-hover:#657a4f;
+  --glow-cyan:0 0 8px rgba(154,20,20,0.5), 0 0 25px rgba(154,20,20,0.2);
+  --glow-magenta:0 0 8px rgba(74,13,13,0.5), 0 0 20px rgba(74,13,13,0.15);
+  --glow-yellow:0 0 8px rgba(106,106,58,0.35), 0 0 15px rgba(106,106,58,0.12);
+  --font-body:'Georgia','Times New Roman',serif;
+  --font-mono:'Courier New',monospace;
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:var(--font-body); background:var(--bg); color:var(--text); overflow:hidden; height:100vh; width:100vw; background-image:radial-gradient(ellipse at 50% 0%, rgba(0,240,255,0.03) 0%, transparent 60%), radial-gradient(ellipse at 0% 100%, rgba(255,0,255,0.02) 0%, transparent 50%); transition:background-color 0.3s ease, color 0.3s ease; }
+
+/* TOOLBAR */
+.toolbar { position:fixed; top:1rem; left:50%; transform:translateX(-50%); display:flex; gap:0.5rem; background:rgba(10,10,18,0.92); border:1px solid var(--border); border-radius:12px; padding:0.5rem; z-index:1000; box-shadow:var(--glow-cyan), 0 4px 30px rgba(0,0,0,0.7); backdrop-filter:blur(12px); flex-wrap:wrap; justify-content:center; }
+.toolbar-btn { background:var(--bg-lighter); border:1px solid var(--border); color:var(--text-muted); padding:0.5rem 0.8rem; border-radius:8px; cursor:pointer; font-size:0.85rem; transition:all 0.2s; display:flex; align-items:center; gap:0.3rem; white-space:nowrap; font-family:var(--font-mono); letter-spacing:0.02em; }
+.toolbar-btn:hover { background:var(--border); color:var(--text); border-color:var(--accent); box-shadow:var(--glow-cyan); }
+.toolbar-btn.active { background:rgba(0,240,255,0.12); color:var(--accent); border-color:var(--accent); font-weight:600; box-shadow:var(--glow-cyan); }
+.toolbar-btn.active:hover { background:rgba(0,240,255,0.2); color:var(--accent-hover); }
+.toolbar-sep { width:1px; background:var(--border); margin:0 0.2rem; }
+.theme-select { appearance:none; -webkit-appearance:none; -moz-appearance:none; padding-right:1.2rem; }
+.theme-select:focus { outline:none; border-color:var(--accent); }
+.theme-select option { background:var(--bg-lighter); color:var(--text); }
+
+/* SIDEBAR */
+.sidebar { position:fixed; left:0; top:0; width:340px; height:100vh; background:rgba(10,10,18,0.97); border-right:1px solid var(--border); z-index:900; display:flex; flex-direction:column; transition:transform 0.3s ease; box-shadow:4px 0 30px rgba(0,0,0,0.5), inset -1px 0 0 rgba(0,240,255,0.05); backdrop-filter:blur(8px); }
+.sidebar.collapsed { transform:translateX(-340px); }
+.sidebar-header { padding:1rem; border-bottom:1px solid var(--border); display:flex; align-items:center; justify-content:space-between; }
+.sidebar-header h2 { font-size:1rem; color:var(--accent); text-shadow:0 0 10px rgba(0,240,255,0.3); letter-spacing:0.05em; font-family:'Consolas','Courier New',monospace; }
+.sidebar-toggle { position:fixed; left:340px; top:50%; transform:translateY(-50%); background:var(--bg-light); border:1px solid var(--border); border-left:none; color:var(--text); padding:0.5rem 0.3rem; border-radius:0 8px 8px 0; cursor:pointer; z-index:901; font-size:1.2rem; transition:left 0.3s ease; }
+.sidebar.collapsed + .sidebar-toggle { left:0; }
+.sidebar-search { padding:0.75rem 1rem; border-bottom:1px solid var(--border); }
+.sidebar-search input { width:100%; background:var(--bg); border:1px solid var(--border); color:var(--text); padding:0.5rem 0.75rem; border-radius:6px; font-size:0.9rem; }
+.sidebar-search input:focus { outline:none; border-color:var(--accent); }
+.sidebar-filters { padding:0.5rem 1rem; border-bottom:1px solid var(--border); display:flex; flex-wrap:wrap; gap:0.3rem; }
+.filter-chip { background:var(--bg-lighter); border:1px solid var(--border); color:var(--text-muted); padding:0.2rem 0.5rem; border-radius:12px; font-size:0.75rem; cursor:pointer; transition:all 0.2s; font-family:'Consolas','Courier New',monospace; }
+.filter-chip:hover { color:var(--text); border-color:var(--accent); box-shadow:var(--glow-cyan); }
+.filter-chip.active { background:rgba(0,240,255,0.12); color:var(--accent); border-color:var(--accent); font-weight:600; box-shadow:var(--glow-cyan); }
+.sidebar-list { flex:1; overflow-y:auto; padding:0.5rem; }
+.marker-item { display:flex; align-items:center; gap:0.6rem; padding:0.6rem 0.75rem; border-radius:8px; cursor:pointer; transition:all 0.2s; margin-bottom:0.3rem; border:1px solid transparent; }
+.marker-item:hover { background:var(--bg-lighter); border-color:var(--border); }
+.marker-item.selected { background:rgba(0,240,255,0.08); border-color:var(--accent); box-shadow:var(--glow-cyan); }
+.marker-item-dot { width:10px; height:10px; border-radius:50%; flex-shrink:0; }
+.marker-item-info { flex:1; min-width:0; }
+.marker-item-name { font-size:0.9rem; font-weight:500; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.marker-item-type { font-size:0.75rem; color:var(--text-muted); text-transform:capitalize; }
+
+/* DETAIL PANEL */
+.marker-detail { padding:1rem; border-top:1px solid var(--border); background:var(--bg); max-height:0; overflow:hidden; transition:max-height 0.3s ease, padding 0.3s ease; }
+.marker-detail.open { max-height:700px; overflow-y:auto; }
+.marker-detail h3 { color:var(--accent); font-size:1rem; margin-bottom:0.5rem; display:flex; align-items:center; gap:0.5rem; text-shadow:0 0 8px rgba(0,240,255,0.25); font-family:'Consolas','Courier New',monospace; }
+.marker-detail-desc { font-size:0.85rem; color:var(--text-muted); margin-bottom:0.75rem; line-height:1.4; white-space:pre-wrap; word-break:break-word; }
+.marker-detail-coords { font-family:'Consolas',monospace; font-size:0.75rem; color:var(--accent); margin-bottom:0.75rem; }
+.pnj-section { border-top:1px solid var(--border); padding-top:0.75rem; margin-top:0.75rem; }
+.pnj-section h4 { font-size:0.85rem; color:var(--accent-secondary); margin-bottom:0.5rem; display:flex; align-items:center; justify-content:space-between; text-shadow:0 0 8px rgba(255,0,255,0.2); font-family:'Consolas','Courier New',monospace; }
+.pnj-item { display:flex; flex-direction:column; gap:0.2rem; padding:0.5rem 0.6rem; background:var(--bg-lighter); border-radius:6px; margin-bottom:0.4rem; font-size:0.8rem; cursor:pointer; transition:all 0.2s; border:1px solid transparent; }
+.pnj-item:hover { background:var(--border); border-color:var(--accent-secondary); box-shadow:var(--glow-magenta); }
+.pnj-item-header { display:flex; align-items:center; gap:0.5rem; }
+.pnj-item-name { flex:1; font-weight:600; }
+.pnj-item-role { font-size:0.7rem; color:var(--text-muted); background:var(--bg); padding:0.1rem 0.4rem; border-radius:4px; }
+.pnj-item-notes { font-size:0.75rem; color:var(--text-muted); font-style:italic; padding-left:0.3rem; border-left:2px solid var(--accent); margin-top:0.2rem; white-space:pre-wrap; word-break:break-word; }
+.pnj-item-delete { background:none; border:none; color:var(--danger); cursor:pointer; font-size:0.9rem; padding:0 0.2rem; }
+.btn-add-pnj { width:100%; background:var(--bg-lighter); border:1px dashed var(--border); color:var(--text-muted); padding:0.4rem; border-radius:6px; cursor:pointer; font-size:0.8rem; margin-top:0.3rem; transition:all 0.15s; }
+.btn-add-pnj:hover { border-color:var(--accent); color:var(--accent); }
+.sidebar-footer { padding:0.75rem 1rem; border-top:1px solid var(--border); display:flex; gap:0.5rem; }
+.sidebar-footer button { flex:1; background:var(--bg-lighter); border:1px solid var(--border); color:var(--text); padding:0.5rem; border-radius:6px; cursor:pointer; font-size:0.8rem; transition:all 0.15s; }
+.sidebar-footer button:hover { background:var(--border); }
+.sidebar-footer .btn-export { background:rgba(5,255,161,0.12); color:var(--success); border-color:var(--success); }
+.sidebar-footer .btn-export:hover { background:rgba(5,255,161,0.22); color:var(--success-hover); }
+
+/* MAP */
+.map-container { position:fixed; top:0; left:340px; right:0; bottom:0; overflow:hidden; cursor:grab; background:#020204; }
+.map-container.panning { cursor:grabbing; }
+.map-container.add-mode { cursor:crosshair; }
+.map-container.delete-mode { cursor:not-allowed; }
+.map-container.move-mode { cursor:move; }
+.map-container.measure-mode { cursor:crosshair; }
+.map-wrapper { position:absolute; transform-origin:0 0; will-change:transform; }
+.map-image { display:block; user-select:none; -webkit-user-drag:none; }
+.grid-overlay { position:absolute; top:0; left:0; pointer-events:none; }
+
+/* MARKERS */
+.marker { position:absolute; transform:translate(-50%,-100%); cursor:pointer; z-index:10; user-select:none; }
+.marker-pin { width:var(--marker-icon-size); height:var(--marker-icon-size); border-radius:50% 50% 50% 0; transform:rotate(-45deg); border:2px solid var(--bg); box-shadow:0 0 12px currentColor, 0 2px 8px rgba(0,0,0,0.6); transition:transform 0.2s, box-shadow 0.2s; display:flex; align-items:center; justify-content:center; }
+.marker-pin-icon { transform:rotate(45deg); font-size:calc(var(--marker-icon-size) * 0.5); line-height:1; user-select:none; }
+.marker:hover .marker-pin { transform:rotate(-45deg) scale(1.2); box-shadow:0 0 20px currentColor, 0 4px 16px rgba(0,0,0,0.8); }
+.marker.selected .marker-pin { box-shadow:0 0 0 3px var(--accent), 0 0 20px var(--accent), 0 4px 16px rgba(0,0,0,0.8); }
+.marker-label { position:absolute; top:calc(var(--marker-icon-size) + 4px); left:50%; transform:translateX(-50%); background:rgba(5,5,8,0.92); color:var(--text); padding:0.2rem 0.6rem; border-radius:4px; font-size:var(--map-label-font-size); white-space:nowrap; pointer-events:none; border:1px solid var(--border); text-shadow:0 0 6px var(--accent); font-family:'Consolas','Courier New',monospace; letter-spacing:0.03em; }
+
+
+/* COORDS */
+.coords-panel { position:fixed; bottom:1rem; right:1rem; background:rgba(5,5,8,0.95); border:1px solid var(--border); border-radius:8px; padding:0.5rem 1rem; z-index:1000; font-family:'Consolas','Courier New',monospace; font-size:0.85rem; color:var(--accent); box-shadow:var(--glow-cyan); letter-spacing:0.05em; }
+.coords-panel span { color:var(--text-muted); }
+
+/* MODALS */
+.modal-overlay { position:fixed; inset:0; background:rgba(0,0,0,0.7); z-index:3000; display:none; align-items:center; justify-content:center; }
+.modal-overlay.show { display:flex; }
+.modal { background:rgba(10,10,18,0.98); border:1px solid var(--border); border-radius:12px; width:90%; max-width:460px; padding:1.5rem; box-shadow:var(--glow-cyan), 0 20px 60px rgba(0,0,0,0.8); backdrop-filter:blur(16px); }
+.modal h3 { color:var(--accent); margin-bottom:1rem; font-size:1.1rem; text-shadow:0 0 10px rgba(0,240,255,0.3); font-family:'Consolas','Courier New',monospace; letter-spacing:0.03em; }
+.form-group { margin-bottom:1rem; }
+.form-group label { display:block; font-size:0.85rem; color:var(--text-muted); margin-bottom:0.3rem; }
+.form-group input, .form-group select, .form-group textarea { width:100%; background:var(--bg); border:1px solid var(--border); color:var(--text); padding:0.6rem 0.75rem; border-radius:6px; font-size:0.9rem; font-family:inherit; transition:all 0.2s; }
+.form-group input:focus, .form-group select:focus, .form-group textarea:focus { outline:none; border-color:var(--accent); box-shadow:var(--glow-cyan); }
+.form-group textarea { resize:vertical; min-height:80px; }
+.color-picker-row { display:flex; align-items:center; gap:0.75rem; }
+.color-picker-row input[type="color"] { width:50px; height:36px; padding:2px; cursor:pointer; border-radius:6px; }
+.color-picker-row span { font-size:0.85rem; color:var(--text-muted); font-family:monospace; }
+.modal-actions { display:flex; gap:0.5rem; margin-top:1.5rem; }
+.modal-actions button { flex:1; padding:0.6rem; border-radius:6px; border:1px solid var(--border); cursor:pointer; font-size:0.9rem; transition:all 0.15s; }
+.btn-primary { background:rgba(0,240,255,0.15); color:var(--accent); border-color:var(--accent); font-weight:600; box-shadow:var(--glow-cyan); }
+.btn-primary:hover { background:rgba(0,240,255,0.25); color:var(--accent-hover); }
+.btn-secondary { background:var(--bg-lighter); color:var(--text-muted); border:1px solid var(--border); }
+.btn-secondary:hover { background:var(--border); color:var(--text); border-color:var(--accent); }
+.btn-danger { background:rgba(255,42,109,0.15); color:var(--danger); border-color:var(--danger); }
+.btn-danger:hover { background:rgba(255,42,109,0.25); color:var(--danger-hover); }
+
+/* UPLOAD */
+.upload-overlay { position:fixed; inset:0; background:var(--bg); z-index:5000; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:1.5rem; background-image:radial-gradient(ellipse at 50% 0%, rgba(0,240,255,0.04) 0%, transparent 60%), radial-gradient(ellipse at 0% 100%, rgba(255,0,255,0.03) 0%, transparent 50%); }
+.upload-overlay.hidden { display:none; }
+.upload-box { border:2px dashed var(--border); border-radius:16px; padding:3rem 4rem; text-align:center; cursor:pointer; transition:all 0.3s; background:rgba(0,240,255,0.02); }
+.upload-box:hover { border-color:var(--accent); background:rgba(0,240,255,0.05); box-shadow:var(--glow-cyan); }
+.upload-box h2 { color:var(--accent); margin-bottom:0.5rem; }
+.upload-box p { color:var(--text-muted); }
+.upload-box input { display:none; }
+
+/* MEASURE */
+.measure-line { position:absolute; height:2px; background:var(--accent); transform-origin:left center; pointer-events:none; z-index:5; }
+.measure-label { position:absolute; background:var(--accent); color:var(--bg); padding:0.15rem 0.4rem; border-radius:4px; font-size:var(--map-label-font-size); font-weight:600; pointer-events:none; z-index:6; white-space:nowrap; }
+
+/* GRID SETTINGS */
+.grid-settings { position:fixed; top:8rem; left:50%; transform:translateX(-50%); background:rgba(10,10,18,0.95); border:1px solid var(--border); border-radius:10px; padding:0.75rem 1rem; z-index:1001; display:none; gap:1rem; align-items:center; box-shadow:var(--glow-cyan), 0 4px 20px rgba(0,0,0,0.5); backdrop-filter:blur(12px); }
+.grid-settings.show { display:flex; }
+.grid-settings label { font-size:0.8rem; color:var(--text-muted); }
+.grid-settings input[type="color"] { width:36px; height:28px; padding:1px; border-radius:4px; cursor:pointer; }
+.grid-settings input[type="range"] { width:100px; }
+.grid-settings span { font-size:0.75rem; color:var(--accent); min-width:30px; }
+
+/* SCROLLBAR */
+::-webkit-scrollbar { width:6px; }
+::-webkit-scrollbar-track { background:var(--bg); }
+::-webkit-scrollbar-thumb { background:var(--border); border-radius:3px; }
+::-webkit-scrollbar-thumb:hover { background:var(--accent); }
+
+/* DAGGERHEART : fiches de token */
+body:not(.sys-daggerheart) .dh-only { display:none !important; }
+.dh-sheet { border:1px solid var(--border); border-radius:10px; padding:0.6rem 0.7rem; margin-bottom:0.75rem; background:rgba(255,255,255,0.03); font-size:0.8rem; }
+.dh-sheet h4 { margin:0 0 0.3rem; font-size:0.9rem; color:var(--accent); }
+.dh-badges { display:flex; flex-wrap:wrap; gap:0.3rem; margin-bottom:0.4rem; }
+.dh-badge { border:1px solid var(--border); border-radius:999px; padding:0.05rem 0.5rem; font-size:0.7rem; color:var(--text-muted); }
+.dh-desc, .dh-mot { color:var(--text-muted); font-style:italic; margin-bottom:0.3rem; line-height:1.4; }
+.dh-stats { display:grid; grid-template-columns:repeat(4,1fr); gap:0.3rem; margin:0.4rem 0; }
+.dh-stat { text-align:center; border:1px solid var(--border); border-radius:8px; padding:0.2rem 0; }
+.dh-stat b { display:block; font-size:1rem; color:var(--text); }
+.dh-stat span { font-size:0.62rem; text-transform:uppercase; color:var(--text-muted); }
+.dh-esquive { display:flex; align-items:center; gap:0.5rem; margin:0.3rem 0 0.5rem; padding:0.35rem 0.6rem; border:1px solid var(--accent); border-radius:10px; }
+.dh-esquive b { font-size:1.4rem; color:var(--text); }
+.dh-piste { display:flex; align-items:center; gap:0.5rem; margin:0.35rem 0; }
+.dh-piste-label { width:4.2rem; flex-shrink:0; text-transform:uppercase; font-size:0.68rem; letter-spacing:0.05em; color:var(--text-muted); }
+.dh-piste-boxes { display:flex; flex-wrap:wrap; gap:4px; }
+.dh-box { -webkit-appearance:none; appearance:none; width:18px; height:18px; margin:0; border:2px solid var(--c); border-radius:4px; background:transparent; cursor:pointer; }
+.dh-box:checked { background:var(--c); box-shadow:0 0 6px var(--c); }
+.dh-box.dh-b { --c:#ff5c7a; } .dh-box.dh-s { --c:#ffb347; } .dh-box.dh-a { --c:#8fb4ff; }
+.dh-atk { margin:0.4rem 0; }
+.dh-apt { margin-top:0.35rem; line-height:1.4; }
+.dh-apt-nom { font-weight:700; color:var(--text); }
+.dh-apt-tag { color:var(--text-muted); font-size:0.7rem; }
+.dh-src { margin-top:0.4rem; font-size:0.65rem; color:var(--text-muted); }
+.dh-btn { background:var(--bg-lighter); border:1px solid var(--border); color:var(--text); border-radius:6px; padding:0.3rem 0.6rem; font-size:0.75rem; cursor:pointer; }
+.dh-btn:hover:not(:disabled) { border-color:var(--accent); }
+.dh-btn:disabled { opacity:0.4; cursor:not-allowed; }
+.dh-src-row { display:flex; flex-wrap:wrap; gap:0.4rem; margin:0.4rem 0; }
+.dh-current { font-size:0.8rem; color:var(--accent); }
+.dh-note { font-size:0.7rem; color:var(--text-muted); font-style:italic; margin-top:0.2rem; }
+.dh-mini { display:block; font-size:0.68rem; color:var(--text-muted); }
+#dhMonstreSelect { width:100%; margin-top:0.3rem; background:var(--bg-lighter); color:var(--text); border:1px solid var(--border); border-radius:6px; }
+#dhMonstreSearch { width:100%; }
+
+/* D&D 5E : fiches de token et initiative */
+body:not(.sys-dnd5) .dnd-only { display:none !important; }
+.dnd-sheet { border:1px solid var(--border); border-radius:10px; padding:0.6rem 0.7rem; margin-bottom:0.75rem; background:rgba(255,255,255,0.03); font-size:0.8rem; }
+.dnd-head { display:flex; align-items:center; justify-content:space-between; gap:0.4rem; margin-bottom:0.3rem; }
+.dnd-head h4 { margin:0; font-size:0.9rem; color:var(--accent); }
+.dnd-pvbar { position:relative; height:20px; border:1px solid var(--border); border-radius:6px; background:rgba(0,0,0,0.35); overflow:hidden; margin:0.3rem 0; }
+.dnd-pvbar i { position:absolute; left:0; top:0; bottom:0; }
+.dnd-pvbar u { position:absolute; top:0; bottom:0; background:#8fb4ff; text-decoration:none; }
+.dnd-pvbar span { position:relative; display:block; text-align:center; font-size:0.72rem; line-height:20px; color:#fff; text-shadow:0 0 3px #000; }
+.dnd-row { display:flex; gap:0.4rem; margin:0.35rem 0; align-items:flex-end; }
+.dnd-champ { flex:1; min-width:0; display:flex; flex-direction:column; gap:2px; }
+.dnd-champ span { font-size:0.62rem; text-transform:uppercase; color:var(--text-muted); }
+.dnd-champ input, #dndMontant { width:100%; background:var(--bg-lighter); color:var(--text); border:1px solid var(--border); border-radius:6px; padding:0.25rem 0.35rem; font-size:0.85rem; }
+.dnd-montant-row #dndMontant { width:4.5rem; flex:0 0 auto; }
+.dnd-degats { border-color:#ff2a6d; color:#ff5c7a; }
+.dnd-soin { border-color:#05ffa1; color:#05ffa1; }
+.dnd-cases { margin:0.3rem 0 0.5rem; color:var(--text-muted); }
+.dnd-cases b { color:var(--text); }
+.dnd-ini { margin-top:0.5rem; padding-top:0.4rem; border-top:1px dashed var(--border); }
+.dnd-ini-val { margin-bottom:0.3rem; }
+#dndMonstreSelect { width:100%; margin-top:0.3rem; background:var(--bg-lighter); color:var(--text); border:1px solid var(--border); border-radius:6px; }
+#dndMonstreSearch { width:100%; }
+.token-pv { position:absolute; left:0; right:0; top:-9px; height:5px; border-radius:3px; background:rgba(0,0,0,0.6); border:1px solid rgba(0,0,0,0.8); overflow:hidden; pointer-events:none; }
+.token-pv i { position:absolute; left:0; top:0; bottom:0; }
+.token-pv u { position:absolute; top:0; bottom:0; background:#8fb4ff; }
+.token.token-ko { filter:grayscale(1); opacity:0.6; }
+.token-ini { position:absolute; right:-9px; top:-9px; min-width:20px; height:20px; padding:0 4px; border-radius:10px; background:var(--accent); color:var(--bg); font-size:0.7rem; font-weight:700; line-height:20px; text-align:center; pointer-events:none; box-shadow:0 0 6px rgba(0,0,0,0.7); }
+.token.token-tour { outline:3px solid var(--accent-tertiary); outline-offset:3px; animation:iniPulse 1.4s ease-in-out infinite; }
+@keyframes iniPulse { 0%,100% { box-shadow:0 0 6px var(--accent-tertiary); } 50% { box-shadow:0 0 22px var(--accent-tertiary); } }
+.init-panel { position:fixed; right:12px; top:12px; width:290px; max-height:calc(100vh - 80px); z-index:1100; display:none; flex-direction:column; gap:0.4rem; padding:0.6rem 0.7rem; border-radius:12px; border:1px solid var(--accent); background:rgba(10,10,18,0.94); color:var(--text); font-size:0.8rem; box-shadow:var(--glow-cyan), 0 4px 24px rgba(0,0,0,0.6); backdrop-filter:blur(8px); }
+.init-panel.open { display:flex; }
+.init-head { display:flex; align-items:center; gap:0.5rem; }
+.init-head b { color:var(--accent); letter-spacing:0.08em; font-family:var(--font-mono); }
+.init-head span { flex:1; color:var(--text-muted); font-size:0.72rem; }
+.init-x { background:transparent; border:none; color:var(--text-muted); font-size:1.1rem; cursor:pointer; padding:0 0.3rem; }
+.init-x:hover { color:var(--danger); }
+#initList { overflow-y:auto; display:flex; flex-direction:column; gap:3px; min-height:2rem; }
+.init-vide { color:var(--text-muted); font-style:italic; padding:0.3rem 0; }
+.init-row { display:flex; align-items:center; gap:0.4rem; padding:0.2rem 0.35rem; border:1px solid var(--border); border-radius:8px; background:rgba(255,255,255,0.03); }
+.init-row.tour { border-color:var(--accent-tertiary); background:rgba(240,232,0,0.1); }
+.init-row.ko { opacity:0.55; }
+.init-fleche { width:0.8rem; color:var(--accent-tertiary); font-size:0.7rem; }
+.init-val { width:3.6rem; background:var(--bg-lighter); color:var(--text); border:1px solid var(--border); border-radius:6px; padding:0.15rem 0.25rem; font-size:0.85rem; }
+.init-val-txt { width:2.2rem; text-align:center; font-size:1rem; color:var(--accent); }
+.init-dot { width:14px; height:14px; border-radius:50%; border:2px solid; flex-shrink:0; }
+.init-nom { flex:1; min-width:0; cursor:pointer; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.init-nom small { display:block; color:var(--text-muted); font-size:0.65rem; }
+.init-mj { display:flex; flex-direction:column; gap:0.35rem; border-top:1px solid var(--border); padding-top:0.45rem; }
+.init-btns { display:flex; gap:0.3rem; }
+.init-btns .dh-btn { flex:1; }
+.init-btns select { flex:1; min-width:0; background:var(--bg-lighter); color:var(--text); border:1px solid var(--border); border-radius:6px; font-size:0.75rem; }
+body.mode-joueur .init-mj { display:none !important; }
+/* SESSION EN LIGNE */
+.token.token-cache { opacity:0.45; outline:2px dashed #ff5c7a; outline-offset:2px; }
+body.mode-joueur .toolbar, body.mode-joueur #sidebar, body.mode-joueur #sidebarToggle,
+body.mode-joueur .grid-settings, body.mode-joueur #uploadOverlay, body.mode-joueur #markerDetail,
+body.mode-joueur #tokenDetail { display:none !important; }
+.sess-panel { position:fixed; left:12px; bottom:12px; z-index:60; width:230px; padding:0.6rem 0.7rem; border-radius:12px; border:1px solid var(--border); background:rgba(10,12,24,0.88); color:var(--text); font-size:0.8rem; display:flex; flex-direction:column; gap:0.45rem; }
+.sess-panel input[type=text] { width:100%; box-sizing:border-box; background:var(--bg-lighter); color:var(--text); border:1px solid var(--border); border-radius:6px; padding:0.3rem 0.5rem; }
+.sess-panel button { flex:1; background:var(--bg-lighter); color:var(--text); border:1px solid var(--border); border-radius:6px; padding:0.3rem; cursor:pointer; font-size:0.75rem; }
+.sess-panel button:hover { border-color:var(--accent); }
+.sess-btns { display:flex; gap:0.35rem; }
+.sess-titre { color:var(--accent); font-weight:700; letter-spacing:0.05em; }
+.sess-statut { color:var(--text-muted); font-size:0.72rem; }
+.sess-statut.err { color:#ff5c7a; }
+.sess-code { font-size:2rem; font-weight:800; letter-spacing:0.3em; text-align:center; color:var(--accent); margin:0.4rem 0; }
+.sess-row { display:flex; gap:0.4rem; margin-bottom:0.5rem; }
+.sess-row input { flex:1; min-width:0; background:var(--bg-lighter); color:var(--text); border:1px solid var(--border); border-radius:6px; padding:0.3rem 0.5rem; }
+.sess-p { font-size:0.8rem; color:var(--text-muted); line-height:1.4; margin:0.4rem 0; display:block; }
+.sess-err { color:#ff5c7a; font-size:0.8rem; }
+.sess-joueurs { margin:0.5rem 0; }
+.sess-joueur { padding:0.2rem 0; color:var(--text-muted); } .sess-joueur.on { color:var(--text); }
+/* TOKENS */
+.token { position:absolute; transform:translate(-50%,-50%); border-radius:50%; cursor:grab; z-index:15; user-select:none; transition:transform 0.15s, box-shadow 0.15s; box-shadow:0 0 8px var(--border-color), 0 2px 8px rgba(0,0,0,0.5); background-size:cover; background-position:center; background-repeat:no-repeat; }
+.token:hover { transform:translate(-50%,-50%) scale(1.15); box-shadow:0 0 16px var(--border-color), 0 4px 16px rgba(0,0,0,0.7); z-index:20; }
+.token.dragging { cursor:grabbing; z-index:100; transform:translate(-50%,-50%) scale(1.2); }
+.token.selected { box-shadow:0 0 0 3px var(--accent), 0 0 20px var(--accent), 0 4px 16px rgba(0,0,0,0.8); z-index:25; }
+.token-label { position:absolute; top:calc(100% + 4px); left:50%; transform:translateX(-50%); background:rgba(5,5,8,0.92); color:var(--text); padding:0.15rem 0.5rem; border-radius:4px; font-size:var(--map-label-font-size); white-space:nowrap; border:1px solid var(--border); font-family:'Consolas','Courier New',monospace; letter-spacing:0.03em; cursor:grab; }
+.token-item { display:flex; align-items:center; gap:0.6rem; padding:0.5rem 0.75rem; border-radius:8px; cursor:pointer; transition:all 0.2s; margin-bottom:0.3rem; border:1px solid transparent; }
+.token-item:hover { background:var(--bg-lighter); border-color:var(--border); }
+.token-item.selected { background:rgba(255,0,255,0.08); border-color:var(--accent-secondary); box-shadow:var(--glow-magenta); }
+.token-item-dot { width:14px; height:14px; border-radius:50%; flex-shrink:0; border:2px solid var(--bg); }
+.token-item-info { flex:1; min-width:0; }
+.token-item-name { font-size:0.85rem; font-weight:500; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+
+/* RESPONSIVE */
+@media (max-width:768px) {
+  .sidebar { width:280px; }
+  .sidebar.collapsed { transform:translateX(-280px); }
+  .sidebar-toggle { left:280px; }
+  .map-container { left:280px; }
+  .toolbar { top:0.5rem; padding:0.3rem; gap:0.3rem; }
+  .toolbar-btn { padding:0.4rem 0.5rem; font-size:0.75rem; }
+}
+
+/* TOKEN IMAGE EDITOR */
+.token-editor-wrap { display:flex; flex-direction:column; gap:0.75rem; margin-top:0.5rem; }
+.token-editor-canvas-wrap { position:relative; width:240px; height:240px; margin:0 auto; border-radius:50%; border:3px solid var(--accent); overflow:hidden; background:var(--bg); box-shadow:var(--glow-cyan); cursor:grab; }
+.token-editor-canvas-wrap:active { cursor:grabbing; }
+.token-editor-canvas-wrap canvas { display:block; width:100%; height:100%; }
+.token-editor-preview-label { text-align:center; font-size:0.75rem; color:var(--text-muted); margin-top:0.2rem; }
+.token-editor-controls { display:flex; align-items:center; justify-content:center; gap:0.5rem; }
+.token-editor-controls button { background:var(--bg-lighter); border:1px solid var(--border); color:var(--text); width:32px; height:32px; border-radius:6px; cursor:pointer; font-size:1rem; transition:all 0.15s; }
+.token-editor-controls button:hover { border-color:var(--accent); box-shadow:var(--glow-cyan); }
+.token-editor-controls input[type="range"] { width:120px; }
+.token-editor-controls span { font-size:0.8rem; color:var(--accent); min-width:40px; text-align:center; }
+.token-editor-btns { display:flex; gap:0.5rem; justify-content:center; }
+.token-editor-btns button { background:var(--bg-lighter); border:1px solid var(--border); color:var(--text-muted); padding:0.35rem 0.8rem; border-radius:6px; cursor:pointer; font-size:0.8rem; transition:all 0.15s; }
+.token-editor-btns button:hover { border-color:var(--accent); color:var(--accent); }
+.token-editor-btns .btn-reset-img { color:var(--danger); border-color:var(--danger); }
+.token-editor-btns .btn-reset-img:hover { background:rgba(255,42,109,0.15); }
+
+
+
+@keyframes pulse { 0%,100%{opacity:1;} 50%{opacity:0.4;} }
+
+
+/* SIDEBAR NAVIGATION */
+.sidebar-section { transition: all 0.3s ease; }
+.sidebar-section.hidden { display:none !important; }
+.detail-back-btn { background:none; border:none; color:var(--accent); cursor:pointer; font-size:0.85rem; font-family:'Consolas',monospace; padding:0.3rem 0.6rem; border-radius:6px; transition:all 0.15s; margin-bottom:0.5rem; display:flex; align-items:center; gap:0.4rem; }
+.detail-back-btn:hover { background:rgba(0,240,255,0.1); text-shadow:0 0 8px rgba(0,240,255,0.4); }
+.marker-detail, .token-detail { transition: max-height 0.3s ease, padding 0.3s ease; }
+.marker-detail.full, .token-detail.full { max-height:none; flex:1; overflow-y:auto; display:flex; flex-direction:column; }
+
+
+/* === AJOUTS RESPONSIVE === */
+.toolbar {
+  max-height: 40vh;
+  overflow-y: auto;
+  scrollbar-width: thin;
+}
+.toolbar::-webkit-scrollbar { width: 4px; }
+.toolbar::-webkit-scrollbar-track { background: transparent; }
+.toolbar::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
+
+.btn-text { display: inline; }
+
+/* Grid settings : position dynamique gérée par JS, flex-wrap natif */
+.grid-settings {
+  top: auto;
+  flex-wrap: wrap;
+  max-width: 92vw;
+  justify-content: center;
+}
+
+/* Footer repositionné dans le body */
+.app-footer {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 100;
+  background: rgba(5,5,8,0.85);
+  border-top: 1px solid var(--border);
+  border-radius: 8px 8px 0 0;
+  padding: 0.4rem 1rem;
+  font-size: 0.65rem;
+  color: #666;
+  text-align: center;
+  backdrop-filter: blur(4px);
+  pointer-events: none;
+  white-space: nowrap;
+}
+.app-footer p { margin: 0; }
+
+@media (max-width: 768px) {
+  .toolbar {
+    top: 0.4rem;
+    padding: 0.35rem;
+    gap: 0.25rem;
+    border-radius: 10px;
+    max-width: 98vw;
+    max-height: 38vh;
+  }
+  .toolbar-btn {
+    padding: 0.4rem 0.55rem;
+    font-size: 0.78rem;
+    border-radius: 6px;
+  }
+  .toolbar-sep { margin: 0 0.1rem; }
+  .grid-settings {
+    padding: 0.5rem 0.75rem;
+    gap: 0.6rem;
+    border-radius: 8px;
+  }
+  .grid-settings label { font-size: 0.75rem; }
+  .grid-settings input[type="range"] { width: 80px; }
+  .coords-panel {
+    bottom: 0.4rem;
+    right: 0.4rem;
+    padding: 0.3rem 0.6rem;
+    font-size: 0.75rem;
+    border-radius: 6px;
+  }
+  .sidebar { width: 280px; }
+  .sidebar.collapsed { transform: translateX(-280px); }
+  .sidebar-toggle { left: 280px; }
+  .map-container { left: 280px; }
+  .app-footer { display: none; }
+}
+
+@media (max-width: 640px) {
+  .btn-text { display: none; }
+  .toolbar-btn {
+    padding: 0.35rem 0.45rem;
+    font-size: 0.9rem;
+    gap: 0;
+  }
+  .toolbar-btn::before {
+    content: attr(title);
+    position: absolute;
+    top: calc(100% + 4px);
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--bg-lighter);
+    border: 1px solid var(--border);
+    color: var(--text);
+    padding: 0.2rem 0.4rem;
+    border-radius: 4px;
+    font-size: 0.7rem;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.15s;
+    z-index: 2000;
+  }
+  .toolbar-btn:hover::before { opacity: 1; }
+}
+
+@media (max-width: 480px) {
+  .sidebar { width: 260px; }
+  .sidebar.collapsed { transform: translateX(-260px); }
+  .sidebar-toggle { left: 260px; }
+  .map-container { left: 260px; }
+  .toolbar {
+    max-height: 35vh;
+    top: 0.3rem;
+    padding: 0.25rem;
+    gap: 0.2rem;
+  }
+  .toolbar-btn {
+    padding: 0.3rem 0.4rem;
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .sidebar { width: 240px; }
+  .sidebar.collapsed { transform: translateX(-240px); }
+  .sidebar-toggle { left: 240px; }
+  .map-container { left: 240px; }
+}
+
+</style>
+</head>
+<body>
+
+<!-- Upload initial -->
+<div class="upload-overlay" id="uploadOverlay">
+  <h1 id="uploadTitle" style="color:var(--accent); font-size:2rem; text-shadow:0 0 20px rgba(0,240,255,0.4); font-family:var(--font-mono); letter-spacing:0.1em;">◈ CARTE INTERACTIVE // CYBERPUNK ◈</h1>
+  <div class="upload-box" id="uploadBox">
+    <h2>📁 Charger une carte</h2>
+    <p>Glissez-déposez une image ou cliquez pour parcourir</p>
+    <input type="file" id="mapFileInput" accept="image/*">
+  </div>
+  <p style="color:var(--text-muted); font-size:0.85rem;">L'image reste en local, aucun envoi sur serveur</p>
+</div>
+
+<!-- Toolbar -->
+<div class="toolbar" id="toolbar">
+  <button class="toolbar-btn active" data-tool="select" title="Sélectionner (V)"><span class="btn-text">SÉLECTION</span></button>
+  <button class="toolbar-btn" data-tool="add" title="Ajouter un point (A)"><span class="btn-text">AJOUTER</span></button>
+  <button class="toolbar-btn" data-tool="move" title="Déplacer un point (M)"><span class="btn-text">DÉPLACER</span></button>
+  <button class="toolbar-btn" data-tool="delete" title="Supprimer un point (S)"><span class="btn-text">SUPPRIMER</span></button>
+  <button class="toolbar-btn" data-tool="measure" title="Mesurer distance (R)"><span class="btn-text">MESURER</span></button>
+  <button class="toolbar-btn" data-tool="scale" title="Définir l'échelle (E)"><span class="btn-text">ÉCHELLE</span></button>
+  <button class="toolbar-btn" data-tool="token" title="Ajouter un token (T)"><span class="btn-text">TOKEN</span></button>
+  <div class="toolbar-sep"></div>
+  <button class="toolbar-btn" id="btnZoomIn" title="Zoom +">+</button>
+  <button class="toolbar-btn" id="btnZoomOut" title="Zoom −">−</button>
+  <button class="toolbar-btn" id="btnReset" title="Réinitialiser (0)">⌂</button>
+  <div class="toolbar-sep"></div>
+  <button class="toolbar-btn" id="btnToggleGrid" title="Grille (G)">⊞ <span class="btn-text">GRILLE</span></button>
+  <button class="toolbar-btn" id="btnChangeMap" title="Changer de carte"><span class="btn-text">CARTE</span></button>
+  <div class="toolbar-sep"></div>
+  <select id="themeSelect" class="toolbar-btn theme-select" title="Changer le thème visuel">
+    <option value="cybermonde">CYBERMONDE</option>
+    <option value="medieval">MÉDIÉVAL</option>
+    <option value="horreur">HORREUR</option>
+  </select>
+  <div class="toolbar-sep"></div>
+  <button class="toolbar-btn" id="btnSession" title="Session en ligne : inviter des joueurs"><span class="btn-text">SESSION</span></button>
+  <button class="toolbar-btn dnd-only" id="btnInit" title="Initiative : ordre de combat des joueurs et des monstres"><span class="btn-text">INITIATIVE</span></button>
+  <select id="systemSelect" class="toolbar-btn theme-select" title="Système de jeu de cette carte (active les fonctions propres au système)">
+    <option value="generique">SYSTÈME : GÉNÉRIQUE</option>
+    <option value="daggerheart">SYSTÈME : DAGGERHEART</option>
+    <option value="dnd5">SYSTÈME : DONJONS &amp; DRAGONS 5E</option>
+  </select>
+  <div class="toolbar-sep"></div>
+  <button class="toolbar-btn" id="btnSaveImage" title="Extraire PNG (Ctrl+S)">💾 <span class="btn-text">EXPORT</span></button>
+</div>
+
+<!-- Grid settings -->
+<div class="grid-settings" id="gridSettings">
+  <label>Couleur :</label>
+  <input type="color" id="gridColor" value="#d4a853">
+  <label>Opacité :</label>
+  <input type="range" id="gridOpacity" min="5" max="100" value="15">
+  <span id="gridOpacityVal">15%</span>
+  <label>Taille :</label>
+  <input type="range" id="gridSize" min="20" max="500" value="100">
+  <span id="gridSizeVal">100px</span>
+</div>
+
+<!-- Sidebar -->
+<div class="sidebar" id="sidebar">
+  <div class="sidebar-header sidebar-section" id="sidebarHeader">
+    <h2>◈ SIGNAUX</h2>
+    <a href="index.html" class="toolbar-btn" style="font-weight: bold;">Fiche</a>
+    <span id="markerCount" style="color:var(--text-muted); font-size:0.8rem;">0</span>
+  </div>
+  <div class="sidebar-search sidebar-section" id="searchSection">
+    <input type="text" id="searchInput" placeholder="Rechercher une zone...">
+  </div>
+  <div class="sidebar-filters sidebar-section" id="typeFilters"></div>
+  <div class="sidebar-section" id="addTypeSection" style="padding:0 1rem 0.5rem; border-bottom:1px solid var(--border);">
+    <button class="toolbar-btn" id="btnAddType" style="width:100%; justify-content:center; font-size:0.75rem; padding:0.35rem;">+ Nouveau type</button>
+  </div>
+  <div class="sidebar-list sidebar-section" id="markerList"></div>
+
+  <!-- Token section -->
+  <div class="sidebar-section" id="tokenSectionHeader" style="padding:0.5rem 1rem; border-top:1px solid var(--border); border-bottom:1px solid var(--border); display:flex; align-items:center; justify-content:space-between; background:var(--bg-light);">
+    <h3 style="font-size:0.85rem; color:var(--accent-secondary); font-family:'Consolas','Courier New',monospace; margin:0;">👤 TOKENS</h3>
+    <span id="tokenCount" style="color:var(--text-muted); font-size:0.75rem;">0</span>
+  </div>
+  <div class="sidebar-list sidebar-section" id="tokenList" style="max-height:200px; padding:0.5rem;"></div>
+
+  <!-- Detail panel -->
+  <div class="marker-detail" id="markerDetail">
+    <button class="detail-back-btn" id="btnBackFromMarker">← RETOUR À LA LISTE</button>
+    <h3 id="detailTitle">🏙️ Nom de la zone</h3>
+    <div class="marker-detail-coords" id="detailCoords">X: 0 | Y: 0</div>
+    <div class="marker-detail-desc" id="detailDesc">Données...</div>
+    <div style="display:flex; gap:0.5rem; margin-bottom:0.75rem;">
+      <button class="btn-secondary" id="btnEditMarker" style="flex:1; padding:0.4rem; font-size:0.8rem; border-radius:6px; border:1px solid var(--border); background:var(--bg-lighter); color:var(--text); cursor:pointer;">✏️ ÉDITER LE SIGNAL</button>
+    </div>
+    <div class="pnj-section">
+      <h4>👤 Personnages clés
+        <button class="btn-add-pnj" id="btnAddPnj" style="width:auto; padding:0.2rem 0.5rem;">+ Nouveau</button>
+      </h4>
+      <div id="pnjList"></div>
+    </div>
+  </div> 
+
+  <!-- Token detail panel -->
+  <div class="marker-detail" id="tokenDetail">
+    <button class="detail-back-btn" id="btnBackFromToken">← RETOUR À LA LISTE</button>
+    <h3 id="tokenDetailTitle">👤 Token</h3>
+    <div class="marker-detail-coords" id="tokenDetailCoords">X: 0 | Y: 0</div>
+    <div style="display:flex; align-items:center; gap:1rem; margin-bottom:0.75rem;">
+      <div id="tokenDetailPreview" style="width:60px; height:60px; border-radius:50%; border:3px solid var(--border); flex-shrink:0; background-size:cover; background-position:center; box-shadow:var(--glow-cyan);"></div>
+      <div style="flex:1;">
+        <div style="font-size:0.8rem; color:var(--text-muted);">Taille : <span id="tokenDetailSize" style="color:var(--text);">40</span>px</div>
+        <div style="font-size:0.8rem; color:var(--text-muted); margin-top:0.2rem;">Bordure : <span id="tokenDetailBorder" style="display:inline-block; width:14px; height:14px; border-radius:50%; vertical-align:middle; border:1px solid var(--border);"></span></div>
+      </div>
+    </div>
+    <div id="tokenDhSheet" class="dh-only"></div>
+    <div id="tokenDndSheet" class="dnd-only"></div>
+    <div style="display:flex; gap:0.5rem; margin-bottom:0.75rem;">
+      <button class="btn-secondary" id="btnEditToken" style="flex:1; padding:0.4rem; font-size:0.8rem; border-radius:6px; border:1px solid var(--border); background:var(--bg-lighter); color:var(--text); cursor:pointer;">✏️ ÉDITER</button>
+      <button class="btn-secondary" id="btnDuplicateToken" title="Ajouter un autre token identique (numéroté) sur la carte" style="flex:0 0 auto; padding:0.4rem 0.7rem; font-size:0.9rem; font-weight:700; border-radius:6px; border:1px solid var(--accent); background:rgba(0,229,255,0.12); color:var(--accent); cursor:pointer;">➕</button>
+      <button class="btn-danger" id="btnDeleteToken" style="flex:1; padding:0.4rem; font-size:0.8rem; border-radius:6px; border:1px solid var(--danger); background:rgba(255,42,109,0.15); color:var(--danger); cursor:pointer;">🗑️ <span class="btn-text">SUPPRIMER</span></button>
+    </div>
+  </div>
+
+  <div class="sidebar-section" id="labelFontSizeSection" style="padding:0.6rem 1rem; border-top:1px solid var(--border); display:flex; align-items:center; gap:0.5rem;">
+    <label for="labelFontSize" style="font-size:0.75rem; color:var(--text-muted); white-space:nowrap;" title="Ajuste la taille du texte des points d'intérêt, des tokens et de l'outil mesure">Taille texte</label>
+    <input type="range" id="labelFontSize" min="10" max="24" step="1" value="12" style="flex:1;">
+    <span id="labelFontSizeVal" style="font-size:0.75rem; color:var(--accent); min-width:34px; text-align:right;">12px</span>
+  </div>
+  <div class="sidebar-section" id="markerIconSizeSection" style="padding:0.6rem 1rem; border-top:1px solid var(--border); display:flex; align-items:center; gap:0.5rem;">
+    <label for="markerIconSize" style="font-size:0.75rem; color:var(--text-muted); white-space:nowrap;" title="Ajuste la taille des icônes (logos) des signaux sur la carte">Taille signaux</label>
+    <input type="range" id="markerIconSize" min="16" max="64" step="2" value="24" style="flex:1;">
+    <span id="markerIconSizeVal" style="font-size:0.75rem; color:var(--accent); min-width:34px; text-align:right;">24px</span>
+  </div>
+
+  <div class="sidebar-footer sidebar-section" id="sidebarFooter" style="flex-direction:column; gap:0.4rem;">
+    <div style="display:flex; gap:0.4rem; width:100%;">
+      <button class="btn-export" id="btnExportFull" title="Export complet : points, tokens, grille, échelle, types perso...">💾 TOUT</button>
+      <button id="btnExportTokens" title="Exporter uniquement les tokens (ex: tokens joueurs)">💾 TOKENS</button>
+      <button id="btnExportMarkers" title="Exporter uniquement les points d'intérêt">💾 POINTS</button>
+    </div>
+    <div style="display:flex; gap:0.4rem; width:100%;">
+      <button id="btnImport">📂 IMPORTER UN JSON</button>
+      <input type="file" id="importFile" accept=".json" style="display:none;">
+    </div>
+  </div>
+</div>
+<button class="sidebar-toggle" id="sidebarToggle">◀</button>
+
+<!-- Map area -->
+<div class="map-container" id="mapContainer">
+  <div class="map-wrapper" id="mapWrapper">
+    <img class="map-image" id="mapImage" src="" alt="Carte">
+    <canvas class="grid-overlay" id="gridCanvas"></canvas>
+  </div>
+</div>
+
+<!-- Coords -->
+<div class="coords-panel" id="coordsPanel">
+  <span>X:</span> <span id="coordX">0</span> &nbsp;&nbsp;
+  <span>Y:</span> <span id="coordY">0</span>
+</div>
+
+<!-- Modal Marker -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal" id="modal">
+    <h3 id="modalTitle">Nouveau signal</h3>
+    <div class="form-group">
+      <label>Nom</label>
+      <input type="text" id="modalName" placeholder="Nom de la zone">
+    </div>
+    <div class="form-group">
+      <label>Type</label>
+      <select id="modalType"></select>
+    </div>
+    <div class="form-group">
+      <label>Couleur du signal</label>
+      <div class="color-picker-row">
+        <input type="color" id="modalColor" value="#d4a853">
+        <span id="modalColorHex">#d4a853</span>
+      </div>
+    </div>
+    <div class="form-group">
+      <label>Description</label>
+      <textarea id="modalDesc" placeholder="Données sur la zone..."></textarea>
+    </div>
+    <div class="modal-actions">
+      <button class="btn-secondary" id="modalCancel">Annuler</button>
+      <button class="btn-danger" id="modalDelete" style="display:none;">Supprimer</button>
+      <button class="btn-primary" id="modalSave">Enregistrer</button>
+    </div>
+  </div>
+</div>
+
+<!-- Modal PNJ -->
+<div class="modal-overlay" id="pnjModalOverlay">
+  <div class="modal" id="pnjModal">
+    <h3 id="pnjModalTitle">Nouveau personnage</h3>
+    <div class="form-group">
+      <label>Nom</label>
+      <input type="text" id="pnjName" placeholder="Nom du personnage">
+    </div>
+    <div class="form-group">
+      <label>Fonction / Gang / Corp</label>
+      <input type="text" id="pnjRole" placeholder="Ex: Fixer, Decker, Rigger, Soldat Arasaka...">
+    </div>
+    <div class="form-group">
+      <label>Notes</label>
+      <textarea id="pnjNotes" placeholder="Cyberware, affiliations, objectifs..."></textarea>
+    </div>
+    <div class="modal-actions">
+      <button class="btn-secondary" id="pnjCancel">Annuler</button>
+      <button class="btn-danger" id="pnjDelete" style="display:none;">Supprimer</button>
+      <button class="btn-primary" id="pnjSave">Enregistrer</button>
+    </div>
+  </div>
+</div>
+
+<!-- Modal Token -->
+<div class="modal-overlay" id="tokenModalOverlay">
+  <div class="modal" id="tokenModal" style="max-width:520px;">
+    <h3 id="tokenModalTitle">Nouveau token</h3>
+    <div class="form-group">
+      <label>Nom</label>
+      <input type="text" id="tokenModalName" placeholder="Nom du personnage">
+    </div>
+    <div style="display:flex; gap:1rem; flex-wrap:wrap;">
+      <div style="flex:1; min-width:200px;">
+    
+        <div class="form-group">
+          <label>Couleur de bordure</label>
+          <div class="color-picker-row">
+            <input type="color" id="tokenModalBorderColor" value="#00f0ff">
+            <span id="tokenModalBorderHex">#00f0ff</span>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Couleur de remplissage (si pas d'image)</label>
+          <div class="color-picker-row">
+            <input type="color" id="tokenModalFillColor" value="#00f0ff">
+            <span id="tokenModalFillHex">#00f0ff</span>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Taille</label>
+          <input type="range" id="tokenModalSize" min="20" max="200" value="40">
+          <span id="tokenModalSizeVal" style="font-size:0.8rem; color:var(--accent);">40px</span>
+        </div>
+      </div>
+      <div style="flex:1; min-width:200px;">
+        <div class="form-group">
+          <label>Image du token</label>
+          <input type="file" id="tokenModalImage" accept="image/*" style="margin-bottom:0.5rem;">
+          <div class="token-editor-wrap" id="tokenEditorWrap" style="display:none;">
+            <div class="token-editor-canvas-wrap" id="tokenEditorCanvasWrap">
+              <canvas id="tokenEditorCanvas" width="240" height="240"></canvas>
+            </div>
+            <div class="token-editor-preview-label">Aperçu · Cliquez-glissez pour déplacer</div>
+            <div class="token-editor-controls">
+              <button id="tokenEditorZoomOut" title="Dézoomer">−</button>
+              <input type="range" id="tokenEditorZoom" min="0.1" max="5" step="0.05" value="1">
+              <button id="tokenEditorZoomIn" title="Zoomer">+</button>
+              <span id="tokenEditorZoomVal">100%</span>
+            </div>
+            <div class="token-editor-btns">
+              <button id="tokenEditorReset">↺ Centrer</button>
+              <button class="btn-reset-img" id="tokenEditorRemoveImg">✕ Retirer l'image</button>
+            </div>
+          </div>
+          <div id="tokenEditorNoImage" style="text-align:center; padding:1.5rem; color:var(--text-muted); font-size:0.8rem; border:1px dashed var(--border); border-radius:8px; margin-top:0.3rem;">
+            Aucune image<br><span style="font-size:0.7rem;">La couleur de remplissage sera utilisée</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="form-group">
+      <label style="display:flex; align-items:center; gap:0.5rem; cursor:pointer;"><input type="checkbox" id="tokenModalCache"> Caché aux joueurs (session en ligne)</label>
+    </div>
+    <div class="form-group dh-only" id="tokenDhGroup">
+      <label>Fiche Daggerheart</label>
+      <div class="dh-current" id="tokenDhCurrent">Aucune fiche liée</div>
+      <div class="dh-src-row">
+        <button type="button" class="dh-btn" id="dhBtnMonstre">Monstre du Compendium</button>
+        <button type="button" class="dh-btn" id="dhBtnFiche">Fiche de personnage active</button>
+        <button type="button" class="dh-btn" id="dhBtnFichier">Fichier de fiche...</button>
+        <button type="button" class="dh-btn" id="dhBtnRetirer">Retirer la fiche</button>
+      </div>
+      <input type="file" id="dhFicheFile" accept=".json,application/json" style="display:none;">
+      <div id="dhMonstrePicker" style="display:none;">
+        <input type="text" id="dhMonstreSearch" placeholder="Rechercher un monstre...">
+        <select id="dhMonstreSelect" size="7"></select>
+      </div>
+      <div class="dh-note" id="dhNote"></div>
+    </div>
+    <div class="form-group dnd-only" id="tokenDndGroup">
+      <label>Fiche D&amp;D 5e</label>
+      <div class="dh-current" id="tokenDndCurrent">Aucune fiche liée</div>
+      <div class="dh-src-row">
+        <button type="button" class="dh-btn" id="dndBtnMonstre">Monstre du Compendium</button>
+        <button type="button" class="dh-btn" id="dndBtnFiche">Fiche de personnage active</button>
+        <button type="button" class="dh-btn" id="dndBtnFichier">Fichier de fiche...</button>
+        <button type="button" class="dh-btn" id="dndBtnRetirer">Retirer la fiche</button>
+      </div>
+      <input type="file" id="dndFicheFile" accept=".json,application/json" style="display:none;">
+      <div id="dndMonstrePicker" style="display:none;">
+        <input type="text" id="dndMonstreSearch" placeholder="Rechercher un monstre...">
+        <select id="dndMonstreSelect" size="7"></select>
+      </div>
+      <div class="dh-note" id="dndNote"></div>
+    </div>
+    <div class="modal-actions">
+      <button class="btn-secondary" id="tokenModalCancel">Annuler</button>
+      <button class="btn-danger" id="tokenModalDelete" style="display:none;">Supprimer</button>
+      <button class="btn-primary" id="tokenModalSave">Enregistrer</button>
+    </div>
+  </div>
+</div>
+
+<!-- Initiative (visible par tous) -->
+<div class="init-panel" id="initPanel">
+  <div class="init-head"><b>INITIATIVE</b><span id="initRound">Aucun combat</span><button type="button" class="init-x" data-i="fermer" title="Fermer">&times;</button></div>
+  <div id="initList"></div>
+  <div class="init-mj" id="initMJ">
+    <div class="init-btns"><button type="button" class="dh-btn" data-i="lancer-pj">Joueurs</button><button type="button" class="dh-btn" data-i="lancer-mon">Monstres</button><button type="button" class="dh-btn" data-i="lancer-tous">Tous</button></div>
+    <div class="init-btns"><select id="initAjoutSel"></select><button type="button" class="dh-btn" data-i="ajout">Ajouter</button></div>
+    <div class="init-btns"><button type="button" class="dh-btn" id="initBtnDebut" data-i="debut">Commencer</button><button type="button" class="dh-btn" data-i="suivant">Tour suivant</button><button type="button" class="dh-btn" data-i="fin">Fin</button></div>
+  </div>
+</div>
+
+<!-- Modal Custom Type -->
+<div class="modal-overlay" id="typeModalOverlay">
+  <div class="modal" id="typeModal">
+    <h3>◈ Nouveau type de signal</h3>
+    <div class="form-group">
+      <label>Nom du type</label>
+      <input type="text" id="typeModalName" placeholder="Ex: Clinique, Marché noir, Bunker...">
+    </div>
+    <div class="form-group">
+      <label>Icône (emoji)</label>
+      <input type="text" id="typeModalIcon" placeholder="🏥" maxlength="4" style="font-size:1.2rem; width:60px; text-align:center;">
+      <span style="font-size:0.75rem; color:var(--text-muted);">Collez un emoji ou choisissez ci-dessous</span>
+      <div id="typeModalIconPresets" style="display:flex; flex-wrap:wrap; gap:0.3rem; margin-top:0.5rem;"></div>
+    </div>
+    <div class="form-group">
+      <label>Couleur du signal</label>
+      <div class="color-picker-row">
+        <input type="color" id="typeModalColor" value="#ff7b00">
+        <span id="typeModalColorHex">#ff7b00</span>
+      </div>
+    </div>
+    <div class="modal-actions">
+      <button class="btn-secondary" id="typeModalCancel">Annuler</button>
+      <button class="btn-primary" id="typeModalSave">Créer</button>
+    </div>
+  </div>
+</div>
+
+<!-- Modal Échelle -->
+<div class="modal-overlay" id="scaleModalOverlay">
+  <div class="modal" id="scaleModal">
+    <h3>Définir l'échelle</h3>
+    <p style="color:var(--text-muted); font-size:0.85rem; margin-bottom:1rem;">
+      Cliquez sur <strong>2 points</strong> de la carte correspondant à une distance connue, puis renseignez la valeur.
+    </p>
+    <div class="form-group">
+      <label>Distance mesurée sur la carte</label>
+      <input type="text" id="scalePxDist" readonly placeholder="Cliquez 2 points sur la carte..." style="font-family:monospace; color:var(--accent);">
+    </div>
+    <div class="form-group">
+      <label>Distance réelle</label>
+      <div style="display:flex; gap:0.5rem;">
+        <input type="number" id="scaleRealDist" placeholder="500" min="0.01" step="any" style="flex:1;">
+        <select id="scaleUnit" style="width:100px;">
+          <option value="m">mètres</option>
+          <option value="km">kilomètres</option>
+          <option value="ft">pieds</option>
+          <option value="mi">miles</option>
+          <option value="u">unités</option>
+        </select>
+      </div>
+    </div>
+    <div class="form-group">
+      <label>Taille d'une case de grille</label>
+      <div style="display:flex; gap:0.5rem; align-items:center;">
+        <input type="number" id="scaleGridSize" placeholder="100" min="1" step="any" style="flex:1;">
+        <span id="scaleGridUnitLabel" style="color:var(--text-muted); font-size:0.85rem; min-width:60px;">m</span>
+      </div>
+      <span style="font-size:0.75rem; color:var(--text-muted);">Laisser vide pour garder la taille actuelle en pixels</span>
+    </div>
+    <div class="modal-actions">
+      <button class="btn-secondary" id="scaleModalCancel">Annuler</button>
+      <button class="btn-danger" id="scaleModalReset">Réinitialiser</button>
+      <button class="btn-primary" id="scaleModalSave">Appliquer</button>
+    </div>
+  </div>
+</div>
+
+<!-- Modal Change Map -->
+<div class="modal-overlay" id="mapModalOverlay">
+  <div class="modal" id="mapModal">
+    <h3>Changer de carte de fond</h3>
+    <p style="color:var(--text-muted); font-size:0.85rem; margin-bottom:1rem;">Cela remplacera la carte actuelle. Les marqueurs seront conservés.</p>
+    <div class="upload-box" id="changeMapBox" style="padding:1.5rem 2rem; margin-bottom:1rem;">
+      <p>📁 Cliquez ou glissez une nouvelle image ici</p>
+      <input type="file" id="changeMapFile" accept="image/*">
+    </div>
+    <div class="modal-actions">
+      <button class="btn-secondary" id="mapModalCancel">Annuler</button>
+    </div>
+  </div>
+</div>
+
+<script src="assets/JS/acces.js"></script>
+<script>window.MODE_JOUEUR = /[?&]session=/.test(location.search); if(window.MODE_JOUEUR) document.body.classList.add('mode-joueur');</script>
+<script>
+// ==================== CONFIG ====================
+const BASE_TYPE_COLORS = {
+  ville:'#00f0ff', village:'#05ffa1', donjon:'#ff2a6d', temple:'#bd00ff',
+  auberge:'#f0e800', forteresse:'#8b949e', nature:'#2ea043', autre:'#ff7b00'
+};
+const BASE_TYPE_ICONS = {
+  ville:'🏙️', village:'🏘️', donjon:'🏭', temple:'💾',
+  auberge:'🍸', forteresse:'🏢', nature:'☢️', autre:'📍'
+};
+const BASE_TYPE_LABELS = {
+  ville:'Mégapole', village:'Quartier', donjon:'Complexe industriel', temple:'Data Center',
+  auberge:'Bar/Club', forteresse:'QG Corporate', nature:'Zone sauvage', autre:'Point d\'intérêt'
+};
+
+// Types personnalisés (mutables)
+let TYPE_COLORS = { ...BASE_TYPE_COLORS };
+let TYPE_ICONS  = { ...BASE_TYPE_ICONS };
+let TYPE_LABELS = { ...BASE_TYPE_LABELS };
+
+// Palette d'emoji suggérés à la création d'un type (clic pour insérer, collage toujours possible)
+// Palette d'emoji suggérés à la création d'un type, regroupée par univers (clic pour insérer, collage toujours possible)
+const ICON_PRESET_GROUPS = {
+  'Cyberpunk': ['🏙️','🏘️','🏭','💾','🍸','🏢','☢️','🏥','🔫','🚔','🚨','🛰️','📡','🏦','🎰','🕶️','⚡','🌆','🔧','🧪','📍'],
+  'Médiéval':  ['🏰','👑','⚔️','🛡️','🐉','🏹','🪓','🧙','📜','🐴','⛪','🗡️','💰','🪙','💎','🌲','⛰️','🍺','🏯','🗝️'],
+  'Horreur':   ['💀','👻','🩸','🕷️','🦇','⚰️','🪦','🌙','🎃','🧟','🕯️','😈','🐺','🌫️','🔪','🩹','👁️','🚪','🏚️']
+};
+const ICON_PRESETS = Object.values(ICON_PRESET_GROUPS).flat();
+function renderIconPresets(){
+  const c = $('typeModalIconPresets');
+  if(!c) return;
+  c.innerHTML = '';
+  Object.entries(ICON_PRESET_GROUPS).forEach(([groupName, icons])=>{
+    const groupLabel = document.createElement('div');
+    groupLabel.textContent = groupName;
+    groupLabel.style.cssText = 'width:100%; font-size:0.7rem; color:var(--text-muted); margin-top:0.3rem; letter-spacing:0.05em; text-transform:uppercase;';
+    c.appendChild(groupLabel);
+    icons.forEach(ic=>{
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = ic;
+      b.title = 'Utiliser cet emoji';
+      b.style.cssText = 'font-size:1.05rem; padding:0.2rem 0.4rem; border-radius:6px; border:1px solid var(--border); background:var(--bg-lighter); cursor:pointer;';
+      b.addEventListener('mouseenter', ()=>{ b.style.borderColor='var(--accent)'; });
+      b.addEventListener('mouseleave', ()=>{ b.style.borderColor='var(--border)'; });
+      b.addEventListener('click', ()=>{ $('typeModalIcon').value = ic; });
+      c.appendChild(b);
+    });
+  });
+}
+
+function getAllTypes() { return Object.keys(TYPE_COLORS); }
+function isBaseType(t) { return BASE_TYPE_COLORS.hasOwnProperty(t); }
+
+// ==================== STATE ====================
+const state = {
+  zoom:1, panX:0, panY:0, markers:[], tool:'select',
+  dragging:false, dragStart:{x:0,y:0},
+  labelFontSize:12,
+  markerIconSize:24,
+  theme:'cybermonde',
+  systeme:'generique',
+  mapWidth:0, mapHeight:0,
+  selectedMarkerId:null, movingMarkerId:null,
+  measureStart:null, measureEnd:null,
+  showGrid:false, sidebarCollapsed:false,
+  activeFilters:new Set(['ville','village','donjon','temple','auberge','forteresse','nature','autre']),
+  gridColor:'#d4a853', gridOpacity:0.15, gridSize:100,
+  editingPnjId:null,
+  customTypes:{},  // { id: {name, icon, color} }
+  removedBaseTypes:[],  // ids de types de base retirés par l'utilisateur
+  scale:{ pixelsPerUnit:null, unitName:'m', points:[] },
+  tokens:[], selectedTokenId:null, draggingTokenId:null
+};
+
+// ==================== DOM ====================
+const $ = id => document.getElementById(id);
+const mapContainer = $('mapContainer'), mapWrapper = $('mapWrapper');
+const mapImage = $('mapImage'), gridCanvas = $('gridCanvas');
+const modalOverlay = $('modalOverlay');
+const pnjModalOverlay = $('pnjModalOverlay'), mapModalOverlay = $('mapModalOverlay');
+const uploadOverlay = $('uploadOverlay'), markerDetail = $('markerDetail');
+
+// ==================== UTILS ====================
+function screenToMap(sx, sy) {
+  const rect = mapContainer.getBoundingClientRect();
+  return { x:(sx-rect.left-state.panX)/state.zoom, y:(sy-rect.top-state.panY)/state.zoom };
+}
+function clamp(v,mn,mx){ return Math.max(mn,Math.min(mx,v)); }
+
+// ==================== THÈMES ====================
+const THEMES = {
+  cybermonde: { title:'CARTE INTERACTIVE // CYBERPUNK' },
+  medieval:   { title:'CARTE INTERACTIVE // ROYAUME' },
+  horreur:    { title:'CARTE INTERACTIVE // CAUCHEMAR' }
+};
+function applyTheme(themeId, persist=true){
+  if(!THEMES[themeId]) themeId = 'cybermonde';
+  state.theme = themeId;
+  if(themeId==='cybermonde') document.documentElement.removeAttribute('data-theme');
+  else document.documentElement.setAttribute('data-theme', themeId);
+  const titleEl = $('uploadTitle');
+  if(titleEl) titleEl.textContent = THEMES[themeId].title;
+  const select = $('themeSelect');
+  if(select) select.value = themeId;
+  if(persist) localStorage.setItem('cyber_map_theme', themeId);
+}
+function genId(){ return 'm_'+Date.now()+'_'+Math.random().toString(36).slice(2,7); }
+function genPnjId(){ return 'p_'+Date.now()+'_'+Math.random().toString(36).slice(2,5); }
+
+// ==================== TRANSFORM ====================
+function updateTransform(){
+  mapWrapper.style.transform = `translate(${state.panX}px,${state.panY}px) scale(${state.zoom})`;
+  drawGrid();
+}
+function zoomTo(newZoom,cx,cy){
+  const rect = mapContainer.getBoundingClientRect();
+  const scx = cx!==undefined?cx-rect.left:rect.width/2;
+  const scy = cy!==undefined?cy-rect.top:rect.height/2;
+  const mp = screenToMap(cx!==undefined?cx:rect.left+scx, cy!==undefined?cy:rect.top+scy);
+  state.zoom = clamp(newZoom,0.1,10);
+  state.panX = scx - mp.x*state.zoom;
+  state.panY = scy - mp.y*state.zoom;
+  updateTransform();
+}
+function resetView(){
+  const rect = mapContainer.getBoundingClientRect();
+  state.zoom = Math.min(rect.width/state.mapWidth, rect.height/state.mapHeight, 1);
+  state.panX = (rect.width - state.mapWidth*state.zoom)/2;
+  state.panY = (rect.height - state.mapHeight*state.zoom)/2;
+  updateTransform();
+}
+function centerOnMarker(m){
+  const rect = mapContainer.getBoundingClientRect();
+  state.zoom = clamp(state.zoom,0.5,3);
+  state.panX = rect.width/2 - m.x*state.zoom;
+  state.panY = rect.height/2 - m.y*state.zoom;
+  updateTransform();
+}
+function expandSidebar(){
+  const sidebar = $('sidebar');
+  // S'assurer qu'on n'est pas collapsed
+  sidebar.classList.remove('collapsed');
+  state.sidebarCollapsed = false;
+  const w = window.innerWidth <= 768 ? 280 : 340;
+  mapContainer.style.left = w + 'px';
+  $('sidebarToggle').style.left = w + 'px';
+  $('sidebarToggle').textContent = '◀';
+  // Si aucun détail ouvert, réafficher les listes
+  if(!$('markerDetail').classList.contains('open') && !$('tokenDetail').classList.contains('open')){
+    document.querySelectorAll('.sidebar-section').forEach(el=>el.classList.remove('hidden'));
+  }
+}
+
+// ==================== GRID ====================
+function drawGrid(){
+  if(!state.showGrid || !state.mapWidth){ gridCanvas.style.display='none'; return; }
+  gridCanvas.style.display='block';
+  const ctx = gridCanvas.getContext('2d');
+  const w=state.mapWidth, h=state.mapHeight;
+  gridCanvas.width=w; gridCanvas.height=h;
+  ctx.clearRect(0,0,w,h);
+  ctx.strokeStyle = state.gridColor;
+  ctx.globalAlpha = state.gridOpacity;
+  ctx.lineWidth = 1;
+  const step = state.gridSize;
+  ctx.beginPath();
+  for(let x=0;x<=w;x+=step){ ctx.moveTo(x,0); ctx.lineTo(x,h); }
+  for(let y=0;y<=h;y+=step){ ctx.moveTo(0,y); ctx.lineTo(w,y); }
+  ctx.stroke();
+  ctx.globalAlpha = 1;
+}
+
+// ==================== MARKERS ====================
+function createMarkerEl(m){
+  const el = document.createElement('div');
+  el.className = 'marker';
+  el.dataset.id = m.id;
+  el.style.left = m.x+'px'; el.style.top = m.y+'px';
+  const pin = document.createElement('div');
+  pin.className = 'marker-pin';
+  pin.style.background = m.color || TYPE_COLORS[m.type] || TYPE_COLORS.autre;
+  const pinIcon = document.createElement('span');
+  pinIcon.className = 'marker-pin-icon';
+  pinIcon.textContent = TYPE_ICONS[m.type] || '📍';
+  pin.appendChild(pinIcon);
+  el.appendChild(pin);
+  const label = document.createElement('div');
+  label.className = 'marker-label';
+  label.textContent = m.name;
+  el.appendChild(label);
+  el.addEventListener('mousedown', e => onMarkerMouseDown(e,m));
+  return el;
+}
+function renderMarkers(){
+  mapWrapper.querySelectorAll('.marker').forEach(el=>el.remove());
+  mapWrapper.querySelectorAll('.measure-line,.measure-label').forEach(el=>el.remove());
+  state.markers.forEach(m=>{
+    if(!state.activeFilters.has(m.type)) return;
+    const el = createMarkerEl(m);
+    if(m.id===state.selectedMarkerId) el.classList.add('selected');
+    mapWrapper.appendChild(el);
+  });
+  if(state.measureStart && state.measureEnd) drawMeasureLine();
+  renderTokens();
+}
+function drawMeasureLine(){
+  const x1=state.measureStart.x,y1=state.measureStart.y;
+  const x2=state.measureEnd.x,y2=state.measureEnd.y;
+  const dx=x2-x1, dy=y2-y1, distPx=Math.sqrt(dx*dx+dy*dy);
+  const angle = Math.atan2(dy,dx)*180/Math.PI;
+  const line=document.createElement('div');
+  line.className='measure-line';
+  line.style.left=x1+'px'; line.style.top=y1+'px';
+  line.style.width=distPx+'px'; line.style.transform=`rotate(${angle}deg)`;
+  mapWrapper.appendChild(line);
+  const lbl=document.createElement('div');
+  lbl.className='measure-label';
+  let labelText;
+  if(state.scale.pixelsPerUnit && state.scale.pixelsPerUnit > 0){
+    const realDist = distPx / state.scale.pixelsPerUnit;
+    labelText = formatDistance(realDist);
+  } else {
+    labelText = Math.round(distPx)+' px';
+  }
+  lbl.textContent = labelText;
+  lbl.style.left=((x1+x2)/2)+'px'; lbl.style.top=((y1+y2)/2-15)+'px';
+  mapWrapper.appendChild(lbl);
+}
+function formatDistance(val){
+  const u = state.scale.unitName || 'm';
+  if(val >= 1000 && u === 'm') return (val/1000).toFixed(2)+' km';
+  if(val >= 1000 && u === 'ft') return (val/5280).toFixed(2)+' mi';
+  if(val < 1) return val.toFixed(2)+' '+u;
+  if(val < 10) return val.toFixed(1)+' '+u;
+  return Math.round(val)+' '+u;
+}
+function formatGridSize(){
+  if(state.scale.pixelsPerUnit && state.scale.pixelsPerUnit > 0){
+    const real = state.gridSize / state.scale.pixelsPerUnit;
+    return formatDistance(real);
+  }
+  return Math.round(state.gridSize)+'px';
+}
+
+// ==================== MODAL MARKER ====================
+function openMarkerModal(isEdit, marker){
+  if(isEdit && marker){
+    state.editingMarkerId = marker.id;
+    state.tempMarkerPos = null;
+    $('modalTitle').textContent = 'Modifier le marqueur';
+    $('modalName').value = marker.name;
+    $('modalType').value = marker.type;
+    $('modalColor').value = marker.color || TYPE_COLORS[marker.type];
+    $('modalColorHex').textContent = marker.color || TYPE_COLORS[marker.type];
+    $('modalDesc').value = marker.description || '';
+    $('modalDelete').style.display = 'block';
+  } else {
+    state.editingMarkerId = null;
+    state.tempMarkerPos = marker;
+    $('modalTitle').textContent = 'Ajouter un marqueur';
+    $('modalName').value = '';
+    $('modalType').value = 'ville';
+    $('modalColor').value = TYPE_COLORS.ville;
+    $('modalColorHex').textContent = TYPE_COLORS.ville;
+    $('modalDesc').value = '';
+    $('modalDelete').style.display = 'none';
+  }
+  modalOverlay.classList.add('show');
+  $('modalName').focus();
+}
+function saveMarker(){
+  const name = $('modalName').value.trim();
+  if(!name){ $('modalName').focus(); return; }
+  const type = $('modalType').value;
+  const color = $('modalColor').value;
+  const desc = $('modalDesc').value.trim();
+  if(state.editingMarkerId){
+    const m = state.markers.find(m=>m.id===state.editingMarkerId);
+    if(m){ m.name=name; m.type=type; m.color=color; m.description=desc; }
+    state.editingMarkerId = null;
+  } else if(state.tempMarkerPos){
+    state.markers.push({
+      id:genId(), name, type, color,
+      x:state.tempMarkerPos.x, y:state.tempMarkerPos.y,
+      description:desc, pnjs:[]
+    });
+    state.tempMarkerPos = null;
+  }
+  modalOverlay.classList.remove('show');
+  renderMarkers(); renderSidebar();
+  if(state.selectedMarkerId) showMarkerDetail(state.selectedMarkerId);
+  saveToStorage();
+}
+function deleteMarker(){
+  if(state.editingMarkerId){
+    state.markers = state.markers.filter(m=>m.id!==state.editingMarkerId);
+    if(state.selectedMarkerId===state.editingMarkerId){ state.selectedMarkerId=null; hideMarkerDetail(); }
+    state.editingMarkerId = null;
+    modalOverlay.classList.remove('show');
+    renderMarkers(); renderSidebar(); saveToStorage();
+  }
+}
+
+// ==================== DETAIL PANEL ====================
+function showMarkerDetail(mid){
+  const m = state.markers.find(m=>m.id===mid);
+  if(!m){ hideMarkerDetail(); return; }
+  // Cacher explicitement l'autre panneau de détail
+  $('tokenDetail').classList.remove('open','full');
+  $('tokenDetail').style.display = 'none';
+  // Cacher les sections de liste
+  document.querySelectorAll('.sidebar-section').forEach(el=>el.classList.add('hidden'));
+  $('markerDetail').style.display = '';
+  $('markerDetail').classList.add('open','full');
+  $('detailTitle').innerHTML = (TYPE_ICONS[m.type]||'📌')+' '+m.name;
+  $('detailCoords').textContent = `X: ${Math.round(m.x)} | Y: ${Math.round(m.y)}`;
+  $('detailDesc').innerHTML = (m.description || 'Aucune donnée').replace(/\n/g, '<br>');
+  renderPnjList(m);
+  document.querySelectorAll('.marker-item').forEach(el=>el.classList.remove('selected'));
+  const el = document.querySelector(`.marker-item[data-id="${mid}"]`);
+  if(el) el.classList.add('selected');
+}
+function hideMarkerDetail(){
+  $('markerDetail').classList.remove('open','full');
+  document.querySelectorAll('.sidebar-section').forEach(el=>el.classList.remove('hidden'));
+  document.querySelectorAll('.marker-item').forEach(el=>el.classList.remove('selected'));
+}
+function renderPnjList(m){
+  const list = $('pnjList');
+  list.innerHTML = '';
+  const pnjs = m.pnjs || [];
+  if(pnjs.length===0){
+    list.innerHTML = '<p style="color:var(--text-muted); font-size:0.8rem; padding:0.3rem 0;">Aucun contact enregistré</p>';
+    return;
+  }
+  pnjs.forEach(pnj=>{
+    const item = document.createElement('div');
+    item.className = 'pnj-item';
+    item.dataset.pnjId = pnj.id;
+    item.innerHTML = `
+      <div class="pnj-item-header">
+        <div class="pnj-item-name">${pnj.name}</div>
+        <div class="pnj-item-role">${pnj.role||'—'}</div>
+        <button class="pnj-item-delete" title="Supprimer">×</button>
+      </div>
+      ${pnj.notes ? `<div class="pnj-item-notes">${pnj.notes.replace(/\n/g, '<br>')}</div>` : ''}
+    `;
+    // Clic sur l'item = éditer le PNJ
+    item.addEventListener('click', e => {
+      if(e.target.classList.contains('pnj-item-delete')) return;
+      openPnjModal(true, pnj);
+    });
+    item.querySelector('.pnj-item-delete').addEventListener('click', e => {
+      e.stopPropagation();
+      deletePnj(m.id, pnj.id);
+    });
+    list.appendChild(item);
+  });
+}
+
+// ==================== PNJ MODAL ====================
+function openPnjModal(isEdit, pnj){
+  const marker = state.markers.find(m=>m.id===state.selectedMarkerId);
+  if(!marker) return;
+  if(isEdit && pnj){
+    state.editingPnjId = pnj.id;
+    $('pnjModalTitle').textContent = 'Modifier le PNJ';
+    $('pnjName').value = pnj.name;
+    $('pnjRole').value = pnj.role || '';
+    $('pnjNotes').value = pnj.notes || '';
+    $('pnjDelete').style.display = 'block';
+  } else {
+    state.editingPnjId = null;
+    $('pnjModalTitle').textContent = 'Ajouter un PNJ';
+    $('pnjName').value = '';
+    $('pnjRole').value = '';
+    $('pnjNotes').value = '';
+    $('pnjDelete').style.display = 'none';
+  }
+  pnjModalOverlay.classList.add('show');
+  $('pnjName').focus();
+}
+function savePnj(){
+  const name = $('pnjName').value.trim();
+  if(!name){ $('pnjName').focus(); return; }
+  const marker = state.markers.find(m=>m.id===state.selectedMarkerId);
+  if(!marker) return;
+  if(!marker.pnjs) marker.pnjs = [];
+  if(state.editingPnjId){
+    const pnj = marker.pnjs.find(p=>p.id===state.editingPnjId);
+    if(pnj){ pnj.name=name; pnj.role=$('pnjRole').value.trim(); pnj.notes=$('pnjNotes').value.trim(); }
+    state.editingPnjId = null;
+  } else {
+    marker.pnjs.push({ id:genPnjId(), name, role:$('pnjRole').value.trim(), notes:$('pnjNotes').value.trim() });
+  }
+  pnjModalOverlay.classList.remove('show');
+  showMarkerDetail(state.selectedMarkerId);
+  renderSidebar(); saveToStorage();
+}
+function deletePnj(mid, pid){
+  const marker = state.markers.find(m=>m.id===mid);
+  if(marker && marker.pnjs){
+    marker.pnjs = marker.pnjs.filter(p=>p.id!==pid);
+    showMarkerDetail(mid); saveToStorage();
+  }
+}
+function deletePnjFromModal(){
+  if(state.editingPnjId && state.selectedMarkerId){
+    deletePnj(state.selectedMarkerId, state.editingPnjId);
+    state.editingPnjId = null;
+    pnjModalOverlay.classList.remove('show');
+  }
+}
+
+// ==================== TOKENS ====================
+function genTokenId(){ return 't_'+Date.now()+'_'+Math.random().toString(36).slice(2,5); }
+
+// Extrait le nom de base d'un token en retirant un éventuel suffixe " #N"
+function tokenBaseName(name){
+  const m = name.match(/^(.*?)\s*#(\d+)$/);
+  return m ? m[1].trim() : name.trim();
+}
+// Trouve le prochain numéro libre pour un nom de base donné (#1, #2, #3...)
+function nextTokenNumber(baseName){
+  let max = 0;
+  state.tokens.forEach(t=>{
+    const m = t.name.match(/^(.*?)\s*#(\d+)$/);
+    if(m && tokenBaseName(t.name)===baseName){
+      max = Math.max(max, parseInt(m[2],10));
+    }
+  });
+  return max+1;
+}
+// Duplique un token existant : même apparence, nom numéroté, légèrement décalé sur la carte
+function duplicateToken(tokenId){
+  const src = state.tokens.find(t=>t.id===tokenId);
+  if(!src) return;
+  const base = tokenBaseName(src.name);
+  const n = nextTokenNumber(base);
+  const offset = Math.max(20, Math.round((src.size||40)*0.5));
+  const clone = {
+    ...src,
+    id: genTokenId(),
+    name: base+' #'+n,
+    x: clamp(src.x+offset, 0, state.mapWidth||src.x+offset),
+    y: clamp(src.y+offset, 0, state.mapHeight||src.y+offset)
+  };
+  if(clone.dh) clone.dh = dhNouvellesCases(clone.dh);
+  if(clone.dnd){ clone.dnd = JSON.parse(JSON.stringify(clone.dnd)); clone.dnd.pv = clone.dnd.pvMax; clone.dnd.pvTemp = 0; }
+  delete clone.ini;
+  state.tokens.push(clone);
+  state.selectedTokenId = clone.id;
+  renderTokens();
+  renderTokenList();
+  showTokenDetail(clone.id);
+  centerOnToken(clone);
+  saveToStorage();
+}
+
+function createTokenEl(token){
+  const el = document.createElement('div');
+  el.className = 'token'+(token.id===state.selectedTokenId?' selected':'')+(token.id===state.draggingTokenId?' dragging':'')+(token.cache?' token-cache':'');
+  el.dataset.id = token.id;
+  el.style.left = token.x+'px';
+  el.style.top = token.y+'px';
+  el.style.width = token.size+'px';
+  el.style.height = token.size+'px';
+  el.style.setProperty('--border-color', token.borderColor);
+  el.style.border = '3px solid '+token.borderColor;
+  if(token.image){
+    el.style.backgroundImage = 'url('+token.image+')';
+    el.style.backgroundColor = 'transparent';
+  } else {
+    el.style.backgroundColor = token.fillColor || token.borderColor;
+    el.style.backgroundImage = 'none';
+  }
+  const label = document.createElement('div');
+  label.className = 'token-label';
+  label.textContent = token.name;
+  el.appendChild(label);
+  if(typeof dndAjouteSurToken==='function') dndAjouteSurToken(el, token);
+  el.addEventListener('mousedown', e=>{
+    if(window.MODE_JOUEUR){
+      // Joueur : seul son propre token se déplace ; sur les autres, le glisser déplace la carte
+      if(token.owner && token.owner===window.SESSION_MON_ID){ e.stopPropagation(); state.draggingTokenId = token.id; }
+      return;
+    }
+    e.stopPropagation();
+    if(state.tool==='select' || state.tool==='token'){
+      state.draggingTokenId = token.id;
+      state.selectedTokenId = token.id;
+      state.selectedMarkerId = null;
+      state.tokenJustSelected = true;
+      expandSidebar();
+      hideMarkerDetail();
+      showTokenDetail(token.id);
+      renderTokens();
+      renderTokenList();
+    }
+  });
+  return el;
+}
+function renderTokens(){
+  mapWrapper.querySelectorAll('.token').forEach(el=>el.remove());
+  state.tokens.forEach(token=>{
+    const el = createTokenEl(token);
+    mapWrapper.appendChild(el);
+  });
+}
+function renderTokenList(){
+  const list = $('tokenList');
+  if(!list) return;
+  list.innerHTML = '';
+  $('tokenCount').textContent = state.tokens.length;
+  state.tokens.forEach(token=>{
+    const item = document.createElement('div');
+    item.className = 'token-item'+(token.id===state.selectedTokenId?' selected':'');
+    item.dataset.id = token.id;
+    item.innerHTML = `
+      <div class="token-item-dot" style="background:${token.image?'var(--bg-lighter)':(token.fillColor||token.borderColor)}; border-color:${token.borderColor};"></div>
+      <div class="token-item-info">
+        <div class="token-item-name">${token.name}</div>
+        ${state.systeme==='daggerheart' && token.dh ? '<span class="dh-mini">'+dhResumeLigne(token.dh)+'</span>' : ''}
+        ${state.systeme==='dnd5' && token.dnd ? '<span class="dh-mini">'+dndResumeLigne(token)+'</span>' : ''}
+      </div>
+    `;
+    item.addEventListener('click', ()=>{
+      state.selectedTokenId = token.id;
+      state.selectedMarkerId = null;
+      hideMarkerDetail();
+      showTokenDetail(token.id);
+      centerOnToken(token);
+      // Un token avec fiche Daggerheart garde la barre latérale ouverte : on y coche les cases en jeu
+      setSidebarCollapsed(!((state.systeme==='daggerheart' && token.dh) || (state.systeme==='dnd5')));
+      renderTokens();
+      renderTokenList();
+    });
+    list.appendChild(item);
+  });
+}
+function centerOnToken(token){
+  const rect = mapContainer.getBoundingClientRect();
+  state.zoom = clamp(state.zoom,0.5,3);
+  state.panX = rect.width/2 - token.x*state.zoom;
+  state.panY = rect.height/2 - token.y*state.zoom;
+  updateTransform();
+}
+function showTokenDetail(tid){
+  const token = state.tokens.find(t=>t.id===tid);
+  if(!token){ hideTokenDetail(); return; }
+  // Cacher explicitement l'autre panneau de détail
+  $('markerDetail').classList.remove('open','full');
+  $('markerDetail').style.display = 'none';
+  // Cacher les sections de liste
+  document.querySelectorAll('.sidebar-section').forEach(el=>el.classList.add('hidden'));
+  $('tokenDetail').style.display = '';
+  $('tokenDetail').classList.add('open','full');
+  $('tokenDetailTitle').textContent = '👤 '+token.name;
+  let cx = Math.round(token.x), cy = Math.round(token.y);
+  if(state.scale.pixelsPerUnit && state.scale.pixelsPerUnit>0){
+    cx = (token.x/state.scale.pixelsPerUnit).toFixed(1)+' '+state.scale.unitName;
+    cy = (token.y/state.scale.pixelsPerUnit).toFixed(1)+' '+state.scale.unitName;
+  }
+  $('tokenDetailCoords').textContent = `X: ${cx} | Y: ${cy}`;
+  $('tokenDetailSize').textContent = token.size;
+  $('tokenDetailBorder').style.background = token.borderColor;
+  $('tokenDetailBorder').style.borderColor = token.borderColor;
+  const preview = $('tokenDetailPreview');
+  preview.style.borderColor = token.borderColor;
+  if(token.image){
+    preview.style.backgroundImage = 'url('+token.image+')';
+    preview.style.backgroundColor = 'transparent';
+  } else {
+    preview.style.backgroundImage = 'none';
+    preview.style.backgroundColor = token.fillColor || token.borderColor;
+  }
+  renderTokenDhSheet(token);
+  renderTokenDndSheet(token);
+}
+function hideTokenDetail(){
+  $('tokenDetail').classList.remove('open','full');
+  $('tokenDetail').style.display = 'none';
+  document.querySelectorAll('.sidebar-section').forEach(el=>el.classList.remove('hidden'));
+}
+
+// ==================== TOKEN MODAL ====================
+let tokenModalImageData = null;
+function openTokenModal(isEdit, tokenOrPos){
+  tokenEditorImg = null;
+  if(isEdit && tokenOrPos){
+    const token = tokenOrPos;
+    state.editingTokenId = token.id;
+    state.tempTokenPos = null;
+    $('tokenModalTitle').textContent = 'Modifier le token';
+    $('tokenModalName').value = token.name;
+    $('tokenModalBorderColor').value = token.borderColor;
+    $('tokenModalBorderHex').textContent = token.borderColor;
+    $('tokenModalFillColor').value = token.fillColor || token.borderColor;
+    $('tokenModalFillHex').textContent = token.fillColor || token.borderColor;
+    $('tokenModalSize').value = token.size;
+    $('tokenModalSizeVal').textContent = token.size+'px';
+    tokenModalImageData = token.image || null;
+    tokenModalDh = token.dh || null; dhDernierNomAuto = '';
+    tokenModalDnd = token.dnd || null; dndDernierNomAuto = '';
+    $('tokenModalCache').checked = !!token.cache;
+    $('tokenModalDelete').style.display = 'block';
+    if(token.image){
+      loadTokenEditorImage(token.image);
+    } else {
+      $('tokenEditorWrap').style.display = 'none';
+      $('tokenEditorNoImage').style.display = 'block';
+    }
+  } else {
+    state.editingTokenId = null;
+    state.tempTokenPos = tokenOrPos;
+    $('tokenModalTitle').textContent = 'Nouveau token';
+    $('tokenModalName').value = '';
+    $('tokenModalBorderColor').value = '#00f0ff';
+    $('tokenModalBorderHex').textContent = '#00f0ff';
+    $('tokenModalFillColor').value = '#00f0ff';
+    $('tokenModalFillHex').textContent = '#00f0ff';
+    $('tokenModalSize').value = 40;
+    $('tokenModalSizeVal').textContent = '40px';
+    tokenModalImageData = null;
+    tokenModalDh = null; dhDernierNomAuto = '';
+    tokenModalDnd = null; dndDernierNomAuto = '';
+    $('tokenModalCache').checked = false;
+    $('tokenModalImage').value = '';
+    $('tokenModalDelete').style.display = 'none';
+    $('tokenEditorWrap').style.display = 'none';
+    $('tokenEditorNoImage').style.display = 'block';
+  }
+  dhOuvrirModal();
+  dndOuvrirModal();
+  $('tokenModalOverlay').classList.add('show');
+  $('tokenModalName').focus();
+}
+function saveToken(){
+  const name = $('tokenModalName').value.trim();
+  if(!name){ $('tokenModalName').focus(); return; }
+  const borderColor = $('tokenModalBorderColor').value;
+  const fillColor = $('tokenModalFillColor').value;
+  const size = parseInt($('tokenModalSize').value);
+  if(state.editingTokenId){
+    const token = state.tokens.find(t=>t.id===state.editingTokenId);
+    if(token){
+      token.name = name; token.borderColor = borderColor;
+      token.fillColor = fillColor; token.size = size;
+      if(tokenModalImageData !== undefined) token.image = tokenModalImageData;
+      if(tokenModalDh) token.dh = tokenModalDh; else delete token.dh;
+      if(tokenModalDnd) token.dnd = tokenModalDnd; else delete token.dnd;
+      if($('tokenModalCache').checked) token.cache = true; else delete token.cache;
+    }
+    state.editingTokenId = null;
+  } else if(state.tempTokenPos){
+    state.tokens.push({
+      id:genTokenId(), name, x:state.tempTokenPos.x, y:state.tempTokenPos.y,
+      borderColor, fillColor, size, image:tokenModalImageData, dh:tokenModalDh||undefined, dnd:tokenModalDnd||undefined, cache:$('tokenModalCache').checked||undefined
+    });
+    state.tempTokenPos = null;
+  }
+  $('tokenModalOverlay').classList.remove('show');
+  renderTokens(); renderTokenList(); saveToStorage();
+  if(state.selectedTokenId) showTokenDetail(state.selectedTokenId);
+}
+function deleteToken(){
+  if(state.editingTokenId){
+    state.tokens = state.tokens.filter(t=>t.id!==state.editingTokenId);
+    if(state.selectedTokenId===state.editingTokenId){ state.selectedTokenId=null; hideTokenDetail(); }
+    state.editingTokenId = null;
+    $('tokenModalOverlay').classList.remove('show');
+    renderTokens(); renderTokenList(); saveToStorage();
+  }
+}
+
+// ==================== SIDEBAR ====================
+function renderSidebar(){
+  const list = $('markerList');
+  list.innerHTML = '';
+  const search = $('searchInput').value.toLowerCase();
+  const filtered = state.markers.filter(m=>{
+    if(!state.activeFilters.has(m.type)) return false;
+    if(search && !m.name.toLowerCase().includes(search)) return false;
+    return true;
+  });
+  $('markerCount').textContent = filtered.length+' / '+state.markers.length;
+  filtered.forEach(m=>{
+    const item = document.createElement('div');
+    item.className = 'marker-item';
+    item.dataset.id = m.id;
+    if(m.id===state.selectedMarkerId) item.classList.add('selected');
+    item.innerHTML = `
+      <div class="marker-item-dot" style="background:${m.color||TYPE_COLORS[m.type]}"></div>
+      <div class="marker-item-info">
+        <div class="marker-item-name">${m.name}</div>
+        <div class="marker-item-type">${TYPE_ICONS[m.type]||'📌'} ${TYPE_LABELS[m.type]||m.type}</div>
+      </div>
+    `;
+    item.addEventListener('click', ()=>{
+      state.selectedMarkerId = m.id;
+      centerOnMarker(m);
+      setSidebarCollapsed(false);
+      renderMarkers();
+      showMarkerDetail(m.id);
+    });
+    list.appendChild(item);
+  });
+}
+function renderTypeSelect(){
+  const sel = $('modalType');
+  if(!sel) return;
+  sel.innerHTML = '';
+  getAllTypes().forEach(type=>{
+    const opt = document.createElement('option');
+    opt.value = type;
+    opt.textContent = (TYPE_ICONS[type]||'📍')+' '+(TYPE_LABELS[type]||type);
+    sel.appendChild(opt);
+  });
+}
+
+function renderFilters(){
+  const container = $('typeFilters');
+  container.innerHTML = '';
+  getAllTypes().forEach(type=>{
+    const chip = document.createElement('div');
+    chip.className = 'filter-chip'+(state.activeFilters.has(type)?' active':'');
+    chip.style.display = 'inline-flex';
+    chip.style.alignItems = 'center';
+    chip.style.gap = '0.3rem';
+
+    const label = document.createElement('span');
+    label.textContent = (TYPE_ICONS[type]||'📌')+' '+(TYPE_LABELS[type]||type);
+    chip.appendChild(label);
+
+    const del = document.createElement('span');
+    del.textContent = '×';
+    del.title = 'Retirer ce type de la liste';
+    del.style.cssText = 'font-weight:700; opacity:0.55; cursor:pointer; padding:0 0.15rem;';
+    del.addEventListener('mouseenter', ()=>{ del.style.opacity='1'; del.style.color='var(--danger)'; });
+    del.addEventListener('mouseleave', ()=>{ del.style.opacity='0.55'; del.style.color=''; });
+    del.addEventListener('click', e=>{ e.stopPropagation(); removeType(type); });
+    chip.appendChild(del);
+
+    chip.addEventListener('click', ()=>{
+      if(state.activeFilters.has(type)) state.activeFilters.delete(type);
+      else state.activeFilters.add(type);
+      chip.classList.toggle('active');
+      renderMarkers(); renderSidebar();
+    });
+    container.appendChild(chip);
+  });
+}
+
+// Retire un type (base ou personnalisé) de toutes les listes, si plus aucun signal ne l'utilise
+function removeType(type){
+  const count = state.markers.filter(m=>m.type===type).length;
+  if(count>0){
+    alert('❌ Impossible de retirer ce type : '+count+' signal(aux) l\'utilise(nt) encore.\nSupprimez-les ou changez leur type avant.');
+    return;
+  }
+  if(!confirm('Retirer définitivement le type "'+(TYPE_LABELS[type]||type)+'" de la liste ?')) return;
+  if(isBaseType(type)){
+    if(!state.removedBaseTypes.includes(type)) state.removedBaseTypes.push(type);
+  } else {
+    delete state.customTypes[type];
+  }
+  delete TYPE_COLORS[type];
+  delete TYPE_ICONS[type];
+  delete TYPE_LABELS[type];
+  state.activeFilters.delete(type);
+  renderFilters(); renderTypeSelect(); renderSidebar(); saveToStorage();
+}
+
+// ==================== STORAGE ====================
+function saveToStorage(){
+  const data = {
+    markers:state.markers, mapImage:mapImage.src,
+    mapWidth:state.mapWidth, mapHeight:state.mapHeight,
+    gridColor:state.gridColor, gridOpacity:state.gridOpacity,
+    gridSize:state.gridSize, showGrid:state.showGrid,
+    customTypes:state.customTypes,
+    removedBaseTypes:state.removedBaseTypes,
+    scale:state.scale,
+    tokens:state.tokens,
+    labelFontSize:state.labelFontSize,
+    markerIconSize:state.markerIconSize,
+    theme:state.theme,
+    systeme:state.systeme
+  };
+  localStorage.setItem('cyber_map_data', JSON.stringify(data));
+}
+function loadFromStorage(){
+  const raw = localStorage.getItem('cyber_map_data');
+  if(!raw) return false;
+  try{
+    const data = JSON.parse(raw);
+    if(data.mapImage && data.mapImage.startsWith('data:')){
+      mapImage.src = data.mapImage;
+      state.mapWidth = data.mapWidth||0; state.mapHeight = data.mapHeight||0;
+      state.markers = data.markers||[];
+      // Les tokens étaient enregistrés mais jamais relus au rechargement de la page
+      state.tokens = Array.isArray(data.tokens) ? data.tokens : [];
+      state.gridColor = data.gridColor||'#d4a853';
+      state.gridOpacity = data.gridOpacity!==undefined?data.gridOpacity:0.15;
+      state.gridSize = data.gridSize||100;
+      state.showGrid = data.showGrid||false;
+      applyLabelFontSize(data.labelFontSize||12);
+      $('labelFontSize').value = state.labelFontSize;
+      applyMarkerIconSize(data.markerIconSize||24);
+      $('markerIconSize').value = state.markerIconSize;
+      applyTheme(data.theme||'cybermonde', false);
+      applySysteme(dhSystemeDe(data), false);
+      if(data.scale){
+        state.scale = data.scale;
+      }
+      // Restaurer types persos
+      if(data.customTypes){
+        state.customTypes = data.customTypes;
+        Object.keys(state.customTypes).forEach(id=>{
+          const ct = state.customTypes[id];
+          TYPE_COLORS[id] = ct.color;
+          TYPE_ICONS[id] = ct.icon;
+          TYPE_LABELS[id] = ct.name;
+          state.activeFilters.add(id);
+        });
+      }
+      // Restaurer les types de base retirés par l'utilisateur
+      if(data.removedBaseTypes){
+        state.removedBaseTypes = data.removedBaseTypes;
+        state.removedBaseTypes.forEach(id=>{
+          delete TYPE_COLORS[id];
+          delete TYPE_ICONS[id];
+          delete TYPE_LABELS[id];
+          state.activeFilters.delete(id);
+        });
+      }
+      return true;
+    }
+  }catch(e){}
+  return false;
+}
+
+// ==================== IMPORT/EXPORT ====================
+function buildExportPayload(scope){
+  const base = { version:1, exportedAt:new Date().toISOString() };
+  if(scope==='tokens'){
+    return { ...base, type:'tokens', tokens:state.tokens };
+  }
+  if(scope==='markers'){
+    return { ...base, type:'markers', markers:state.markers, customTypes:state.customTypes };
+  }
+  // scope 'full' : sauvegarde/restauration complète de la carte
+  return { ...base, type:'full', markers:state.markers, mapWidth:state.mapWidth, mapHeight:state.mapHeight,
+    gridColor:state.gridColor, gridOpacity:state.gridOpacity, gridSize:state.gridSize,
+    customTypes:state.customTypes, scale:state.scale, tokens:state.tokens, labelFontSize:state.labelFontSize, markerIconSize:state.markerIconSize, theme:state.theme, systeme:state.systeme };
+}
+function downloadJSON(data, filenamePrefix){
+  const blob = new Blob([JSON.stringify(data,null,2)],{type:'application/json'});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href=url; a.download=filenamePrefix+'_'+new Date().toISOString().slice(0,10)+'.json';
+  a.click(); URL.revokeObjectURL(url);
+}
+function exportJSON(){ downloadJSON(buildExportPayload('full'), 'carte_cyber_complet'); }
+function exportTokensJSON(){ downloadJSON(buildExportPayload('tokens'), 'carte_cyber_tokens'); }
+function exportMarkersJSON(){ downloadJSON(buildExportPayload('markers'), 'carte_cyber_points'); }
+
+function importJSON(file){
+  const reader = new FileReader();
+  reader.onload = e=>{
+    try{
+      const data = JSON.parse(e.target.result);
+      // Rétrocompatibilité : les anciens exports n'ont pas de champ "type" -> traités comme "full"
+      const type = data.type || 'full';
+
+      if(type === 'tokens'){
+        const incoming = (data.tokens||[]).map(t=>({ ...t, id:genTokenId() }));
+        state.tokens.push(...incoming);
+        renderTokenList(); renderMarkers(); saveToStorage();
+        alert('✅ '+incoming.length+' token(s) ajouté(s) à la carte !');
+
+      } else if(type === 'markers'){
+        if(data.customTypes){
+          Object.keys(data.customTypes).forEach(id=>{
+            if(!state.customTypes[id]){
+              const ct = data.customTypes[id];
+              state.customTypes[id] = ct;
+              TYPE_COLORS[id] = ct.color;
+              TYPE_ICONS[id] = ct.icon;
+              TYPE_LABELS[id] = ct.name;
+            }
+            state.activeFilters.add(id);
+          });
+        }
+        const incoming = (data.markers||[]).map(m=>({ ...m, id:genId() }));
+        state.markers.push(...incoming);
+        incoming.forEach(m=>state.activeFilters.add(m.type));
+        renderMarkers(); renderSidebar(); renderFilters(); renderTypeSelect(); saveToStorage();
+        alert('✅ '+incoming.length+' point(s) d\'intérêt ajouté(s) à la carte !');
+
+      } else {
+        // Import complet : remplace l'état actuel (comportement historique)
+        if(data.markers){ state.markers=data.markers; }
+        if(data.customTypes){
+          state.customTypes = data.customTypes;
+          Object.keys(state.customTypes).forEach(id=>{
+            const ct = state.customTypes[id];
+            TYPE_COLORS[id] = ct.color;
+            TYPE_ICONS[id] = ct.icon;
+            TYPE_LABELS[id] = ct.name;
+            state.activeFilters.add(id);
+          });
+        }
+        if(data.scale) state.scale = data.scale;
+        if(data.tokens) state.tokens = data.tokens;
+        if(data.labelFontSize){ applyLabelFontSize(data.labelFontSize); $('labelFontSize').value = data.labelFontSize; }
+        if(data.markerIconSize){ applyMarkerIconSize(data.markerIconSize); $('markerIconSize').value = data.markerIconSize; }
+        if(data.theme) applyTheme(data.theme);
+        applySysteme(dhSystemeDe(data), false);
+        renderMarkers(); renderTokenList(); renderSidebar(); renderFilters(); renderTypeSelect(); hideMarkerDetail(); saveToStorage();
+        if(data.markers) alert('✅ '+data.markers.length+' signaux importés !');
+      }
+    }catch(err){ alert('❌ Fichier JSON invalide'); }
+  };
+  reader.readAsText(file);
+}
+
+// ==================== LOAD MAP ====================
+function loadMapImage(file){
+  const reader = new FileReader();
+  reader.onload = e=>{
+    mapImage.src = e.target.result;
+    mapImage.onload = ()=>{
+      state.mapWidth = mapImage.naturalWidth; state.mapHeight = mapImage.naturalHeight;
+      gridCanvas.width = state.mapWidth; gridCanvas.height = state.mapHeight;
+      uploadOverlay.classList.add('hidden'); mapModalOverlay.classList.remove('show');
+      resetView(); renderMarkers(); renderSidebar(); saveToStorage();
+    };
+  };
+  reader.readAsDataURL(file);
+}
+
+// ==================== MOUSE EVENTS ====================
+mapContainer.addEventListener('mousedown', e=>{
+  if(e.button!==0) return;
+  const mp = screenToMap(e.clientX,e.clientY);
+  if(state.tool==='add'){ openMarkerModal(false, {x:mp.x,y:mp.y}); setTool('select'); return; }
+  if(state.tool==='token'){ openTokenModal(false, {x:mp.x,y:mp.y}); setTool('select'); return; }
+  if(state.tool==='measure'){
+    if(!state.measureStart){ state.measureStart={x:mp.x,y:mp.y}; state.measureEnd={x:mp.x,y:mp.y}; }
+    else { state.measureStart=null; state.measureEnd=null; renderMarkers(); }
+    return;
+  }
+  if(state.tool==='scale'){
+    state.scale.points.push({x:mp.x, y:mp.y});
+    const dot = document.createElement('div');
+    dot.className = 'measure-line';
+    dot.style.left = (mp.x-4)+'px'; dot.style.top = (mp.y-4)+'px';
+    dot.style.width = '8px'; dot.style.height = '8px';
+    dot.style.borderRadius = '50%'; dot.style.background = 'var(--accent-tertiary)';
+    dot.dataset.scaleDot = 'true';
+    mapWrapper.appendChild(dot);
+    if(state.scale.points.length === 2){
+      const p1 = state.scale.points[0], p2 = state.scale.points[1];
+      const distPx = Math.sqrt((p2.x-p1.x)**2 + (p2.y-p1.y)**2);
+      $('scalePxDist').value = distPx.toFixed(1)+' px';
+      $('scaleModalOverlay').classList.add('show');
+      $('scaleRealDist').focus();
+    }
+    return;
+  }
+  // Désélection en cliquant sur la carte vide en mode sélection
+  if(state.tool==='select' && !state.tokenJustSelected){
+    state.selectedMarkerId = null;
+    state.selectedTokenId = null;
+    hideMarkerDetail();
+    hideTokenDetail();
+    renderMarkers();
+    renderTokenList();
+  }
+  state.tokenJustSelected = false;
+  state.dragging = true; state.dragStart = {x:e.clientX,y:e.clientY};
+  mapContainer.classList.add('panning');
+});
+function onMarkerMouseDown(e,m){
+  e.stopPropagation();
+  if(state.tool==='delete'){
+    state.markers = state.markers.filter(x=>x.id!==m.id);
+    if(state.selectedMarkerId===m.id){ state.selectedMarkerId=null; hideMarkerDetail(); }
+    renderMarkers(); renderSidebar(); saveToStorage(); return;
+  }
+  if(state.tool==='move'){ state.movingMarkerId=m.id; mapContainer.classList.add('move-mode'); return; }
+  if(state.tool==='select'){
+    state.selectedMarkerId = m.id;
+    setSidebarCollapsed(false);
+    renderMarkers();
+    showMarkerDetail(m.id);
+  }
+}
+window.addEventListener('mousemove', e=>{
+  const mp = screenToMap(e.clientX,e.clientY);
+  let cx = Math.round(mp.x), cy = Math.round(mp.y);
+  if(state.scale.pixelsPerUnit && state.scale.pixelsPerUnit > 0){
+    cx = (mp.x / state.scale.pixelsPerUnit).toFixed(1)+' '+state.scale.unitName;
+    cy = (mp.y / state.scale.pixelsPerUnit).toFixed(1)+' '+state.scale.unitName;
+  }
+  $('coordX').textContent = cx;
+  $('coordY').textContent = cy;
+  if(state.dragging){
+    state.panX += e.clientX-state.dragStart.x;
+    state.panY += e.clientY-state.dragStart.y;
+    state.dragStart = {x:e.clientX,y:e.clientY};
+    updateTransform();
+  }
+  if(state.movingMarkerId){
+    const m = state.markers.find(x=>x.id===state.movingMarkerId);
+    if(m){ m.x=clamp(mp.x,0,state.mapWidth); m.y=clamp(mp.y,0,state.mapHeight); renderMarkers(); }
+  }
+  if(state.draggingTokenId){
+    const token = state.tokens.find(t=>t.id===state.draggingTokenId);
+    if(token){ token.x=clamp(mp.x,0,state.mapWidth); token.y=clamp(mp.y,0,state.mapHeight); renderTokens(); }
+  }
+  if(state.measureStart){ state.measureEnd={x:mp.x,y:mp.y}; renderMarkers(); }
+  if(state.tool==='scale' && state.scale.points.length===1){
+    renderMarkers();
+    const p1 = state.scale.points[0];
+    const dx=mp.x-p1.x, dy=mp.y-p1.y, dist=Math.sqrt(dx*dx+dy*dy);
+    const angle = Math.atan2(dy,dx)*180/Math.PI;
+    const line=document.createElement('div');
+    line.className='measure-line';
+    line.style.left=p1.x+'px'; line.style.top=p1.y+'px';
+    line.style.width=dist+'px'; line.style.transform=`rotate(${angle}deg)`;
+    line.style.opacity='0.6';
+    mapWrapper.appendChild(line);
+  }
+});
+window.addEventListener('mouseup', ()=>{
+  state.dragging = false; mapContainer.classList.remove('panning');
+  if(state.movingMarkerId){ state.movingMarkerId=null; mapContainer.classList.remove('move-mode'); saveToStorage(); }
+  if(state.draggingTokenId){ state.draggingTokenId=null; renderTokens(); saveToStorage(); }
+});
+function clearScaleDots(){
+  mapWrapper.querySelectorAll('[data-scale-dot]').forEach(el=>el.remove());
+}
+mapContainer.addEventListener('wheel', e=>{ e.preventDefault(); zoomTo(state.zoom*(e.deltaY>0?0.9:1.1), e.clientX, e.clientY); }, {passive:false});
+
+// ==================== UI EVENTS ====================
+// Tools
+document.querySelectorAll('.toolbar-btn[data-tool]').forEach(btn=>{
+  btn.addEventListener('click', ()=>setTool(btn.dataset.tool));
+});
+function setTool(tool){
+  state.tool = tool; state.measureStart=null; state.measureEnd=null; state.scale.points=[]; renderMarkers();
+  document.querySelectorAll('.toolbar-btn[data-tool]').forEach(b=>b.classList.toggle('active', b.dataset.tool===tool));
+  mapContainer.className = 'map-container'+(tool==='add'?' add-mode':tool==='delete'?' delete-mode':tool==='move'?' move-mode':tool==='measure'?' measure-mode':tool==='scale'?' measure-mode':tool==='token'?' add-mode':'');
+}
+
+// Zoom
+$('btnZoomIn').addEventListener('click', ()=>{ const r=mapContainer.getBoundingClientRect(); zoomTo(state.zoom*1.3, r.left+r.width/2, r.top+r.height/2); });
+$('btnZoomOut').addEventListener('click', ()=>{ const r=mapContainer.getBoundingClientRect(); zoomTo(state.zoom/1.3, r.left+r.width/2, r.top+r.height/2); });
+$('btnReset').addEventListener('click', resetView);
+
+// Grid
+$('btnToggleGrid').addEventListener('click', ()=>{
+  state.showGrid = !state.showGrid;
+  $('btnToggleGrid').classList.toggle('active', state.showGrid);
+  $('gridSettings').classList.toggle('show', state.showGrid);
+  drawGrid(); saveToStorage();
+});
+$('gridColor').addEventListener('input', e=>{ state.gridColor=e.target.value; drawGrid(); saveToStorage(); });
+$('gridOpacity').addEventListener('input', e=>{ state.gridOpacity=e.target.value/100; $('gridOpacityVal').textContent=e.target.value+'%'; drawGrid(); saveToStorage(); });
+$('gridSize').addEventListener('input', e=>{ state.gridSize=parseInt(e.target.value); $('gridSizeVal').textContent=formatGridSize(); drawGrid(); saveToStorage(); });
+
+function applyLabelFontSize(px){
+  state.labelFontSize = px;
+  document.documentElement.style.setProperty('--map-label-font-size', px+'px');
+  $('labelFontSizeVal').textContent = px+'px';
+}
+$('labelFontSize').addEventListener('input', e=>{
+  applyLabelFontSize(parseInt(e.target.value));
+  saveToStorage();
+});
+
+function applyMarkerIconSize(px){
+  state.markerIconSize = px;
+  document.documentElement.style.setProperty('--marker-icon-size', px+'px');
+  $('markerIconSizeVal').textContent = px+'px';
+}
+$('markerIconSize').addEventListener('input', e=>{
+  applyMarkerIconSize(parseInt(e.target.value));
+  saveToStorage();
+});
+
+// Change map
+$('btnChangeMap').addEventListener('click', ()=>mapModalOverlay.classList.add('show'));
+$('themeSelect').addEventListener('change', e=>{ applyTheme(e.target.value); saveToStorage(); });
+$('mapModalCancel').addEventListener('click', ()=>mapModalOverlay.classList.remove('show'));
+$('changeMapBox').addEventListener('click', ()=>$('changeMapFile').click());
+$('changeMapFile').addEventListener('change', e=>{ if(e.target.files[0]) loadMapImage(e.target.files[0]); });
+$('mapModal').addEventListener('dragover', e=>e.preventDefault());
+$('mapModal').addEventListener('drop', e=>{ e.preventDefault(); const f=e.dataTransfer.files[0]; if(f&&f.type.startsWith('image/')) loadMapImage(f); });
+
+// Sidebar toggle
+function setSidebarCollapsed(collapsed){
+  state.sidebarCollapsed = collapsed;
+  const sidebar = $('sidebar');
+  sidebar.classList.toggle('collapsed', collapsed);
+  $('sidebarToggle').textContent = collapsed?'▶':'◀';
+  if(collapsed){
+    mapContainer.style.left = '0';
+    $('sidebarToggle').style.left = '0';
+  } else {
+    const w = window.innerWidth <= 768 ? 280 : 340;
+    mapContainer.style.left = w + 'px';
+    $('sidebarToggle').style.left = w + 'px';
+  }
+}
+$('sidebarToggle').addEventListener('click', ()=>setSidebarCollapsed(!state.sidebarCollapsed));
+
+// Search
+$('searchInput').addEventListener('input', renderSidebar);
+
+// Edit marker from detail panel
+$('btnEditMarker').addEventListener('click', ()=>{
+  const m = state.markers.find(x=>x.id===state.selectedMarkerId);
+  if(m) openMarkerModal(true, m);
+});
+
+// Marker modal
+$('modalSave').addEventListener('click', saveMarker);
+
+// Custom type modal
+$('btnAddType').addEventListener('click', ()=>{
+  $('typeModalOverlay').classList.add('show');
+  $('typeModalName').value = '';
+  $('typeModalIcon').value = '';
+  $('typeModalColor').value = '#ff7b00';
+  $('typeModalColorHex').textContent = '#ff7b00';
+  $('typeModalName').focus();
+});
+$('typeModalCancel').addEventListener('click', ()=>{ $('typeModalOverlay').classList.remove('show'); });
+$('typeModalSave').addEventListener('click', ()=>{
+  const name = $('typeModalName').value.trim();
+  const icon = $('typeModalIcon').value.trim() || '📍';
+  const color = $('typeModalColor').value;
+  if(!name){ $('typeModalName').focus(); return; }
+  const id = 'ct_'+Date.now()+'_'+Math.random().toString(36).slice(2,5);
+  state.customTypes[id] = { name, icon, color };
+  TYPE_COLORS[id] = color;
+  TYPE_ICONS[id] = icon;
+  TYPE_LABELS[id] = name;
+  state.activeFilters.add(id);
+  $('typeModalOverlay').classList.remove('show');
+  renderFilters(); renderTypeSelect(); renderMarkers(); renderSidebar(); saveToStorage();
+});
+$('typeModalOverlay').addEventListener('click', e=>{ if(e.target===$('typeModalOverlay')) $('typeModalOverlay').classList.remove('show'); });
+$('typeModalColor').addEventListener('input', e=>$('typeModalColorHex').textContent=e.target.value);
+$('modalCancel').addEventListener('click', ()=>{ modalOverlay.classList.remove('show'); state.editingMarkerId=null; state.tempMarkerPos=null; });
+$('modalDelete').addEventListener('click', deleteMarker);
+modalOverlay.addEventListener('click', e=>{ if(e.target===modalOverlay){ modalOverlay.classList.remove('show'); state.editingMarkerId=null; state.tempMarkerPos=null; }});
+$('modalColor').addEventListener('input', e=>$('modalColorHex').textContent=e.target.value);
+
+// Scale modal events
+$('scaleModalCancel').addEventListener('click', ()=>{
+  $('scaleModalOverlay').classList.remove('show');
+  state.scale.points = []; clearScaleDots(); setTool('select');
+});
+$('scaleModalReset').addEventListener('click', ()=>{
+  state.scale.pixelsPerUnit = null; state.scale.unitName = 'm';
+  $('scalePxDist').value = ''; $('scaleRealDist').value = ''; $('scaleGridSize').value = '';
+  state.scale.points = []; clearScaleDots(); renderMarkers();
+  saveToStorage();
+  $('scaleModalOverlay').classList.remove('show'); setTool('select');
+});
+$('scaleModalSave').addEventListener('click', ()=>{
+  const realDist = parseFloat($('scaleRealDist').value);
+  if(!realDist || realDist <= 0){ $('scaleRealDist').focus(); return; }
+  const unit = $('scaleUnit').value;
+  const p1 = state.scale.points[0], p2 = state.scale.points[1];
+  const distPx = Math.sqrt((p2.x-p1.x)**2 + (p2.y-p1.y)**2);
+  state.scale.pixelsPerUnit = distPx / realDist;
+  state.scale.unitName = unit;
+  // Appliquer taille grille si renseignée
+  const gridSizeReal = parseFloat($('scaleGridSize').value);
+  if(gridSizeReal && gridSizeReal > 0 && state.scale.pixelsPerUnit){
+    state.gridSize = gridSizeReal * state.scale.pixelsPerUnit;
+    $('gridSize').value = Math.round(state.gridSize);
+    $('gridSizeVal').textContent = formatGridSize();
+  }
+  state.scale.points = []; clearScaleDots();
+  $('scaleModalOverlay').classList.remove('show');
+  setTool('select'); renderMarkers(); drawGrid(); saveToStorage();
+});
+$('scaleUnit').addEventListener('change', e=>{
+  $('scaleGridUnitLabel').textContent = e.target.value;
+});
+$('scaleModalOverlay').addEventListener('click', e=>{
+  if(e.target===$('scaleModalOverlay')){
+    $('scaleModalOverlay').classList.remove('show');
+    state.scale.points = []; clearScaleDots(); setTool('select');
+  }
+});
+
+// PNJ modal
+$('btnAddPnj').addEventListener('click', ()=>openPnjModal(false));
+$('pnjSave').addEventListener('click', savePnj);
+$('pnjCancel').addEventListener('click', ()=>pnjModalOverlay.classList.remove('show'));
+$('pnjDelete').addEventListener('click', deletePnjFromModal);
+pnjModalOverlay.addEventListener('click', e=>{ if(e.target===pnjModalOverlay) pnjModalOverlay.classList.remove('show'); });
+
+// ==================== TOKEN IMAGE EDITOR ====================
+let tokenEditorImg = null;
+let tokenEditorState = { zoom:1, panX:0, panY:0, dragging:false, dragStart:{x:0,y:0} };
+
+function initTokenEditor(){
+  const wrap = $('tokenEditorCanvasWrap');
+  const canvas = $('tokenEditorCanvas');
+  const ctx = canvas.getContext('2d');
+
+  function drawEditor(){
+    if(!tokenEditorImg) return;
+    const w = canvas.width, h = canvas.height;
+    ctx.clearRect(0,0,w,h);
+    ctx.save();
+    // Fond
+    ctx.fillStyle = $('tokenModalFillColor').value;
+    ctx.fillRect(0,0,w,h);
+    // Clip cercle
+    ctx.beginPath();
+    ctx.arc(w/2, h/2, w/2 - 2, 0, Math.PI*2);
+    ctx.clip();
+    // Dessiner image
+    const imgW = tokenEditorImg.naturalWidth;
+    const imgH = tokenEditorImg.naturalHeight;
+    const scale = tokenEditorState.zoom;
+    const drawW = imgW * scale;
+    const drawH = imgH * scale;
+    const drawX = w/2 - drawW/2 + tokenEditorState.panX;
+    const drawY = h/2 - drawH/2 + tokenEditorState.panY;
+    ctx.drawImage(tokenEditorImg, drawX, drawY, drawW, drawH);
+    ctx.restore();
+    // Bordure
+    ctx.beginPath();
+    ctx.arc(w/2, h/2, w/2 - 1.5, 0, Math.PI*2);
+    ctx.strokeStyle = $('tokenModalBorderColor').value;
+    ctx.lineWidth = 3;
+    ctx.stroke();
+  }
+
+  wrap.addEventListener('mousedown', e=>{
+    if(!tokenEditorImg) return;
+    tokenEditorState.dragging = true;
+    tokenEditorState.dragStart = { x:e.clientX, y:e.clientY };
+    wrap.style.cursor = 'grabbing';
+  });
+  window.addEventListener('mousemove', e=>{
+    if(!tokenEditorState.dragging || !tokenEditorImg) return;
+    const dx = e.clientX - tokenEditorState.dragStart.x;
+    const dy = e.clientY - tokenEditorState.dragStart.y;
+    tokenEditorState.panX += dx;
+    tokenEditorState.panY += dy;
+    tokenEditorState.dragStart = { x:e.clientX, y:e.clientY };
+    drawEditor();
+  });
+  window.addEventListener('mouseup', ()=>{
+    tokenEditorState.dragging = false;
+    wrap.style.cursor = 'grab';
+  });
+
+  $('tokenEditorZoom').addEventListener('input', e=>{
+    tokenEditorState.zoom = parseFloat(e.target.value);
+    $('tokenEditorZoomVal').textContent = Math.round(tokenEditorState.zoom*100)+'%';
+    drawEditor();
+  });
+  $('tokenEditorZoomIn').addEventListener('click', ()=>{
+    tokenEditorState.zoom = Math.min(5, tokenEditorState.zoom + 0.15);
+    $('tokenEditorZoom').value = tokenEditorState.zoom;
+    $('tokenEditorZoomVal').textContent = Math.round(tokenEditorState.zoom*100)+'%';
+    drawEditor();
+  });
+  $('tokenEditorZoomOut').addEventListener('click', ()=>{
+    tokenEditorState.zoom = Math.max(0.1, tokenEditorState.zoom - 0.15);
+    $('tokenEditorZoom').value = tokenEditorState.zoom;
+    $('tokenEditorZoomVal').textContent = Math.round(tokenEditorState.zoom*100)+'%';
+    drawEditor();
+  });
+  $('tokenEditorReset').addEventListener('click', ()=>{
+    tokenEditorState.zoom = 1;
+    tokenEditorState.panX = 0;
+    tokenEditorState.panY = 0;
+    $('tokenEditorZoom').value = 1;
+    $('tokenEditorZoomVal').textContent = '100%';
+    drawEditor();
+  });
+  $('tokenEditorRemoveImg').addEventListener('click', ()=>{
+    tokenEditorImg = null;
+    tokenModalImageData = null;
+    $('tokenModalImage').value = '';
+    $('tokenEditorWrap').style.display = 'none';
+    $('tokenEditorNoImage').style.display = 'block';
+  });
+  $('tokenModalBorderColor').addEventListener('input', ()=>drawEditor());
+  $('tokenModalFillColor').addEventListener('input', ()=>drawEditor());
+
+  tokenEditorDraw = drawEditor;
+}
+let tokenEditorDraw = null;
+
+function loadTokenEditorImage(src){
+  tokenEditorImg = new Image();
+  tokenEditorImg.onload = ()=>{
+    tokenEditorState = { zoom:1, panX:0, panY:0, dragging:false, dragStart:{x:0,y:0} };
+    $('tokenEditorZoom').value = 1;
+    $('tokenEditorZoomVal').textContent = '100%';
+    $('tokenEditorWrap').style.display = 'flex';
+    $('tokenEditorNoImage').style.display = 'none';
+    if(tokenEditorDraw) tokenEditorDraw();
+    // Auto-zoom pour remplir le cercle
+    const canvas = $('tokenEditorCanvas');
+    const minScale = Math.max(canvas.width / tokenEditorImg.naturalWidth, canvas.height / tokenEditorImg.naturalHeight);
+    tokenEditorState.zoom = Math.max(0.3, Math.min(3, minScale));
+    $('tokenEditorZoom').value = tokenEditorState.zoom;
+    $('tokenEditorZoomVal').textContent = Math.round(tokenEditorState.zoom*100)+'%';
+    if(tokenEditorDraw) tokenEditorDraw();
+  };
+  tokenEditorImg.src = src;
+}
+
+function exportTokenEditorImage(){
+  if(!tokenEditorImg) return null;
+  const canvas = document.createElement('canvas');
+  canvas.width = 256; canvas.height = 256;
+  const ctx = canvas.getContext('2d');
+  const w = canvas.width, h = canvas.height;
+  // Fond
+  ctx.fillStyle = $('tokenModalFillColor').value;
+  ctx.fillRect(0,0,w,h);
+  // Clip cercle
+  ctx.beginPath();
+  ctx.arc(w/2, h/2, w/2, 0, Math.PI*2);
+  ctx.clip();
+  // Image
+  const imgW = tokenEditorImg.naturalWidth;
+  const imgH = tokenEditorImg.naturalHeight;
+  const scale = tokenEditorState.zoom;
+  const drawW = imgW * scale * (w/240); // adapter à la résolution de sortie
+  const drawH = imgH * scale * (w/240);
+  const drawX = w/2 - drawW/2 + tokenEditorState.panX * (w/240);
+  const drawY = h/2 - drawH/2 + tokenEditorState.panY * (w/240);
+  ctx.drawImage(tokenEditorImg, drawX, drawY, drawW, drawH);
+  return canvas.toDataURL('image/png');
+}
+
+// Token modal events
+$('tokenModalCancel').addEventListener('click', ()=>{
+  $('tokenModalOverlay').classList.remove('show');
+  state.editingTokenId=null; state.tempTokenPos=null; tokenModalImageData=null;
+  tokenEditorImg=null;
+});
+$('tokenModalSave').addEventListener('click', ()=>{
+  if(tokenEditorImg) tokenModalImageData = exportTokenEditorImage();
+  saveToken();
+});
+$('tokenModalDelete').addEventListener('click', deleteToken);
+$('tokenModalOverlay').addEventListener('click', e=>{
+  if(e.target===$('tokenModalOverlay')){
+    $('tokenModalOverlay').classList.remove('show');
+    state.editingTokenId=null; state.tempTokenPos=null; tokenModalImageData=null;
+    tokenEditorImg=null;
+  }
+});
+$('tokenModalBorderColor').addEventListener('input', e=>$('tokenModalBorderHex').textContent=e.target.value);
+$('tokenModalFillColor').addEventListener('input', e=>$('tokenModalFillHex').textContent=e.target.value);
+$('tokenModalSize').addEventListener('input', e=>$('tokenModalSizeVal').textContent=e.target.value+'px');
+$('tokenModalImage').addEventListener('change', e=>{
+  const file = e.target.files[0];
+  if(file){
+    const reader = new FileReader();
+    reader.onload = ev=>{
+      tokenModalImageData = ev.target.result;
+      loadTokenEditorImage(ev.target.result);
+    };
+    reader.readAsDataURL(file);
+  } else {
+    tokenModalImageData = null;
+    tokenEditorImg = null;
+    $('tokenEditorWrap').style.display = 'none';
+    $('tokenEditorNoImage').style.display = 'block';
+  }
+});
+
+// Back buttons
+$('btnBackFromMarker').addEventListener('click', ()=>{
+  state.selectedMarkerId = null;
+  hideMarkerDetail();
+  renderMarkers();
+  renderSidebar();
+});
+$('btnBackFromToken').addEventListener('click', ()=>{
+  state.selectedTokenId = null;
+  hideTokenDetail();
+  renderTokens();
+  renderTokenList();
+});
+
+
+// Sidebar token buttons
+$('btnEditToken').addEventListener('click', ()=>{
+  const token = state.tokens.find(t=>t.id===state.selectedTokenId);
+  if(token) openTokenModal(true, token);
+});
+$('btnDuplicateToken').addEventListener('click', ()=>{
+  if(state.selectedTokenId) duplicateToken(state.selectedTokenId);
+});
+$('btnDeleteToken').addEventListener('click', ()=>{
+  const token = state.tokens.find(t=>t.id===state.selectedTokenId);
+  if(token){ state.tokens = state.tokens.filter(t=>t.id!==token.id); state.selectedTokenId=null; hideTokenDetail(); renderTokens(); renderTokenList(); saveToStorage(); }
+});
+
+// Upload initial
+$('uploadBox').addEventListener('click', ()=>$('mapFileInput').click());
+$('mapFileInput').addEventListener('change', e=>{ if(e.target.files[0]) loadMapImage(e.target.files[0]); });
+uploadOverlay.addEventListener('dragover', e=>e.preventDefault());
+uploadOverlay.addEventListener('drop', e=>{ e.preventDefault(); const f=e.dataTransfer.files[0]; if(f&&f.type.startsWith('image/')) loadMapImage(f); });
+
+// Import/Export
+$('btnExportFull').addEventListener('click', exportJSON);
+$('btnExportTokens').addEventListener('click', exportTokensJSON);
+$('btnExportMarkers').addEventListener('click', exportMarkersJSON);
+$('btnImport').addEventListener('click', ()=>$('importFile').click());
+$('btnSaveImage').addEventListener('click', saveMapImage);
+$('importFile').addEventListener('change', e=>{ if(e.target.files[0]) importJSON(e.target.files[0]); });
+
+// ==================== KEYBOARD ====================
+window.addEventListener('keydown', e=>{
+  if(window.MODE_JOUEUR && e.key!=='+' && e.key!=='-' && e.key!=='0') return;
+  if(e.target.tagName==='INPUT' || e.target.tagName==='TEXTAREA') return;
+  switch(e.key){
+    case '+': case 'Add': e.preventDefault(); { const r=mapContainer.getBoundingClientRect(); zoomTo(state.zoom*1.3, r.left+r.width/2, r.top+r.height/2); } break;
+    case '-': case 'Subtract': e.preventDefault(); { const r=mapContainer.getBoundingClientRect(); zoomTo(state.zoom/1.3, r.left+r.width/2, r.top+r.height/2); } break;
+    case '0': e.preventDefault(); resetView(); break;
+    case 'Escape':
+      setTool('select'); state.measureStart=null; state.measureEnd=null; renderMarkers();
+      modalOverlay.classList.remove('show'); pnjModalOverlay.classList.remove('show'); mapModalOverlay.classList.remove('show');
+      state.editingMarkerId=null; state.tempMarkerPos=null; state.editingPnjId=null;
+      break;
+    case 'a': case 'A': setTool('add'); break;
+    case 'm': case 'M': setTool('move'); break;
+
+    case 'r': case 'R': setTool('measure'); break;
+    case 'v': case 'V': setTool('select'); break;
+    case 's': case 'S':
+      if (e.ctrlKey || e.metaKey) {
+        e.preventDefault();
+        saveMapImage();
+      } else {
+        setTool('delete');
+      }
+      break;
+    case 'e': case 'E': setTool('scale'); break;
+    case 't': case 'T': setTool('token'); break;
+    case 'g': case 'G':
+      state.showGrid = !state.showGrid;
+      $('btnToggleGrid').classList.toggle('active', state.showGrid);
+      $('gridSettings').classList.toggle('show', state.showGrid);
+      drawGrid(); saveToStorage();
+      break;
+  }
+});
+
+// ==================== SAUVEGARDE IMAGE ====================
+async function saveMapImage() {
+  if (!state.mapWidth) { alert('Aucune carte chargée'); return; }
+
+  // Créer un canvas de la taille de la carte
+  const canvas = document.createElement('canvas');
+  canvas.width = state.mapWidth;
+  canvas.height = state.mapHeight;
+  const ctx = canvas.getContext('2d');
+
+  // Dessiner l'image de fond
+  ctx.drawImage(mapImage, 0, 0);
+
+  // Dessiner la grille si activée
+  if (state.showGrid) {
+    ctx.strokeStyle = state.gridColor;
+    ctx.globalAlpha = state.gridOpacity;
+    ctx.lineWidth = 1;
+    const step = state.gridSize;
+    ctx.beginPath();
+    for (let x = 0; x <= state.mapWidth; x += step) { ctx.moveTo(x, 0); ctx.lineTo(x, state.mapHeight); }
+    for (let y = 0; y <= state.mapHeight; y += step) { ctx.moveTo(0, y); ctx.lineTo(state.mapWidth, y); }
+    ctx.stroke();
+    ctx.globalAlpha = 1;
+  }
+
+  // Dessiner les marqueurs
+  state.markers.forEach(m => {
+    if (!state.activeFilters.has(m.type)) return;
+    const color = m.color || TYPE_COLORS[m.type] || TYPE_COLORS.autre;
+
+    // Pin (forme goutte)
+    const r = state.markerIconSize/2;
+    ctx.save();
+    ctx.translate(m.x, m.y);
+    ctx.rotate(-45 * Math.PI / 180);
+    ctx.fillStyle = color;
+    ctx.strokeStyle = '#0d1117';
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.arc(0, -r, r, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.stroke();
+    // Icône du type, redressée (annule la rotation du pin)
+    ctx.save();
+    ctx.translate(0, -r);
+    ctx.rotate(45 * Math.PI / 180);
+    ctx.font = Math.round(state.markerIconSize*0.55)+'px "Segoe UI Emoji", "Noto Color Emoji", sans-serif';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillStyle = '#0d1117';
+    ctx.fillText(TYPE_ICONS[m.type] || '📍', 0, 1);
+    ctx.restore();
+    ctx.restore();
+
+    // Label
+    ctx.fillStyle = 'rgba(13,17,23,0.9)';
+    ctx.strokeStyle = '#30363d';
+    ctx.lineWidth = 1;
+    ctx.font = state.labelFontSize + 'px "Segoe UI", sans-serif';
+    const text = m.name;
+    const metrics = ctx.measureText(text);
+    const pad = 6;
+    const tw = metrics.width + pad * 2;
+    const th = 18;
+    const lx = m.x - tw / 2;
+    const ly = m.y + 12;
+    ctx.beginPath();
+    ctx.roundRect(lx, ly, tw, th, 4);
+    ctx.fill();
+    ctx.stroke();
+    ctx.fillStyle = '#e6edf3';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText(text, m.x, ly + th / 2);
+  });
+
+  // Exporter
+  const blob = await new Promise(resolve => canvas.toBlob(resolve, 'image/png'));
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = 'carte_cyber_' + new Date().toISOString().slice(0, 10) + '.png';
+  a.style.display = 'none';
+  document.body.appendChild(a);
+  a.click();
+  setTimeout(() => { URL.revokeObjectURL(url); a.remove(); }, 1000);
+}
+
+
+// === RESPONSIVE FIXES ===
+function updateGridSettingsPosition() {
+  const toolbar = $('toolbar');
+  const gridSettings = $('gridSettings');
+  if (!toolbar || !gridSettings) return;
+  const rect = toolbar.getBoundingClientRect();
+  gridSettings.style.top = (rect.bottom + 6) + 'px';
+}
+
+// Sur petit écran, collapse la sidebar par défaut au chargement
+if (window.innerWidth < 768) {
+  setSidebarCollapsed(true);
+}
+
+// Mettre à jour la position des grid settings quand nécessaire
+const origToggleGrid = $('btnToggleGrid').onclick;
+$('btnToggleGrid').addEventListener('click', () => {
+  setTimeout(updateGridSettingsPosition, 10);
+});
+
+window.addEventListener('resize', () => {
+  updateGridSettingsPosition();
+});
+
+// Appel initial après un court délai pour laisser le DOM se stabiliser
+setTimeout(updateGridSettingsPosition, 100);
+
+// ==================== INIT ====================
+applyLabelFontSize(state.labelFontSize);
+applyMarkerIconSize(state.markerIconSize);
+applyTheme('cybermonde', false);
+renderIconPresets();
+initTokenEditor();
+renderFilters();
+renderTypeSelect();
+renderTokenList();
+// Cacher explicitement les panneaux de détail au démarrage
+$('markerDetail').style.display = 'none';
+$('tokenDetail').style.display = 'none';
+if(!window.MODE_JOUEUR && loadFromStorage()){
+  uploadOverlay.classList.add('hidden');
+  $('gridColor').value = state.gridColor;
+  $('gridOpacity').value = Math.round(state.gridOpacity*100);
+  $('gridOpacityVal').textContent = Math.round(state.gridOpacity*100)+'%';
+  $('gridSize').value = state.gridSize;
+  $('gridSizeVal').textContent = formatGridSize();
+  $('btnToggleGrid').classList.toggle('active', state.showGrid);
+  $('gridSettings').classList.toggle('show', state.showGrid);
+  mapImage.onload = ()=>{
+    state.mapWidth = mapImage.naturalWidth; state.mapHeight = mapImage.naturalHeight;
+    gridCanvas.width = state.mapWidth; gridCanvas.height = state.mapHeight;
+    resetView(); renderMarkers(); renderSidebar(); renderTokenList();
+  };
+  if(mapImage.complete && mapImage.naturalWidth) mapImage.onload();
+}
+window.addEventListener('resize', ()=>{
+  if(state.sidebarCollapsed){
+    mapContainer.style.left = '0';
+    $('sidebarToggle').style.left = '0';
+  } else {
+    const w = window.innerWidth <= 768 ? 280 : 340;
+    mapContainer.style.left = w + 'px';
+    $('sidebarToggle').style.left = w + 'px';
+  }
+});
+
+// ==================== TOKEN INIT ====================
+renderTokenList();
+
+// ==================== DAGGERHEART : SYSTÈME ET FICHES DE TOKEN ====================
+// La carte sert à plusieurs systèmes : ces fonctions ne s'affichent que si le
+// système de la carte est "Daggerheart" (réglage dans la barre d'outils, enregistré
+// avec la carte et ses exports). Une carte qui contient déjà des tokens avec fiche
+// est reconnue comme Daggerheart au chargement.
+const LS_COMPENDIUM = 'daggerheart-compendium-autosave-v1';
+const LS_FICHE_RESUME = 'daggerheart-fiche-resume-v1';
+let tokenModalDh = null, dhDernierNomAuto = '';
+
+function dhEsc(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+function dhEstMJ(){ try{ return !!(window.DHAcces && window.DHAcces.estMJ()); }catch(e){ return false; } }
+function dhSystemeDe(data){
+  if(data && data.systeme) return data.systeme;
+  if(data && Array.isArray(data.tokens) && data.tokens.some(t=>t && t.dnd)) return 'dnd5';
+  return (data && Array.isArray(data.tokens) && data.tokens.some(t=>t && t.dh)) ? 'daggerheart' : 'generique';
+}
+function applySysteme(v, persist){
+  state.systeme = (v==='daggerheart' || v==='dnd5') ? v : 'generique';
+  document.body.classList.toggle('sys-daggerheart', state.systeme==='daggerheart');
+  document.body.classList.toggle('sys-dnd5', state.systeme==='dnd5');
+  $('systemSelect').value = state.systeme;
+  if(persist!==false) saveToStorage();
+  renderTokenList();
+  try{ renderTokens(); }catch(e){}
+  if(state.selectedTokenId && $('tokenDetail').classList.contains('open')) showTokenDetail(state.selectedTokenId);
+}
+$('systemSelect').addEventListener('change', e=>applySysteme(e.target.value));
+
+// ---- données de pistes ----
+function dhCases(n){ n = Math.max(0, Math.min(30, parseInt(n,10)||0)); return Array.from({length:n}, ()=>false); }
+function dhMarques(p){
+  const total = Math.max(0, Math.min(30, parseInt(p && p.total,10)||0));
+  const m = Math.min(total, Math.max(0, parseInt(p && p.marques,10)||0));
+  return Array.from({length:total}, (_,i)=>i<m);
+}
+function dhNouvellesCases(dh){
+  const c = JSON.parse(JSON.stringify(dh));
+  ['blessure','stress','armure'].forEach(k=>{ if(Array.isArray(c[k])) c[k] = c[k].map(()=>false); });
+  return c;
+}
+function dhCompte(arr){ return Array.isArray(arr) ? arr.filter(Boolean).length : 0; }
+function dhResumeLigne(dh){
+  let t = 'Blessure '+dhCompte(dh.blessure)+'/'+(dh.blessure||[]).length+' · Stress '+dhCompte(dh.stress)+'/'+(dh.stress||[]).length;
+  if(dh.kind==='pj' && dh.armure && dh.armure.length) t += ' · Armure '+dhCompte(dh.armure)+'/'+dh.armure.length;
+  return dhEsc(t);
+}
+function dhDepuisMonstre(adv){
+  const snap = JSON.parse(JSON.stringify(adv));
+  return { kind:'adv', adv:snap, blessure:dhCases(adv.blessure), stress:dhCases(adv.stress) };
+}
+function dhDepuisResume(r){
+  return { kind:'pj', fiche:{ nom:String(r.nom||''), esquive:(r.esquive==null?null:r.esquive) },
+    blessure:dhMarques(r.blessure), stress:dhMarques(r.stress), armure:dhMarques(r.armure) };
+}
+function dhLireResumeActif(){
+  try{ const r = JSON.parse(localStorage.getItem(LS_FICHE_RESUME)||'null'); return (r && r.v===1) ? r : null; }catch(e){ return null; }
+}
+
+// ---- bestiaire (chargé seulement à la demande, réservé au MJ) ----
+function dhChargerBestiaire(cb){
+  if(typeof BESTIAIRE_DATA!=='undefined') return cb(true);
+  let sc = document.getElementById('dhBestiaireScript');
+  if(!sc){ sc = document.createElement('script'); sc.id='dhBestiaireScript'; sc.src='assets/JS/bestiaire.js'; document.head.appendChild(sc); }
+  sc.addEventListener('load', ()=>cb(true));
+  sc.addEventListener('error', ()=>cb(false));
+}
+function dhListeAdversaires(){
+  const base = (typeof BESTIAIRE_DATA!=='undefined' && BESTIAIRE_DATA.adversaires) ? BESTIAIRE_DATA.adversaires : [];
+  let perso = [];
+  try{
+    const d = JSON.parse(localStorage.getItem(LS_COMPENDIUM)||'null');
+    if(d && Array.isArray(d.bestiaireCustom)) perso = d.bestiaireCustom.filter(a=>a && a.id && a.nom);
+  }catch(e){}
+  const ids = new Set(base.map(a=>a.id));
+  return base.map(a=>({a, perso:false}))
+    .concat(perso.filter(a=>!ids.has(a.id)).map(a=>({a, perso:true})))
+    .sort((x,y)=>String(x.a.nom).localeCompare(String(y.a.nom),'fr',{sensitivity:'base'}));
+}
+function dhRemplirMonstres(){
+  const q = ($('dhMonstreSearch').value||'').trim().toLowerCase();
+  $('dhMonstreSelect').innerHTML = dhListeAdversaires()
+    .filter(o=>!q || String(o.a.nom).toLowerCase().includes(q))
+    .map(o=>'<option value="'+dhEsc(o.a.id)+'">'+(o.perso?'★ ':'')+dhEsc(o.a.nom)+' (P'+dhEsc(o.a.palier)+' · '+dhEsc(o.a.type||'')+')</option>').join('');
+}
+
+// ---- modal token ----
+function dhMajNom(nom){
+  const champ = $('tokenModalName');
+  const v = champ.value.trim();
+  if(!nom) return;
+  if(!v || v===dhDernierNomAuto){ champ.value = nom; dhDernierNomAuto = nom; }
+}
+function dhMajModal(){
+  const el = $('tokenDhCurrent');
+  const d = tokenModalDh;
+  if(!d) el.textContent = 'Aucune fiche liée';
+  else if(d.kind==='adv') el.textContent = 'Monstre : '+d.adv.nom+' (palier '+d.adv.palier+')';
+  else el.textContent = 'Personnage : '+(d.fiche.nom||'sans nom')+(d.fiche.esquive!=null?' · esquive '+d.fiche.esquive:'');
+  const mj = dhEstMJ();
+  $('dhBtnMonstre').disabled = !mj;
+  $('dhBtnMonstre').title = mj ? '' : 'Réservé au MJ';
+  if(!mj) $('dhMonstrePicker').style.display = 'none';
+  $('dhNote').textContent = mj ? '' : 'Le choix d\'un monstre est réservé au MJ (clé MJ à saisir sur une autre page du site).';
+}
+function dhOuvrirModal(){
+  $('dhMonstrePicker').style.display = 'none';
+  $('dhMonstreSearch').value = '';
+  dhMajModal();
+}
+$('dhBtnMonstre').addEventListener('click', ()=>{
+  if(!dhEstMJ()) return;
+  const picker = $('dhMonstrePicker');
+  if(picker.style.display!=='none'){ picker.style.display = 'none'; return; }
+  $('dhNote').textContent = 'Chargement du bestiaire...';
+  dhChargerBestiaire(ok=>{
+    if(!ok){ $('dhNote').textContent = 'Bestiaire introuvable (assets/JS/bestiaire.js).'; return; }
+    $('dhNote').textContent = '';
+    picker.style.display = '';
+    dhRemplirMonstres();
+    $('dhMonstreSearch').focus();
+  });
+});
+$('dhMonstreSearch').addEventListener('input', dhRemplirMonstres);
+$('dhMonstreSelect').addEventListener('change', e=>{
+  const o = dhListeAdversaires().find(x=>x.a.id===e.target.value);
+  if(!o) return;
+  tokenModalDh = dhDepuisMonstre(o.a);
+  dhMajNom(o.a.nom);
+  dhMajModal();
+});
+$('dhBtnFiche').addEventListener('click', ()=>{
+  const r = dhLireResumeActif();
+  if(!r){ alert('Aucune fiche active trouvée sur ce navigateur.\nOuvrez d\'abord la page Fiche (mise à jour), ou importez un fichier de fiche.'); return; }
+  tokenModalDh = dhDepuisResume(r);
+  dhMajNom(r.nom);
+  dhMajModal();
+});
+$('dhBtnFichier').addEventListener('click', ()=>$('dhFicheFile').click());
+$('dhFicheFile').addEventListener('change', e=>{
+  const f = e.target.files[0]; e.target.value = '';
+  if(!f) return;
+  const rd = new FileReader();
+  rd.onload = ev=>{
+    try{
+      const data = JSON.parse(ev.target.result);
+      const r = data && data.etat && data.etat.resume;
+      if(!r || r.v!==1){ alert('Cette sauvegarde ne contient pas le résumé de fiche.\nOuvrez-la dans la fiche mise à jour, puis sauvegardez-la à nouveau.'); return; }
+      tokenModalDh = dhDepuisResume(r);
+      dhMajNom(r.nom);
+      dhMajModal();
+    }catch(err){ alert('Fichier de fiche invalide.'); }
+  };
+  rd.readAsText(f);
+});
+$('dhBtnRetirer').addEventListener('click', ()=>{ tokenModalDh = null; dhMajModal(); });
+
+// ---- fiche dans le panneau de détail du token ----
+function dhPiste(label, cle, arr, cls){
+  if(!arr || !arr.length) return '';
+  return '<div class="dh-piste"><span class="dh-piste-label">'+label+'</span><span class="dh-piste-boxes">'+
+    arr.map((v,i)=>'<input type="checkbox" class="dh-box '+cls+'" data-piste="'+cle+'" data-i="'+i+'"'+(v?' checked':'')+' title="'+label+' '+(i+1)+'">').join('')+
+    '</span></div>';
+}
+function renderTokenDhSheet(token){
+  const box = $('tokenDhSheet');
+  if(!box) return;
+  const d = token && token.dh;
+  if(!d){ box.innerHTML = ''; return; }
+  let h = '<div class="dh-sheet">';
+  if(d.kind==='adv'){
+    const a = d.adv, sg = n=>(n==null?'-':dhEsc(n));
+    h += '<h4>'+dhEsc(a.nom)+'</h4><div class="dh-badges"><span class="dh-badge">Palier '+dhEsc(a.palier)+'</span>'+
+      (a.type?'<span class="dh-badge">'+dhEsc(a.type)+'</span>':'')+(a.categorie?'<span class="dh-badge">'+dhEsc(a.categorie)+'</span>':'')+'</div>';
+    if(a.description) h += '<div class="dh-desc">'+dhEsc(a.description)+'</div>';
+    if(a.motivation) h += '<div class="dh-mot"><b>Motivation :</b> '+dhEsc(a.motivation)+'</div>';
+    h += '<div class="dh-stats"><div class="dh-stat"><b>'+sg(a.difficulte)+'</b><span>Diff.</span></div><div class="dh-stat"><b>'+sg(a.seuilMineur)+'</b><span>Mineur</span></div><div class="dh-stat"><b>'+sg(a.seuilMajeur)+'</b><span>Majeur</span></div><div class="dh-stat"><b>'+((a.modAttaque||0)>=0?'+':'')+dhEsc(a.modAttaque||0)+'</b><span>Attaque</span></div></div>';
+    h += dhPiste('Blessure','blessure',d.blessure,'dh-b') + dhPiste('Stress','stress',d.stress,'dh-s');
+    if(a.attaqueStandard) h += '<div class="dh-atk"><b>Attaque :</b> '+dhEsc(a.attaqueStandard)+'</div>';
+    if(a.experience) h += '<div class="dh-atk"><b>Expérience :</b> '+dhEsc(a.experience)+'</div>';
+    (a.aptitudes||[]).forEach(ap=>{
+      if(!ap || !ap.nom) return;
+      h += '<div class="dh-apt"><span class="dh-apt-nom">'+dhEsc(ap.nom)+'</span> '+(ap.tag?'<span class="dh-apt-tag">('+dhEsc(ap.tag)+')</span>':'')+'<div>'+dhEsc(ap.texte||'')+'</div></div>';
+    });
+    if(a.source) h += '<div class="dh-src">'+dhEsc(a.source)+'</div>';
+  } else {
+    const f = d.fiche || {};
+    h += '<h4>'+dhEsc(f.nom||'Personnage')+'</h4>';
+    h += '<div class="dh-esquive"><span>ESQUIVE</span><b>'+(f.esquive==null?'-':dhEsc(f.esquive))+'</b></div>';
+    h += dhPiste('Blessure','blessure',d.blessure,'dh-b') + dhPiste('Stress','stress',d.stress,'dh-s') + dhPiste('Armure','armure',d.armure,'dh-a');
+    h += '<button type="button" class="dh-btn" data-act="resync" title="Relit la fiche active de ce navigateur">↻ Resynchroniser avec la fiche active</button>';
+  }
+  h += '</div>';
+  box.innerHTML = h;
+}
+$('tokenDhSheet').addEventListener('change', e=>{
+  const t = e.target;
+  if(!t.classList || !t.classList.contains('dh-box')) return;
+  const token = state.tokens.find(x=>x.id===state.selectedTokenId);
+  if(!token || !token.dh || !Array.isArray(token.dh[t.dataset.piste])) return;
+  token.dh[t.dataset.piste][+t.dataset.i] = t.checked;
+  saveToStorage(); renderTokenList();
+});
+$('tokenDhSheet').addEventListener('click', e=>{
+  if(!e.target.dataset || e.target.dataset.act!=='resync') return;
+  const token = state.tokens.find(x=>x.id===state.selectedTokenId);
+  if(!token || !token.dh || token.dh.kind!=='pj') return;
+  const r = dhLireResumeActif();
+  if(!r){ alert('Aucune fiche active trouvée sur ce navigateur.'); return; }
+  if(token.dh.fiche.nom && r.nom && token.dh.fiche.nom!==r.nom && !confirm('La fiche active est "'+r.nom+'", ce token est "'+token.dh.fiche.nom+'". Remplacer ses données ?')) return;
+  token.dh = dhDepuisResume(r);
+  saveToStorage(); renderTokenList(); renderTokenDhSheet(token);
+});
+
+// ==================== D&D 5e : SYSTÈME, FICHES DE TOKEN ET INITIATIVE ====================
+// Même principe que Daggerheart : ces fonctions ne s'affichent que si le système de la
+// carte est « Donjons & Dragons 5e » (sélecteur de la barre d'outils, enregistré avec la carte).
+// Fiche d'un token : token.dnd = { kind:'pj'|'mon', nom, pvMax, pv, pvTemp, ca, vitesse (en m), init, ... }
+// Initiative d'un token : token.ini = { v, d, tour, rnd }. Tout est porté par les tokens eux-mêmes :
+// l'ordre d'initiative est donc enregistré avec la carte, exporté avec elle et partagé comme les tokens.
+const LS_FICHE_DND = 'fiche_dnd';
+const LS_RESUME_DND = 'dnd-fiche-resume-v1';
+const CASE_M = 1.5;            // une case = 1,5 m
+let tokenModalDnd = null, dndDernierNomAuto = '', dndMonstresListe = null;
+
+function dndEstMJ(){
+  if(window.MODE_JOUEUR) return false;
+  if(!window.DHAcces) return true;      // pas de clé MJ sur cette installation : usage local = MJ
+  return dhEstMJ();
+}
+function dndNum(v, def){ const n = parseFloat(String(v==null?'':v).replace(',','.')); return Number.isFinite(n) ? n : (def==null?0:def); }
+function dndFmt(n){ return String(Math.round(dndNum(n)*100)/100).replace('.',','); }
+function dndSg(n){ n = Math.round(dndNum(n)); return (n>=0?'+':'')+n; }
+function dndCases(m){ return Math.max(0, Math.floor(dndNum(m)/CASE_M + 1e-6)); }
+function dndGarde(t){ return !!(t && t.dnd); }
+
+// ---- lecture tolérante des données de monstre (Compendium / ListeMonstres.json) ----
+function dndCle(o, cles){ if(!o) return null; for(const k of cles){ if(o[k]!=null && o[k]!=='') return o[k]; } return null; }
+function dndPremier(v){
+  if(v==null) return null;
+  if(typeof v==='number') return Number.isFinite(v) ? v : null;
+  if(typeof v==='object'){
+    const k = dndCle(v, ['value','valeur','average','moyenne','avg','val','mod','bonus','base']);
+    return k==null ? null : dndPremier(k);
+  }
+  const m = String(v).replace(',','.').replace(/−/g,'-').match(/-?\d+(?:\.\d+)?/);
+  return m ? parseFloat(m[0]) : null;
+}
+function dndMoyExpr(e){
+  const s = String(e||'').replace(/\s+/g,'').replace(/−/g,'-');
+  if(!/\d+d\d+/i.test(s)) return null;
+  let tot = 0, mm; const re = /([+-]?)(\d+)(?:d(\d+))?/gi;
+  while((mm = re.exec(s))){
+    const sg = mm[1]==='-' ? -1 : 1;
+    tot += sg * (mm[3] ? parseInt(mm[2],10)*((parseInt(mm[3],10)+1)/2) : parseInt(mm[2],10));
+  }
+  return Math.floor(tot);
+}
+function dndVitesseM(v){
+  if(v==null) return null;
+  if(typeof v==='object'){
+    const k = dndCle(v, ['walk','marche','ground','sol','base','value','valeur','speed']);
+    if(k!=null) return dndVitesseM(k);
+    const premier = Object.values(v)[0];
+    return premier==null ? null : dndVitesseM(premier);
+  }
+  const s = String(v).toLowerCase().replace(',','.');
+  const mm = s.match(/(\d+(?:\.\d+)?)\s*(ft|pieds?|pi\b|cases?|sq|m\b|m[eè]tres?)?/);
+  if(!mm) return null;
+  const n = parseFloat(mm[1]), u = mm[2]||'';
+  if(/^(ft|pi)/.test(u)) return Math.round(n*0.3*100)/100;        // 30 pieds = 9 m
+  if(/^(case|sq)/.test(u)) return n*CASE_M;
+  if(/^m/.test(u)) return n;
+  return (n>=5 && n%5===0) ? Math.round(n*0.3*100)/100 : n;       // sans unité : multiple de 5 = pieds
+}
+function dndLireImage(m){
+  const c = [m.thumb, m.sbIllust, m.image, m.img, m.illustration].find(s=>typeof s==='string' && s.length>4);
+  return c || null;
+}
+function dndStatsMonstre(m){
+  const Fg = (typeof Forge!=='undefined') ? Forge : null;
+  const ca0 = ['ac','AC','ca','CA','armorClass','armor_class','classeArmure','classe_armure','armure'];
+  const pv0 = ['hp','HP','pv','PV','hitPoints','hit_points','pointsDeVie','points_de_vie','hpAvg','hpAverage','pvMoyens'];
+  let ca = dndPremier(dndCle(m, ca0));
+  let pv = dndPremier(dndCle(m, pv0));
+  let expr = null;
+  if(Fg && Fg.derive){
+    try{
+      const d = Fg.derive(m);
+      if(d){
+        expr = d.hpExpr || null;
+        if(pv==null) pv = dndPremier(d.hp!=null ? d.hp : (d.hpAvg!=null ? d.hpAvg : d.hpAverage));
+        if(ca==null) ca = dndPremier(d.ac);
+      }
+    }catch(e){}
+  }
+  if(!expr){
+    const raw = dndCle(m, pv0);
+    const sr = (typeof raw==='string') ? raw : (raw && (raw.formula||raw.formule||raw.dice||raw.de));
+    const mm = sr && String(sr).match(/\d+d\d+(?:\s*[+\-−]\s*\d+)?/i);
+    if(mm) expr = mm[0];
+  }
+  if(pv==null && expr) pv = dndMoyExpr(expr);
+  const vit = dndVitesseM(dndCle(m, ['speed','vitesse','Speed','speeds','mouvement','movement']));
+  let init = dndPremier(dndCle(m, ['initiative','init']));
+  if(init==null){
+    const ab = m.abilities || {};
+    const dex = ab.dex!=null ? ab.dex : ab.DEX;
+    let d = (Fg && Fg.mod) ? Fg.mod(dex) : Math.floor(((dndPremier(dex)==null?10:dndPremier(dex))-10)/2);
+    init = Number.isFinite(d) ? d : 0;
+  }
+  return { ca, pv, expr, vit, init, img: dndLireImage(m) };
+}
+function dndDepuisMonstre(m){
+  const s = dndStatsMonstre(m);
+  const pv = Math.max(0, Math.round(s.pv||0));
+  return { kind:'mon', nom:String(m.name||'Monstre'), uid:m.uid||'', fp:(m.cr==null?'':String(m.cr)), type:(m.type?String(m.type):''),
+    pvMax:pv, pv:pv, pvTemp:0, ca:(s.ca==null?null:Math.round(s.ca)), vitesse:(s.vit==null?0:s.vit), init:Math.round(s.init||0), expr:s.expr||'', _img:s.img };
+}
+function dndDepuisResume(r){
+  return { kind:'pj', nom:String(r.nom||''), pvMax:Math.max(0,Math.round(dndNum(r.pvMax))), pv:Math.max(0,Math.round(dndNum(r.pv))),
+    pvTemp:Math.max(0,Math.round(dndNum(r.pvTemp))), ca:(r.ca==null?null:Math.round(dndNum(r.ca))), vitesse:dndNum(r.vitesse), init:Math.round(dndNum(r.init)) };
+}
+function dndLireResumeActif(){
+  try{
+    const r = JSON.parse(localStorage.getItem(LS_RESUME_DND)||'null');
+    if(r && r.v===1) return r;
+  }catch(e){}
+  try{
+    const f = JSON.parse(localStorage.getItem(LS_FICHE_DND)||'null');
+    if(f && f.resume && f.resume.v===1) return f.resume;
+  }catch(e){}
+  return null;
+}
+function dndLireImageActive(){
+  try{ const f = JSON.parse(localStorage.getItem(LS_FICHE_DND)||'null'); return (f && typeof f.img==='string' && f.img) ? f.img : null; }catch(e){ return null; }
+}
+
+// ---- liste des monstres : Compendium (IndexedDB, avec les fiches personnalisées) + ListeMonstres.json ----
+function dndChargerScript(urls, ok){
+  let i = 0;
+  const suite = ()=>{
+    if(i>=urls.length) return ok(false);
+    const sc = document.createElement('script');
+    sc.src = urls[i++];
+    sc.onload = ()=>ok(true);
+    sc.onerror = ()=>{ sc.remove(); suite(); };
+    document.head.appendChild(sc);
+  };
+  suite();
+}
+function dndAvecForge(cb){
+  if(typeof Forge!=='undefined') return cb(true);
+  dndChargerScript(['Asset/JS/forge.js','assets/JS/forge.js'], ok=>cb(ok && typeof Forge!=='undefined'));
+}
+async function dndChargerMonstres(){
+  const liste = [], vus = new Set(); let erreurs = [];
+  const ajoute = (m, perso)=>{
+    if(!m || !m.name) return;
+    const cle = m.uid || ('nom:'+m.name);
+    if(vus.has(cle)) return;
+    vus.add(cle); liste.push({ m, perso });
+  };
+  const ok = await new Promise(res=>dndAvecForge(res));
+  if(ok){
+    try{
+      const tous = await Forge.Store.all('monstres');
+      tous.forEach(m=>ajoute(m, !String(m.uid||'').startsWith('base:')));
+    }catch(e){ erreurs.push('Compendium : '+(e.message||e)); }
+  } else erreurs.push('forge.js introuvable');
+  for(const url of ['Asset/DATA/Monstres/ListeMonstres.json','assets/DATA/Monstres/ListeMonstres.json']){
+    try{
+      const r = await fetch(url, { cache:'no-store' });
+      if(!r.ok) continue;
+      const j = await r.json();
+      const brut = Array.isArray(j) ? j : (j.creatures || j.monstres || []);
+      brut.forEach(c=>{ if(c && typeof c==='object' && !c.uid && c.name) c.uid = 'base:'+String(c.name).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''); });
+      let norm = brut;
+      if(ok && Forge.normalise){ try{ const n = Forge.normalise(j); if(n && Array.isArray(n.monstres)) norm = n.monstres; }catch(e){} }
+      norm.forEach(m=>ajoute(m, false));
+      break;
+    }catch(e){ erreurs.push('ListeMonstres.json : '+(e.message||e)); }
+  }
+  liste.sort((x,y)=>String(x.m.name).localeCompare(String(y.m.name),'fr',{sensitivity:'base'}));
+  return { liste, erreurs };
+}
+function dndRemplirMonstres(){
+  const q = ($('dndMonstreSearch').value||'').trim().toLowerCase();
+  const sel = $('dndMonstreSelect');
+  sel.innerHTML = (dndMonstresListe||[])
+    .filter(o=>!q || String(o.m.name).toLowerCase().includes(q))
+    .slice(0, 400)
+    .map(o=>'<option value="'+dhEsc(o.m.uid||('nom:'+o.m.name))+'">'+(o.perso?'★ ':'')+dhEsc(o.m.name)+(o.m.cr!=null&&o.m.cr!==''?' (FP '+dhEsc(o.m.cr)+(o.m.type?' · '+dhEsc(o.m.type):'')+')':'')+'</option>').join('');
+}
+
+// ---- modal token ----
+function dndMajNom(nom){
+  const champ = $('tokenModalName');
+  const v = champ.value.trim();
+  if(!nom) return;
+  if(!v || v===dndDernierNomAuto || v===dhDernierNomAuto){ champ.value = nom; dndDernierNomAuto = nom; }
+}
+function dndPoserImage(src){
+  // l'illustration de la fiche devient l'image du token (modifiable ensuite dans l'éditeur)
+  if(!src) return;
+  tokenModalImageData = src;
+  try{ loadTokenEditorImage(src); }catch(e){}
+}
+function dndMajModal(){
+  const d = tokenModalDnd, el = $('tokenDndCurrent');
+  if(!d) el.textContent = 'Aucune fiche liée';
+  else {
+    const bits = [];
+    if(d.kind==='mon') bits.push('Monstre : '+d.nom+(d.fp!==''&&d.fp!=null?' (FP '+d.fp+')':'')); else bits.push('Personnage : '+(d.nom||'sans nom'));
+    bits.push('PV '+d.pv+'/'+d.pvMax+(d.pvTemp?' (+'+d.pvTemp+' temp.)':''));
+    bits.push('CA '+(d.ca==null?'-':d.ca));
+    bits.push('vitesse '+dndFmt(d.vitesse)+' m = '+dndCases(d.vitesse)+' cases');
+    bits.push('init. '+dndSg(d.init));
+    el.textContent = bits.join(' · ');
+  }
+  const mj = dndEstMJ();
+  $('dndBtnMonstre').disabled = !mj;
+  $('dndBtnMonstre').title = mj ? '' : 'Réservé au MJ';
+  if(!mj) $('dndMonstrePicker').style.display = 'none';
+  if(!$('dndNote').dataset.occupe) $('dndNote').textContent = mj ? '' : 'Le choix d\'un monstre est réservé au MJ.';
+}
+function dndOuvrirModal(){
+  $('dndMonstrePicker').style.display = 'none';
+  $('dndMonstreSearch').value = '';
+  $('dndNote').dataset.occupe = '';
+  dndMajModal();
+}
+function dndFixerFiche(d, img){
+  const brut = d._img; delete d._img;
+  tokenModalDnd = d;
+  dndMajNom(d.nom);
+  dndPoserImage(img || brut);
+  dndMajModal();
+}
+$('dndBtnMonstre').addEventListener('click', async ()=>{
+  if(!dndEstMJ()) return;
+  const picker = $('dndMonstrePicker');
+  if(picker.style.display!=='none'){ picker.style.display = 'none'; return; }
+  const note = $('dndNote');
+  note.dataset.occupe = '1'; note.textContent = 'Chargement du Compendium...';
+  const r = await dndChargerMonstres();
+  dndMonstresListe = r.liste;
+  note.dataset.occupe = '';
+  if(!r.liste.length){ note.textContent = 'Aucun monstre trouvé. '+r.erreurs.join(' / '); return; }
+  note.textContent = r.liste.length+' monstre(s) (★ = fiche personnalisée)';
+  picker.style.display = '';
+  dndRemplirMonstres();
+  $('dndMonstreSearch').focus();
+});
+$('dndMonstreSearch').addEventListener('input', dndRemplirMonstres);
+$('dndMonstreSelect').addEventListener('change', e=>{
+  const o = (dndMonstresListe||[]).find(x=>(x.m.uid||('nom:'+x.m.name))===e.target.value);
+  if(!o) return;
+  dndFixerFiche(dndDepuisMonstre(o.m));
+});
+$('dndBtnFiche').addEventListener('click', ()=>{
+  const r = dndLireResumeActif();
+  if(!r){ alert('Aucune fiche active trouvée sur ce navigateur.\nOuvrez d\'abord la fiche de personnage (index), ou importez un fichier de fiche.'); return; }
+  dndFixerFiche(dndDepuisResume(r), dndLireImageActive());
+});
+$('dndBtnFichier').addEventListener('click', ()=>$('dndFicheFile').click());
+$('dndFicheFile').addEventListener('change', e=>{
+  const f = e.target.files[0]; e.target.value = '';
+  if(!f) return;
+  const rd = new FileReader();
+  rd.onload = ev=>{
+    try{
+      const data = JSON.parse(ev.target.result);
+      const r = (data && data.resume && data.resume.v===1) ? data.resume : (data && data.etat && data.etat.resume && data.etat.resume.v===1 ? data.etat.resume : null);
+      if(!r){ alert('Cette sauvegarde ne contient pas le résumé de la fiche.\nOuvrez-la dans la fiche de personnage mise à jour, puis exportez-la à nouveau en JSON.'); return; }
+      dndFixerFiche(dndDepuisResume(r), (typeof data.img==='string' && data.img) ? data.img : null);
+    }catch(err){ alert('Fichier de fiche invalide.'); }
+  };
+  rd.readAsText(f);
+});
+$('dndBtnRetirer').addEventListener('click', ()=>{ tokenModalDnd = null; dndMajModal(); });
+
+// ---- jets ----
+function dndD20(){ return 1 + Math.floor(Math.random()*20); }
+function dndJetExpr(expr){
+  const s = String(expr||'').replace(/\s+/g,'').replace(/−/g,'-');
+  if(!/\d+d\d+/i.test(s)) return null;
+  let tot = 0, mm; const re = /([+-]?)(\d+)(?:d(\d+))?/gi;
+  while((mm = re.exec(s))){
+    const sg = mm[1]==='-' ? -1 : 1;
+    if(mm[3]){ for(let i=0;i<parseInt(mm[2],10);i++) tot += sg*(1+Math.floor(Math.random()*parseInt(mm[3],10))); }
+    else tot += sg*parseInt(mm[2],10);
+  }
+  return Math.max(1, tot);
+}
+
+// ---- fiche dans le panneau de détail du token ----
+function dndBarreHtml(d){
+  const max = Math.max(1, d.pvMax||0);
+  const pct = Math.max(0, Math.min(100, (d.pv/max)*100));
+  const tmp = Math.max(0, Math.min(100-pct, ((d.pvTemp||0)/max)*100));
+  const coul = pct>50 ? '#05ffa1' : pct>25 ? '#ffb347' : '#ff2a6d';
+  return '<div class="dnd-pvbar"><i style="width:'+pct+'%;background:'+coul+'"></i><u style="left:'+pct+'%;width:'+tmp+'%"></u><span>'+d.pv+' / '+d.pvMax+((d.pvTemp||0)?' (+'+d.pvTemp+')':'')+'</span></div>';
+}
+function dndChamp(label, f, v, extra){
+  return '<label class="dnd-champ"><span>'+label+'</span><input type="number" data-f="'+f+'" value="'+dhEsc(v==null?'':v)+'" '+(extra||'')+'></label>';
+}
+function renderTokenDndSheet(token){
+  const box = $('tokenDndSheet');
+  if(!box) return;
+  if(!token){ box.innerHTML = ''; return; }
+  const d = token.dnd, ini = token.ini;
+  let h = '<div class="dnd-sheet">';
+  if(d){
+    h += '<div class="dnd-head"><h4>'+dhEsc(d.nom||token.name)+'</h4><span class="dh-badge">'+(d.kind==='mon'?'Monstre'+(d.fp!==''&&d.fp!=null?' · FP '+dhEsc(d.fp):''):'Personnage')+'</span></div>';
+    h += dndBarreHtml(d);
+    h += '<div class="dnd-row">'+dndChamp('PV','pv',d.pv,'min="0"')+dndChamp('PV max','pvMax',d.pvMax,'min="0"')+dndChamp('PV temp.','pvTemp',d.pvTemp||0,'min="0"')+'</div>';
+    h += '<div class="dnd-row dnd-montant-row"><input type="number" min="0" value="1" id="dndMontant" title="Montant"><button type="button" class="dh-btn dnd-degats" data-act="degats">Dégâts</button><button type="button" class="dh-btn dnd-soin" data-act="soin">Soins</button></div>';
+    h += '<div class="dnd-row">'+dndChamp('CA','ca',d.ca,'')+dndChamp('Vitesse (m)','vitesse',d.vitesse,'step="1.5" min="0"')+dndChamp('Initiative','init',d.init,'')+'</div>';
+    h += '<div class="dnd-cases"><b>'+dndCases(d.vitesse)+' cases</b> de déplacement ('+dndFmt(d.vitesse)+' m, 1 case = 1,5 m)</div>';
+    if(d.kind==='mon' && d.expr) h += '<button type="button" class="dh-btn" data-act="pvroll" title="Tire les points de vie avec les dés du monstre">Lancer les PV ('+dhEsc(d.expr)+')</button> ';
+    if(d.kind==='pj') h += '<button type="button" class="dh-btn" data-act="resync" title="Relit la fiche active de ce navigateur">Resynchroniser avec la fiche active</button>';
+  } else {
+    h += '<div class="dnd-head"><h4>'+dhEsc(token.name)+'</h4></div><div class="dh-note">Aucune fiche D&amp;D liée (« Modifier » pour en importer une).</div>';
+  }
+  h += '<div class="dnd-ini">';
+  if(ini) h += '<div class="dnd-ini-val">Initiative : <b>'+dhEsc(ini.v)+'</b>'+(ini.d!=null?' <small>(d20 '+ini.d+' '+dndSg(ini.v-ini.d)+')</small>':'')+'</div>';
+  h += '<button type="button" class="dh-btn" data-act="iniroll">'+(ini?'Relancer l\'initiative':'Lancer l\'initiative')+'</button> ';
+  h += ini ? '<button type="button" class="dh-btn" data-act="inidel">Retirer du combat</button>' : '<button type="button" class="dh-btn" data-act="iniadd">Ajouter au combat</button>';
+  h += '</div></div>';
+  box.innerHTML = h;
+}
+function dndMajToken(token){
+  saveToStorage(); renderTokens(); renderTokenList();
+  if(token && token.id===state.selectedTokenId && $('tokenDetail').classList.contains('open')) renderTokenDndSheet(token);
+  renderInitiative();
+}
+function dndTokenSel(){ return state.tokens.find(x=>x.id===state.selectedTokenId); }
+$('tokenDndSheet').addEventListener('change', e=>{
+  const t = e.target, token = dndTokenSel();
+  if(!token || !token.dnd || !t.dataset || !t.dataset.f) return;
+  const f = t.dataset.f, d = token.dnd;
+  let v = t.value===''&&f==='ca' ? null : dndNum(t.value);
+  if(f==='vitesse') v = Math.max(0, v); else if(v!=null && f!=='init') v = Math.max(0, Math.round(v)); else if(v!=null) v = Math.round(v);
+  d[f] = v;
+  if(f==='pvMax') d.pv = Math.min(d.pv, d.pvMax);
+  if(f==='pv') d.pv = Math.min(d.pv, d.pvMax);
+  dndMajToken(token);
+});
+$('tokenDndSheet').addEventListener('click', e=>{
+  const b = e.target.closest ? e.target.closest('[data-act]') : null;
+  if(!b) return;
+  const token = dndTokenSel();
+  if(!token) return;
+  const d = token.dnd, act = b.dataset.act;
+  if(act==='degats' || act==='soin'){
+    if(!d) return;
+    const n = Math.max(0, Math.round(dndNum(($('dndMontant')||{}).value)));
+    if(act==='degats'){
+      let reste = n;
+      const t = Math.min(d.pvTemp||0, reste);
+      d.pvTemp = (d.pvTemp||0) - t; reste -= t;
+      d.pv = Math.max(0, d.pv - reste);
+    } else d.pv = Math.min(d.pvMax, d.pv + n);
+    dndMajToken(token);
+  } else if(act==='pvroll'){
+    const r = d && dndJetExpr(d.expr);
+    if(r==null) return;
+    d.pvMax = r; d.pv = r; d.pvTemp = 0;
+    dndMajToken(token);
+  } else if(act==='resync'){
+    const r = dndLireResumeActif();
+    if(!r){ alert('Aucune fiche active trouvée sur ce navigateur.'); return; }
+    if(d.nom && r.nom && d.nom!==r.nom && !confirm('La fiche active est « '+r.nom+' », ce token est « '+d.nom+' ». Remplacer ses données ?')) return;
+    token.dnd = dndDepuisResume(r);
+    dndMajToken(token);
+  } else if(act==='iniroll'){
+    iniLancer(token); dndMajToken(token); iniOuvrir();
+  } else if(act==='iniadd'){
+    iniAjouter(token); dndMajToken(token); iniOuvrir();
+  } else if(act==='inidel'){
+    iniRetirer(token); dndMajToken(token);
+  }
+});
+
+// ---- résumé dans la liste des tokens, barre de PV, pastille d'initiative ----
+function dndResumeLigne(token){
+  const d = token.dnd; if(!d) return '';
+  return dhEsc('PV '+d.pv+'/'+d.pvMax+(d.pvTemp?' (+'+d.pvTemp+')':'')+' · CA '+(d.ca==null?'-':d.ca)+' · '+dndCases(d.vitesse)+' cases'+(token.ini?' · Init '+token.ini.v:''));
+}
+function dndAjouteSurToken(el, token){
+  if(state.systeme!=='dnd5' && !(window.MODE_JOUEUR && (token.dnd || token.ini))) return;
+  const d = token.dnd;
+  if(d && d.pvMax>0 && (!window.MODE_JOUEUR || d.kind==='pj')){
+    const max = d.pvMax, pct = Math.max(0, Math.min(100, d.pv/max*100)), tmp = Math.max(0, Math.min(100-pct, (d.pvTemp||0)/max*100));
+    const bar = document.createElement('div');
+    bar.className = 'token-pv';
+    bar.innerHTML = '<i style="width:'+pct+'%;background:'+(pct>50?'#05ffa1':pct>25?'#ffb347':'#ff2a6d')+'"></i><u style="left:'+pct+'%;width:'+tmp+'%"></u>';
+    el.appendChild(bar);
+    if(d.pv<=0) el.classList.add('token-ko');
+  }
+  if(token.ini){
+    const b = document.createElement('div');
+    b.className = 'token-ini';
+    b.textContent = token.ini.v;
+    el.appendChild(b);
+    if(token.ini.tour) el.classList.add('token-tour');
+  }
+}
+
+// ==================== INITIATIVE ====================
+let iniSigAffichee = '', iniSigPanneau = '', iniMasque = false;
+function iniTokens(){ return state.tokens.filter(t=>t.ini && (!window.MODE_JOUEUR || !t.cache)); }
+function iniTrier(list){
+  return list.slice().sort((a,b)=>
+    (dndNum(b.ini.v)-dndNum(a.ini.v)) ||
+    (dndNum(b.dnd&&b.dnd.init)-dndNum(a.dnd&&a.dnd.init)) ||
+    (state.tokens.indexOf(a)-state.tokens.indexOf(b)));
+}
+function iniTour(){ return state.tokens.find(t=>t.ini && t.ini.tour) || null; }
+function iniRound(){
+  let r = 0; state.tokens.forEach(t=>{ if(t.ini && t.ini.rnd>r) r = t.ini.rnd; });
+  return r || 1;
+}
+function iniLancer(token){
+  const bonus = token.dnd ? dndNum(token.dnd.init) : 0;
+  const d = dndD20();
+  const ancien = token.ini || {};
+  token.ini = { v:d+bonus, d:d, tour:!!ancien.tour, rnd:ancien.rnd || iniRound() };
+}
+function iniAjouter(token){
+  if(token.ini) return;
+  token.ini = { v:dndNum(token.dnd && token.dnd.init), rnd:iniRound() };
+}
+function iniRetirer(token){
+  if(!token.ini) return;
+  if(token.ini.tour){
+    const ordre = iniTrier(state.tokens.filter(t=>t.ini));
+    if(ordre.length>1){
+      const i = ordre.indexOf(token);
+      const suivant = ordre[(i+1)%ordre.length];
+      suivant.ini.tour = true;
+    }
+  }
+  delete token.ini;
+}
+function iniLancerGroupe(genre){
+  const cibles = state.tokens.filter(t=>t.dnd && (genre==='tous' || (genre==='pj' && t.dnd.kind==='pj') || (genre==='mon' && t.dnd.kind==='mon')));
+  if(!cibles.length){ alert(genre==='pj' ? 'Aucun token de personnage avec fiche D&D sur la carte.' : genre==='mon' ? 'Aucun token de monstre avec fiche D&D sur la carte.' : 'Aucun token avec fiche D&D sur la carte.'); return; }
+  if(cibles.some(t=>t.ini) && !confirm('Relancer l\'initiative ? Les valeurs actuelles de ces tokens seront remplacées.')) return;
+  cibles.forEach(iniLancer);
+  iniApres(); iniOuvrir();
+}
+function iniDebut(garderTour){
+  const ordre = iniTrier(state.tokens.filter(t=>t.ini));
+  if(!ordre.length){ alert('Lancez d\'abord l\'initiative (joueurs et monstres).'); return; }
+  const r = garderTour ? iniRound() : 1;
+  state.tokens.forEach(t=>{ if(t.ini){ t.ini.tour = false; t.ini.rnd = r; } });
+  ordre[0].ini.tour = true;
+  iniApres();
+}
+function iniSuivant(){
+  const ordre = iniTrier(state.tokens.filter(t=>t.ini));
+  if(!ordre.length){ alert('Lancez d\'abord l\'initiative (joueurs et monstres).'); return; }
+  const cur = iniTour();
+  if(!cur) return iniDebut(true);
+  const i = ordre.indexOf(cur);
+  let r = iniRound(), j = i+1;
+  if(j>=ordre.length){ j = 0; r++; }
+  state.tokens.forEach(t=>{ if(t.ini){ t.ini.tour = false; t.ini.rnd = r; } });
+  ordre[j].ini.tour = true;
+  iniApres();
+  if(!window.MODE_JOUEUR) centrerSurToken(ordre[j]);
+}
+function iniFin(){
+  if(!state.tokens.some(t=>t.ini)) return;
+  if(!confirm('Terminer le combat et effacer l\'ordre d\'initiative ?')) return;
+  state.tokens.forEach(t=>{ delete t.ini; });
+  iniApres();
+}
+function centrerSurToken(t){ try{ centerOnToken(t); }catch(e){} }
+function iniApres(){
+  saveToStorage(); renderTokens(); renderTokenList(); renderInitiative();
+  const sel = state.tokens.find(x=>x.id===state.selectedTokenId);
+  if(sel && $('tokenDetail').classList.contains('open')) renderTokenDndSheet(sel);
+}
+function iniOuvrir(){ iniMasque = false; $('initPanel').classList.add('open'); renderInitiative(); }
+function iniSignature(){
+  return JSON.stringify(state.tokens.map(t=>[t.id, t.name, t.ini||0, t.cache?1:0, t.dnd?[t.dnd.pv,t.dnd.pvMax,t.dnd.pvTemp,t.dnd.kind]:0]));
+}
+function renderInitiative(){
+  const panel = $('initPanel');
+  if(!panel) return;
+  iniSigAffichee = iniSignature();
+  const mj = !window.MODE_JOUEUR;
+  const ordre = iniTrier(iniTokens());
+  const cur = iniTour();
+  const actif = ordre.length>0;
+  const sigPanneau = iniRound()+'|'+(cur?cur.id:'');
+  if(!mj){
+    // joueur : le panneau s'ouvre tout seul quand un combat est en cours, et se rouvre à chaque changement de tour
+    if(!actif){ panel.classList.remove('open'); iniSigPanneau = ''; return; }
+    if(sigPanneau!==iniSigPanneau){ iniSigPanneau = sigPanneau; iniMasque = false; }
+    panel.classList.toggle('open', !iniMasque);
+  }
+  $('initRound').textContent = actif ? (cur ? 'Round '+iniRound() : 'Round '+iniRound()+' · pas commencé') : 'Aucun combat';
+  const liste = $('initList');
+  if(!actif){
+    liste.innerHTML = '<div class="init-vide">'+(mj ? 'Lancez l\'initiative des joueurs et des monstres, ou ajoutez des tokens depuis leur fiche.' : 'Aucun combat en cours.')+'</div>';
+  } else {
+    liste.innerHTML = ordre.map(t=>{
+      const d = t.dnd;
+      const pvTxt = d && d.pvMax>0 && (mj || d.kind==='pj') ? '<small>PV '+d.pv+'/'+d.pvMax+(d.pvTemp?' (+'+d.pvTemp+')':'')+'</small>' : '';
+      const val = mj ? '<input type="number" step="0.5" class="init-val" data-id="'+dhEsc(t.id)+'" value="'+dhEsc(t.ini.v)+'" title="Valeur d\'initiative (modifiable, ex. 15.5 pour départager)">' : '<b class="init-val-txt">'+dhEsc(t.ini.v)+'</b>';
+      return '<div class="init-row'+(t.ini.tour?' tour':'')+(d&&d.pv<=0?' ko':'')+'" data-id="'+dhEsc(t.id)+'">'+
+        '<span class="init-fleche">'+(t.ini.tour?'&#9654;':'')+'</span>'+val+
+        '<span class="init-dot" style="border-color:'+dhEsc(t.borderColor||'#888')+';background:'+(t.image?'var(--bg-lighter)':dhEsc(t.fillColor||t.borderColor||'#888'))+'"></span>'+
+        '<span class="init-nom" data-id="'+dhEsc(t.id)+'">'+dhEsc(t.name)+(t.cache&&mj?' <small>(caché)</small>':'')+pvTxt+'</span>'+
+        (mj?'<button type="button" class="init-x" data-i="retirer" data-id="'+dhEsc(t.id)+'" title="Retirer du combat">&times;</button>':'')+'</div>';
+    }).join('');
+  }
+  if(mj){
+    const dehors = state.tokens.filter(t=>!t.ini);
+    $('initAjoutSel').innerHTML = '<option value="">Ajouter un token...</option>'+dehors.map(t=>'<option value="'+dhEsc(t.id)+'">'+dhEsc(t.name)+'</option>').join('');
+    $('initBtnDebut').textContent = cur ? 'Recommencer' : 'Commencer';
+  }
+}
+$('initPanel').addEventListener('click', e=>{
+  const t = e.target;
+  const b = t.closest ? t.closest('[data-i]') : null;
+  if(b){
+    const i = b.dataset.i;
+    if(i==='lancer-pj') iniLancerGroupe('pj');
+    else if(i==='lancer-mon') iniLancerGroupe('mon');
+    else if(i==='lancer-tous') iniLancerGroupe('tous');
+    else if(i==='debut'){ if(iniTour() && !confirm('Recommencer au round 1 avec le premier de la liste ?')) return; iniDebut(false); }
+    else if(i==='suivant') iniSuivant();
+    else if(i==='fin') iniFin();
+    else if(i==='fermer'){ if(window.MODE_JOUEUR){ iniMasque = true; } $('initPanel').classList.remove('open'); }
+    else if(i==='ajout'){
+      const id = $('initAjoutSel').value;
+      const tk = state.tokens.find(x=>x.id===id);
+      if(tk){ iniAjouter(tk); iniApres(); }
+    } else if(i==='retirer'){
+      const tk = state.tokens.find(x=>x.id===b.dataset.id);
+      if(tk){ iniRetirer(tk); iniApres(); }
+    }
+    return;
+  }
+  const nom = t.closest ? t.closest('.init-nom') : null;
+  if(nom){
+    const tk = state.tokens.find(x=>x.id===nom.dataset.id);
+    if(!tk) return;
+    if(window.MODE_JOUEUR){ centrerSurToken(tk); return; }
+    state.selectedTokenId = tk.id; state.selectedMarkerId = null;
+    hideMarkerDetail(); showTokenDetail(tk.id); centrerSurToken(tk);
+    renderTokens(); renderTokenList();
+  }
+});
+$('initPanel').addEventListener('change', e=>{
+  const t = e.target;
+  if(!t.classList || !t.classList.contains('init-val')) return;
+  const tk = state.tokens.find(x=>x.id===t.dataset.id);
+  if(!tk || !tk.ini) return;
+  tk.ini.v = dndNum(t.value); delete tk.ini.d;
+  iniApres();
+});
+$('btnInit').addEventListener('click', ()=>{
+  const p = $('initPanel');
+  if(p.classList.contains('open')) p.classList.remove('open'); else iniOuvrir();
+});
+// Le panneau suit les tokens : on le redessine à chaque rendu des tokens (cas de la session en ligne)
+// et, par sécurité, si les tokens ont changé sans passer par un rendu.
+const _renderTokensAvantIni = renderTokens;
+renderTokens = function(){ _renderTokensAvantIni.apply(this, arguments); renderInitiative(); };
+setInterval(()=>{ if(iniSignature()!==iniSigAffichee){ renderInitiative(); if(window.MODE_JOUEUR) renderTokens(); } }, 1000);
+renderInitiative();
+</script>
+<script src="assets/JS/session.js"></script>
+</body>
+
+</html>

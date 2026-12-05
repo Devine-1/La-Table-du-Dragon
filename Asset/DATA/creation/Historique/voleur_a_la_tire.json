@@ -1,0 +1,28 @@
+{
+  "id": "voleur_a_la_tire",
+  "nom": "Voleur à la tire",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Pickpocket et escroc des rues, vous vivez de la débrouillardise urbaine. Vous parlez l'argot des voleurs et connaissez les codes des bas-fonds. Votre discrétion et votre dextérité font de vous un expert du vol à l'étalage. Dans la foule, vous êtes invisible et chaque bourse est une opportunité."
+    }
+  ],
+  "competences": "Escamotage, Supercherie.",
+  "outils": "Accessoires de déguisement.",
+  "langues": "Argot des voleurs.",
+  "equipement": "Vêtements discrets équipés d'une capuche, objet brillant mais de peu de valeur volé il y a longtemps à une personne importante, bourse contenant 10 po.",
+  "traits": [
+    {
+      "id": "enfant-de-la-rue",
+      "ordre": 1,
+      "code": 5,
+      "titre": "Enfant de la rue",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez toujours évolué dans les rues des bas-fonds. Vous avez l'oeil, vous savez reconnaître les lieux fréquentés par les personnes de votre genre. Si vous cherchez un lieu fréquenté par les crapules de la cité, vous arrivez toujours à le trouver sans trop d'effort. Vous ne pouvez découvrir automatiquement les lieux cachés et les bases d'opérations secrètes ou autres, mais vous trouvez toujours à qui poser la bonne question. Cette recherche ne vous prend jamais plus d'une ou deux heures."
+        }
+      ]
+    }
+  ]
+}

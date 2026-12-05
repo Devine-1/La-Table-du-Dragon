@@ -1,0 +1,759 @@
+{
+  "id": "ensorceleur",
+  "nom": "Ensorceleur",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Avec son regard éclatant d’une lumière dorée, une humaine tend sa main et libère le feu du dragon qui lui brûle les veines. Alors que l’enfer engouffre ses ennemis, une paire d’ailes émerge de son dos, puis elle prend son envol. Sa longue chevelure battue par un vent invoqué, un demi-elfe écarte les bras et lève les yeux au ciel. Le soulevant momentanément du sol, une vague de magie se décharge en lui, à travers lui et par lui, en une puissante explosion foudroyante. Accroupie derrière une stalagmite, une halfeline pointe du doigt un troglodyte qui charge. Une déflagration de feu surgit de son doigt pour atteindre la créature. Elle se replie derrière le rocher avec le sourire, inconsciente du fait que sa magie sauvage a coloré sa peau d’un bleu éclatant."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les ensorceleurs sont les porteurs d’une magie innée qui prend sa source dans un lignage exotique, une quelconque influence d'Outremonde ou une exposition à une force cosmique inouïe. On ne peut pas étudier la sorcellerie comme on apprend un langage, pas plus qu’on ne peut apprendre à vivre une vie de légende. Personne ne choisit la sorcellerie ; le pouvoir choisit l’ensorceleur."
+    }
+  ],
+  "traits": [
+    {
+      "id": "creer-un-ensorceleur",
+      "ordre": 1,
+      "code": 99,
+      "titre": "Créer un ensorceleur",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "La plus importante considération lors de la création de votre ensorceleur est l’origine de sa puissance. En tant que personnage débutant, vous choisirez une origine qui vous connecte à un lignage draconique ou à l’influence d’une magie sauvage. Cependant, c’est à vous de décider de la source exacte de votre puissance."
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Une malédiction familiale vous a-t-elle été transmise par un lointain ancêtre ?",
+            "Ou un événement extraordinaire vous a-t-il béni d’une magie inhérente tout en vous stigmatisant à jamais ?",
+            "Comment vous sentez-vous alors qu’une puissance magique vous habite ?",
+            "L’embrassez vous, tentez-vous de la maîtriser ou savourez-vous sa nature imprévisible ?",
+            "Est-ce une bénédiction ou une malédiction ?",
+            "L’avez-vous cherchée ou vous a-t-elle trouvé ?",
+            "Avez-vous eu l’option de la refuser ou auriez-vous aimé l’avoir ?",
+            "Qu’avez-vous l’intention d’en faire ?",
+            "Peut-être que vous sentez qu’on vous a accordé cette puissance pour une noble raison. Ou vous pourriez décider que cette puissance vous donne le droit de faire ce qui vous plait, de prendre ce qui vous tente de ceux qui sont dépourvus d’une telle puissance."
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Possiblement votre puissance vous connecte à de puissants individus de ce monde comme la créature féerique qui vous a béni à votre naissance, le dragon qui a déposé une goutte de son sang dans vos veines, la liche qui vous a créé à titre d’expérience ou la divinité qui a fait de vous le porteur de son pouvoir."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "ordre": 2,
+      "code": 1,
+      "titre": "Base",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "**Dés de vie :** 1d6 par niveau d'ensorceleur"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Points de vie au niveau 1:** 6 + Mod. de CON"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Armures:** aucune / **Armes:** dague, fléchette, fronde, bâton, arbalète légère"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Outils :** aucun"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Jets de sauvegarde:** Constitution, Charisme"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Compétences :** choisissez deux compétences parmi les suivantes : Arcanes, Intimidation, Persuasion, Religion et Supercherie"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Équipement**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "(a) une arbalète légère et 20 carreaux ou (b) n'importe quelle arme courante / (a) une sacoche à composantes ou (b) un focaliseur arcanique / (a) un paquetage d'exploration souterraine ou (b) un paquetage d'explorateur / deux dagues"
+        }
+      ]
+    },
+    {
+      "id": "incantations",
+      "ordre": 3,
+      "code": 1,
+      "titre": "Incantations",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Il est arrivé quelque chose, à vous, l'un de vos parents ou de vos ancêtres, qui vous a profondément marqué et vous permet d'utiliser la magie. Cette réserve de magie, quelle que soit son origine, alimente vos sorts."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**TOURS DE MAGIE:** Au niveau 1, vous connaissez 4 tours de magie de votre choix issus de la liste de sorts d'ensorceleur. Vous apprenez d'autres tours de magie d'ensorceleur aux niveaux 4 et 10."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**EMPLACEMENTS DE SORTS:** Pour lancer un de ces sorts, vous devez dépenser un emplacement de sort d'un niveau équivalent ou supérieur. Vous regagnez tous les emplacements de sort que vous avez dépensés après un long repos."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Par exemple, si vous connaissez le sort de niveau 1 mains brûlantes et que vous avez un emplacement de sort de niveau 1 et un autre de niveau 2 encore disponibles, vous pouvez lancer mains brûlantes en utilisant l'un ou l'autre de ces emplacements"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**SORTS CONNUS AU NIVEAU 1 ET AU-DESSUS**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous connaissez 2 sorts de niveau 1 choisis dans la liste de sorts d'ensorceleur. Vous apprenez uniquement des sorts que vous êtes en mesure de lancer. Par exemple, quand vous atteignez le niveau 3 de cette classe, vous pouvez apprendre un nouveau sort de niveau 1 ou 2."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "De plus, quand vous gagnez un niveau dans cette classe, vous pouvez choisir un sort d'ensorceleur que vous connaissez et le remplacer par un autre sort de la liste de sorts d'ensorceleur. Il doit aussi s'agir d'un sort que vous êtes en mesure de lancer via vos emplacements de sorts."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**CARACTÉRISTIQUE D'INCANTATION:** La caractéristique d'incantation que vous utilisez pour les sorts d'ensorceleur est le Charisme, car votre magie découle de votre capacité à imposer votre volonté au monde qui vous entoure. Vous utilisez votre Charisme dès qu'un sort fait appel à votre caractéristique d'incantation. De plus, vous utilisez votre modificateur de Charisme afin de définir le DD du jet de sauvegarde d'un sort d'ensorceleur que vous avez lancé et quand vous faites une attaque avec un sort d'ensorceleur."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**DD d'un jet de sauvegarde=** 8 + BM + Mod. de CHA"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Modificateur d'attaque de sort=** BM + Mod. de CHA"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**FOCALISEUR D'INCANTATION**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez utiliser un focaliseur arcanique comme focaliseur d'incantation pour vos sorts"
+        }
+      ]
+    },
+    {
+      "id": "evolution-de-l-ensorceleur",
+      "ordre": 4,
+      "code": 7,
+      "titre": "Évolution de l'ensorceleur",
+      "contenu": [
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "BM",
+            "Pts sorcellerie",
+            "Aptitudes",
+            "0e",
+            "1er",
+            "2e",
+            "3e",
+            "4e",
+            "5e",
+            "6e",
+            "7e",
+            "8e",
+            "9e"
+          ],
+          "lignes": [
+            [
+              "1",
+              "2",
+              "-",
+              "Incantation, Origine magique",
+              "4",
+              "2",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "2",
+              "2",
+              "2",
+              "Source de magie",
+              "4",
+              "3",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "3",
+              "2",
+              "3",
+              "Métamagie",
+              "4",
+              "4",
+              "2",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "4",
+              "2",
+              "4",
+              "Amélioration de caractéristiques",
+              "5",
+              "4",
+              "3",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "5",
+              "3",
+              "5",
+              "-",
+              "5",
+              "4",
+              "3",
+              "2",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "6",
+              "3",
+              "6",
+              "Capacité de l'origine magique",
+              "5",
+              "4",
+              "3",
+              "3",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "7",
+              "3",
+              "7",
+              "-",
+              "5",
+              "4",
+              "3",
+              "3",
+              "1",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "8",
+              "3",
+              "8",
+              "Amélioration de caractéristiques",
+              "5",
+              "4",
+              "3",
+              "3",
+              "2",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "9",
+              "4",
+              "9",
+              "-",
+              "5",
+              "4",
+              "3",
+              "3",
+              "3",
+              "1",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "10",
+              "4",
+              "10",
+              "Métamagie",
+              "6",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "11",
+              "4",
+              "11",
+              "-",
+              "6",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2",
+              "1",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "12",
+              "4",
+              "12",
+              "Amélioration de caractéristiques",
+              "6",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2",
+              "1",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "13",
+              "5",
+              "13",
+              "-",
+              "6",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2",
+              "1",
+              "1",
+              "-",
+              "-"
+            ],
+            [
+              "14",
+              "5",
+              "14",
+              "Capacité de l'origine magique",
+              "6",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2",
+              "1",
+              "1",
+              "-",
+              "-"
+            ],
+            [
+              "15",
+              "5",
+              "15",
+              "-",
+              "6",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2",
+              "1",
+              "1",
+              "1",
+              "-"
+            ],
+            [
+              "16",
+              "5",
+              "16",
+              "Amélioration de caractéristiques",
+              "6",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2",
+              "1",
+              "1",
+              "1",
+              "-"
+            ],
+            [
+              "17",
+              "6",
+              "17",
+              "Métamagie",
+              "6",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2",
+              "1",
+              "1",
+              "1",
+              "1"
+            ],
+            [
+              "18",
+              "6",
+              "18",
+              "Capacité de l'origine magique",
+              "6",
+              "4",
+              "3",
+              "3",
+              "3",
+              "3",
+              "1",
+              "1",
+              "1",
+              "1"
+            ],
+            [
+              "19",
+              "6",
+              "19",
+              "Amélioration de caractéristiques",
+              "6",
+              "4",
+              "3",
+              "3",
+              "3",
+              "3",
+              "2",
+              "1",
+              "1",
+              "1"
+            ],
+            [
+              "20",
+              "6",
+              "20",
+              "Restauration magique",
+              "6",
+              "4",
+              "3",
+              "3",
+              "3",
+              "3",
+              "2",
+              "2",
+              "1",
+              "1"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "origine-magique",
+      "ordre": 5,
+      "code": 2,
+      "titre": "Origine magique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Choisissez une origine qui explique la source de vos pouvoirs magiques innés."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Votre choix vous permet d'accéder à certaines aptitudes ,particulières au niveau 1 puis aux niveaux 6, 14 et 18."
+        }
+      ]
+    },
+    {
+      "id": "source-de-magie",
+      "ordre": 6,
+      "code": 2,
+      "titre": "Source de magie",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 2, vous pouvez puiser dans la profonde réserve de magie qui réside en vous. Cette source de magie est représentée par les points de sorcellerie qui vous permettent de créer de nombreux effets magiques."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**POINTS DE SORCELLERIE**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous commencez avec 2 points de sorcellerie et vous en gagnez d'autres en progressant dans cette classe, comme vous pouvez le constater dans la colonne Points de sorcellerie du tableau d'évolution de l'ensorceleur. Vous ne pouvez jamais dépasser le nombre de points de sorcellerie indiqué dans le tableau pour votre niveau. Vous regagnez les points de sorcellerie dépensés après un long repos."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**FLEXIBILITÉ INCANTATOIRE**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez utiliser vos points de sorcellerie pour gagner des emplacements de sorts supplémentaires ou sacrifier des emplacements de sorts pour gagner des points de sorcellerie supplémentaires. Vous apprenez de nouvelles façons d'utiliser vos points de sorcellerie au fur et à mesure de votre évolution dans cette classe."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**CREER DES EMPLACEMENTS DE SORT.**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Lors de votre tour, vous pouvez utiliser une action bonus pour transformer des points de sorcellerie que vous n'avez pas dépensés en un emplacement de sort. Vous ne pouvez pas créer d'emplacement de sort supérieur au niveau 5. Tout emplacement de sort créé grâce à cette méthode disparaît à la fin d'un long repos."
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau d'emplacement de sort",
+            "Points de sorcellerie à dépenser"
+          ],
+          "lignes": [
+            [
+              "1",
+              "2"
+            ],
+            [
+              "2",
+              "3"
+            ],
+            [
+              "3",
+              "5"
+            ],
+            [
+              "4",
+              "6"
+            ],
+            [
+              "5",
+              "7"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Convertir un emplacement de sort en points de sorcellerie. Lors de votre tour, vous pouvez utiliser une action bonus pour dépenser un emplacement de sort et gagner un nombre de points de sorcellerie équivalent au niveau de l'emplacement de sort que vous avez utilisé."
+        }
+      ]
+    },
+    {
+      "id": "metamagie",
+      "ordre": 7,
+      "code": 3,
+      "titre": "Métamagie",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 3 apprenez à modifier vos sorts pour les adapter à vos besoins. Vous gagnez deux options de métamagie de votre choix parmi les suivantes. Vous en gagnez une nouvelle au niveau 10 et une dernière au niveau 17. Vous ne pouvez appliquer qu'une seule option de métamagie à un sort quand vous le lancez, sauf mention contraire."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**INVOCATION PRUDENTE:**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Quand vous lancez un sort qui force d'autres créatures à faire un jet de sauvegarde, vous pouvez atténuer l'effet du sort pour certaines de ces créatures. Dépensez 1 point de sorcellerie et choisissez un nombre de créatures dont le maximum correspond à votre modificateur de Charisme (avec un minimum d'une créature). Les créatures désignées réussissent automatiquement leur jet de sauvegarde contre ce sort."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**SORT ACCÉLÉRÉ:**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Quand vous lancez un sort dont le temps d'incantation est de 1 action, vous pouvez dépenser 2 points de sorcellerie pour transformer ce temps d'incantation en 1 action bonus pour cette fois-ci."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**SORT DISTANT:**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Quand vous lancez un sort qui a une portée de 1,50 m ou plus, vous pouvez dépenser 1 point de sorcellerie pour doubler la portée du sort. Quand vous lancez un sort de contact, vous pouvez dépenser un point de sorcellerie pour faire passer sa portée à 9 mètres."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**SORT ÉTENDU:**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Quand vous lancez un sort qui dure 1 minute ou plus, vous pouvez dépenser 1 point de sorcellerie pour doubler sa durée (jusqu'à un maximum de 24 heures)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**SORT INTENSE:**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Quand vous lancez un sort qui force une créature à faire un jet de sauvegarde pour résister à ses effets, vous pouvez dépenser 3 points de sorcellerie pour désavantager la cible lors de son premier jet de sauvegarde contre le sort."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**SORT JUMEAU:**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Quand vous lancez un sort qui a pour cible une unique créature et qui n'est pas un sort à lancer uniquement sur vous-même, vous pouvez dépenser un nombre de points de sorcellerie égal au niveau du sort pour cibler une seconde créature qui se trouve à portée avec le même sort (1 point de sorcellerie suffit s'il s'agit d'un tour de magie)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour pouvoir appliquer cette option de métamagie, le sort concerné doit être incapable de cibler plus d'une créature au niveau auquel il est lancé."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Par exemple, cette option ne fonctionne pas avec *projectile magique* ni avec *rayon ardent*, mais elle fonctionne avec *rayon de givre* ou *orbe chromatique*."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**SORT PUISSANT:** Quand vous lancez les dés de dégâtsd'un sort,vous pouvez dépenser 1 point de sorcellerie pour annuler les résultats d'un nombre de dés égal au maximum à votre modificateur de"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Charisme (avec un minimum d'un) et les relancer. Vous devez appliquer les résultats dunouveau lancer. Vous pouvez utiliser« sort puissant» même si vous avez déjà utilisé une autre option de métamagie pour modifier ce sort."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**SORT SUBTIL:** Quand vous lancez un sort, vous pouvez dépenser 1 point de sorcellerie pour le lancer sans utiliser de composante verbale ni somatique."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "***(Aptitude optionnelle TASHA)***"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**SORT CHERCHEUR**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Si vous effectuez un jet d'attaque pour un sort et échouez, vous pouvez dépenser 2 points de sorcellerie pour relancer le d20, auquel cas c'est le nouveau jet qui s'applique. Vous pouvez recourir à Sort chercheur même si vous avez déjà utilisé une autre option de métamagie durant l'incantation du sort."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "***(Aptitude optionnelle TASHA)***"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**SORT TRANSMUTÉ**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous lancez un sort qui inflige des dégâts d'un type de la liste suivante, vous pouvez dépenser 1 point de sorcellerie pour changer ce type en un autre de la liste : acide, feu, foudre, froid, poison, tonnerre."
+        }
+      ]
+    },
+    {
+      "id": "amelioration-de-caracteristiques",
+      "ordre": 8,
+      "code": 4,
+      "titre": "Amélioration de caractéristiques",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous atteignez les niveaux 4, 8, 12, 16 et 19, vous pouvez augmenter une valeur de caractéristique de 2, ou deux valeurs de caractéristique de 1."
+        }
+      ]
+    },
+    {
+      "id": "lignee-sorcelle",
+      "ordre": 9,
+      "code": 5,
+      "titre": "Lignée sorcelle",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 1, vous choisissez une lignée qui détermine l'origine de votre magie : Lignée draconique, Magie sauvage, Âme divine, Âme mécanique, Aberrance, Magie des ombres, ou d'autres."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Votre choix vous confère des capacités aux niveaux 1, 6, 14 et 18."
+        }
+      ]
+    },
+    {
+      "id": "regeneration-de-l-ensorceleur",
+      "ordre": 10,
+      "code": 6,
+      "titre": "Régénération de l'ensorceleur",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 20, un court repos vous permet de regagner 4 points de sorcellerie."
+        }
+      ]
+    },
+    {
+      "id": "polyvalence-ensorcelee",
+      "ordre": 11,
+      "code": 8,
+      "titre": "Polyvalence ensorcelée",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "***(Aptitude optionnelle TASHA)***"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Chaque fois que vous atteignez dans cette classe un niveau qui vous octroie l'aptitude Amélioration de caractéristique, vous pouvez opter pour l'un des bénéfices suivants, représentant l'évolution de la manière dont la magie vous anime :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Remplacez l'une des options que vous avez choisies pour l'aptitude Métamagie par une autre option de Métamagie qui vous est accessible.",
+            "Remplacez un sort mineur appris par l'aptitude Sorts de cette classe par un autre sort mineur de la liste de sorts de l'ensorceleur."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coup-de-pouce-magique",
+      "ordre": 12,
+      "code": 9,
+      "titre": "Coup de pouce magique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "***(Aptitude optionnelle TASHA)***"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez puiser dans votre source intérieure de magie pour convertir l'échec en réussite. Lorsque vous effectuez un test de caractéristique qui échoue, vous pouvez dépenser 1 point de sorcellerie pour relancer le d20, auquel cas le nouveau jet s'applique, ce qui peut transformer l'échec en réussite."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "gens_du_voyage",
+  "nom": "Gens du voyage",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Nomades par essence, vous parcourez les routes en caravane, portant vos traditions avec vous. Vous savez vous faire accepter dans les villages sans jamais vous imposer. Votre musique et votre chien de compagnie sont vos seuls biens véritables. Le monde entier est votre maison, temporaire et changeante."
+    }
+  ],
+  "competences": "Deux au choix parmi Intimidation, Représentation, Supercherie.",
+  "outils": "Véhicules (terrestres), instrument de musique au choix",
+  "langues": "Une langue au choix",
+  "equipement": "Tenue de voyageur, instrument de musique, chien ou petit animal de compagnie, sac de voyage, bourse contenant 10 po",
+  "traits": [
+    {
+      "id": "voyageur",
+      "ordre": 1,
+      "code": 5,
+      "titre": "Voyageur",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous connaissez les coutumes des petites communautés et des villages que vous traversez. Vous avez compris comment faire en sorte que l'on vous accepte sans pour autant vous imposer trop longtemps. Vous êtes capable de repérer la présence d'une communauté civilisée à plusieurs kilomètres, sachant où en trouver les traces. De plus, on vous offre toujours le gîte et le couvert, pour une nuit tout du moins."
+        }
+      ]
+    }
+  ]
+}

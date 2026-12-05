@@ -1,0 +1,17 @@
+{
+  "_aide": "Listes de sorts supplémentaires proposées par la fiche. '*' = toutes les classes. Les clés de sous_classes sont les identifiants des fichiers de Sous-classes.",
+  "classes": {
+    "Barde": [
+      {
+        "niveau_min": 10,
+        "listes": ["*"],
+        "note": "Secrets magiques (niveaux 10, 14 et 18)"
+      }
+    ]
+  },
+  "sous_classes": {
+    "chevalier_occulte": { "listes": ["Magicien"] },
+    "escroc_arcanique": { "listes": ["Magicien"] },
+    "aubelame": { "listes": ["Clerc"] }
+  }
+}

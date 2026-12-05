@@ -1,0 +1,1242 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Compendium</title>
+    <style>
+      @font-face {
+        font-family: "Cinzel Deco";
+        src: url("Asset/Font/CinzelDecorative-Bold.ttf");
+        font-weight: 700;
+      }
+      @font-face {
+        font-family: "Cinzel";
+        src: url("Asset/Font/CinzelDecorative-Bold.ttf");
+        font-weight: 700;
+      }
+      @font-face {
+        font-family: "Cinzel Decorative";
+        src: url("Asset/Font/CinzelDecorative-Bold.ttf");
+        font-weight: 700;
+      }
+      @font-face {
+        font-family: "IM Fell English";
+        src: url("Asset/Font/IMFellEnglish-Regular.ttf");
+      }
+      @font-face {
+        font-family: "IM Fell English";
+        src: url("Asset/Font/IMFellEnglish-Italic.ttf");
+        font-style: italic;
+      }
+      @font-face {
+        font-family: "Cormorant Garamond";
+        src: url("Asset/Font/CormorantGaramond-Regular.ttf");
+      }
+      @font-face {
+        font-family: "Cormorant Garamond";
+        src: url("Asset/Font/CormorantGaramond-SemiBoldItalic.ttf");
+        font-style: italic;
+        font-weight: 600;
+      }
+      @font-face {
+        font-family: "MedievalSharp";
+        src: url("Asset/Font/MedievalSharp-Regular.ttf");
+      }
+      :root {
+        --ink: #2b1f17;
+        --blood: #5e1914;
+        --gold: #c9a227;
+        --line: rgba(94, 25, 20, 0.3);
+        --p: rgba(255, 253, 248, 0.94);
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #e8d6ac url("Asset/image/Fond-DND.jpg") center/cover fixed;
+        color: var(--ink);
+        font:
+          16px/1.4 "Cormorant Garamond",
+          Georgia,
+          serif;
+      }
+      button,
+      input,
+      select {
+        font: inherit;
+        color: inherit;
+      }
+      .btn {
+        min-height: 36px;
+        padding: 0 12px;
+        border: 1px solid var(--blood);
+        border-radius: 8px;
+        background: transparent;
+        color: var(--blood);
+        font:
+          0.9rem MedievalSharp,
+          Georgia,
+          serif;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        text-decoration: none;
+      }
+      .btn:hover {
+        background: rgba(94, 25, 20, 0.1);
+      }
+      .btn.on {
+        background: var(--blood);
+        color: #f6ead0;
+      }
+      .btn.sm {
+        min-height: 28px;
+        padding: 0 8px;
+        font-size: 0.8rem;
+      }
+      .btn:disabled {
+        opacity: 0.45;
+        cursor: not-allowed;
+      }
+      .app {
+        display: grid;
+        grid-template-columns: 320px minmax(0, 1fr) 330px;
+        gap: 12px;
+        padding: 12px;
+        height: calc(100vh - var(--hh, 70px));
+      }
+      .pn {
+        background: var(--p);
+        border: 2px solid var(--blood);
+        border-radius: 10px;
+        min-height: 0;
+        overflow: auto;
+        box-shadow: 0 4px 14px rgba(40, 25, 10, 0.25);
+      }
+      .side {
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+      }
+      .tabs {
+        display: flex;
+      }
+      .tabs button {
+        flex: 1;
+        min-height: 38px;
+        border: 0;
+        border-bottom: 2px solid var(--line);
+        background: transparent;
+        font:
+          0.95rem MedievalSharp,
+          Georgia,
+          serif;
+        color: var(--blood);
+        cursor: pointer;
+      }
+      .tabs button.on {
+        background: var(--blood);
+        color: #f6ead0;
+      }
+      .sp {
+        padding: 10px;
+        overflow: auto;
+        flex: 1;
+      }
+      .sp[hidden] {
+        display: none;
+      }
+      input[type="text"],
+      input[type="search"],
+      input[type="number"],
+      select {
+        width: 100%;
+        min-height: 36px;
+        padding: 0 8px;
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        background: #fffcf0;
+      }
+      .fl {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 6px;
+        margin: 6px 0;
+      }
+      .row {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        padding: 5px 6px;
+        border-bottom: 1px solid var(--line);
+        cursor: pointer;
+      }
+      .row:hover {
+        background: rgba(201, 162, 39, 0.18);
+      }
+      .row.cur {
+        background: rgba(94, 25, 20, 0.14);
+        box-shadow: inset 3px 0 0 var(--blood);
+      }
+      .th {
+        flex: none;
+        width: 38px;
+        height: 38px;
+        border-radius: 6px;
+        border: 1px solid var(--line);
+        background: #e9dcc0 center/cover no-repeat;
+        display: grid;
+        place-items: center;
+        font:
+          700 1rem "Cinzel Deco",
+          serif;
+        color: var(--blood);
+      }
+      .rt {
+        flex: 1;
+        min-width: 0;
+      }
+      .rt b {
+        display: block;
+        font:
+          1.02rem "IM Fell English",
+          Georgia,
+          serif;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .rt small {
+        color: #5b4331;
+      }
+      .main {
+        padding: 10px 12px;
+      }
+      .tool {
+        display: flex;
+        gap: 6px;
+        flex-wrap: wrap;
+        margin-bottom: 10px;
+      }
+      .vide {
+        max-width: 560px;
+        margin: 8vh auto;
+        text-align: center;
+      }
+      .vide h2 {
+        font:
+          700 1.6rem "Cinzel Deco",
+          serif;
+        color: var(--blood);
+      }
+      .vide ol {
+        text-align: left;
+        font-size: 1.1rem;
+        line-height: 1.7;
+      }
+      .dice {
+        padding: 10px;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+      .dice h3,
+      .side h3 {
+        margin: 0;
+        font:
+          700 1rem "Cinzel Deco",
+          serif;
+        color: var(--blood);
+      }
+      .qd {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px;
+      }
+      .qd .btn {
+        min-width: 46px;
+        justify-content: center;
+      }
+      #hist {
+        flex: 1;
+        overflow: auto;
+        min-height: 120px;
+        border-top: 1px solid var(--line);
+        padding-top: 6px;
+      }
+      .lg {
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 6px 8px;
+        margin-bottom: 6px;
+        background: rgba(255, 255, 255, 0.7);
+      }
+      .lg .lh {
+        font-size: 0.9rem;
+      }
+      .lg .lh span {
+        float: right;
+        color: #8a735f;
+        font-size: 0.8rem;
+      }
+      .dd {
+        display: inline-grid;
+        place-items: center;
+        min-width: 28px;
+        height: 28px;
+        margin: 2px 3px 2px 0;
+        border: 2px solid var(--blood);
+        border-radius: 6px;
+        background: #fffcf0;
+        font:
+          700 0.9rem "Cinzel Deco",
+          serif;
+      }
+      .dd.x {
+        opacity: 0.35;
+        text-decoration: line-through;
+      }
+      .dd.c {
+        background: #2f6b2f;
+        color: #fff;
+        border-color: #2f6b2f;
+      }
+      .dd.f {
+        background: #a11a1a;
+        color: #fff;
+        border-color: #a11a1a;
+      }
+      .lt {
+        font:
+          700 1.3rem "Cinzel Deco",
+          serif;
+        color: var(--blood);
+      }
+      .lt small {
+        font:
+          0.8rem "Cormorant Garamond",
+          serif;
+        color: #5b4331;
+      }
+      .bd {
+        display: inline-block;
+        padding: 0 8px;
+        border-radius: 10px;
+        font-size: 0.78rem;
+        font-weight: 700;
+        color: #fff;
+        margin-left: 6px;
+      }
+      .bd.ok {
+        background: #2f6b2f;
+      }
+      .bd.ko {
+        background: #a11a1a;
+      }
+      .bd.cr {
+        background: #9c7a1e;
+      }
+      dialog {
+        border: 2px solid var(--blood);
+        border-radius: 10px;
+        background: #f6ead0;
+        color: var(--ink);
+        max-width: 560px;
+        width: 92vw;
+        max-height: 88vh;
+        overflow: auto;
+      }
+      dialog::backdrop {
+        background: rgba(30, 15, 5, 0.55);
+      }
+      dialog h3 {
+        margin: 0 0 8px;
+        font:
+          700 1.15rem "Cinzel Deco",
+          serif;
+        color: var(--blood);
+      }
+      dialog label {
+        display: block;
+        font:
+          0.85rem MedievalSharp,
+          serif;
+        color: var(--blood);
+        margin-top: 6px;
+      }
+      .act {
+        display: flex;
+        gap: 6px;
+        flex-wrap: wrap;
+        margin-top: 10px;
+      }
+      .ck {
+        display: flex;
+        gap: 8px;
+        align-items: center;
+        padding: 3px 0;
+        border-bottom: 1px dotted var(--line);
+      }
+      @media (max-width: 1150px) {
+        .app {
+          grid-template-columns: 1fr;
+          height: auto;
+        }
+        .pn {
+          max-height: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="top">
+      <div class="hl" id="hnav"></div>
+      <div class="ht" id="hct"></div>
+      <div class="hr">
+        <a class="btn" href="Monstre.html">Créer un monstre</a
+        ><button class="btn" id="bsync" type="button">Liste de base</button
+        ><button class="btn" id="bimp" type="button">Importer</button
+        ><button class="btn" id="bexp" type="button">Exporter</button>
+      </div>
+    </header>
+    <div class="app">
+      <aside class="pn side">
+        <div class="tabs">
+          <button id="t-cre" class="on">Créatures</button
+          ><button id="t-lst">Listes</button>
+        </div>
+        <div class="sp" id="p-cre">
+          <input id="q" type="search" placeholder="Rechercher une créature…" />
+          <div class="fl">
+            <select id="ft">
+              <option value="">Tous les types</option></select
+            ><select id="fc">
+              <option value="">Tous les FP</option>
+            </select>
+          </div>
+          <div id="lc"></div>
+        </div>
+        <div class="sp" id="p-lst" hidden>
+          <h3>Listes de créatures</h3>
+          <div class="fl" style="grid-template-columns: 1fr">
+            <select id="ls"></select>
+          </div>
+          <div class="tool">
+            <button class="btn sm" id="ln">Nouvelle</button
+            ><button class="btn sm" id="lr">Renommer</button
+            ><button class="btn sm" id="ld">Supprimer</button
+            ><button class="btn sm on" id="lx">Sauvegarder</button
+            ><button class="btn sm" id="li">Charger</button>
+          </div>
+          <div id="le"></div>
+        </div>
+      </aside>
+      <main class="pn main">
+        <div class="tool" id="tool" hidden>
+          <a class="btn" id="ba">Éditer</a
+          ><button class="btn" id="bdu">Dupliquer</button
+          ><button class="btn" id="bad">Ajouter à la liste</button
+          ><button class="btn" id="bin">Initiative</button
+          ><button class="btn" id="bhp">Lancer les PV</button
+          ><button class="btn" id="bde">Supprimer</button>
+        </div>
+        <div id="host"></div>
+      </main>
+      <aside class="pn dice">
+        <h3>Lancer de dés</h3>
+        <div class="qd" id="qd"></div>
+        <div class="qd">
+          <button class="btn sm" data-q="adv">d20 Avantage</button
+          ><button class="btn sm" data-q="dis">d20 Désavantage</button>
+        </div>
+        <div style="display: flex; gap: 6px">
+          <input id="ex" type="text" placeholder="ex. 2d6+3" /><button
+            class="btn on"
+            id="bex"
+          >
+            Lancer
+          </button>
+        </div>
+        <div
+          style="
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+          "
+        >
+          <h3>Historique</h3>
+          <button class="btn sm" id="bcl">Vider</button>
+        </div>
+        <div id="hist">
+          <div class="m" style="color: #5b4331">
+            Cliquez sur une caractéristique, un jet de sauvegarde, une
+            compétence, une attaque ou des dégâts dans la fiche de la créature.
+          </div>
+        </div>
+      </aside>
+    </div>
+    <dialog id="rm"></dialog>
+    <dialog id="em"></dialog>
+    <dialog id="sy"></dialog>
+    <input
+      id="fin"
+      type="file"
+      accept=".json,application/json,.html,.htm,text/html"
+      multiple
+      hidden
+    />
+    <footer id="ft2" style="display: none"></footer>
+    <script src="Asset/JS/entete.js"></script>
+    <script src="Asset/JS/forge.js"></script>
+    <script>
+      const F = Forge,
+        $ = (s) => document.querySelector(s),
+        esc = F.esc,
+        byName = (a, b) => (a.name || "").localeCompare(b.name || "", "fr");
+      const S = {
+        mon: [],
+        lst: [],
+        sel: null,
+        act: null,
+        tab: "cre",
+        q: "",
+        type: "",
+        cr: "",
+      };
+      const crOrder = Object.keys(F.crTable),
+        cur = () => S.mon.find((m) => m.uid == S.sel),
+        actL = () => S.lst.find((l) => l.id == S.act);
+      const hh = () =>
+        document.documentElement.style.setProperty(
+          "--hh",
+          document.querySelector("header.top").offsetHeight + "px",
+        );
+      /* Liste de base (Asset/DATA/Monstres/ListeMonstres.json) : les nouvelles créatures sont ajoutées automatiquement (une seule fois, une créature supprimée ne revient pas) ; source et auteur sont mis à jour à chaque affichage. Les fiches différentes du fichier et les fiches supprimées sont proposées dans le bouton « Liste de base ». */
+      const stable = (v) =>
+          v && typeof v == "object"
+            ? Array.isArray(v)
+              ? "[" + v.map(stable).join(",") + "]"
+              : "{" +
+                Object.keys(v)
+                  .sort()
+                  .map((k) => JSON.stringify(k) + ":" + stable(v[k]))
+                  .join(",") +
+                "}"
+            : JSON.stringify(v),
+        differe = (ex, m) =>
+          Object.keys(m).some(
+            (k) =>
+              !["uid", "source", "author"].includes(k) &&
+              stable(ex[k]) !== stable(m[k]),
+          ),
+        slugNom = (n) =>
+          String(n)
+            .normalize("NFD")
+            .replace(/[\u0300-\u036f]/g, "")
+            .toLowerCase()
+            .replace(/[^a-z0-9]+/g, "-")
+            .replace(/^-|-$/g, "");
+      async function chargerBase() {
+        const B = (S.base = {
+          liste: [],
+          nouvelles: [],
+          diff: [],
+          supp: [],
+          erreur: "",
+        });
+        try {
+          /* cache: "no-store" : sinon le navigateur peut reservir l'ancien fichier */
+          const r = await fetch("Asset/DATA/Monstres/ListeMonstres.json", {
+            cache: "no-store",
+          });
+          if (!r.ok) {
+            B.erreur =
+              "fichier introuvable ou illisible (code " + r.status + ")";
+            return;
+          }
+          const j = await r.json();
+          /* sans uid, l'identifiant serait aléatoire et la créature se multiplierait à chaque affichage */
+          (Array.isArray(j) ? j : j.creatures || []).forEach((c) => {
+            if (c && typeof c == "object" && !c.uid && c.name)
+              c.uid = "base:" + slugNom(c.name);
+          });
+          B.liste = F.normalise(j).monstres;
+          const vus = new Set(
+            JSON.parse(localStorage.getItem("compendium_base_vus") || "[]"),
+          );
+          for (const m of B.liste) {
+            const ex = S.mon.find((x) => x.uid == m.uid);
+            if (ex) {
+              if (ex.source != m.source || ex.author != m.author) {
+                ex.source = m.source;
+                ex.author = m.author;
+                await F.Store.put("monstres", ex);
+              }
+              vus.add(m.uid);
+              if (differe(ex, m)) B.diff.push({ uid: m.uid, name: m.name });
+              continue;
+            }
+            if (vus.has(m.uid)) {
+              B.supp.push({ uid: m.uid, name: m.name });
+              continue;
+            }
+            vus.add(m.uid);
+            S.mon.push(m);
+            B.nouvelles.push({ uid: m.uid, name: m.name });
+            await F.Store.put("monstres", m);
+          }
+          localStorage.setItem("compendium_base_vus", JSON.stringify([...vus]));
+          S.mon.sort(byName);
+        } catch (e) {
+          B.erreur = e.message || String(e);
+        }
+      }
+      function majBase() {
+        const B = S.base || {},
+          n = (B.diff || []).length + (B.supp || []).length,
+          b = $("#bsync");
+        b.textContent =
+          "Liste de base" + (B.erreur ? " !" : n ? " (" + n + ")" : "");
+        b.title = B.erreur
+          ? "Lecture de ListeMonstres.json impossible : " + B.erreur
+          : B.nouvelles && B.nouvelles.length
+            ? B.nouvelles.length + " nouvelle(s) créature(s) ajoutée(s)"
+            : n
+              ? n + " fiche(s) à vérifier"
+              : "Compendium à jour avec ListeMonstres.json";
+      }
+      function baseModal() {
+        const d = $("#sy"),
+          B = S.base || { liste: [], nouvelles: [], diff: [], supp: [] },
+          ck = (arr, g, on) =>
+            `<div style="max-height:24vh;overflow:auto;margin-bottom:6px">${arr.map((m) => `<label class="ck" style="color:var(--ink);font:1rem 'Cormorant Garamond'"><input type="checkbox" data-g="${g}" value="${esc(m.uid)}" ${on ? "checked" : ""}> ${esc(m.name)}</label>`).join("")}</div>`;
+        d.innerHTML = `<h3>Liste de base</h3><div style="font:1rem 'Cormorant Garamond'">Fichier : Asset/DATA/Monstres/ListeMonstres.json (${B.liste.length} créature(s), Compendium : ${S.mon.length})</div>${B.erreur ? `<p style="color:#a11a1a"><b>Lecture impossible :</b> ${esc(B.erreur)}</p>` : ""}${B.nouvelles.length ? `<p>${B.nouvelles.length} nouvelle(s) créature(s) ajoutée(s) à l'ouverture de cette page : ${esc(B.nouvelles.slice(0, 8).map((m) => m.name).join(", "))}${B.nouvelles.length > 8 ? "…" : ""}.</p>` : ""}${B.diff.length ? `<label>Fiches différentes du fichier (${B.diff.length}) : cocher pour les remplacer par la version du fichier. Les modifications faites dans le Compendium seront perdues.</label>${ck(B.diff, "diff", true)}` : ""}${B.supp.length ? `<label>Fiches supprimées du Compendium (${B.supp.length}) : cocher pour les remettre.</label>${ck(B.supp, "supp", false)}` : ""}${!B.erreur && !B.diff.length && !B.supp.length ? "<p>Tout est à jour : aucune fiche ne diffère du fichier.</p>" : ""}<div class="act">${B.diff.length || B.supp.length ? '<button class="btn on" id="sya">Appliquer</button>' : ""}<button class="btn" id="syc">Fermer</button></div>`;
+        $("#syc").onclick = () => d.close();
+        const ap = $("#sya");
+        if (ap)
+          ap.onclick = async () => {
+            const pris = (g) =>
+              [...d.querySelectorAll(`input[data-g="${g}"]:checked`)].map(
+                (c) => c.value,
+              );
+            for (const u of pris("diff")) {
+              const m = B.liste.find((x) => x.uid == u),
+                ex = S.mon.find((x) => x.uid == u);
+              if (m && ex) {
+                Object.assign(ex, m);
+                await F.Store.put("monstres", ex);
+              }
+            }
+            for (const u of pris("supp")) {
+              const m = B.liste.find((x) => x.uid == u);
+              if (m && !S.mon.find((x) => x.uid == u)) {
+                const c = { ...m };
+                S.mon.push(c);
+                await F.Store.put("monstres", c);
+              }
+            }
+            B.diff = B.diff.filter((x) => !pris("diff").includes(x.uid));
+            B.supp = B.supp.filter((x) => !pris("supp").includes(x.uid));
+            S.mon.sort(byName);
+            d.close();
+            majBase();
+            draw();
+          };
+        d.showModal();
+      }
+      async function load() {
+        try {
+          S.mon = (await F.Store.all("monstres")).sort(byName);
+          await chargerBase();
+          majBase();
+          S.lst = await F.Store.all("listes");
+          if (!actL()) S.act = S.lst[0] ? S.lst[0].id : null;
+          const u = new URLSearchParams(location.search).get("sel");
+          if (u && S.mon.find((m) => m.uid == u)) S.sel = u;
+        } catch (e) {
+          $("#host").innerHTML =
+            '<div class="vide"><b>Stockage indisponible :</b> ' +
+            esc(e.message) +
+            "<br>Ouvrez la page depuis votre serveur local.</div>";
+        }
+        draw();
+      }
+      function draw() {
+        side();
+        main();
+        hh();
+      }
+      /* ───── panneau gauche ───── */
+      function side() {
+        $("#t-cre").classList.toggle("on", S.tab == "cre");
+        $("#t-lst").classList.toggle("on", S.tab == "lst");
+        $("#p-cre").hidden = S.tab != "cre";
+        $("#p-lst").hidden = S.tab != "lst";
+        const types = [
+            ...new Set(S.mon.map((m) => m.type).filter(Boolean)),
+          ].sort(),
+          crs = crOrder.filter((c) => S.mon.some((m) => m.cr == c));
+        $("#ft").innerHTML =
+          '<option value="">Tous les types</option>' +
+          types
+            .map(
+              (t) =>
+                `<option ${t == S.type ? "selected" : ""}>${esc(t)}</option>`,
+            )
+            .join("");
+        $("#fc").innerHTML =
+          '<option value="">Tous les FP</option>' +
+          crs
+            .map((c) => `<option ${c == S.cr ? "selected" : ""}>${c}</option>`)
+            .join("");
+        const q = S.q.toLowerCase(),
+          L = S.mon.filter(
+            (m) =>
+              (!q ||
+                (
+                  (m.name || "") +
+                  " " +
+                  (m.type || "") +
+                  " " +
+                  (m.subtype || "")
+                )
+                  .toLowerCase()
+                  .includes(q)) &&
+              (!S.type || m.type == S.type) &&
+              (!S.cr || m.cr == S.cr),
+          );
+        $("#lc").innerHTML =
+          L.map((m) =>
+            row(
+              m,
+              `<button class="btn sm" data-add="${m.uid}" title="Ajouter à la liste active" ${S.act ? "" : "disabled"}>+</button>`,
+            ),
+          ).join("") ||
+          '<div class="vide" style="margin:20px 0">Aucune créature.</div>';
+        $("#ls").innerHTML =
+          S.lst
+            .map(
+              (l) =>
+                `<option value="${l.id}" ${l.id == S.act ? "selected" : ""}>${esc(l.nom)} (${l.entries.reduce((a, e) => a + e.n, 0)})</option>`,
+            )
+            .join("") || "<option>Aucune liste</option>";
+        const a = actL();
+        $("#le").innerHTML = a
+          ? a.entries
+              .map((e) => {
+                const m = S.mon.find((x) => x.uid == e.uid);
+                return m
+                  ? row(
+                      m,
+                      `<span style="white-space:nowrap"><button class="btn sm" data-n="${m.uid}:-1">−</button> <b>×${e.n}</b> <button class="btn sm" data-n="${m.uid}:1">+</button> <button class="btn sm" data-rm="${m.uid}">✕</button></span>`,
+                    )
+                  : "";
+              })
+              .join("") ||
+            '<div class="vide" style="margin:20px 0">Liste vide : utilisez le bouton + dans l\'onglet Créatures.</div>'
+          : '<div class="vide" style="margin:20px 0">Créez une liste pour préparer un scénario ou une scène.</div>';
+      }
+      const row = (m, extra) =>
+        `<div class="row ${m.uid == S.sel ? "cur" : ""}" data-id="${m.uid}"><div class="th" style="${m.thumb ? `background-image:url(${m.thumb})` : ""}">${m.thumb ? "" : esc((m.name || "?")[0])}</div><div class="rt"><b>${esc(m.name || "Sans nom")}</b><small>${esc(m.type || "")} · FP ${esc(m.cr || "0")}</small></div>${extra}</div>`;
+      /* ───── fiche ───── */
+      function main() {
+        const m = cur();
+        $("#tool").hidden = !m;
+        if (!m) {
+          $("#host").innerHTML = S.mon.length
+            ? '<div class="vide"><h2>Compendium</h2><p>Choisissez une créature dans la liste de gauche.</p></div>'
+            : `<div class="vide"><h2>La forge au monstre</h2><ol><li><b>Créez</b> votre monstre dans le créateur.</li><li><b>Enregistrez-le</b> : envoyez-le au compendium, ou exportez-le en JSON.</li><li><b>Composez des listes</b> de créatures par scénario ou par scène, sauvegardez-les en JSON et rechargez-les quand il le faut.</li><li><b>Lancez les dés</b> directement depuis la fiche : caractéristiques, sauvegardes, compétences, attaques et dégâts.</li></ol><div class="tool" style="justify-content:center"><a class="btn on" href="Monstre.html">Créer un monstre</a><button class="btn" onclick="$('#bimp').click()">Importer un fichier</button></div></div>`;
+          return;
+        }
+        $("#ba").href = "Monstre.html?id=" + m.uid;
+        $("#host").innerHTML = F.block(m, { rolls: true });
+        fit();
+      }
+      function fit() {
+        const h = $("#host"),
+          b = h.firstElementChild;
+        if (!b) return;
+        b.style.zoom = 1;
+        const w = b.scrollWidth,
+          W = h.clientWidth - 8;
+        b.style.zoom = w > W ? W / w : 1;
+      }
+      addEventListener("resize", () => {
+        fit();
+        hh();
+      });
+      /* ───── événements : liste ───── */
+      $("#t-cre").onclick = () => {
+        S.tab = "cre";
+        draw();
+      };
+      $("#t-lst").onclick = () => {
+        S.tab = "lst";
+        draw();
+      };
+      $("#q").oninput = (e) => {
+        S.q = e.target.value;
+        side();
+      };
+      $("#ft").onchange = (e) => {
+        S.type = e.target.value;
+        side();
+      };
+      $("#fc").onchange = (e) => {
+        S.cr = e.target.value;
+        side();
+      };
+      document.addEventListener("click", async (e) => {
+        const t = e.target,
+          add = t.closest("[data-add]"),
+          n = t.closest("[data-n]"),
+          rm = t.closest("[data-rm]"),
+          r = t.closest(".row");
+        if (add) {
+          addTo(add.dataset.add);
+          return;
+        }
+        if (n) {
+          const [u, d] = n.dataset.n.split(":"),
+            en = actL().entries.find((x) => x.uid == u);
+          en.n = Math.max(1, en.n + +d);
+          await F.Store.put("listes", actL());
+          draw();
+          return;
+        }
+        if (rm) {
+          const a = actL();
+          a.entries = a.entries.filter((x) => x.uid != rm.dataset.rm);
+          await F.Store.put("listes", a);
+          draw();
+          return;
+        }
+        if (r && r.dataset.id) {
+          S.sel = r.dataset.id;
+          draw();
+          return;
+        }
+        const rl = t.closest(".rl");
+        if (rl && $("#host").contains(rl)) openRoll(rl);
+      });
+      async function addTo(u) {
+        if (!actL()) {
+          await newList();
+        }
+        const a = actL(),
+          en = a.entries.find((x) => x.uid == u);
+        en ? en.n++ : a.entries.push({ uid: u, n: 1 });
+        await F.Store.put("listes", a);
+        draw();
+      }
+      async function newList() {
+        const nom = prompt(
+          "Nom de la liste (scénario, scène…) :",
+          "Nouvelle liste",
+        );
+        if (!nom) return;
+        const l = { id: "l" + F.uid(), nom, entries: [] };
+        await F.Store.put("listes", l);
+        S.lst.push(l);
+        S.act = l.id;
+        draw();
+      }
+      $("#ln").onclick = newList;
+      $("#ls").onchange = (e) => {
+        S.act = e.target.value;
+        draw();
+      };
+      $("#lr").onclick = async () => {
+        const a = actL();
+        if (!a) return;
+        const nom = prompt("Nouveau nom :", a.nom);
+        if (nom) {
+          a.nom = nom;
+          await F.Store.put("listes", a);
+          draw();
+        }
+      };
+      $("#ld").onclick = async () => {
+        const a = actL();
+        if (
+          !a ||
+          !confirm(
+            "Supprimer la liste « " +
+              a.nom +
+              " » ? (les créatures sont conservées)",
+          )
+        )
+          return;
+        await F.Store.del("listes", a.id);
+        S.lst = S.lst.filter((l) => l.id != a.id);
+        S.act = S.lst[0] ? S.lst[0].id : null;
+        draw();
+      };
+      $("#bad").onclick = () => cur() && addTo(cur().uid);
+      $("#bdu").onclick = async () => {
+        const m = { ...cur(), uid: F.uid() };
+        m.name += " (copie)";
+        await F.Store.put("monstres", m);
+        S.mon.push(m);
+        S.mon.sort(byName);
+        S.sel = m.uid;
+        draw();
+      };
+      $("#bde").onclick = async () => {
+        const m = cur();
+        if (!m || !confirm("Supprimer « " + m.name + " » du compendium ?"))
+          return;
+        await F.Store.del("monstres", m.uid);
+        S.mon = S.mon.filter((x) => x.uid != m.uid);
+        for (const l of S.lst) {
+          l.entries = l.entries.filter((x) => x.uid != m.uid);
+          await F.Store.put("listes", l);
+        }
+        S.sel = null;
+        draw();
+      };
+      /* ───── jets de dés ───── */
+      const hist = [];
+      const lastTitle = (el) => {
+        const all = [...$("#host").querySelectorAll("strong")].filter(
+          (s) =>
+            s.compareDocumentPosition(el) & Node.DOCUMENT_POSITION_FOLLOWING,
+        );
+        return all.length
+          ? all[all.length - 1].textContent.replace(/\.$/, "")
+          : "";
+      };
+      function openRoll(el) {
+        const m = cur(),
+          k = el.dataset.r,
+          v = el.dataset.v;
+        let sp = { who: m.name };
+        if (k == "ab") {
+          sp.kind = "d20";
+          sp.mod = +v;
+          sp.label = "Test de " + el.dataset.lb;
+        } else if (k == "save") {
+          sp.kind = "d20";
+          sp.mod = +v;
+          sp.label = "Sauvegarde " + el.dataset.lb;
+        } else if (k == "skill") {
+          sp.kind = "d20";
+          sp.mod = +v;
+          sp.label = el.dataset.lb;
+        } else if (k == "atk") {
+          sp.kind = "d20";
+          sp.mod = +v;
+          sp.label = "Attaque : " + (lastTitle(el) || "attaque");
+          sp.atk = 1;
+        } else if (k == "dmg") {
+          sp.kind = "dmg";
+          sp.expr = v;
+          sp.label = "Dégâts : " + (lastTitle(el) || "dégâts");
+        } else if (k == "hp") {
+          sp.kind = "hp";
+          sp.expr = v;
+          sp.label = "Points de vie";
+        }
+        modal(sp);
+      }
+      function modal(sp) {
+        const d = $("#rm");
+        d.innerHTML = `<h3>${esc(sp.who)}</h3><div>${esc(sp.label)} - <b>${sp.kind == "d20" ? "d20 " + F.sg(sp.mod) : sp.expr}</b></div><label>Modificateur supplémentaire</label><input id="rx" type="number" value="0">${sp.kind == "d20" ? '<label>DD / CA à atteindre (facultatif)</label><input id="rdc" type="number" placeholder="ex. 15">' : ""}
+  <div class="act">${sp.kind == "d20" ? '<button class="btn" data-st="dis">Désavantage</button><button class="btn on" data-st="normal">Normal</button><button class="btn" data-st="adv">Avantage</button>' : sp.kind == "dmg" ? '<button class="btn on" data-st="normal">Dégâts</button><button class="btn" data-st="crit">Critique (dés doublés)</button>' : '<button class="btn on" data-st="normal">Lancer</button>'}<button class="btn" data-st="x">Annuler</button></div>`;
+        d.onclick = (ev) => {
+          const b = ev.target.closest("[data-st]");
+          if (!b) {
+            if (ev.target == d) d.close();
+            return;
+          }
+          d.close();
+          if (b.dataset.st != "x")
+            doRoll(
+              sp,
+              b.dataset.st,
+              +$("#rx").value || 0,
+              $("#rdc") && $("#rdc").value !== "" ? +$("#rdc").value : null,
+            );
+        };
+        if (!d.open) d.showModal();
+      }
+      function doRoll(sp, st, extra, dc) {
+        let h = "",
+          tot = "",
+          bd = "";
+        if (sp.kind == "d20") {
+          const r = F.d20(sp.mod + extra, st);
+          const dice =
+            r.b == null
+              ? [[r.a, 1]]
+              : [
+                  [r.a, r.a == r.nat ? 1 : 0],
+                  [r.b, r.b == r.nat && (r.a != r.b || 0) ? 1 : 0],
+                ];
+          if (r.b != null && r.a == r.b) dice[1][1] = 0;
+          h =
+            dice
+              .map(
+                ([v, k]) =>
+                  `<span class="dd ${k ? (v == 20 ? "c" : v == 1 ? "f" : "") : "x"}">${v}</span>`,
+              )
+              .join("") + ` ${F.sg(sp.mod + extra)}`;
+          tot = `${r.total} <small>${st == "adv" ? "avantage" : st == "dis" ? "désavantage" : ""}</small>`;
+          if (r.nat == 20)
+            bd += `<span class="bd cr">${sp.atk ? "Critique" : "20 naturel"}</span>`;
+          if (r.nat == 1) bd += '<span class="bd ko">1 naturel</span>';
+          if (dc != null)
+            bd +=
+              r.total >= dc
+                ? '<span class="bd ok">Réussite</span>'
+                : '<span class="bd ko">Échec</span>';
+        } else {
+          const x = sp.expr + (extra ? (extra > 0 ? "+" : "") + extra : ""),
+            r = F.rollExpr(x, st == "crit");
+          if (!r) {
+            alert("Expression invalide");
+            return;
+          }
+          h = r.dice
+            .map((g) =>
+              g.f
+                ? g.v.map((v) => `<span class="dd">${v}</span>`).join("") +
+                  `<small>d${g.f}</small> `
+                : `<small>${g.sign < 0 ? "−" : "+"}${g.v[0]}</small> `,
+            )
+            .join("");
+          tot = `${r.total} <small>${st == "crit" ? "critique · " : ""}${esc(x)}</small>`;
+        }
+        log(sp.who, sp.label, h, tot, bd);
+      }
+      function log(who, label, h, tot, bd) {
+        const n = new Date(),
+          el = document.createElement("div");
+        el.className = "lg";
+        el.innerHTML = `<div class="lh"><b>${esc(who)}</b> - ${esc(label)}<span>${String(n.getHours()).padStart(2, "0")}:${String(n.getMinutes()).padStart(2, "0")}</span></div><div>${h}</div><div class="lt">${tot}${bd}</div>`;
+        const H = $("#hist");
+        if (!H.querySelector(".lg")) H.innerHTML = "";
+        H.prepend(el);
+      }
+      $("#qd").innerHTML = [4, 6, 8, 10, 12, 20, 100]
+        .map((n) => `<button class="btn" data-d="${n}">d${n}</button>`)
+        .join("");
+      $("#qd").onclick = (e) => {
+        const b = e.target.closest("[data-d]");
+        if (!b) return;
+        const r = F.rollExpr("1d" + b.dataset.d);
+        log(
+          cur() ? cur().name : "Jet libre",
+          "d" + b.dataset.d,
+          `<span class="dd">${r.dice[0].v[0]}</span>`,
+          r.total,
+          "",
+        );
+      };
+      document.querySelector("[data-q=adv]").onclick = () =>
+        doRoll(
+          {
+            who: cur() ? cur().name : "Jet libre",
+            label: "d20",
+            kind: "d20",
+            mod: 0,
+          },
+          "adv",
+          0,
+          null,
+        );
+      document.querySelector("[data-q=dis]").onclick = () =>
+        doRoll(
+          {
+            who: cur() ? cur().name : "Jet libre",
+            label: "d20",
+            kind: "d20",
+            mod: 0,
+          },
+          "dis",
+          0,
+          null,
+        );
+      const freeRoll = () => {
+        const x = $("#ex").value.trim();
+        if (!x) return;
+        const r = F.rollExpr(x);
+        if (!r) {
+          alert("Expression invalide (ex. 2d6+3)");
+          return;
+        }
+        doRoll(
+          {
+            who: cur() ? cur().name : "Jet libre",
+            label: "Jet libre",
+            kind: "dmg",
+            expr: x,
+          },
+          "normal",
+          0,
+          null,
+        );
+      };
+      $("#bex").onclick = freeRoll;
+      $("#ex").onkeydown = (e) => {
+        if (e.key == "Enter") freeRoll();
+      };
+      $("#bcl").onclick = () => {
+        $("#hist").innerHTML = "";
+      };
+      $("#bin").onclick = () => {
+        const m = cur(),
+          mm = F.mod((m.abilities || {}).dex);
+        modal({ who: m.name, kind: "d20", mod: mm, label: "Initiative" });
+      };
+      $("#bhp").onclick = () => {
+        const m = cur();
+        modal({
+          who: m.name,
+          kind: "hp",
+          expr: F.derive(m).hpExpr,
+          label: "Points de vie",
+        });
+      };
+      /* ───── import / export ───── */
+      $("#bimp").onclick = () => $("#fin").click();
+      $("#li").onclick = () => $("#fin").click();
+      $("#fin").onchange = async (e) => {
+        let nm = 0,
+          nl = 0,
+          err = [];
+        for (const f of e.target.files) {
+          try {
+            const tx = await f.text(),
+              j = /\.html?$/i.test(f.name) || /^\s*</.test(tx) ? F.fromAideDD(tx) : JSON.parse(tx);
+            if (!j) throw Error("page de monstre non reconnue");
+            const r = F.normalise(j);
+            for (const m of r.monstres) {
+              if (m.sbIllust && !m.thumb) m.thumb = await F.thumb(m.sbIllust);
+              await F.Store.put("monstres", m);
+              const i = S.mon.findIndex((x) => x.uid == m.uid);
+              i < 0 ? S.mon.push(m) : (S.mon[i] = m);
+              nm++;
+            }
+            for (const l of r.listes) {
+              const ex = S.lst.find((x) => x.id == l.id || x.nom == l.nom),
+                o = ex
+                  ? { ...ex, entries: [...ex.entries] }
+                  : { id: l.id || "l" + F.uid(), nom: l.nom, entries: [] };
+              (l.entries || []).forEach((en) => {
+                const q = o.entries.find((x) => x.uid == en.uid);
+                q
+                  ? (q.n = Math.max(q.n, en.n))
+                  : o.entries.push({ uid: en.uid, n: en.n || 1 });
+              });
+              await F.Store.put("listes", o);
+              ex ? (S.lst[S.lst.indexOf(ex)] = o) : S.lst.push(o);
+              S.act = o.id;
+              nl++;
+            }
+          } catch (x) {
+            err.push(f.name + " : " + x.message);
+          }
+        }
+        e.target.value = "";
+        S.mon.sort(byName);
+        draw();
+        alert(
+          nm +
+            " créature(s) et " +
+            nl +
+            " liste(s) importée(s)" +
+            (err.length ? "\nErreurs :\n" + err.join("\n") : ""),
+        );
+      };
+      function download(o, name) {
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(
+          new Blob([JSON.stringify(o)], { type: "application/json" }),
+        );
+        a.download = name;
+        a.click();
+      }
+      function expModal(listOnly) {
+        const d = $("#em"),
+          a = actL(),
+          pre = new Set(
+            listOnly && a
+              ? a.entries.map((e) => e.uid)
+              : S.mon.map((m) => m.uid),
+          );
+        d.innerHTML = `<h3>Exporter en JSON</h3><label>Nom du fichier</label><input id="xn" type="text" value="${esc(listOnly && a ? a.nom : "compendium")}"><label>Créatures à inclure</label><div class="act" style="margin:4px 0"><button class="btn sm" data-x="all">Toutes</button><button class="btn sm" data-x="none">Aucune</button>${a ? '<button class="btn sm" data-x="lst">Liste active</button>' : ""}</div><div style="max-height:34vh;overflow:auto">${S.mon.map((m) => `<label class="ck" style="color:var(--ink);font:1rem 'Cormorant Garamond'"><input type="checkbox" value="${m.uid}" ${pre.has(m.uid) ? "checked" : ""}> ${esc(m.name)} <small>FP ${esc(m.cr || "0")}</small></label>`).join("")}</div>
+  <label class="ck" style="color:var(--ink);font:1rem 'Cormorant Garamond'"><input type="checkbox" id="xi" checked> Inclure illustrations et fonds</label><label class="ck" style="color:var(--ink);font:1rem 'Cormorant Garamond'"><input type="checkbox" id="xl" ${listOnly ? "" : "checked"}> ${listOnly ? "Inclure aussi les autres listes" : "Inclure les listes (scénarios, scènes)"}</label><div class="act"><button class="btn on" id="xg">Exporter</button><button class="btn" id="xc">Annuler</button></div>`;
+        d.onclick = (e) => {
+          const x = e.target.closest("[data-x]");
+          if (x) {
+            d.querySelectorAll("input[type=checkbox][value]").forEach(
+              (c) =>
+                (c.checked =
+                  x.dataset.x == "all" ||
+                  (x.dataset.x == "lst" &&
+                    a.entries.some((en) => en.uid == c.value))),
+            );
+          }
+          if (e.target == d || e.target.id == "xc") d.close();
+        };
+        $("#xg").onclick = () => {
+          const ids = new Set(
+              [
+                ...d.querySelectorAll("input[type=checkbox][value]:checked"),
+              ].map((c) => c.value),
+            ),
+            img = $("#xi").checked,
+            mons = S.mon
+              .filter((m) => ids.has(m.uid))
+              .map((m) => {
+                if (img) return m;
+                const c = { ...m };
+                delete c.sbIllust;
+                delete c.sbBg;
+                delete c.thumb;
+                return c;
+              }),
+            keep = (l) => ({
+              ...l,
+              entries: l.entries.filter((en) => ids.has(en.uid)),
+            }),
+            autres = S.lst
+              .filter((l) => !(listOnly && a) || l.id != a.id)
+              .map(keep)
+              .filter((l) => l.entries.length),
+            ls =
+              listOnly && a
+                ? [keep(a), ...($("#xl").checked ? autres : [])]
+                : $("#xl").checked
+                  ? autres
+                  : [];
+          if (!mons.length) {
+            alert("Cochez au moins une créature.");
+            return;
+          }
+          download(
+            {
+              app: "forge-monstres",
+              version: 1,
+              type: listOnly ? "liste" : "compendium",
+              nom: $("#xn").value,
+              creatures: mons,
+              listes: ls,
+            },
+            ($("#xn").value || "compendium").replace(/\s+/g, "_") + ".json",
+          );
+          d.close();
+        };
+        d.showModal();
+      }
+      $("#bexp").onclick = () => expModal(false);
+      $("#bsync").onclick = baseModal;
+      $("#lx").onclick = () => expModal(true);
+      Entete.init();
+      load();
+    </script>
+  </body>
+</html>

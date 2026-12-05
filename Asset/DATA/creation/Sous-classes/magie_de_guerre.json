@@ -1,0 +1,84 @@
+{
+  "id": "magie_de_guerre",
+  "nom": "Magie de guerre",
+  "classe": null,
+  "niveaux": [
+    2,
+    6,
+    10,
+    14
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Plusieurs collèges arcaniques se spécialisent dans la préparation de magiciens à la guerre. La tradition de la magie de guerre combine les principes des écoles d'évocation et d'abjuration plutôt que de se spécialiser dans l'une ou l'autre. Les magiciens apprennent ainsi à rendre leurs sorts plus puissants, tout en renforçant leurs défenses. Les adeptes de cette tradition sont appelés des mages de guerre. À leurs yeux, leur magie est à la fois une arme et une armure, et elle constitue une ressource bien supérieure à n'importe quel morceau d'acier. Au cours d'un combat, les mages de guerre agissent rapidement et utilisent leur sort pour prendre l'avantage tactique. Leurs sorts de combats s'abattent sans merci sur leurs adversaires pendant que leurs défenses contrecarrent les tentatives de riposte de ceux-ci. Les mages de guerre sont également excellents quand il s'agit de retourner l'énergie magique des autres lanceurs de sort contre eux. Au cours des grandes batailles, un mage de guerre travaille souvent de pair avec des évocateurs, des abjurateurs et des magiciens issus d'autres spécialités. Les évocateurs, en particulier, raillent les mages de guerre, qui doivent se concentrer pour gérer en même temps attaque et défense, ce à quoi ils se voient généralement répondre quelque chose de la teneur suivante : « À quoi bon être capable de lancer une boule de feu surpuissante si on me tue avant que je la lance ? »"
+    }
+  ],
+  "traits": [
+    {
+      "id": "deviation-arcanique",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 2,
+      "titre": "Déviation arcanique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 2, vous avez appris à tisser votre magie pour vous fortifier contre les dommages. Lorsque vous êtes touché par une attaque ou que vous échouez à un jet de sauvegarde, vous pouvez utiliser votre réaction pour obtenir un bonus de +2 à votre CA contre cette attaque, ou un bonus de +4 à ce jet de sauvegarde. Une fois que vous avez utilisé cette capacité, vous ne pouvez plus lancer d'autres sorts que des sorts mineurs jusqu'à la fin de votre prochain tour."
+        }
+      ]
+    },
+    {
+      "id": "esprit-tactique",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 2,
+      "titre": "Esprit tactique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 2, votre capacité à évaluer rapidement les situations tactiques vous permet d'agir rapidement au combat. Vous gagnez un bonus à vos jets d'initiative égal à votre modificateur d'Intelligence."
+        }
+      ]
+    },
+    {
+      "id": "surtension",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 6,
+      "titre": "Surtension",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 6, vous pouvez stocker en vous de l'énergie magique pour renforcer vos sorts de dégâts un peu plus tard. Dans sa forme stockée, cette énergie est appelée une surtension. Vous pouvez stocker un nombre maximum de surtensions égal à votre modificateur d'Intelligence (minimum un). Chaque fois que vous terminez un repos long, votre nombre de surtensions retombe à un. Et chaque fois que vous réussissez à mettre fin à un sort avec dissipation de la magie ou contresort, vous gagnez une surtension, en volant la magie du sort que vous avez déjoué. Si vous terminez un repos court sans surtension, vous gagnez une surtension. Une fois par tour, lorsque vous infligez des blessures à une créature ou à un objet avec un sort de magicien, vous pouvez dépenser une surtension pour infliger à cette cible des dégâts de force supplémentaires égaux à la moitié de votre niveau de magicien."
+        }
+      ]
+    },
+    {
+      "id": "magie-durable",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 10,
+      "titre": "Magie durable",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 10, la magie que vous canalisez vous aide à éviter les dommages. Tant que vous maintenez la concentration sur un sort, vous avez un bonus de +2 à la CA et à tous les jets de sauvegarde."
+        }
+      ]
+    },
+    {
+      "id": "voile-de-deviation",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 14,
+      "titre": "Voile de déviation",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 14, votre Déviation arcanique est imprégnée d'une magie mortelle. Lorsque vous utilisez votre capacité Déviation arcanique, une énergie magique vous enveloppe. Jusqu'à trois créatures de votre choix que vous pouvez voir dans un rayon de 9 mètres autour de vous prennent des dégâts de force égaux à la moitié de votre niveau de magicien."
+        }
+      ]
+    }
+  ]
+}

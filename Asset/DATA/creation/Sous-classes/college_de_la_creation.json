@@ -1,0 +1,142 @@
+{
+  "id": "college_de_la_creation",
+  "nom": "Collège de la création",
+  "classe": null,
+  "niveaux": [
+    3,
+    6,
+    14
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les bardes voient le cosmos comme une ouvre d'art, la création des premiers dragons et dieux. Cet ouvrage artistique comprenait des harmonies qui résonnent encore dans l'existence contemporaine, une puissance commune appelée Chant de création. Les bardes du Collège de la Création puisent dans cette mélodie des origines par la danse, la musique et la poésie, et reçoivent ce même enseignement de leurs professeurs : *« Avant le soleil et la lune, était le Chant, dont la musique éveilla la première des aubes. Ses mélodies enchantèrent les pierres et les arbres, au point que certains acquirent leur propre voix. Et qu'ils chantent désormais à leur tour. Apprenez le Chant, disciples, et vous pourrez vous aussi faire chanter et danser les montagnes. »* Nains et gnomes encouragent souvent leurs bardes à devenir adeptes du Chant de création. Cette chanson est également révérée chez les drakéides, car les légendes présentent Bahamut et Tiamat, les plus illustres des dragons, comme ses deux premiers interprètes."
+    }
+  ],
+  "traits": [
+    {
+      "id": "note-de-potentiel",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Note de potentiel",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Chaque fois que vous donnez une Inspiration bardique à une créature, vous pouvez créer une Note de potentiel. La note gravite à 1,50 m autour de la créature. La note est un objet de taille TP qui est intangible et invulnérable, et dure jusqu'à ce que le dé d'Inspiration bardique soit perdu. Une créature avec une note peut l'utiliser d'une des façons suivantes :"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**- Note de destruction.** Immédiatement après avoir lancé le dé d'Inspiration bardique afin de l'ajouter à un jet d'attaque, la créature peut utiliser la note pour créer un son d'explosion. Chaque créature à 1,50 m ou moins doit réussir un jet de sauvegarde de Constitution contre le DD de sauvegarde de vos sorts ou prendre autant de dégâts de tonnerre que le résultat du dé d'Inspiration bardique."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**- Note de protection.** Immédiatement après avoir lancé le dé d'Inspiration bardique afin de l'ajouter à un jet de sauvegarde, la créature peut utiliser la note pour gagner des points de vie temporaires équivalents au résultat du dé d'Inspiration bardique + votre modificateur de Charisme, à condition que la créature n'ait pas déjà des points de vie temporaires."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**- Note d'ingéniosité.** Quand la créature lance le dé d'Inspiration bardique afin de l'ajouter à un jet de caractéristique, la créature peut utiliser la note afin de lancer un deuxième dé d'Inspiration bardique et choisir le résultat à utiliser parmi les deux dés."
+        }
+      ]
+    },
+    {
+      "id": "representation-d-animation",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 6,
+      "titre": "Représentation d'animation",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre maîtrise du Chant de la création vous permet de donner magiquement la vie à des objets. Au prix d'une action, vous pouvez cibler un objet non magique de taille G ou plus petit qui se trouve à 9 mètres ou moins de vous et l'animer. L'objet animé utilise les statistiques présentées ci-dessous et est sous votre contrôle pendant une heure ou jusqu'à ce que ses points de vies tombent à 0. En combat, vous partagez votre initiative avec l'objet, mais il prend son tour immédiatement après le vôtre. Il peut bouger et utiliser une réaction à sa guise, mais la seule action qu'il effectue à son tour est l'action Esquiver, à moins que vous ne preniez une action bonus pour lui commander de réaliser une action de son bloc de stat, ou l'action Foncer, Se désengager, Aider, Se cacher ou Chercher."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Quand vous utilisez votre capacité d'Inspiration bardique, vous pouvez utiliser la même action bonus pour commander les actions de votre objet animé. Une fois que vous avez animé un objet avec cette capacité, vous ne pouvez pas en animer un autre avant d'avoir terminé un repos long, à moins que vous n'utilisiez un emplacement de sort de niveau 3 ou supérieur. Vous ne pouvez avoir qu'un seul objet animé par cette capacité à la fois, Si vous utilisez cette capacité alors que vous avez déjà animé un objet grâce à elle, le premier objet redevient immédiatement inanimé."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Objet dansant**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Artificiel de taille G ou plus petit, neutre ,"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Classe d'armure** 16 (armure naturelle),"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Points de vie** égaux au modificateur de Constitution de l'objet dansant + votre modificateur de Charisme + votre niveau de barde multiplié par 5."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Vitesse** 12 m"
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "FOR",
+            "DEX",
+            "CON",
+            "INT",
+            "SAG",
+            "CHA"
+          ],
+          "lignes": [
+            [
+              "18 (+4)",
+              "14 (+2)",
+              "16 (+3)",
+              "4 (-3)",
+              "10 (+0)",
+              "6 (-2)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Immunités** aux dégâts poison, Immunités aux états charmé, épuisement, effrayé, empoisonné,"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Sens vision** dans le noir 18 m, **Perception passive** 10,"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Langues** comprend les langues que vous parlez"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Valse éternelle.** Immédiatement après que l'objet ait effectué une attaque de coup, il peut prendre l'action Esquiver en tant qu'action bonus."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Forme immuable.** L'objet est immunisé contre tout sort ou effet qui pourrait altérer sa forme."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**ACTIONS**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Coup de force.** Attaque au corps à corps avec une arme : votre modificateur d'attaque avec un sort pour toucher, allonge 1,50 m, une cible que vous pouvez voir. Touché : 6 (1d10) + votre modificateur de Charisme dégâts de force."
+        }
+      ]
+    },
+    {
+      "id": "representation-de-creation",
+      "ordre": 3,
+      "code": 4,
+      "niveau": 14,
+      "titre": "Représentation de création",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au prix d'une action, vous pouvez créer un objet non magique de votre choix, dans un espace inoccupé à 3m ou moins de vous. L'objet doit apparaître sur une surface ou dans un liquide qui peut le soutenir. La valeur en pièce d'or de l'objet ne peut pas dépasser plus de 20 fois votre niveau de barde et il doit être de taille G ou inférieure. De petites notes scintillantes et intangibles flottent autour, et une créature touchant l'objet peut entendre une faible musique. Pour avoir des exemples d'objets que vous pouvez créer, référez-vous aux tableaux des armes, armures, matériels d'aventurier, outils, montures et véhicules. L'objet ainsi créé disparaît à la fin de votre prochain tour à moins que vous n'utilisiez votre action pour le maintenir. Chaque fois que vous utilisez votre action de cette façon, la durée de vie de l'objet est étendue à la fin de votre prochain tour, jusqu'à un maximum de 1 min. Si vous maintenez cet objet 1 min entière, il continue d'exister pendant un nombre d'heures équivalent à votre niveau de barde. Une fois que vous avez créé un objet de cette façon, vous ne pouvez pas en créer un autre avant d'avoir terminé un repos long, à moins que vous n'utilisiez un emplacement de sort de niveau 5 ou supérieur. Vous ne pouvez avoir qu'un seul objet créé de cette façon à la fois. Si vous utilisez cette capacité alors que vous avez déjà créé un objet avec cette capacité, le premier disparaît immédiatement."
+        }
+      ]
+    }
+  ]
+}

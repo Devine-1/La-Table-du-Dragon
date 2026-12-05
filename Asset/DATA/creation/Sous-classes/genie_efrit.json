@@ -1,0 +1,114 @@
+{
+  "id": "genie_efrit",
+  "nom": "Génie (Efrit)",
+  "classe": null,
+  "niveaux": [
+    1
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vous avez conclu un pacte avec un génie particulièrement rare : un génie noble. Ces entités à la tête de vastes fiefs des Plans Élémentaires détiennent une grande influence sur les génies moindres et autres créatures élémentaires. Les motivations des génies nobles restent très diverses, mais la plupart se montrent arrogants et dotés d'un pouvoir rivalisant avec celui des divinités mineures. Ils adorent inverser les rôles avec les mortels (qui asservissent de nombreux génies) et n'hésitent pas à nouer des pactes pour étendre leur influence. Choisissez la catégorie de votre protecteur ou laissez le hasard en décider selon la table « Catégories de génie »."
+    }
+  ],
+  "traits": [
+    {
+      "id": "liste-de-sorts-etendue",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 1,
+      "titre": "Liste de sorts étendue",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Le Génie vous laisse choisir parmi une liste étendue de sorts lorsque vous apprenez un sort d'occultiste. La table ci-dessous indique les sorts de génies qui sont ajoutés à votre liste de sorts d'occultiste, ainsi que les sorts de la table associés à votre type de Génie : dao, djinn, éfrit ou maride.Sorts d'éfrit1 détection du mal et du bien, main brûlante2 force fantasmagorique, rayon ardent3 création de nourriture et d'eau, boule de feu4 assassin imaginaire, bouclier de feu5 création, colonne de flammes9 souhait"
+        }
+      ]
+    },
+    {
+      "id": "catalyseur-de-genie",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 1,
+      "titre": "Catalyseur de Génie",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre patron vous offre un catalyseur magique qui vous donne une mesure de la puissance du Génie. Le catalyseur est un objet de taille TP que vous pouvez utiliser en tant que focaliseur arcanique pour vos sorts d'occultiste.Vous décidez de l'objet ou le déterminez de manière aléatoire en utilisant la table ci-dessous."
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "1D",
+            "Catalyseur"
+          ],
+          "lignes": [
+            [
+              "1",
+              "Lampe à huile"
+            ],
+            [
+              "2",
+              "Urne"
+            ],
+            [
+              "3",
+              "Anneau avec compartiment"
+            ],
+            [
+              "4",
+              "Bouteille scellée"
+            ],
+            [
+              "5",
+              "Statuette creuse"
+            ],
+            [
+              "6",
+              "Lanterne ouvragée"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "present-elementaire",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 1,
+      "titre": "Présent élémentaire",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous commencez à prendre des caractéristiques du type de votre patron. Vous avez maintenant une résistance au type de dégâts déterminé par votre patron : contondants (dao), tonnerre (djinn), feu (éfrit) ou froid (maride). De plus, par une action bonus, vous pouvez vous donner une vitesse de vol de 9 m pour une durée de 10 minutes, avec la possibilité de faire du vol stationnaire. Vous pouvez utiliser cette action bonus un nombre de fois égal à votre bonus de maîtrise, et vous regagnez toutes les utilisations quand vous terminez un repos long."
+        }
+      ]
+    },
+    {
+      "id": "sanctuaire-du-genie",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 1,
+      "titre": "Sanctuaire du génie",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Quand vous entrez dans le catalyseur de votre Génie via la capacité Répit en bouteille, vous pouvez maintenant choisir jusqu'à cinq créatures consentantes que vous pouvez voir dans un rayon de 9 m autour de vous, et les créatures choisies sont amenées dans le catalyseur avec vous. Par une action bonus, vous pouvez éjecter n'importe quel nombre de créatures de votre catalyseur, et tout le monde est éjecté si vous quittez le catalyseur ou s'il est détruit. De plus, toute personne (vous y compris) restant dans le catalyseur pendant au moins 10 minutes gagne les bénéfices d'un repos court, et tout le monde peut ajouter son bonus de maîtrise au nombre de points de vie regagnés en dépensant un ou plusieurs Dés de vie pendant ce repos court."
+        }
+      ]
+    },
+    {
+      "id": "souhait-limite",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 1,
+      "titre": "Souhait limité",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous implorez votre patron de vous accorder un petit souhait. Par une action, vous pouvez énoncer votre désir au catalyseur de votre Génie, demandant l'effet d'un sort de niveau 6 ou moins avec un temps d'incantation de 1 action. Le sort peut être dans la liste de sorts de n'importe quelle classe, et vous n'avez pas besoin de composantes pour ce sort, composantes matérielles coûteuses incluses. Le sort prend simplement effet dans le cadre de l'action. Une fois que vous avez utilisé cette capacité, vous ne pouvez plus l'utiliser avant d'avoir terminé 1d4 repos longs."
+        }
+      ]
+    }
+  ]
+}

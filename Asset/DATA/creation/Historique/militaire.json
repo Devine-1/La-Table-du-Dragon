@@ -1,0 +1,73 @@
+{
+  "id": "militaire",
+  "nom": "Militaire",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vous avez servi dans une unité de l'armée régulière, apprenant la discipline et le combat. Vous connaissez les codes militaires et les rivalités entre seigneurs. Vos frères d'armes vous reconnaissent et vous aident en cas de besoin. Votre insigne est le symbole d'une vie de service et de devoir."
+    }
+  ],
+  "competences": "Athlétisme, Intimidation.",
+  "outils": "Véhicules (terrestres), un type de jeu au choix.",
+  "langues": null,
+  "equipement": "Couverture, habits courants, paquet de cartes ou dés, insigne ou emblème de votre unité et de votre rang, pierre à affûter, bourse contenant 15 po",
+  "traits": [
+    {
+      "id": "unite",
+      "ordre": 1,
+      "code": 4,
+      "titre": "Unité",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez passé une large part de votre temps dans une unité en particulier. Établissez avec votre MJ le type d'unité et son rôle, ainsi que d'éventuelles batailles ou sièges auxquels vous avez participé. Vous pouvez vous inspirer de la liste suivante:"
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "1D6",
+            "Unité"
+          ],
+          "lignes": [
+            [
+              "1",
+              "Fantassins,Piquiers"
+            ],
+            [
+              "2",
+              "Archers,Arbalétriers"
+            ],
+            [
+              "3",
+              "Ravitaillement, Soutien"
+            ],
+            [
+              "4",
+              "Cavalerie légère"
+            ],
+            [
+              "5",
+              "Irréguliers, Éclaireurs"
+            ],
+            [
+              "6",
+              "Sapeurs, Ingénieurs"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "freres-d-armes",
+      "ordre": 2,
+      "code": 5,
+      "titre": "Frères d'armes",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez une longue pratique des codes et du vocabulaire soldatesque, et vous savez intuitivement à qui vous adresser et de quelle manière au sein d'une unité militaire. Vous avez aussi une connaissance approfondie des rivalités seigneuriales dans votre région d'origine, et savez parfaitement reconnaître d'éventuels soldats « amis », auprès de qui vous pouvez solliciter de l'aide en cas de nécessité."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "id": "artilleur",
+  "nom": "Artilleur",
+  "classe": null,
+  "niveaux": [
+    3,
+    5,
+    9,
+    15
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Un artilleur est spécialisé dans l'utilisation de la magie pour lancer de l'énergie, des projectiles et des explosions sur un champ de bataille."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Cette puissance destructrice était appréciée par toutes les armées de la Dernière guerre. Maintenant que la guerre est terminée, certains membres de cette spécialisation ont cherché à construire un monde plus pacifique en utilisant leurs pouvoirs pour lutter contre la résurgence des conflits au Khorvaire. L'artificier gnome Vi, un membre clé bien qu'improbable du projet forgé par la maison Cannith, a particulièrement insisté sur le fait de bien faire les choses : « Il est temps que nous réparions les choses au lieu de les faire exploser »."
+    }
+  ],
+  "traits": [
+    {
+      "id": "maitrise-d-outils",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Maîtrise D'Outils",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous recevez la maîtrise des outils de menuisier. Si vous en êtes déjà doté, vous recevez la maîtrise d'un autre type d'outils d'artisan de votre choix."
+        }
+      ]
+    },
+    {
+      "id": "sorts-d-artilleur",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Sorts D'Artilleur",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous atteignez certains niveaux dans cette classe, certains sorts sont toujours préparés en ce qui vous concerne, comme le montre la table Sorts d'Artilleur. Ces sorts sont considérés pour vous comme des sorts d'artificier, mais ne sont pas décomptés du nombre de sorts d'artificier que vous pouvez préparer:"
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "Sorts"
+          ],
+          "lignes": [
+            [
+              "3",
+              "bouclier, vague tonnante"
+            ],
+            [
+              "5",
+              "fracassement, rayon ardent"
+            ],
+            [
+              "9",
+              "boule de feu, mur de vent"
+            ],
+            [
+              "13",
+              "mur de feu, tempête de grêle"
+            ],
+            [
+              "17",
+              "cône de froid, mur de force"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "canon-occulte",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 3,
+      "titre": "Canon Occulte",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Équipé d'outils de menuisier ou de forgeron, avec une action, vous créez magiquement un canon occulte de taille P ou TP sur une surface horizontale inoccupée dans un rayon de 1,50 m de vous. Un canon P occupe son espace, tandis qu'on peut tenir dans une main un canon TP. Une fois que vous avez créé un canon, vous devez terminer un repos long ou dépenser un emplacement de sort pour en créer un autre. Vous n'avez qu'un seul canon et ne pouvez pas en créer un nouveau tant que votre canon existe. Le canon est un objet magique. Le canon présente une CA de 18 et autant de PV que le quintuple de votre niveau d'artificier. Il est immunisé aux dégâts psychiques et au poison. En cas de test de caractéristique ou de JDS, toutes ses valeurs de caractéristique sont de 10 (+0). Avec le sort réparation, le canon récupère 2d6 PV. Il disparaît au bout d'une heure ou s'il tombe à 0 PV. Vous pouvez le révoquer plus tôt avec une action. À la création, vous pouvez en définir l'aspect et décider s'il dispose de pieds. Vous en choisissez le type, parmi les options. Une fois à chacun de vos tours, vous pouvez par une action bonus activer le canon à condition de vous trouver dans un rayon de 18 m de l'objet. Durant la même action bonus, vous pouvez ordonner au canon de se déplacer d'un maximum de 4,50m, en marchant ou en grimpant, jusqu'à un espace inoccupé, s'il est doté de pieds"
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Option",
+            "Description"
+          ],
+          "lignes": [
+            [
+              "BALISTE DE CHOC",
+              "Effectuez une attaque de sort à distance émanant du canon sur une créature ou un objet situé dans un rayon de 36 m du canon. Si l'attaque touche, la cible subit 2d8 dégâts de force et, si la cible est une créature, elle est repoussée d'un maximum de 1,50 m du canon."
+            ],
+            [
+              "LANCE-FLAMMES",
+              "Le canon crache du feu sous forme d 'un cône adjacent de 4,50 m que vous désignez. Chaque créature prise dans la zone doit effectuer un jet de sauvegarde de Dextérité assorti de votre DD de sauvegarde des sorts et subit 2d8 dégâts de feu en cas d'échec, la moitié en cas de réussite. Les flammes embrasent tous les objets inflammables de la zone qui ne sont pas portés."
+            ],
+            [
+              "PROTECTEUR",
+              "Le canon émet une décharge d'énergie positive qui lui confère des points de vie temporaires, ainsi qu'à toute créature de votre choix dans un rayon de 3 m du canon: 1d8 + votre modificateur d'intelligence (minimum de +1)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arme-a-feu-arcanique",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 5,
+      "titre": "Arme À Feu Arcanique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous savez comment transformer une baguette, un bâton ou un sceptre en arme à feu arcanique capable de canaliser vos sorts destructeurs. Lorsque vous terminez un repos long, vous pouvez vous servir d'outils de menuisier pour graver des symboles spéciaux sur une baguette, un bâton ou un sceptre afin d'en faire une arme à feu arcanique. Les symboles s'effacent spontanément de cet objet si vous les gravez par la suite sur un autre. Sans cela, ils restent gravés indéfiniment. Vous pouvez vous servir de votre arme arcanique comme focaliseur d'incantation pour vos sorts d'artificier. Lorsque vous lancez un sort d'artificier par l'intermédiaire de l'arme à feu, lancez un d8 : vous appliquez alors à l'un des jets de dégâts du sort un bonus égal au nombre obtenu."
+        }
+      ]
+    },
+    {
+      "id": "canon-explosif",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 9,
+      "titre": "Canon Explosif",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Chaque canon occulte que vous créez désormais s'avère plus destructeur :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Les jets de dégâts du canon augmentent tous de 1d8.",
+            "Au prix d'une action, vous pouvez ordonner au canon de détoner si vous êtes situé dans un rayon de 18 m de l'objet, ce qui entraîne la destruction du canon et force chaque créature située dans un rayon de 6 m de l'objet à effectuer un jet de sauvegarde de Dextérité contre votre DD de sauvegarde des sorts, pour subir 3d8 dégâts de force en cas d'échec, la moitié en cas de réussite."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "position-fortifiee",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 15,
+      "titre": "Position Fortifiée",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous êtes passé maître dans la mise en place de positions bien défendues par l'intermédiaire de votre canon :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Vos alliés (vous y compris) bénéficient d'un abri partiel tant qu'ils sont dans un rayon de 3 m d'un canon que vous avez créé avec Canon occulte, profitant du champ miroitant de protection magique produit par l'objet.",
+            "Vous pouvez désormais disposer de deux canons à la fois. Vous pouvez les créer tous deux au prix de la même action (mais pas avec le même emplacement de sort) et pouvez les activer tous deux par la même action bonus. Vous choisissez s'ils sont identiques ou différents. Vous ne pouvez pas en créer de troisième tant que vous disposez de deux canons."
+          ]
+        }
+      ]
+    }
+  ]
+}

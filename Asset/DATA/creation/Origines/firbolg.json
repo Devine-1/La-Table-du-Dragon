@@ -1,0 +1,63 @@
+{
+  "id": "firbolg",
+  "nom": "Firbolg",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "La description n'est pas encore crée."
+    }
+  ],
+  "augmentation_caracteristiques": null,
+  "age": null,
+  "alignement": null,
+  "taille": "Vous êtes de taille M",
+  "vitesse": "Votre vitesse de base au sol est de 9m",
+  "langues": null,
+  "type_creature": "Vous êtes un humanoïde.",
+  "traits": [
+    {
+      "id": "forte-carrure",
+      "ordre": 1,
+      "titre": "Forte carrure",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous êtes considéré comme d'une catégorie de plus que la réalité lorsqu'il s'agit de déterminer votre capacité de charge et le poids que vous pouvez pousser, tirer ou soulever."
+        }
+      ]
+    },
+    {
+      "id": "foulee-cachee",
+      "ordre": 2,
+      "titre": "Foulée cachée",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Par une action bonus, vous pouvez vous rendre magiquement invisible jusqu'au début de votre tour suivant ou jusqu'à ce que vous attaquiez, effectuiez un jet de dégât ou imposiez un JDS à une créature. Vous pouvez recourir à ce trait autant de fois que votre bonus de maîtrise et vous récupérez ce quota en terminant un repos long."
+        }
+      ]
+    },
+    {
+      "id": "langage-des-betes-et-des-feuilles",
+      "ordre": 3,
+      "titre": "Langage des bêtes et des feuilles",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous disposez d'une capacité limitée à communiquer avec avec les bêtes, les plantes et la flore. Elles saisissent le sens de vos paroles mais vous n'avez pas la capacité de les comprendre. Vous êtes avantagé aux tests de charisme visant à les influencer"
+        }
+      ]
+    },
+    {
+      "id": "magie-firbolg",
+      "ordre": 4,
+      "titre": "Magie Firbolg",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez lancer les sorts détection de la magie et déguisement par ce trait. Lorsque vous recourrez à cette version de déguisement, vous pouvez paraître 90cm plus petit ou plus grandque la réalité. Une fois l'un de ces sorts lancés, vous devez terminer un repos long pour pouvoir relancer ainsi le sort en question. Vous pouvez aussi lancer ces deux sorts grâce à des emplacements de sorts éventuels. L'intelligence, la sagesse ou le charisme est votre caractéristique d'incantation."
+        }
+      ]
+    }
+  ]
+}

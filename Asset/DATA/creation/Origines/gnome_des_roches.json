@@ -1,0 +1,79 @@
+{
+  "id": "gnome_des_roches",
+  "nom": "Gnome des roches",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les gnomes des roches sont les plus communs et les mieux connus. Ils vivent dans des cités construites sous des collines boisées et fleuries, à l'écart des routes commerciales. Ils dissimulent les entrées au regard des importuns, mais laissent d'ordinaire des indices pour les découvrir. Il s'agit parfois de jeux de mots ou de rébus, comme des petits cailloux déposés sur une souche dans un agencement précis."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Certains terriers ont des parties aériennes et un voyageur égaré peut traverser une maison de gnome des roches sans même le savoir, ce qui amuse particulièrement ces derniers. Même s'ils n'acceptent pas n'importe qui chez eux, ils font facilement confiance aux étrangers de passage, en particulier si le voyageur se montre curieux ou qu'il a des connaissances à partager. En effet, les gnomes des roches sont constamment en train d'inventer, de créer, et tout ce qui peut les aider dans leur tâche de chaque instant est bienvenu. Ils n'ont pas de particularité physique ni vestimentaire marquée, même s'ils aiment à dire en riant que leur nez est moins gros et leurs oreilles moins pointues que ceux des gnomes des fées."
+    }
+  ],
+  "augmentation_caracteristiques": "Votre Intelligence augmente de 2. Votre Constitution augmente de 1.",
+  "age": "Les gnomes vieillissent au même rythme que les humains, et la plupart passent à l'âge adulte aux alentours de 40 ans. Ils peuvent vivre 350 ans, voire jusqu'à 500 ans.",
+  "alignement": null,
+  "taille": "Les gnomes mesurent entre 90 cm et 1,20 m pour un poids aux alentours de 18 kg. Votre taille est Petite (P).",
+  "vitesse": "Votre vitesse de base est de 7,50 mètres.",
+  "langues": "Vous parlez, lisez et écrivez le commun et le gnome. La langue gnome, qui utilise l'alphabet nain, est connue pour ses traités techniques et ses catalogues de connaissances sur le monde naturel.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "vision-dans-le-noir",
+      "ordre": 1,
+      "titre": "Vision dans le noir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Habitué à vivre sous terre, vous avez une vision supérieure dans le noir et les conditions de faible éclairage. Vous pouvez voir à 18 mètres dans une lumière faible comme vous verriez avec une lumière vive, et dans le noir comme vous verriez avec une lumière faible. Dans le noir, vous ne discernez pas les couleurs, uniquement des nuances de gris."
+        }
+      ]
+    },
+    {
+      "id": "ruse-gnome",
+      "ordre": 2,
+      "titre": "Ruse gnome",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez un avantage aux jets de sauvegarde d'Intelligence, de Sagesse et de Charisme contre la magie."
+        }
+      ]
+    },
+    {
+      "id": "connaissance-en-ingenierie",
+      "ordre": 3,
+      "titre": "Connaissance en ingénierie",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Chaque fois que vous effectuez un jet d'Intelligence (Histoire) en relation avec l'alchimie, des objets magiques ou des dispositifs technologiques, ajoutez le double de votre bonus de maîtrise au jet, au lieu du bonus de maîtrise normal."
+        }
+      ]
+    },
+    {
+      "id": "bricoleur",
+      "ordre": 4,
+      "titre": "Bricoleur",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous maîtrisez les outils de bricoleur. En utilisant ces outils, vous pouvez passer 1 heure et dépenser pour 10 po de matériaux pour construire un mécanisme de taille TP, de CA 5 et 1 pv. Le dispositif cesse de fonctionner après 24 heures (sauf si vous passez 1 heure à le réparer) ou si vous utilisez une action pour le démonter ; à ce moment, vous pouvez récupérer les matériaux que vous avez utilisés pour le créer. Vous pouvez avoir jusqu'à trois de ces dispositifs actifs à la fois. Lorsque vous créez un mécanisme, choisissez l'une des options suivantes :"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Allume feu. Le mécanisme produit une toute petite flamme qui peut être utilisée pour allumer une bougie ou une torche au prix d'une action."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Boîte à musique. Lorsqu'on l'ouvre, la boîte reproduit une chanson (toujours la même) à un volume modéré jusqu'à la fin du morceau ou avant si la boîte est refermée."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Jouet mécanique. Le jouet représente un animal ou une personne, comme une grenouille, une souris, un oiseau ou un soldat, sur des roulettes. Lorsqu'il est placé sur le sol, il se déplace de 1,50 mètre chaque tour dans une direction aléatoire et fait des bruits en fonction de la créature qu'il représente."
+        }
+      ]
+    }
+  ]
+}

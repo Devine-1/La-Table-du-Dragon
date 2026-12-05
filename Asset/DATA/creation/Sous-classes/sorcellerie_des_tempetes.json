@@ -1,0 +1,109 @@
+{
+  "id": "sorcellerie_des_tempetes",
+  "nom": "Sorcellerie des tempêtes",
+  "classe": null,
+  "niveaux": [
+    1,
+    6,
+    14,
+    18
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Votre magie héréditaire est alimentée par la puissance élémentaire de l'air. Parmi les possesseurs de ce pouvoir, nombreux sont ceux qui peuvent en retracer l'origine à une expérience de mort imminente causée par la Grande Pluie. Cela dit, il est également possible que vous soyez né pendant une tempête si intense que les gens en parlent encore, ou qu'une puissante créature de l'air, comme un djinn, se soit trouvée mêlée à vos ancêtres. Quelle qu'en soit la raison, votre être est imprégné par la magie des tempêtes."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les ensorceleurs des tempêtes ont une valeur inestimable pour l'équipage d'un navire. Leur magie leur permet en effet de contrôler les vents et les conditions météorologiques autour d'eux. Leurs pouvoirs s'avèrent également utiles pour repousser les attaques des sahuagins, des pirates et autres menaces d'origine aquatique."
+    }
+  ],
+  "traits": [
+    {
+      "id": "langage-du-vent",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 1,
+      "titre": "Langage du vent",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "La magie des arcanes que vous contrôlez est imprégnée par l'air élémentaire. Vous pouvez parler, lire et écrire le primordial. Connaitre ce langage vous permet également de comprendre et d'être compris par ceux qui parlent ses dialectes : l'aérien, l'aquatique, l'igné et le terreux."
+        }
+      ]
+    },
+    {
+      "id": "magie-tumultueuse",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 1,
+      "titre": "Magie tumultueuse",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 1, vous pouvez utiliser une action bonus à votre tour pour faire que des rafales tourbillonnaires d'air élémentaire vous entourent brièvement, immédiatement avant ou après avoir lancé un sort de niveau 1 ou supérieur. Cela vous permet de voler sur 3 mètres sans provoquer d'attaques d'opportunité."
+        }
+      ]
+    },
+    {
+      "id": "coeur-de-la-tempete",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 6,
+      "titre": "Coeur de la tempête",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 6, vous gagnez la résistance aux dégâts de foudre et de tonnerre. De plus, chaque fois que vous lancez un sort de niveau 1 ou supérieur qui inflige des dégâts de foudre ou de tonnerre, vous dégagez une aura magique orageuse. Cela fait que les créatures de votre choix que vous pouvez voir dans un rayon de 3 mètres autour de vous prennent des dégâts de foudre ou de tonnerre (à choisir à chaque fois que vous activez cette capacité) égaux à la moitié de votre niveau d'ensorceleur."
+        }
+      ]
+    },
+    {
+      "id": "guide-des-tempetes",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 6,
+      "titre": "Guide des tempêtes",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 6, vous gagnez la capacité de contrôler subtilement le climat autour de vous. S'il pleut, vous pouvez utiliser une action pour faire cesser la pluie dans un rayon de 6 mètres centré sur vous. Vous pouvez mettre fin à cet effet par une action bonus."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "S'il y a du vent, vous pouvez utiliser une action bonus à chaque round pour choisir la direction dans laquelle le vent souffle dans un rayon de 30 mètres autour de vous. Le vent souffle alors dans cette direction jusqu'à la fin de votre prochain tour. Cette capacité ne permet pas de modifier la vitesse du vent."
+        }
+      ]
+    },
+    {
+      "id": "fureur-de-la-tempete",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 14,
+      "titre": "Fureur de la tempête",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 14, si vous êtes touché par une attaque au corps à corps, vous pouvez utiliser votre réaction pour infliger à l'attaquant des dégâts de foudre égaux à votre niveau d'ensorceleur. L'attaquant doit également faire un jet de sauvegarde de Force contre le DD de sauvegarde de vos sorts. En cas d'échec, l'attaquant est repoussé de vous en ligne droite sur 6 mètres."
+        }
+      ]
+    },
+    {
+      "id": "ame-du-vent",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 18,
+      "titre": "Âme du vent",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 18, vous gagnez l'immunité aux dégâts de foudre et de tonnerre."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous obtenez également une vitesse de vol de 18 mètres. Par une action, vous pouvez réduire votre vitesse de vol à 9 mètres pendant une heure et choisir dans un rayon de 9 mètres autour de vous un nombre de créatures égal à 3 + votre modificateur de Charisme. Les créatures choisies obtiennent une vitesse de vol de 9 mètres pendant 1 heure. Une fois que vous avez réduit votre vitesse de vol de cette manière, vous ne pouvez plus le faire jusqu'à ce que vous ayez terminé un repos court ou long."
+        }
+      ]
+    }
+  ]
+}

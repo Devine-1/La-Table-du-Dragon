@@ -1,0 +1,75 @@
+{
+  "id": "gobelin",
+  "nom": "Gobelin",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les gobelins sont des humanoïdes appartenant au groupe des gobelinoïdes."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les gobelins sont petits, mesurant à peu près 1,20 m pour un poids d'environ 30 kg. Ils ont la face aplatie, le nez épaté, des oreilles pointues et une large bouche munie de crocs pointus. Leurs bras pendent pratiquement jusqu'aux genoux. Ils ont la peau allant du jaune au rouge, en passant par l'orange. Les membres d'une même tribu partagent généralement la même pigmentation. Les gobelins portent habituellement des vêtements de cuir noir, souvent très sales."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les gobelins ont pour règle d'or de faire aux autres ce que l'on n'aimerait pas qu'ils nous fassent (avant qu'ils en aient l'occasion). En règle générale, les gobelins sont d'un caractère emporté, prompts à de véritables crises de colère."
+    }
+  ],
+  "augmentation_caracteristiques": null,
+  "age": null,
+  "alignement": null,
+  "taille": "Vous êtes de taille P.",
+  "vitesse": "Votre vitesse de base au sol est de 9m",
+  "langues": null,
+  "type_creature": "Vous êtes un humanoïde. Vous êtes considéré comme un gobelinoïde lorsqu'un prérequis ou un effet vous demande de l'être.",
+  "traits": [
+    {
+      "id": "ascendance-feerique",
+      "ordre": 1,
+      "titre": "Ascendance féérique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous êtes avantagé aux jets de sauvegarde visant à éviter l'état charmé ou à y mettre un terme"
+        }
+      ]
+    },
+    {
+      "id": "fuite-agile",
+      "ordre": 2,
+      "titre": "Fuite agile",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez entreprendre l'action Se cacher ou Se désengager par une action bonus à chacun de vos tours."
+        }
+      ]
+    },
+    {
+      "id": "vengeance-des-petits",
+      "ordre": 3,
+      "titre": "Vengeance des petits",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous infligez des dégâts par une attaque ou un sort à une crféature dont la catégorie de taille est supérieure à la vôtre, vous pouvez décider que l'attaque ou le sort lui inflige des dégâts supplémentaires. Ces dégâts supplémentaires sont égaux à votre bonus de maîtrise."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez recourir à ce trait autant de fois que votre bonus de maîtrise (mais pas plus d'une fois par tour) et vous récupérez ce quota en terminant un repos long."
+        }
+      ]
+    },
+    {
+      "id": "vision-dans-le-noir",
+      "ordre": 4,
+      "titre": "Vision dans le noir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Dans un rayon de 18m, vous voyez en conditions lumière faible comme si la lumière était vive, et dans les ténèbres comme sous une lumière faible. Dans les ténèbres, vous discernez les couleurs comme des nuances de gris."
+        }
+      ]
+    }
+  ]
+}

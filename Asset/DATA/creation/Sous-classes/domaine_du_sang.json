@@ -1,0 +1,144 @@
+{
+  "id": "domaine_du_sang",
+  "nom": "Domaine du sang",
+  "classe": null,
+  "niveaux": [
+    1,
+    2,
+    6,
+    8,
+    17
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Le domaine du sang est basé sur la compréhension de la force vitale dans la coquille mortelle, de l'équilibre entre la vie et la mort et du sacrifice."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Presque toutes les divinités neutres ou maléfiques peuvent revendiquer une certaine influence sur les secrets de la magie du sang ; les bons dieux ont tendance à l'éviter, sauf dans des circonstances atténuantes."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les divinités connues qui ont le domaine sanguin dans leur portefeuille comprennent Asmodée, Gruumsh, La Reine Corbeau, Torog, et Zehir'."
+    }
+  ],
+  "traits": [
+    {
+      "id": "sorts-de-domaine",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 1,
+      "titre": "Sorts de domaine",
+      "contenu": [
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "Sort"
+          ],
+          "lignes": [
+            [
+              "1",
+              "Sommeil, Rayon écoeurant"
+            ],
+            [
+              "3",
+              "Rayon d'Affaiblissement, Couronne de Folie"
+            ],
+            [
+              "5",
+              "Hâte, Lenteur"
+            ],
+            [
+              "7",
+              "Fléau, Peau de Pierre"
+            ],
+            [
+              "9",
+              "Domination, Immobilisation de Monstre"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maitrises-supplementaires",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 1,
+      "titre": "Maîtrises supplémentaires",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 1, vous gagnez la maîtrise des armes de guerre."
+        }
+      ]
+    },
+    {
+      "id": "concentration-de-sang",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 1,
+      "titre": "Concentration de sang",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Dès le niveau 1, vos magies divines drainent le sang des blessures infligées, aggravant ainsi l'agonie de vos ennemis proches. Lorsque vous utilisez un sort de niveau 1 ou supérieur pour infliger des dégâts à des créatures possédant du sang, ces créatures subissent des dégâts nécrotiques supplémentaires égaux à 2 + le niveau du sort."
+        }
+      ]
+    },
+    {
+      "id": "canalisation-divine-marionnette-de-sang",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 2,
+      "titre": "Canalisation divine : Marionnette de sang",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 2, vous pouvez utiliser votre Canalisation divine pour contrôler brièvement les actions d'une créature contre son gré. Par une action, vous ciblez une créature de taille Grande ou inférieure possédant du sang, à moins de 18 mètres de vous. Cette créature doit réussir un jet de sauvegarde de Constitution contre votre DD de sauvegarde de sort, ou se déplacer immédiatement jusqu'à la moitié de sa distance de mouvement dans la direction de votre choix et effectuer une attaque avec une arme contre une créature de votre choix à portée. Les créatures mortes ou inconscientes ratent automatiquement leur jet de sauvegarde. Au niveau 8, vous pouvez cibler une créature de taille Gigantesque ou inférieure."
+        }
+      ]
+    },
+    {
+      "id": "canalisation-d-energie-divine-lien-ecarlate",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 6,
+      "titre": "Canalisation d'énergie divine : Lien écarlate",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 6, vous pouvez utiliser votre Canalisation divine pour vous concentrer sur un échantillon de sang d'une créature d'au moins 57 grammes (2 onces), répandu il y a moins d'une semaine. Par une action, vous pouvez vous concentrer sur le sang de la créature pour établir un lien et obtenir des informations sur sa situation actuelle. Vous connaissez sa distance et sa direction approximatives, ainsi que son état de santé général, tant qu'elle se trouve à moins de 16 kilomètres (10 miles) de vous. Vous pouvez maintenir cet effet comme si vous vous concentriez sur un sort pendant une heure maximum. Pendant la durée du lien, vous pouvez utiliser une action pour tenter de vous connecter aux sens de la créature liée. La cible effectue un jet de sauvegarde de Constitution contre le DD de votre sort. En cas de réussite, la connexion est résistée, rompant le lien. Vous subissez 2d6 dégâts nécrotiques. En cas d'échec, vous pouvez choisir de voir à travers les yeux ou d'entendre à travers les oreilles de la cible pendant un nombre de rounds égal à votre modificateur de Sagesse (minimum 1). Durant cette période, vous êtes respectivement aveugle ou sourd quant à vos propres sens. Une fois ce lien rompu, le Lien Pourpre est rompu."
+        }
+      ]
+    },
+    {
+      "id": "rappel-sanguin",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 8,
+      "titre": "Rappel sanguin",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 8, vous pouvez sacrifier une partie de votre vitalité pour récupérer des emplacements de sorts dépensés. Par une action, vous récupérez des emplacements de sorts dont le niveau total est inférieur ou égal à la moitié de votre niveau de clerc (arrondi à l'entier supérieur), et aucun de ces emplacements ne peut être de niveau 6 ou supérieur. Vous subissez immédiatement 1d6 dégâts nécrotiques par niveau d'emplacement de sort récupéré. Vous ne pouvez pas utiliser cette capacité à nouveau avant d'avoir terminé un repos long. Par exemple, si vous êtes un clerc de niveau 8, vous pouvez récupérer jusqu'à quatre niveaux d'emplacements de sorts. Vous pouvez récupérer un emplacement de sort de niveau 4, deux emplacements de sort de niveau 2, un emplacement de sort de niveau 3 et un emplacement de sort de niveau 1, ou quatre emplacements de sort de niveau 1. Vous subissez alors 4d6 dégâts."
+        }
+      ]
+    },
+    {
+      "id": "aura-de-corruption-vasculaire",
+      "ordre": 7,
+      "code": 7,
+      "niveau": 17,
+      "titre": "Aura de corruption vasculaire",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 17, par une action, vous pouvez émettre une puissante aura qui s'étend sur 9 mètres. Cette aura diffuse une énergie nécrotique dans les veines des ennemis proches, les faisant éclater et saigner abondamment. Pendant 1 minute, toute créature ennemie possédant du sang qui commence son tour dans l'aura ou y pénètre pour la première fois subit immédiatement 2d6 dégâts nécrotiques. Toute créature ennemie possédant du sang qui devrait récupérer des points de vie dans l'aura ne récupère que la moitié de ce nombre (arrondie à l'entier supérieur). Une fois cette capacité utilisée, vous ne pouvez plus l'utiliser avant d'avoir terminé un repos long."
+        }
+      ]
+    }
+  ]
+}

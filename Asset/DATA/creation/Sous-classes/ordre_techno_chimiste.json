@@ -1,0 +1,172 @@
+{
+  "id": "ordre_techno_chimiste",
+  "nom": "Ordre techno-chimiste",
+  "classe": null,
+  "niveaux": [
+    3,
+    7,
+    11,
+    15,
+    18
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les ruelles obscurcies par la vapeur de Bastastelia dissimulaient des secrets que seuls les plus audacieux osent explorer."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Parmi eux, les Techno-chimiste, des guerriers qui ont franchi la frontière entre la science et le sorcier, forgent leur puissance dans le creuset de leur propre sang et ingéniosité."
+    }
+  ],
+  "traits": [
+    {
+      "id": "arme-naturelle",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Arme Naturelle",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre corps est l'incarnation de votre volonté et de votre génie. Au niveau 3, vous forgez une arme naturelle, un symbole de votre engagement envers l'auto-amélioration. Cette arme inflige des dégâts d'un d8, bénéficie d'un bonus de +1 aux jets d'attaque, et vous permet de choisir le type de dégât physique qu'elle inflige. Elle possède au choix la propriété Finesse avec 1.5m de portée ou Munitions (portée 24 m/96 m). ce choix peut être modifié apres chaque repos court."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Malgré sa forme physique, cette arme ne prend pas de main, permettant ainsi une grande flexibilité dans le combat. En outre vous pouvez appliquer votre rite pourpre sur votre arme naturelle et celui-ci peut faire des dégâts d'acide"
+        }
+      ]
+    },
+    {
+      "id": "modifications-corporelles",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Modifications Corporelles",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre corps est un lieu d'expérimentation et d'amélioration, aussi au niveau 3, après un repos long vous pouvez sélectionner une des améliorations ci-dessous pour améliorer vos capacités : (vous pouvez sélectionner une amélioration de plus au niveau 11 et 18)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Vitesse Améliorée :** Votre vitesse de marche augmente de 10 pieds. Votre capacité de saut s'améliore également, ajoutant 10 pieds à vos sauts en longueur et 5 pieds à vos sauts en hauteur."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Iris aumenté :** Vous gagnez Darkvision jusqu'à une portée de 60 pieds. Si vous avez déjà Darkvision, sa portée augmente de 60 pieds."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**système d'adaptation :** Votre vitesse de nage et d'escalade est égale à votre vitesse de marche."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Protection Mécanique :** Vous bénéficiez d'un bonus de +1 à votre CA."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Brise serrure :** vous pouvez lancer le sort Déblocage une fois par repos court"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Oeil révélateur :** vous pouvez lancer détection de la magie a volonté"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Poche d'aire de secourt :** vous pouvez retenir votre respiration pendant 1h"
+        }
+      ]
+    },
+    {
+      "id": "boost-chimique",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 7,
+      "titre": "Boost Chimique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 7, votre maîtrise des substances volatiles vous permet de concocter des effets puissants au coût de votre propre vitalité. En utilisant une action bonus et au prix de dégâts egaux a un dé d'hémocraft, vous pouvez activer l'un des effets suivants. Vous ne pouvez avoir qu'un seul de ses effet actif à la fois, ces effets durent 1minute ou jusqu'à ce que cette capacité sois utiliser de nouveau :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Accélération Soudaine : Vous pouvez utiliser Dash ou Désengagement comme une action bonus.",
+            "Aura Toxique : Au début de chaque tour, les créatures commençant sont tour dans un rayon de 1.5m autour de vous doivent faire un jet de sauvegarde de constitution ou subissent des dégâts d'acide égaux a 2 dé d'hémocraft, moitié en cas de réussite.",
+            "Charme Artificiel : Vous pouvez utiliser charm person à volonté, sans désavantage en combat. Une créature réussissant son jet de sauvegarde est immunisée contre cet effet pendant 24 heures.",
+            "Résilience de Berserker : Vous gagnez une résistance aux dégâts physiques non magiques."
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Ces effets durent une minute ou jusqu'à ce que vous tombiez inconscient."
+        }
+      ]
+    },
+    {
+      "id": "arme-naturel-magique",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 7,
+      "titre": "Arme naturel magique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Également au niveau 7, votre arme naturel de techno chimie est considéré comme magique."
+        }
+      ]
+    },
+    {
+      "id": "perfectionnement-de-l-arme-naturelle",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 11,
+      "titre": "Perfectionnement de l'Arme Naturelle",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 11 votre arme naturelle s'améliore, devenant une extension encore plus mortelle de votre être. Les dégâts de votre arme naturelle passent à 2d8, et vous bénéficiez d'un bonus de +2 aux jets d'attaque. Vous pouvez également choisir une 2ème Modifications Corporelles. De plus votre rite de sang inflige des dégâts d'acide"
+        }
+      ]
+    },
+    {
+      "id": "potentiel-chimique-decuple",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 15,
+      "titre": "Potentiel Chimique Décuplé",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 15, les effets de vos boosts chimiques s'intensifient, reflétant votre compréhension et maîtrise croissantes des potions et poisons que vous maniez. vous gagné de nouvelle capacité lors de leur utilisation:"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Accélération Soudaine :** si vous frappé un ennemie apres avec parcouru 9m en ligne droite votre 1er attaque atteignant sa cible ajoutera des dégas égaux a 2 dé d'hematocraft"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Aura Toxique :** une fopis par repos court vous pouvez relacher votre nuage de vapeur toxique forceant toute créature a 4.5 m de vous a faire un jet de sauvegarde de constitution ou subissent des dégâts d'acide égaux a 6 dé d'hémocraft, ou la moitié en cas de réussite."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Charme Artificiel :** vous pouvez utiliser un charme digne d'une succube une fois par repos court : Un humanoïde que vous pouvez voir et situé à 9 mètres ou moins de lui doit réussir un jet de sauvegarde de Sagesse contre votre dd de sauvegarde ou être charmé par magie pendant 1 journée. La cible charmée obéit a vos ordres verbaux. Si la cible subit des dégâts ou reçoit un ordre suicidaire, celle-ci peut retenter le jet de sauvegarde, mettant fin à l'effet en cas de réussite. Si le jet de sauvegarde de la créature est réussi ou que l'effet qu'elle subit se termine, celle-ci devient immunisée a ce charme pendant les prochaines 24 heures. vous ne pouvez avoir qu'une cible charmée à la fois. Si vous charmez une autre cible, l'effet se termine."
+        }
+      ]
+    },
+    {
+      "id": "metamorphose-du-techno-chimiste-parfait",
+      "ordre": 7,
+      "code": 7,
+      "niveau": 18,
+      "titre": "Métamorphose du Techno-chimiste parfait",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 18, vous bénéficier d'une 3eme Modifications Corporelles. L'apogée de votre voyage d'auto amélioration: Vous devenez capable d'activer une transformation ultime, vous transformant en un être d'une puissance inégalée sur le champ de bataille. vous subissez des dégât égaux a 4 dés d'ématocraft pour bénéficier des bénéfice de tout les boost alchimique en même temps. néanmoins vous ne pouvez avoir qu'une seule capacité de \"potentiel décuplé\" activé, vous devez la choisir lors ce que vous activé cette capacité. Une fois utiliser cette capacité ne peux pas être utiliser de nouveau avant un repos long"
+        }
+      ]
+    }
+  ]
+}

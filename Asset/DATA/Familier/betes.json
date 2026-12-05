@@ -1,0 +1,450 @@
+{
+ "_aide": "Bêtes de départ de la page familier.html (SRD 5.1, CC BY 4.0). Même schéma que la Forge au monstre : vous pouvez ajouter des entrées ici, ou créer vos bêtes dans la Forge au monstre (elles apparaissent alors dans la page via le Compendium).",
+ "creatures": [
+  {
+   "version": "2.0",
+   "name": "Loup",
+   "size": "M",
+   "type": "bête",
+   "subtype": "",
+   "alignment": "non aligné",
+   "cr": "1/4",
+   "swarm": false,
+   "author": "SRD 5.1 (CC BY 4.0), traduction libre",
+   "abilities": {
+    "str": "12",
+    "dex": "15",
+    "con": "12",
+    "int": "3",
+    "wis": "12",
+    "cha": "6"
+   },
+   "ac": "13",
+   "acType": "armure naturelle",
+   "shield": false,
+   "hdCount": "2",
+   "hdSize": "8",
+   "hdCustom": "",
+   "hp": "11",
+   "speeds": {
+    "walk": "12",
+    "climb": "0",
+    "burrow": "0",
+    "swim": "0",
+    "fly": "0",
+    "hover": "False"
+   },
+   "senses": {
+    "pp": "13"
+   },
+   "saves": {},
+   "skills": {
+    "perception": 2,
+    "stealth": 2
+   },
+   "cond": "",
+   "vuln": "",
+   "res": "",
+   "imm": "",
+   "lang": "",
+   "customLang": "",
+   "telepathy": "",
+   "abilitiesText": "## Capacités\n_**Ouïe et odorat aiguisés.**_ La créature a l'avantage aux jets de Sagesse (Perception) basés sur l'ouïe ou l'odorat.\n\n_**Tactique de meute.**_ La créature a l'avantage aux jets d'attaque contre une créature si au moins un de ses alliés se trouve à 1,50 m ou moins de cette créature et n'est pas neutralisé.\n\n## Actions\n_**Morsure.**_ Attaque au corps à corps avec une arme : +4 pour toucher, allonge 1,50 m, une cible. _Touché :_ 7 (2d4 + 2) dégâts perforants. Si la cible est une créature, elle doit réussir un jet de sauvegarde de Force DD 11 sous peine d'être jetée à terre."
+  },
+  {
+   "version": "2.0",
+   "name": "Panthère",
+   "size": "M",
+   "type": "bête",
+   "subtype": "",
+   "alignment": "non aligné",
+   "cr": "1/4",
+   "swarm": false,
+   "author": "SRD 5.1 (CC BY 4.0), traduction libre",
+   "abilities": {
+    "str": "14",
+    "dex": "15",
+    "con": "10",
+    "int": "3",
+    "wis": "14",
+    "cha": "7"
+   },
+   "ac": "12",
+   "acType": "",
+   "shield": false,
+   "hdCount": "3",
+   "hdSize": "8",
+   "hdCustom": "",
+   "hp": "13",
+   "speeds": {
+    "walk": "15",
+    "climb": "12",
+    "burrow": "0",
+    "swim": "0",
+    "fly": "0",
+    "hover": "False"
+   },
+   "senses": {
+    "pp": "14"
+   },
+   "saves": {},
+   "skills": {
+    "perception": 2,
+    "stealth": 3
+   },
+   "cond": "",
+   "vuln": "",
+   "res": "",
+   "imm": "",
+   "lang": "",
+   "customLang": "",
+   "telepathy": "",
+   "abilitiesText": "## Capacités\n_**Odorat aiguisé.**_ La créature a l'avantage aux jets de Sagesse (Perception) basés sur l'odorat.\n\n_**Bond.**_ Si la créature se déplace d'au moins 6 m en ligne droite vers une créature et la touche avec une attaque de griffes au même tour, la cible doit réussir un jet de sauvegarde de Force DD 12 sous peine d'être jetée à terre. Si la cible est à terre, la créature peut effectuer une attaque de morsure contre elle par une action bonus.\n\n## Actions\n_**Morsure.**_ Attaque au corps à corps avec une arme : +4 pour toucher, allonge 1,50 m, une cible. _Touché :_ 5 (1d6 + 2) dégâts perforants.\n\n_**Griffe.**_ Attaque au corps à corps avec une arme : +4 pour toucher, allonge 1,50 m, une cible. _Touché :_ 4 (1d4 + 2) dégâts tranchants."
+  },
+  {
+   "version": "2.0",
+   "name": "Molosse",
+   "size": "M",
+   "type": "bête",
+   "subtype": "",
+   "alignment": "non aligné",
+   "cr": "1/8",
+   "swarm": false,
+   "author": "SRD 5.1 (CC BY 4.0), traduction libre",
+   "abilities": {
+    "str": "13",
+    "dex": "14",
+    "con": "12",
+    "int": "3",
+    "wis": "12",
+    "cha": "7"
+   },
+   "ac": "12",
+   "acType": "",
+   "shield": false,
+   "hdCount": "1",
+   "hdSize": "8",
+   "hdCustom": "",
+   "hp": "5",
+   "speeds": {
+    "walk": "12",
+    "climb": "0",
+    "burrow": "0",
+    "swim": "0",
+    "fly": "0",
+    "hover": "False"
+   },
+   "senses": {
+    "pp": "13"
+   },
+   "saves": {},
+   "skills": {
+    "perception": 2
+   },
+   "cond": "",
+   "vuln": "",
+   "res": "",
+   "imm": "",
+   "lang": "",
+   "customLang": "",
+   "telepathy": "",
+   "abilitiesText": "## Capacités\n_**Ouïe et odorat aiguisés.**_ La créature a l'avantage aux jets de Sagesse (Perception) basés sur l'ouïe ou l'odorat.\n\n## Actions\n_**Morsure.**_ Attaque au corps à corps avec une arme : +3 pour toucher, allonge 1,50 m, une cible. _Touché :_ 4 (1d6 + 1) dégâts perforants. Si la cible est une créature, elle doit réussir un jet de sauvegarde de Force DD 11 sous peine d'être jetée à terre."
+  },
+  {
+   "version": "2.0",
+   "name": "Faucon",
+   "size": "TP",
+   "type": "bête",
+   "subtype": "",
+   "alignment": "non aligné",
+   "cr": "0",
+   "swarm": false,
+   "author": "SRD 5.1 (CC BY 4.0), traduction libre",
+   "abilities": {
+    "str": "5",
+    "dex": "16",
+    "con": "8",
+    "int": "2",
+    "wis": "14",
+    "cha": "6"
+   },
+   "ac": "13",
+   "acType": "",
+   "shield": false,
+   "hdCount": "1",
+   "hdSize": "4",
+   "hdCustom": "",
+   "hp": "1",
+   "speeds": {
+    "walk": "3",
+    "climb": "0",
+    "burrow": "0",
+    "swim": "0",
+    "fly": "18",
+    "hover": "False"
+   },
+   "senses": {
+    "pp": "14"
+   },
+   "saves": {},
+   "skills": {
+    "perception": 2
+   },
+   "cond": "",
+   "vuln": "",
+   "res": "",
+   "imm": "",
+   "lang": "",
+   "customLang": "",
+   "telepathy": "",
+   "abilitiesText": "## Capacités\n_**Vue aiguisée.**_ La créature a l'avantage aux jets de Sagesse (Perception) basés sur la vue.\n\n## Actions\n_**Serres.**_ Attaque au corps à corps avec une arme : +5 pour toucher, allonge 1,50 m, une cible. _Touché :_ 1 dégât tranchant."
+  },
+  {
+   "version": "2.0",
+   "name": "Chat",
+   "size": "TP",
+   "type": "bête",
+   "subtype": "",
+   "alignment": "non aligné",
+   "cr": "0",
+   "swarm": false,
+   "author": "SRD 5.1 (CC BY 4.0), traduction libre",
+   "abilities": {
+    "str": "3",
+    "dex": "15",
+    "con": "10",
+    "int": "3",
+    "wis": "12",
+    "cha": "7"
+   },
+   "ac": "12",
+   "acType": "",
+   "shield": false,
+   "hdCount": "1",
+   "hdSize": "4",
+   "hdCustom": "",
+   "hp": "2",
+   "speeds": {
+    "walk": "12",
+    "climb": "9",
+    "burrow": "0",
+    "swim": "0",
+    "fly": "0",
+    "hover": "False"
+   },
+   "senses": {
+    "pp": "13"
+   },
+   "saves": {},
+   "skills": {
+    "perception": 2,
+    "stealth": 2
+   },
+   "cond": "",
+   "vuln": "",
+   "res": "",
+   "imm": "",
+   "lang": "",
+   "customLang": "",
+   "telepathy": "",
+   "abilitiesText": "## Capacités\n_**Odorat aiguisé.**_ La créature a l'avantage aux jets de Sagesse (Perception) basés sur l'odorat.\n\n## Actions\n_**Griffes.**_ Attaque au corps à corps avec une arme : +0 pour toucher, allonge 1,50 m, une cible. _Touché :_ 1 dégât tranchant."
+  },
+  {
+   "version": "2.0",
+   "name": "Crocodile",
+   "size": "G",
+   "type": "bête",
+   "subtype": "",
+   "alignment": "non aligné",
+   "cr": "1/2",
+   "swarm": false,
+   "author": "SRD 5.1 (CC BY 4.0), traduction libre",
+   "abilities": {
+    "str": "15",
+    "dex": "10",
+    "con": "13",
+    "int": "2",
+    "wis": "10",
+    "cha": "5"
+   },
+   "ac": "12",
+   "acType": "armure naturelle",
+   "shield": false,
+   "hdCount": "3",
+   "hdSize": "10",
+   "hdCustom": "",
+   "hp": "19",
+   "speeds": {
+    "walk": "6",
+    "climb": "0",
+    "burrow": "0",
+    "swim": "9",
+    "fly": "0",
+    "hover": "False"
+   },
+   "senses": {
+    "pp": "10"
+   },
+   "saves": {},
+   "skills": {
+    "stealth": 2
+   },
+   "cond": "",
+   "vuln": "",
+   "res": "",
+   "imm": "",
+   "lang": "",
+   "customLang": "",
+   "telepathy": "",
+   "abilitiesText": "## Capacités\n_**Retenir son souffle.**_ La créature peut retenir sa respiration pendant 15 minutes.\n\n## Actions\n_**Morsure.**_ Attaque au corps à corps avec une arme : +4 pour toucher, allonge 1,50 m, une créature. _Touché :_ 7 (1d10 + 2) dégâts perforants, et la cible est agrippée (évasion DD 12). Tant que cet état persiste, la cible est entravée et le crocodile ne peut pas mordre une autre cible."
+  },
+  {
+   "version": "2.0",
+   "name": "Requin de récif",
+   "size": "M",
+   "type": "bête",
+   "subtype": "",
+   "alignment": "non aligné",
+   "cr": "1/2",
+   "swarm": false,
+   "author": "SRD 5.1 (CC BY 4.0), traduction libre",
+   "abilities": {
+    "str": "14",
+    "dex": "13",
+    "con": "13",
+    "int": "1",
+    "wis": "10",
+    "cha": "4"
+   },
+   "ac": "12",
+   "acType": "armure naturelle",
+   "shield": false,
+   "hdCount": "4",
+   "hdSize": "8",
+   "hdCustom": "",
+   "hp": "22",
+   "speeds": {
+    "walk": "0",
+    "climb": "0",
+    "burrow": "0",
+    "swim": "12",
+    "fly": "0",
+    "hover": "False"
+   },
+   "senses": {
+    "blindsight": "9",
+    "pp": "12"
+   },
+   "saves": {},
+   "skills": {
+    "perception": 2
+   },
+   "cond": "",
+   "vuln": "",
+   "res": "",
+   "imm": "",
+   "lang": "",
+   "customLang": "",
+   "telepathy": "",
+   "abilitiesText": "## Capacités\n_**Tactique de meute.**_ La créature a l'avantage aux jets d'attaque contre une créature si au moins un de ses alliés se trouve à 1,50 m ou moins de cette créature et n'est pas neutralisé.\n\n_**Respiration aquatique.**_ La créature ne peut respirer que sous l'eau.\n\n## Actions\n_**Morsure.**_ Attaque au corps à corps avec une arme : +4 pour toucher, allonge 1,50 m, une créature. _Touché :_ 6 (1d8 + 2) dégâts perforants."
+  },
+  {
+   "version": "2.0",
+   "name": "Ours brun",
+   "size": "G",
+   "type": "bête",
+   "subtype": "",
+   "alignment": "non aligné",
+   "cr": "1",
+   "swarm": false,
+   "author": "SRD 5.1 (CC BY 4.0), traduction libre",
+   "abilities": {
+    "str": "19",
+    "dex": "10",
+    "con": "16",
+    "int": "2",
+    "wis": "13",
+    "cha": "7"
+   },
+   "ac": "11",
+   "acType": "armure naturelle",
+   "shield": false,
+   "hdCount": "4",
+   "hdSize": "10",
+   "hdCustom": "",
+   "hp": "34",
+   "speeds": {
+    "walk": "12",
+    "climb": "9",
+    "burrow": "0",
+    "swim": "0",
+    "fly": "0",
+    "hover": "False"
+   },
+   "senses": {
+    "pp": "13"
+   },
+   "saves": {},
+   "skills": {
+    "perception": 2
+   },
+   "cond": "",
+   "vuln": "",
+   "res": "",
+   "imm": "",
+   "lang": "",
+   "customLang": "",
+   "telepathy": "",
+   "abilitiesText": "## Capacités\n_**Odorat aiguisé.**_ La créature a l'avantage aux jets de Sagesse (Perception) basés sur l'odorat.\n\n## Actions\n_**Attaques multiples.**_ La créature effectue deux attaques : une avec sa morsure et une avec ses griffes.\n\n_**Morsure.**_ Attaque au corps à corps avec une arme : +6 pour toucher, allonge 1,50 m, une cible. _Touché :_ 8 (1d8 + 4) dégâts perforants.\n\n_**Griffes.**_ Attaque au corps à corps avec une arme : +6 pour toucher, allonge 1,50 m, une cible. _Touché :_ 11 (2d6 + 4) dégâts tranchants."
+  },
+  {
+   "version": "2.0",
+   "name": "Aigle géant",
+   "size": "G",
+   "type": "bête",
+   "subtype": "",
+   "alignment": "neutre bon",
+   "cr": "1",
+   "swarm": false,
+   "author": "SRD 5.1 (CC BY 4.0), traduction libre",
+   "abilities": {
+    "str": "16",
+    "dex": "17",
+    "con": "13",
+    "int": "8",
+    "wis": "14",
+    "cha": "10"
+   },
+   "ac": "13",
+   "acType": "",
+   "shield": false,
+   "hdCount": "4",
+   "hdSize": "10",
+   "hdCustom": "",
+   "hp": "26",
+   "speeds": {
+    "walk": "3",
+    "climb": "0",
+    "burrow": "0",
+    "swim": "0",
+    "fly": "24",
+    "hover": "False"
+   },
+   "senses": {
+    "pp": "14"
+   },
+   "saves": {},
+   "skills": {
+    "perception": 2
+   },
+   "cond": "",
+   "vuln": "",
+   "res": "",
+   "imm": "",
+   "lang": "aigle géant, comprend le commun et l'aérien mais ne peut pas les parler",
+   "customLang": "",
+   "telepathy": "",
+   "abilitiesText": "## Capacités\n_**Vue aiguisée.**_ La créature a l'avantage aux jets de Sagesse (Perception) basés sur la vue.\n\n## Actions\n_**Attaques multiples.**_ La créature effectue deux attaques : une avec son bec et une avec ses serres.\n\n_**Bec.**_ Attaque au corps à corps avec une arme : +5 pour toucher, allonge 1,50 m, une cible. _Touché :_ 6 (1d6 + 3) dégâts perforants.\n\n_**Serres.**_ Attaque au corps à corps avec une arme : +5 pour toucher, allonge 1,50 m, une cible. _Touché :_ 10 (2d6 + 3) dégâts tranchants."
+  }
+ ]
+}

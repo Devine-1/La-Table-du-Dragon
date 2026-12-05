@@ -1,0 +1,28 @@
+{
+  "id": "pirate",
+  "nom": "Pirate",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Marin sans foi ni loi, vous avez semé la terreur sur les mers. Votre réputation effrayante vous permet d'échapper aux conséquences de vos actes. Vous connaissez les ports sûrs et les équipages corrompus. La mer est votre royaume et la liberté votre seule loi."
+    }
+  ],
+  "competences": "Athlétisme, Perception",
+  "outils": "outils de navigateur, véhicules (aquatiques)",
+  "langues": null,
+  "equipement": "un cabillot d'amarrage (gourdin), une corde en soie (15 m), un porte bonheur comme une patte de lapin ou une petite pierre avec un trou en son centre (vous pouvez sinon tirer aléatoirement une babiole), des vêtements communs et une bourse contenant 10 po.",
+  "traits": [
+    {
+      "id": "mauvaise-reputation",
+      "ordre": 1,
+      "code": 4,
+      "titre": "Mauvaise réputation",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Peu importe où vous allez, les gens ont peur de vous du fait de votre réputation. Lorsque vous êtes dans une communauté civilisée, vous pouvez faire quelques délits, comme refuser de payer votre nourriture dans une taverne ou détruire la porte d'un magasin, sans que la plupart des gens ne rapportent les faits aux autorités."
+        }
+      ]
+    }
+  ]
+}

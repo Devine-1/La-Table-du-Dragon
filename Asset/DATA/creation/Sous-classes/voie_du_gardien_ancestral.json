@@ -1,0 +1,75 @@
+{
+  "id": "voie_du_gardien_ancestral",
+  "nom": "Voie du gardien ancestral",
+  "classe": null,
+  "niveaux": [
+    3,
+    6,
+    10,
+    14
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Certains barbares sont originaires d'une culture où les ancêtres sont vénérés. Leurs tribus enseignent que les guerriers d'antan s'attardent encore dans le monde sous la forme de puissants esprits qui peuvent guider et protéger les vivants. Quand un barbare qui suit cette voie entre en état de rage, il contacte le monde des esprits et fait appel à ces esprits protecteurs."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les barbares qui font appel à leurs gardiens ancestraux combattent mieux quand il s'agit de protéger leur tribu ou leurs alliés. Afin de renforcer les liens qui les unissent à leurs gardiens ancestraux, les barbares qui suivent cette voie se couvrent le corps de tatouages élaborés qui célèbrent les exploits de leurs ancêtres. Ces tatouages commémorent leurs victoires contre de terribles monstres et d'autres adversaires redoutables."
+    }
+  ],
+  "traits": [
+    {
+      "id": "protecteurs-ancestraux",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Protecteurs ancestraux",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 3, des guerriers spectraux apparaissent lorsque vous entrez en rage. Ces guerriers distraient un ennemi que vous combattez et entravent ses tentatives de nuire à vos compagnons. Tant que vous êtes en rage, la première créature que vous touchez lors d'une attaque durant votre tour devient la cible des guerriers. Jusqu'au début de votre prochain tour, ou jusqu'à ce que votre rage s'arrête, la cible a un désavantage à tous ses jets d'attaque qui ne vous prennent pas pour cible et toute créature mis à part vous-même a une résistance aux dégâts contre les attaques de la cible."
+        }
+      ]
+    },
+    {
+      "id": "bouclier-spirituel",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 6,
+      "titre": "Bouclier spirituel",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 6, les esprits gardiens qui vous aident peuvent assurer une protection surnaturelle à vos alliés. Si vous êtes en rage et qu'une créature que vous pouvez voir dans un rayon de 9 mètres reçoit des dégâts, vous pouvez utiliser votre réaction pour réduire ces dégâts de 2d8. Lorsque vous atteignez certains niveaux dans cette classe, vous pouvez réduire encore plus les dégâts : de 3d8 au niveau 10 et de 4d8 au niveau 14."
+        }
+      ]
+    },
+    {
+      "id": "consultation-des-esprits",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 10,
+      "titre": "Consultation des esprits",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 10, vous obtenez la possibilité de consulter vos esprits ancestraux et de les utiliser pour explorer des zones lointaines. Dans ce cas, vous lancez le sort clairvoyance, sans avoir besoin d'emplacement de sort. Au lieu de créer un capteur sphérique, le sort invoque de manière invisible un de vos esprits ancestraux à l'endroit choisi. La Sagesse est votre caractéristique d'incantation pour ces sorts. Après avoir jeté le sort de cette façon, vous ne pouvez plus le faire jusqu'à ce que vous terminiez un repos court ou long."
+        }
+      ]
+    },
+    {
+      "id": "ancetres-vengeurs",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 14,
+      "titre": "Ancêtres vengeurs",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 14, vos esprits ancestraux deviennent assez puissants pour frapper les ennemis qui osent nuire à ceux que vous protégez. Lorsque vous utilisez votre Bouclier spirituel pour protéger une créature qui reçoit des dégâts lors d'une attaque, l'attaquant subit des dégâts égaux à la quantité de dégâts que le Bouclier spirituel a empêchés."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "id": "voie_du_dragon_ascendant",
+  "nom": "Voie du dragon ascendant",
+  "classe": null,
+  "niveaux": [
+    3,
+    6,
+    11,
+    17
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les moines qui suivent la voie du dragon ascendant vénèrent la puissance et la grandeur des dragons. Ils modifient leur propre ki pour résonner avec la puissance draconique, le canalisant pour augmenter leurs prouesses au combat, voler dans les airs et renforcer leurs alliés."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "En tant que partisan de cette tradition monastique, vous décidez comment vous avez débloqué le pouvoir des dragons grâce à votre ki. La table ci-dessous offre certaines possibilités."
+    }
+  ],
+  "traits": [
+    {
+      "id": "disciple-draconique",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Disciple draconique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez utiliser votre ki pour imprégner vos frappes à mains nues de l'énergie du souffle d'un dragon. Vous bénéficiez des avantages suivants :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Lorsque vous infligez des dégâts à une cible avec une frappe à mains nues, vous pouvez changer le type de dégâts en acide, froid, feu, foudre ou poison.",
+            "Si vous ne le pouvez pas déjà, vous apprenez à parler, lire et écrire le draconique.",
+            "Si vous échouez à un jet de Charisme (Intimidation) ou Charisme (Persuasion), vous pouvez utiliser votre réaction pour relancer le jet, alors que vous exploitez la puissante présence des dragons. Une fois que cette capacité a transformé un échec en succès, vous ne pouvez plus l'utiliser avant d'avoir terminé un repos long."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "souffle-du-dragon",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Souffle du dragon",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous effectuez l'action Attaquer à votre tour, vous pouvez remplacer l'une des attaques par une exhalation d'énergie draconique dans un cône de 6 mètres ou une ligne de 9 mètres de 1,50 mètre de large (à votre choix). Choississez un type de dégâts : acide, froid, feu, foudre ou poison. Toute créature dans la zone doit effectuer un jet de sauvegarde de Dextérité contre votre DD de sauvegarde de ki, subissant des dégâts du type choisi égaux à deux jets de votre dé d'Arts martiaux en cas d'échec, ou la moitié de ces dégâts en cas de réussite. Au niveau 11, les dégâts de votre souffle augmentent à trois jets de votre dé de dégâts d'Arts martiaux. Vous pouvez utiliser cette capacité un nombre de fois égal à votre bonus de maîtrise, et vous récupérez toutes les utilisations dépensées lorsque vous terminez un repos long. Si vous n'avez plus aucune utilisation disponible, vous pouvez dépenser 1 point de ki pour utiliser de nouveau cette capacité."
+        }
+      ]
+    },
+    {
+      "id": "ailes-deployees",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 6,
+      "titre": "Ailes déployées",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous utilisez votre capacité de Déplacement aérien, vous pouvez déployer des ailes spectrales draconiques de votre dos qui disparaissent à la fin de votre tour. Tant que les ailes existent, vous avez une vitesse de vol égale à votre vitesse de marche. Vous pouvez utiliser cette capacité un nombre de fois égal à votre bonus de maîtrise, et vous récupérez toutes les utilisations dépensées lorsque vous terminez un repos long. Si vous n'avez plus aucune utilisation disponible, vous pouvez dépenser 1 point de ki pour utiliser de nouveau cette capacité."
+        }
+      ]
+    },
+    {
+      "id": "aspect-du-grand-ver",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 11,
+      "titre": "Aspect du Grand ver",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "La puissance de votre ki draconique rayonne maintenant de vous, protégeant vos alliés contre le mal et punissant quiconque lève les armes contre eux. Par une action bonus, vous pouvez créer une aura de puissance draconique qui rayonne à 9 mètres de vous pendant 1 minute. Choisissez un type de dégâts parmi acide, de froid, de feu, de foudre ou de poison. Pendant toute la durée, vous bénéficiez des effets suivants :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Vous et vos alliés au sein de votre aura gagnez une résistance au type de dégâts choisi.",
+            "Des vagues d'énergie destructives émanent de vous et de vos alliés lorsque l'un de vous est attaqué. Lorsque vous ou l'un de vos alliés dans la zone de l'aura êtes touché par une attaque effectuée par une autre créature dans la zone de l'aura, la cible touchée peut utiliser sa réaction pour infliger une quantité de dégâts du type choisi égale à votre dé de dégâts d'Arts martiaux à l'attaquant."
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Une fois que vous avez utilisé cette action bonus, vous ne pouvez utiliser cette capacité avant d'avoir terminé un repos long. Si vous n'avez plus aucune utilisation disponible, vous pouvez dépenser 4 points de ki pour utiliser de nouveau cette capacité."
+        }
+      ]
+    },
+    {
+      "id": "aspect-ascendant",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 17,
+      "titre": "Aspect ascendant",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre ki draconique atteint son apogée. Vous bénéficiez des avantages suivants :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Vous bénéficiez d'une vision aveugle jusqu'à 9 mètres. Dans cette portée, vous pouvez effectivement voir tout ce qui n'a pas un abri total, même si vous êtes aveuglé ou dans des ténèbres. De plus, vous pouvez voir une créature invisible dans cette portée, à moins que la créature ne réussisse à se cacher de vous.",
+            "Lorsque vous infligez des dégâts à une créature avec votre Souffle du dragon, l'énergie s'accroche à la cible. Au début de chacun des tours de la créature, elle subit des dégâts du type de votre souffle égaux à un jet de votre dé d'Arts martiaux. À la fin de son tour, la créature peut répéter le jet de sauvegarde, mettant fin à l'effet sur elle-même en cas de succès.",
+            "Lorsque vous activez votre Aspect du Grand ver, la fureur draconique explose en vous. Choisissez n'importe quel nombre de créatures que vous pouvez voir dans votre zone d'aura. Ces créatures subissent chacune 4d10 dégâts d'acide, de froid, de feu, de foudre ou de poison (au choix)."
+          ]
+        }
+      ]
+    }
+  ]
+}

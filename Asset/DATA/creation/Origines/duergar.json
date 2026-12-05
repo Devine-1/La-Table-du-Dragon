@@ -1,0 +1,67 @@
+{
+  "id": "duergar",
+  "nom": "Duergar",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les Duergars, également connus sous le nom de nains gris, sont une sous-type souterraine de nains. Ils sont les descendants du Clan Duergar qui se sont forgés une existence dans l'Outreterre, souvent près de volcans."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Ils sont célèbres pour leur cruauté et leur rancoeur, mais également pour leur artisanat et leur maîtrise de la forge. Bien que nains, les duergars ne semblent pas être affectés par la Bénédiction du Tonnerre de Moradin."
+    }
+  ],
+  "augmentation_caracteristiques": null,
+  "age": null,
+  "alignement": null,
+  "taille": "Vous êtes de taille M",
+  "vitesse": "Votre vitesse de base au sol est de 9m",
+  "langues": null,
+  "type_creature": "Vous êtes un humanoïde. Vous êtes considéré comme un nain lorsqu'un prérequis ou un effet vous demande de l'être",
+  "traits": [
+    {
+      "id": "magie-duergar",
+      "ordre": 1,
+      "titre": "Magie duergar",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "A partir du niveau 3, vopus pouvez lancer le sort agrandisssement/rapetissement sur vous-même sans composant matériel. A partir du niveau 5, vous pouvez lancer le sort invisibilité sur vous-même, sans composant matériel. Une fois l'un de ces sorts lancé, vous devez terminer un repos long pour le relancer. Vous pouvez lancer ces sorts avec vos éventuels emplacements de sort de niveau adéquat. L'intelligence, la sagesse ou le charisme est votre caractéristique d'incantation"
+        }
+      ]
+    },
+    {
+      "id": "resistance-naine",
+      "ordre": 2,
+      "titre": "Résistance naine",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous êtes avantagé aux jets de sauvegarde contre l'état empoisonné. Vous bénéficiez également d'une résistance aux dégâts de poison."
+        }
+      ]
+    },
+    {
+      "id": "vigueur-psionique",
+      "ordre": 3,
+      "titre": "Vigueur psionique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous êtes avantagé aux jets de sauvegarde visant à éviter les états charmé et étourdi, ou à y mettre un terme sur vous-même."
+        }
+      ]
+    },
+    {
+      "id": "vision-dans-le-noir",
+      "ordre": 4,
+      "titre": "Vision dans le noir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Dans un rayon de 36m, vous voyez en conditions lumière faible comme si la lumière était vive, et dans les ténèbres comme sous une lumière faible. Dans les ténèbres, vous discernez les couleurs comme des nuances de gris."
+        }
+      ]
+    }
+  ]
+}

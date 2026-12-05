@@ -1,0 +1,86 @@
+{
+  "id": "homme_lezard",
+  "nom": "Homme-Lézard",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les hommes-lézards sont d'imposants humanoïdes à la peau écailleuse. Ces prédateurs sauvages évoluent essentiellement dans les zones marécageuses de Faerûn."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les hommes-lézards mesurent entre 1,80 et 2,10 mètres, pour un poids oscillant entre 100 et 125 kg. Leur peau est couverte d'écailles dont la coloration va du vert foncé au brun, en passant par le gris. Ils sont dotés d'une queue aux muscles puissants, longue de 90 cm à 1,20 mètre. Mâles et femelles sont difficilement distinguables par ceux qui ne sont pas familiers avec eux."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les hommes-lézards séparent les choses en deux catégorie : ce qui est bon à manger et ce qui ne l'est pas. Seule la nourriture attire leur attention, et les richesses matérielles n'ont pas d'utilité pour eux. Ils ne sont pas malfaisants de nature, mais sont généralement sauvages et primitifs, ce qui complique leurs relations avec les autres sociétés de Faerûn. La plupart des individus n'essaient même pas."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les hommes-lézards sont proches de la terre et acceptent toutes les grâces de la nature. Ils se méfient des leurres de la civilisation du monde extérieur. Pour ne pas oublier qui ils sont, les hommes-lézards ne voyagent pratiquement jamais seul."
+    }
+  ],
+  "augmentation_caracteristiques": null,
+  "age": null,
+  "alignement": null,
+  "taille": "Votre taille est Moyenne (M).",
+  "vitesse": "Votre vitesse de base est de 9m et vous êtes doté d'une vitesse de nage égale à votre vitesse au sol",
+  "langues": null,
+  "type_creature": "Vous êtes un humanoïde.",
+  "traits": [
+    {
+      "id": "apnee",
+      "ordre": 1,
+      "titre": "Apnée",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez retenir votre souffle pendant 15 minutes d'affilée."
+        }
+      ]
+    },
+    {
+      "id": "armure-naturelle",
+      "ordre": 2,
+      "titre": "Armure naturelle",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous êtes doté d'écailles résistantes. Tant que vous ne portez pas d'armure, votre CA est égale à 13 + votre modificateur de dextérité. Si vous portez une armure et qu'elle est censée vous conférer une CA inférieur à cette valeur, vous pouvez conserver le calcul de l'armure naturelle."
+        }
+      ]
+    },
+    {
+      "id": "intuition-de-la-nature",
+      "ordre": 3,
+      "titre": "Intuition de la nature",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre lien mystique avec la nature vous confère la maîtrise de deux des compétences suivantes, à votre convenance: Discrétio, Dressage, Médecine, Nature, Perception ou Survie."
+        }
+      ]
+    },
+    {
+      "id": "machoires-avides",
+      "ordre": 4,
+      "titre": "Mâchoires avides",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez vous plonger dans une goinfrerie spectaculaire. Par une action bonus, vous pouvez effectuer une attaque spéciale avec votre morsure. Si l'attaque touche, elle inflige ses dégâts normaux et vous récupérez autant de points de vie temporaires que votre bonus de maîtrise. Vous pouvez recourir à ce trait autant de fois que votre bonus de maîtrise et vous récupérez ce quota en terminant un repos long."
+        }
+      ]
+    },
+    {
+      "id": "morsure",
+      "ordre": 5,
+      "titre": "Morsure",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre gueule garnie de crocsvous permet d'effectuer des attaques à mains nues. Si vous touchez avec une telle attaque, vous infligez des dégâts tranchants égaux à 1d6+votre modificateur de force, au lieu des dégâts contondants normalement associésaux attaques à mains nues"
+        }
+      ]
+    }
+  ]
+}

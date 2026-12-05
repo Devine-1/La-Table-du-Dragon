@@ -1,0 +1,84 @@
+{
+  "id": "saltimbanque",
+  "nom": "Saltimbanque",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Artiste ambulant, vous gagnez votre vie par le spectacle et l'art de la rue. Votre spécialité vous ouvre les portes des auberges et les cœurs du public. Vous ne passez jamais inaperçu et votre réputation vous précède. La route est votre théâtre et le monde votre public."
+    }
+  ],
+  "competences": "Une compétence dépendant de la spécialité, Représentation.",
+  "outils": "Un instrument de musique au choix, véhicules (terrestres).",
+  "langues": "Vous pouvez remplacer l'instrument de musique par une langue au choix",
+  "equipement": "Tenue de voyageur, costume ou vêtements tape à l'oeil, outils nécessaires à votre art (instrument, animal dressé, outils pour vos jongleries, etc.), sac de voyage, bourse contenant 15 po.",
+  "traits": [
+    {
+      "id": "specialite",
+      "ordre": 1,
+      "code": 5,
+      "titre": "Spécialité",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Spécialité"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous maîtrisez un art en particulier, avec lequel vous avez appris à gagner votre vie. Ce dernier vous ouvre l'accès à la maîtrise d'une compétence spécifique:"
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "1D6",
+            "Art",
+            "Maîtrise d'une compétence"
+          ],
+          "lignes": [
+            [
+              "1",
+              "Musicien ou Conteur",
+              "Histoire ou Religion"
+            ],
+            [
+              "2",
+              "Acteur",
+              "Persuasion ou Supercherie"
+            ],
+            [
+              "3",
+              "Acrobate",
+              "Acrobaties"
+            ],
+            [
+              "4",
+              "Jongleur",
+              "Escamotage"
+            ],
+            [
+              "5",
+              "Montreur d'animaux",
+              "Dressage"
+            ],
+            [
+              "6",
+              "Diseuse de bonne aventure",
+              "Perspicacité"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spectacle-ambulant",
+      "ordre": 2,
+      "code": 6,
+      "titre": "Spectacle ambulant",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre art vous apporte bien des inconvénients, mais il a aussi ses bénéfices. Vous trouvez toujours un lieu où l'on vous offre le gîte et le couvert en échange d'une représentation pour égayer l'ambiance. Tant que vous prenez la peine de vous produire au moins une fois par jour (quand les clients sont nombreux), on vous fournit un logement et une nourriture aussi décente que possible. De plus, vous vous attirez les bonnes grâces de la foule, qui vous perçoit avec un excellent a priori. Cependant, vous ne passez jamais vraiment inaperçu, et plus vous restez dans une ville, plus on vous reconnaît."
+        }
+      ]
+    }
+  ]
+}

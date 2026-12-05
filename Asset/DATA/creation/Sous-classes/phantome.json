@@ -1,0 +1,92 @@
+{
+  "id": "phantome",
+  "nom": "Phantôme",
+  "classe": null,
+  "niveaux": [
+    3,
+    9,
+    13,
+    17
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "De nombreux roublards jouent régulièrement avec la mort ; ils risquent leur propre vie et volent parfois celle des autres. C'est en dansant sur cette corde raide que certains se découvrent un lien mystique avec la mort elle-même. Ces roublards tirent leur sagesse des morts et s'immergent dans l'énergie négative pour finir comme des fantômes. Les guildes de voleurs prisent ces individus qui font d'excellents espions et informateurs."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "De nombreux shadar-kaïs de Gisombre sont passés maîtres dans ces techniques macabres, certains acceptant de les enseigner. En des contrées comme le Thay des Forgotten Realms et le Karnath d'Éberron, où de nombreux nécromants pratiquent leur art, un Phantôme peut devenir le confident d'un magicien ou son bras droit. Dans les temples des divinités de la mort, le Phantôme peut officier comme agent qui traque celles et ceux qui tentent de tromper la mort, mais peut aussi être chargé de retrouver un savoir trépassé."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Comment avez-vous découvert ce sinistre pouvoir ? Avez-vous passé une nuit au cimetière pour vous réveiller investi de nouvelles facultés? Ou l'avez-vous cultivé au sein d'un temple ou d'une guilde de voleurs dévoués à une divinité de la mort ?"
+    }
+  ],
+  "traits": [
+    {
+      "id": "murmures-des-morts",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Murmures des morts",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Les échos de ceux qui sont morts commencent à s'accrocher à vous. Chaque fois que vous terminez un repos court ou long, vous pouvez gagner la maîtrise d'une compétence ou d'un outil de votre choix, une présence fantomatique ayant partagé ses connaissances avec vous. Cette maîtrise dure jusqu'à ce que vous utilisiez à nouveau cette capacité."
+        }
+      ]
+    },
+    {
+      "id": "gemissements-de-la-tombe",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Gémissements de la tombe",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous poussez quelqu'un vers la tombe, vous pouvez lui faire entendre des gémissements de morts. Immédiatement après avoir infligé les dégâts de votre Attaque sournoise à une créature lors de votre tour, vous pouvez cibler une deuxième créature que vous pouvez voir si elle est située à 9 mètres ou moins de la première créature. Lancez la moitié du nombre de dés d'Attaque sournoise selon votre niveau (arrondi au supérieur), et la deuxième créature subit des dégâts psychiques égaux au total obtenu, alors que les gémissements de morts retentissent autour d'elles pendant un moment. Vous pouvez utiliser cette capacité un nombre de fois égal à votre bonus de maîtrise, et vous récupérez toutes les utilisations dépensées lorsque vous terminez un repos long."
+        }
+      ]
+    },
+    {
+      "id": "marques-des-disparus",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 9,
+      "titre": "Marques des disparus",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Quand une vie prend fin en votre présence, vous pouvez vous saisir d'une partie de l'âme qui s'en va, un éclat de son essence de vie qui prend une forme physique : au prix d'une réaction quand une créature que vous pouvez voir meurt à 9 mètres ou moins de vous, vous ouvrez une main et une babiole de taille TP y apparaît, une babiole d'âme. Le MD choisit la forme de la babiole ou la tire au hasard sur la table des babioles du Manuel des Joueurs. Tant que vous portez la babiole d'âme sur vous, vous avez un avantage aux jets contre la mort et aux jets de sauvegarde de Constitution, car votre vitalité est renforcée par l'essence de la vie à l'intérieur de l'objet. Vous pouvez porter un nombre maximum de babioles d'âme égal à votre bonus de maîtrise, et vous ne pouvez plus en créer si vous avez atteint le maximum. Au prix d'une action, vous pouvez détruire l'une de vos babioles d'âme, où qu'elle se trouve. Dans ce cas, vous pouvez poser une question à l'esprit associé à la babiole. L'esprit vous apparaît et répond dans une langue qu'il connaissait lorsqu'il était encore en vie. Il n'est pas obligé de dire la vérité et répond aussi brièvement que possible, ne désirant qu'être libre."
+        }
+      ]
+    },
+    {
+      "id": "marche-fantome",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 13,
+      "titre": "Marche fantôme",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez désormais entrer partiellement dans le royaume des morts en devenant pratiquement un fantôme. Au prix d'une action bonus, vous prenez une forme spectrale. Sous cette forme, vous avez une vitesse de vol de 3 mètres, avec vol stationnaire, et les jets d'attaque contre vous ont un désavantage. Vous pouvez également vous déplacer à travers des créatures et des objets comme s'il s'agissait d'un terrain difficile, mais vous subissez 1d10 dégâts de force si vous terminez votre tour à l'intérieur d'une créature ou d'un objet. Vous restez sous cette forme durant 10 minutes ou jusqu'à ce que vous y mettiez fin avec une action bonus. Pour utiliser à nouveau cette capacité, vous devez terminer un repos long ou détruire l'une de vos babioles d'âme dans le cadre de l'action bonus que vous utilisez pour activer Marche fantôme."
+        }
+      ]
+    },
+    {
+      "id": "glas-mortuaire",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 17,
+      "titre": "Glas mortuaire",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous utilisez votre capacité de Gémissements de la tombe, vous pouvez désormais infliger des dégâts psychiques à la première et à la deuxième créature."
+        }
+      ]
+    }
+  ]
+}

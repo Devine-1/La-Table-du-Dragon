@@ -1,0 +1,4 @@
+{
+ "_aide": "Effets chiffrés propres à une origine, appliqués automatiquement par la fiche. Clés = identifiant du fichier d'origine.",
+ "conil": { "init_maitrise": true, "note": "Origine : le bonus de maîtrise est ajouté à l'initiative." }
+}

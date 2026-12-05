@@ -1,0 +1,219 @@
+{
+  "id": "ordre_des_mutants_refonte",
+  "nom": "Ordre des mutants refonte",
+  "classe": null,
+  "niveaux": [
+    3,
+    7,
+    11,
+    18
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Le processus d'entreprendre le rituel Hunter's Bane est une expérience douloureuse, cicatrisante et parfois fatale. Ceux qui survivent sont irrévocablement changés, et pas toujours pour le mieux. Au fil des générations d'expérimentation, un ordre dissident de chasseurs de sang a affiné la façon dont l'hémoartisanat modifie le corps, en utilisant une alchimie corrompue et des élixirs toxiques pour altérer encore plus leur sang."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Au fil du temps, ils ont modifié leurs capacités au combat, devenant quelque chose au-delà de ce qu'ils étaient autrefois. Se faisant appeler l'Ordre du Mutant, ces chasseurs de sang se spécialisent désormais dans l'évaluation des forces et des faiblesses de leurs ennemis, modifiant leur biologie pour être mieux préparés à tout conflit."
+    }
+  ],
+  "traits": [
+    {
+      "id": "createur-de-mutagene",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Créateur de mutagène",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 3, vous apprenez à maîtriser des formules alchimiques interdites, appelées mutagènes, qui peuvent temporairement modifier vos capacités mentales et physiques. Action bonus : Consommer un mutagène. En utilisant une action bonus, vous consommez un mutagène. Ses effets et ses effets secondaires durent jusqu'à ce que vous terminiez un repos court ou long, sauf indication contraire. Vous ne pouvez pas cumuler plusieurs fois les effets d'un même mutagène. Si vous en consommez à nouveau alors que ses effets sont encore actifs, la dose n'a aucun effet."
+        }
+      ]
+    },
+    {
+      "id": "purge-des-mutagenes",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Purge des mutagènes",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Tant qu'un ou plusieurs mutagènes vous affectent, vous pouvez utiliser une action pour vous concentrer et purger un ou tous les mutagènes de votre système, mettant fin à leurs effets et à leurs effets secondaires. Mutagènes personnels. Les mutagènes sont conçus pour la biologie spécifique du personnage qui les prépare. Vos mutagènes n'ont aucun effet sur d'autres créatures. De plus, ils sont instables et perdent leur puissance s'ils ne sont pas utilisés avant la fin de votre prochain repos court ou long."
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau du personnage",
+            "mutagènes créés",
+            "formules connues"
+          ],
+          "lignes": [
+            [
+              "3",
+              "2",
+              "5"
+            ],
+            [
+              "7",
+              "2",
+              "6"
+            ],
+            [
+              "11",
+              "3",
+              "7"
+            ],
+            [
+              "15",
+              "3 s",
+              "8"
+            ],
+            [
+              "18",
+              "4",
+              "9"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "formules",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 3,
+      "titre": "Formules",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Le nombre de mutagènes que vous pouvez concocter à la fin d'un repos et le nombre de formules que vous connaissez augmentent avec votre niveau de Blood Hunter, comme indiqué dans la table de mutagénie ci-dessus. De plus, lorsque vous montez de niveau, vous pouvez remplacer une formule que vous connaissez déjà par une nouvelle. Vous choisissez quatre formules de mutagène à apprendre, et vous pouvez concocter vos mutagènes lorsque vous terminez un repos court ou long."
+        }
+      ]
+    },
+    {
+      "id": "expert-des-melange",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 3,
+      "titre": "Expert des mélange",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "A partir du niveau 3 vous gagnez l'expertise d'un des outils suivants : outils d'alchimie, d'herboristerie, d'empoisonner ou de brasseur."
+        }
+      ]
+    },
+    {
+      "id": "formules-de-mutagenes",
+      "ordre": 5,
+      "code": 9,
+      "niveau": 3,
+      "titre": "Formules de Mutagènes",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "**Éther** Pré-requis : Niveau 11 Vous obtenez une vitesse de vol de égale à votre vitesse de déplacement pendant 1 heure. Cependant, vous avez un désavantage aux tests et au jet de sauvegarde de Force et de pendant ce temps."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Séduction** Votre peau et votre voix deviennent malléables, améliorant votre apparence et votre présence. Vous avez l'avantage sur les tests de Charisme. Cependant, vous avez un désavantage tests d'Intelligence."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Cruauté** Pré-requis : Niveau 11 À chaque fois que vous touchez la créature avec une arme pour laquelle vous avez un rite cramoisi actif, vous pouvez ajouter votre modificateur d'émocraft minimum 1) aux dégâts de l'attaque. Cependant, vous avez un désavantage aux jets de sauvegarde d'Intelligence, de Sagesse et de Charisme."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Braises** Vous avez une résistance aux dégâts de feu et une vulnérabilité aux dégâts de froid."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Givre** Vous avez une résistance aux dégâts de froid et une vulnérabilité aux dégâts de feu."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Corrosion** Vous avez une résistance aux dégâts d'acide et une vulnérabilité aux dégâts de tonnerre."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Fracassement** Vous avez une résistance aux dégâts de tonnerre et une vulnérabilité aux dégâts d'acide."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Etincelle** Vous avez une résistance aux dégâts de foudre et une vulnérabilité aux dégâts tonnerre"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Imperméabilité** Vous avez une résistance aux dégâts perforants et une vulnérabilité aux dégâts tranchants."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Blindage** Vous avez une résistance aux dégâts tranchants, et une vulnérabilité aux dégâts contondants."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Inébranlable** Vous avez une résistance aux dégâts contondants, et une vulnérabilité aux dégâts perforants."
+        }
+      ]
+    },
+    {
+      "id": "metabolisme-etrange",
+      "ordre": 6,
+      "code": 5,
+      "niveau": 7,
+      "titre": "Métabolisme Étrange",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 7, votre corps commence à s'adapter aux toxines et aux poisons, vous rendant insensible à leurs effets néfastes. Immunité au poison. Vous gagnez l'immunité aux dégâts de poison et à la condition empoisonnée. Résistance aux effets secondaires. Vous pouvez déclencher une poussée d'adrénaline pour résister temporairement aux effets secondaires négatifs d'un mutagène. En utilisant une action bonus, vous ignorez les effets secondaires négatifs d'un mutagène qui vous affecte pendant 1 minute. Une fois que vous avez utilisé cette capacité, vous pouvez utiliser cette capacité un nombre de fois égal à votre bonus de maîtrise, vous récupérez ses utilisations après avoir terminé un repos long"
+        }
+      ]
+    },
+    {
+      "id": "marque-de-l-axiome",
+      "ordre": 7,
+      "code": 6,
+      "niveau": 11,
+      "titre": "Marque de l'Axiome",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 11, votre hémocraft mutagène permet à votre Marque de Châtiment de révéler la véritable nature de vos ennemis. Lorsque vous marquez une créature, toute illusion ou invisibilité qui l'affecte prend fin immédiatement. La créature ne peut plus bénéficier d'effets d'invisibilité ou d'illusions tant qu'elle est marquée par vous. Si une créature marquée est sous une forme alternative (via le sort Polymorphie, l'action Changement de forme, le trait Métamorphe, la capacité Forme sauvage, ou un effet similaire), elle doit réussir un jet de sauvegarde de Sagesse ou revenir à sa forme véritable et être étourdie jusqu'à la fin de votre prochain tour. Chaque fois qu'une créature marquée tente d'altérer sa forme, elle doit réussir un jet de sauvegarde de Sagesse ou voir sa tentative échouer et être étourdie jusqu'à la fin de votre prochain tour. A chaque fois que cette créature vous infliger des dégâts, ces dégâts sont réduit de votre modificateur démorcaft (minimum 1)"
+        }
+      ]
+    },
+    {
+      "id": "maitre-des-melanges",
+      "ordre": 8,
+      "code": 7,
+      "niveau": 11,
+      "titre": "Maître des mélanges",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 11, Lorsque que vous consommer un mutagène vous pouvez ingérer un consommable pouvant être réalisé avec les outils d'alchimie, d'herboristerie, d'empoisonner ou de brasseur. De plus, vous pouvez utiliser un consommable pouvant être réalisé avec un de ses outils en action bonus."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Corps altéré Vous vieillissez de 1 ans tout les 5 ans et vous gagné la vision dans le noir sur 36 et vison aveugle sur 18m"
+        }
+      ]
+    },
+    {
+      "id": "mutation-exaltee",
+      "ordre": 9,
+      "code": 8,
+      "niveau": 18,
+      "titre": "Mutation Exaltée",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 18, votre corps s'adapte à produire des mutagènes naturellement en cas de besoin. En utilisant une action bonus, choisissez un mutagène qui vous affecte actuellement. Ses effets et ses effets secondaires prennent fin, et vous pouvez immédiatement appliquer un mutagène dont vous connaissez la formule à sa place. Vous pouvez utiliser cette capacité un nombre de fois égal à votre modificateur d'Hémocraft (minimum une fois). Vous regagnez toutes les utilisations dépensées lorsque vous terminez un repos long. De plus vous pouvez utiliser cette capacité si vous n'en avez plus d'utilisation mais vous subissez un 1d d'émocraft en contrepartie. les dégâts réduit le sont maintenant réduit de 1 dé d'émocraft + modificateur démorcaft (minimum 1)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": "nain_des_pierres",
+  "nom": "Nain des pierres",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les nains des pierres habitent d'immenses cités plus en profondeur, datant pour la plupart des Grandes guerres. Les volumes y sont démesurés et permettaient d'accueillir les dragons. Chaque cité est un royaume s'étendant sur des dizaines de kilomètres."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Dirigées par un roi, ces villes sont le terrain de jeu de nobles et de commerçants cupides, et les classes sociales ont ainsi un fort impact sur la société. Car les nains des pierres possèdent de grandes richesses et sont ambitieux. L'or amassé dans leurs mines nourrit les intrigues de cour et les manigances. Les nains des tertres leur servent d'intermédiaires pour vendre leurs bijoux en or et obtenir des denrées de la surface. D'immenses réseaux reliant leurs cités évitent aux nains des pierres de devoir remonter à l'air libre."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Ils n'aiment que peu les humains et encore moins les autres races. Mais une fois leur amitié acquise, elle est indéfectible. Leur peau est grisâtre, souvent teintée artificiellement de bronze, notamment dans la haute société où la « griseur » est un signe de pauvreté, comme chez les mineurs, et qui rappelle les nains sombres. Ils aiment les bijoux luxueux et les vêtements brodés d'or pour souligner leur statut social. Ils affectionnent porter un marteau de guerre gravé, le préférant à la hache pour le combat."
+    }
+  ],
+  "augmentation_caracteristiques": "Votre Constitution augmente de 2. Votre Intelligence augmente de 1.",
+  "age": "Les nains vieillissent au même rythme que les humains, mais sont considérés comme jeunes jusqu'à ce qu'ils atteignent l'âge de 50 ans. En moyenne, ils vivent environ 350 ans.",
+  "alignement": null,
+  "taille": "Les nains mesurent entre 1,20 m et 1,50 m pour un poids aux alentours de 70 kg. Votre taille est Moyenne (M).",
+  "vitesse": "Votre vitesse de base est de 7,50 mètres.",
+  "langues": "Vous parlez, lisez et écrivez le commun et le nain. La langue naine comporte de nombreuses consonnes dures et sons gutturaux, et ces caractéristiques se retrouvent lorsqu'un nain parle une autre langue.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "vision-dans-le-noir",
+      "ordre": 1,
+      "titre": "Vision dans le noir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Habitué à la vie souterraine, vous avez une vision supérieure dans l'obscurité et la lumière faible. Vous pouvez voir à 18 mètres dans une zone de lumière faible comme vous verriez avec une lumière vive, et dans le noir comme vous verriez avec une lumière faible. Dans le noir, vous ne discernez pas les couleurs, uniquement des nuances de gris."
+        }
+      ]
+    },
+    {
+      "id": "resistance-naine",
+      "ordre": 2,
+      "titre": "Résistance naine",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez un avantage aux jets de sauvegarde contre le poison et obtenez la résistance contre les dégâts de poison."
+        }
+      ]
+    },
+    {
+      "id": "entrainement-aux-armes-naines",
+      "ordre": 3,
+      "titre": "Entraînement aux armes naines",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous obtenez la maîtrise des hachettes, des haches d'armes, des marteaux légers et des marteaux de guerre."
+        }
+      ]
+    },
+    {
+      "id": "maitrise-des-outils",
+      "ordre": 4,
+      "titre": "Maîtrise des outils",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous obtenez la maîtrise d'un des outils d'artisan suivant au choix : outils de forgeron, outils de brasseur ou outils de maçon."
+        }
+      ]
+    },
+    {
+      "id": "connaissance-de-la-pierre",
+      "ordre": 5,
+      "titre": "Connaissance de la pierre",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Chaque fois que vous effectuez un jet d'Intelligence (Histoire) en relation avec l'origine d'un travail lié à la pierre, considérez que vous maîtrisez la compétence Histoire et ajoutez le double de votre bonus de maîtrise au jet, au lieu du bonus de maîtrise normal."
+        }
+      ]
+    },
+    {
+      "id": "maitre-des-marteaux",
+      "ordre": 6,
+      "titre": "Maître des marteaux",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsqu'un nain des pierres inflige des dégâts avec un marteau ou toute autre arme contondante, il ignore une éventuelle résistance aux dégâts contondants de sa cible."
+        }
+      ]
+    }
+  ]
+}

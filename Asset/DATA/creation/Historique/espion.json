@@ -1,0 +1,40 @@
+{
+  "id": "espion",
+  "nom": "Espion",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Agent secret et maître de l'infiltration, vous vivez dans les ombres de la politique. Votre réseau d'informateurs vous permet d'obtenir les secrets les mieux gardés. Vous maîtrisez le déguisement, la tromperie et l'effraction. Chaque mission est un jeu dangereux où la vérité est votre seule arme."
+    }
+  ],
+  "competences": "Discrétion, Tromperie",
+  "outils": "un type de jeu, outils de voleur",
+  "langues": null,
+  "equipement": "un pied-de-biche, des vêtements communs sombres avec une capuche et une bourse contenant 15 po.",
+  "traits": [
+    {
+      "id": "specialite-criminelle",
+      "ordre": 1,
+      "code": 4,
+      "titre": "Spécialité criminelle",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Il existe de nombreuses sortes de criminels, et au sein d'une guilde de voleurs ou d'une organisation criminelle similaire, chaque membre a sa spécialité propre. Même les criminels qui opèrent en dehors de ces organisations ont des préférences marquées pour certains types de crimes. Choisissez ou tirez au hasard le rôle que vous avez joué dans votre vie criminelle."
+        }
+      ]
+    },
+    {
+      "id": "accointances-avec-la-pegre",
+      "ordre": 2,
+      "code": 6,
+      "titre": "Accointances avec la pègre",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez un contact fiable et digne de confiance qui agit comme votre agent de liaison avec un réseau d'autres criminels. Vous savez comment envoyer et recevoir des messages via votre contact, même sur de grandes distances. Concrètement, vous connaissez les messagers locaux, les maîtres de caravanes corrompus et les marins miteux qui peuvent délivrer des messages pour vous."
+        }
+      ]
+    }
+  ]
+}

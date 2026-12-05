@@ -1,0 +1,111 @@
+{
+  "id": "sorcellerie_de_la_mer",
+  "nom": "Sorcellerie de la mer",
+  "classe": null,
+  "niveaux": [
+    1,
+    6,
+    14,
+    18
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Le pouvoir de l'eau se définit par la force de sa souplesse, par sa résilience et par sa nature implacable. Les eaux se fendent pour permettre le mouvement d'un navire ou l'entrée d'un plongeur sans que leur passage ne laisse aucune trace."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "L'eau qui dévale la montagne parvient à la mer. Même si elle peut emprunter de nombreux détours par monts et par vaux, elle retourne lentement mais sûrement jusqu'aux vagues. Ceux dont l'âme est touchée par la puissance de l'élément aqueux dominent une puissance toute aussi grande. Votre héritage est lié aux puissantes créatures de la mer, comme les néréides, les seigneurs des hommes-poissons ou les puissances élémentaires. Comme une rivière, vous ressentez l'attrait de l'océan. L'appel est omniprésent et votre quiétude est troublée tant que vous êtes loin de la mer."
+    }
+  ],
+  "traits": [
+    {
+      "id": "ame-de-la-mer",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 1,
+      "titre": "Âme de la mer",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 1, votre lien avec la mer vous octroie la capacité de respirer sous l'eau. De plus, vous disposez d'une vitesse de nage égale à votre vitesse de marche."
+        }
+      ]
+    },
+    {
+      "id": "malediction-de-la-mer",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 1,
+      "titre": "Malédiction de la mer",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous optez pour cette origine au niveau 1, vous êtes initié au secret qui permet d'imprégner vos sorts d'une malédiction aqueuse. Lorsque vous touchez une créature avec l'attaque d'un sort mineur ou lorsqu'une créature échoue à son jet de sauvegarde contre votre sort mineur, vous pouvez maudire la cible jusqu'à la fin de votre prochain tour ou jusqu'à ce que vous maudissiez une créature différente par l'entremise de cette capacité."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Une fois par tour, lorsque vous lancez un sort, vous pouvez libérer la malédiction si le sort inflige à la cible des dégâts de froid ou de foudre ou si elle est forcée de se déplacer."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La cible subit alors les effets supplémentaires suivants et la malédiction prend fin si le sort n'est pas mineur. Vous devez faire un seul choix si plus d'un effet s'applique: Dégâts de froid. Si la cible affectée subit des dégâts de froid causés par votre sort, la vitesse de la cible est aussi réduite de 4,50 mètres jusqu'à la fin de votre prochain tour. Si le sort réduisait déjà la vitesse de la cible, appliquez la plus grande des réductions."
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Dégâts de foudre. Si la cible affectée subit des dégâts de foudre causés par votre sort, ces dégâts sont augmentés à hauteur de votre modificateur de Charisme.",
+            "Mouvement forcé. Si la cible est déplacée grâce à votre sort, augmentez la distance du déplacement de 4,50 mètres."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defense-liquide",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 6,
+      "titre": "Défense liquide",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 6, vous bénéficiez de la résistance aux dégâts de feu. Vous obtenez aussi la capacité de vous défendre en adoptant temporairement un aspect liquide. Au prix d'une réaction, lorsque vous êtes atteint par une attaque qui inflige des dégâts contondants, perforants ou tranchants, vous pouvez réduire ces dégâts d'une quantité égale à votre niveau d'ensorceleur + votre valeur de Charisme. Puis vous pouvez vous déplacer jusqu'à 9 mètres sans provoquer d'attaque d'opportunité. Une fois que vous avez utilisé cette réaction spéciale, vous ne pouvez plus l'utiliser avant d'avoir terminé un repos court ou long."
+        }
+      ]
+    },
+    {
+      "id": "forme-fluide",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 14,
+      "titre": "Forme fluide",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 14, vous obtenez la capacité de vous liquéfier pendant vos mouvements. Lorsque vous vous déplacez à votre tour, vous ne subissez que la moitié des dégâts causés par les attaques d'opportunité. De plus, vous pouvez vous déplacer à travers l'espace d'un ennemi mais sans pouvoir vous y arrêter volontairement. À votre tour, vous pouvez vous faufiler dans un espace d'au moins 7,50 centimètres de diamètre sans que vous y soyez à l'étroit. Lorsque vous arrêtez votre déplacement, les règles d'étroitesse s'appliquent si vous vous trouvez dans un espace un cran plus petit que votre taille. Vous ne pouvez pas vous arrêter volontairement dans un espace encore plus petit. Si vous êtes forcé de le faire, vous vous écoulez immédiatement dans le plus proche espace pouvant vous contenir, le long du trajet que vous venez de parcourir."
+        }
+      ]
+    },
+    {
+      "id": "ame-d-eau",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 18,
+      "titre": "Âme d'eau",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 18, votre être se transforme grâce à la puissance de la mer. Vous obtenez les avantages suivants :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Vous n'avez plus besoin de boire, de manger ou de dormir.",
+            "Un coup critique qui vous cible devient un coup normal.",
+            "Vous obtenez la résistance contre les dégâts contondants, perforants et tranchants."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "gigantin",
+  "nom": "Gigantin",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Élevé par des géants, vous portez en vous leur force primitive et leur magie. Vous parlez leur langue et maîtrisez un pouvoir élémentaire hérité de vos parents adoptifs. Votre taille imposante et votre origine extraordinaire vous distinguent des autres. Vous êtes un géant parmi les hommes, littéralement."
+    }
+  ],
+  "competences": "Intimidation, Survie",
+  "outils": null,
+  "langues": "Deux langues, le géant et une au choix",
+  "equipement": "Un sac à dos, une tenue de voyage, un souvenir de votre patrie (petite pierre ou brin) et une sacoche contenant 10 PO",
+  "traits": [
+    {
+      "id": "origines-de-gigantin",
+      "ordre": 1,
+      "code": 4,
+      "titre": "Origines de gigantin",
+      "contenu": [
+        {
+          "type": "tableau",
+          "colonnes": [
+            "1D4",
+            "Description"
+          ],
+          "lignes": [
+            [
+              "1",
+              "Une famille de géants nomades vous a recueilli nourrisson et vous a élevé comme l'un des leurs"
+            ],
+            [
+              "2",
+              "Une famille de géants des pierres vous a porté secours quand vous êtes tombé dans un gouffre; vous avez vécu sous terre avec eux depuis lors"
+            ],
+            [
+              "3",
+              "Enfant, vous vous êtes retrouvé perdu ou abandonné dans une jungle grouillant de dinosaures voraces. Vous y avez croisé la route d'un géant du givre tout aussi égaré que vous; ensemble, vous avez survécu"
+            ],
+            [
+              "4",
+              "Votre famille a été massacrée lors d'un affrontement entre bandes de géants. Bourrelé de remords, un soldat géant compatissant a promis de s'occuper de vous"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "impact-des-geants",
+      "ordre": 2,
+      "code": 6,
+      "titre": "Impact des géants",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez absorbé la magie primitive qui fait résonner en vous la puissance des géants. Choisissez l'un des bénéfices suivants. Une fois par tour, lorsque vous touchez une cible avec une attaque d'arme de corps à corps, ou une attaque d'arme à distance avec une arme de lancer, vous pouvez charger l'attaque d'un effet supplémentaire qui dépend du bénéfice choisi:"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Impact des collines. La cible subit 1d6 dégâts supplémentaires du type associé à l'arme. Si la cible est une créature, elle doit réussir un jet de sauvegarde de Force sous peine d'être à terre."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "mushtaral_wali",
+  "nom": "Mushtaral'wali",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Félys"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les « al'wali qui travaillent », car c'est ainsi que l'on pourrait traduire le nom de cette caste, constituent la grande majorité des membres de ce peuple dans le Royaume du Fleuve. Souvent décrits comme la caste pauvre du royaume par les érudits impériaux, ils sont en réalité bien plus que cela."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Une fois que l'on commence à s'intéresser au Royaume et à y voyager, on se rend rapidement compte que si les mushtaral'wali sont indéniablement plus pauvres que leurs congénères de rang supérieur, ils n'en sont pas pour autant démunis. Évidemment, comme partout, la pauvreté existe, mais en réalité les mushtaral'wali mènent une vie certes laborieuse mais plutôt confortable."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Leur caste comprend aussi des militaires, des officiers, des artisans dont certains ont amassé une certaine fortune autant qu'une réputation leur permettant de rayonner, Et s'il ne leur est pas possible de passer dans la caste supérieure, ils peuvent tout de même espérer que leurs futurs enfants le pourront. Cela nécessite toutefois un talent et une intelligence hors du commun."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "En effet, un mushtaral'wali peut se distinguer dans son métier d'une manière si brillante qu'il atteindra le statut de lebqali, de « maître d'oeuvre ». Il peut s'agir d'un militaire ayant remporté une bataille décisive pour le Royaume, d'un forgeron ayant forgé l'épée la plus tranchante pour le malak'kahin ou la kalim'nalbi ou d'un architecte ayant édifié un palais à nul autre pareil. Si le lebqali est respecté et écouté, il n'en reste pas moins toujours un mushtaral'wali. Néanmoins, tous les enfants qui naîtront après l'obtention de ce titre convoité entreront dans la caste des muqadal'wali. Leur éducation sera alors prise en charge par les prêtres et l'enfant pourra prétendre à tous les droits de sa nouvelle caste. Le statut de lebqali, s'il est difficile à atteindre, n'est pas rare. C'est une véritable récompense, délivrée avec parcimonie mais sans autre critère que l'exigence"
+    }
+  ],
+  "augmentation_caracteristiques": "Votre valeur de Dextérité augmente de 2. Votre valeur de Sagesse augmente de 1.",
+  "age": null,
+  "alignement": null,
+  "taille": null,
+  "vitesse": "Votre vitesse au sol de base est de 9 mètres.",
+  "langues": "Les muqadal'wali et les mushtaral'wali parlent le commercial, le lugha'lsham et le lugha'ljul, ainsi qu'une autre langue de votre choix. Ils peuvent remplacer leur troisième langue pour lire et écrire l'une de leurs deux langues.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "vision-dans-le-noir",
+      "ordre": 1,
+      "titre": "Vision dans le noir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Comme tous les membres de votre race, vous possédez une vision supérieure dans l'obscurité et par faible luminosité. Dans un rayon de 18 mètres, vous pouvez voir dans une zone de lumière faible comme s'il s'agissait d'une lumière vive et dans l'obscurité comme s'il s'agissait d'une lumière faible. Cependant, vous ne distinguez pas les couleurs dans l'obscurité, seulement des nuances de gris."
+        }
+      ]
+    },
+    {
+      "id": "agilite-feline",
+      "ordre": 2,
+      "titre": "Agilité féline",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous obtenez un avantage sur vos tests de Force (Athlétisme) effectués afin d'escalader. Vous pouvez grimper à votre vitesse de déplacement normale."
+        }
+      ]
+    },
+    {
+      "id": "griffes-du-fauve",
+      "ordre": 3,
+      "titre": "Griffes du fauve",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous possédez de petites griffes rétractiles. Vos dommages à mains nues peuvent être tranchants ou contondants, selon ce que vous préférez. Vous devez choisir avant d'effectuer votre jet d'attaque."
+        }
+      ]
+    },
+    {
+      "id": "sixieme-sens",
+      "ordre": 4,
+      "titre": "Sixième sens",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous êtes toujours sur le qui-vive. Si vous êtes surpris, vous pouvez tout de même effectuer, au choix, un déplacement ou une action unique (comme une unique attaque, par exemple) lors de votre premier tour. Vous ne disposez toutefois pas de votre action bonus ou de votre réaction. De plus, vous obtenez un avantage sur les tests de Sagesse (Survie) effectués afin de pister une créature."
+        }
+      ]
+    },
+    {
+      "id": "maitre-artisan",
+      "ordre": 5,
+      "titre": "Maître artisan",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous maîtrisez un type d'outils de votre choix."
+        }
+      ]
+    }
+  ]
+}

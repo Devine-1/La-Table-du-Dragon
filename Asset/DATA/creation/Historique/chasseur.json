@@ -1,0 +1,28 @@
+{
+  "id": "chasseur",
+  "nom": "Chasseur",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Fils de la nature, vous vivez de la chasse et de la cueillette en pleine wilderness. Vous savez lire les traces, trouver l'eau et repérer le gibier. Les animaux vous respectent et la forêt vous offre son abondance. Votre vie simple vous a appris à survivre là où d'autres périssent."
+    }
+  ],
+  "competences": "Discrétion, Survie.",
+  "outils": "Un type de jeu au choix, véhicules (terrestres).",
+  "langues": null,
+  "equipement": "Couverture, tenue de voyageur, quelques pièges, peau tannée d'un animal que vous avez tué de vos mains, sacoche contenant des pierres précieuses ou des morceaux d'ivoire pour une valeur de 10 po.",
+  "traits": [
+    {
+      "id": "fils-de-la-nature",
+      "ordre": 1,
+      "code": 4,
+      "titre": "Fils de la nature",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous savez survivre dans la nature. Vous trouvez toujours les points d'eau, les buissons de baies et les lieux propices à la chasse. Vous savez lire la nature et n'êtes jamais vraiment perdu. De plus, vous savez identifier les indices attestant de la présence d'autres clans primitifs : si un tel clan, ou une tribu (ou même un individu) est présent, vous savez remonter la trace jusqu'à son campement."
+        }
+      ]
+    }
+  ]
+}

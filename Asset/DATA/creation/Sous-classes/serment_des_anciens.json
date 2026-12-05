@@ -1,0 +1,166 @@
+{
+  "id": "serment_des_anciens",
+  "nom": "Serment des anciens",
+  "classe": null,
+  "niveaux": [
+    3,
+    7,
+    15,
+    20
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Le serment des anciens est aussi vieux que la race des elfes et les rituels druidiques. Parfois appelés chevaliers fées, chevaliers verts ou chevaliers cornus, les paladins qui jurent ce serment jettent leurs sorts du côté de la lumière dans la lutte cosmique contre l'obscurité parce qu'ils aiment les choses belles et vivifiantes du monde, non nécessairement parce qu'ils croient aux principes d'honneur, de courage et de justice."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Ils ornent leurs armures et habits avec des images de feuilles, de bois ou de fleurs, pour refléter leurs engagements à préserver la vie et la lumière dans le monde."
+    }
+  ],
+  "traits": [
+    {
+      "id": "preceptes-des-anciens",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Préceptes des anciens",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Les préceptes du serment des anciens ont été préservés pendant des siècles innombrables. Ce serment met l'accent sur les principes du bien au-dessus des questions de loi ou de chaos. Ses quatre principes centraux sont simples."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Ravivez la lumière. Par tes actes de miséricorde, de bonté et de pardon, ravive une lumière d'espoir dans le monde et repousse le désespoir."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Protégez la lumière. Là où dans le monde il y a le bien, de la beauté, de l'amour et du rire, lève toi contre la perversité qui veut l'emporter. Là où la vie fleurit, lève toi contre les forces qui veulent la rendre stérile."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Préservez votre propre lumière. Jouis des chansons et des rires, de la beauté et de l'art. Si tu permets que la lumière meurt dans ton propre coeur, tu ne pourras pas la sauver dans le monde."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Devenez lumière. Sois un phare glorieux pour tous ceux qui vivent dans le désespoir. Que la lumière de ta joie et de ton courage brille dans tous tes actes."
+        }
+      ]
+    },
+    {
+      "id": "sorts-de-serment",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Sorts de serment",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous gagnez des sorts de serment aux niveaux de paladin indiqués."
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "Sort"
+          ],
+          "lignes": [
+            [
+              "3",
+              "communication avec les animaux, frappe piégeuse"
+            ],
+            [
+              "5",
+              "foulée brumeuse, rayon de lune"
+            ],
+            [
+              "9",
+              "croissance végétale, protection contre une énergie"
+            ],
+            [
+              "13",
+              "peau de pierre, tempête de grêle"
+            ],
+            [
+              "17",
+              "communion avec la nature, passage par les arbres"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conduit-divin",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 3,
+      "titre": "Conduit divin",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Quand vous prêtez votre serment au nv 3, vous gagnez les 2 options suivantes de Conduit divin:"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Courroux de la nature.** Vous pouvez utiliser votre Conduit divin pour invoquer les forces primaires afin de piéger un ennemi. Au prix d'une action, vous faites surgir des vignes spectrales qui entravent une créature à 3m ou moins de vous et que vous pouvez voir. La créature doit réussir un JDS de FOR ou de DEX (son choix) ou être Entravée. Bien que retenue par les vignes, la créature répète son JDS à la fin de chacun de ses tours. En cas de réussite, elle se libère et les vignes disparaissent."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Renvoi des infidèles.** Vous pouvez utiliser votre Conduit divin pour prononcer des mots anciens qui sont douloureux d'entendre pour les créatures féeriques et les fiélons. Au prix d'une action, vous présentez votre symbole sacré et chaque fée ou fiélon à 9m ou moins qui peut vous entendre doit faire un JDS de SAG. Sur un échec, elle est renvoyée pendant 1 min ou jusqu'à ce qu'elle prenne des dégâts. Une créature renvoyée doit passer ses actions à essayer de s'éloigner le plus loin possible de vous et ne peut volontairement se rapprocher à 9m ou moins de vous. Elle ne peut pas avoir de réactions et peut utiliser ses actions seulement pour Foncer ou essayer de s'échapper d'un effet immobilisant. S'il n'y a nulle part où aller, la créature peut utiliser l'action Esquiver. Si la vraie forme de la créature est cachée par une illusion, un changement de forme, ou un autre effet, cette forme se révèle alors qu'elle est renvoyée."
+        }
+      ]
+    },
+    {
+      "id": "aura-de-garde",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 7,
+      "titre": "Aura de garde",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 7, la magie ancienne est si lourdement sur vous qu'elle forme une protection. Vous et vos alliés dans un rayon de 3 mètres autour de vous gagnez la résistance aux dégâts causés par les sorts. Au niveau 18, le rayon de l'aura passe à 9 mètres."
+        }
+      ]
+    },
+    {
+      "id": "sentinelle-immortelle",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 15,
+      "titre": "Sentinelle immortelle",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 15, lorsque vous êtes réduit à 0 point de vie et que vous n'êtes pas tué sur le coup, vous pouvez choisir de passer à 1 point de vie. Une fois cette capacité utilisée, vous devez terminer un repos long pour pouvoir l'utiliser de nouveau. De plus, vous ne souffrez d'aucun inconvénient dû à la vieillesse, et ne pouvez pas vieillir magiquement."
+        }
+      ]
+    },
+    {
+      "id": "champion-antique",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 20,
+      "titre": "Champion antique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 20, vous pouvez prendre la forme d'une ancienne force de la nature, revêtant l'aspect que vous souhaitez. Par exemple, votre peau peut devenir verte ou prendre une texture semblable à l'écorce, vos cheveux pourrait devenir feuillu ou semblable à de la mousse, ou vous pourriez avoir des bois qui poussent ou une crinière de lion. Au prix d'une action, vous subissez une transformation. Pendant 1 minute, vous obtenez les avantages suivants :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Au début de chacun de vos tours, vous regagnez 10 points de vie.",
+            "Chaque fois que vous lancez un sort de paladin qui possède un temps d'incantation de 1 action, vous pouvez lancer le sort en action bonus à la place.",
+            "Les créatures ennemies dans un rayon de 3 mètres autour de vous ont un désavantage aux jets de sauvegarde contre vos sorts de paladin et vos options de Conduit divin."
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Une fois cette capacité utilisée, vous devez terminer un repos long pour pouvoir l'utiliser de nouveau."
+        }
+      ]
+    }
+  ]
+}

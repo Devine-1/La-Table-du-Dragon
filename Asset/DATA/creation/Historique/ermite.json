@@ -1,0 +1,40 @@
+{
+  "id": "ermite",
+  "nom": "Ermite",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vous avez choisi la solitude pour fuir le monde et chercher une vérité cachée. Vos années de réclusion vous ont révélé un secret unique, peut-être dangereux. Vous avez médité, prié ou étudié loin de toute distraction. Votre retour parmi les vivants est porteur d'une révélation."
+    }
+  ],
+  "competences": "Médecine, Religion",
+  "outils": "kit d'herboriste",
+  "langues": "Une langue au choix",
+  "equipement": "un étui à parchemin remplis de notes sur vos études ou vos prières, une couverture pour l'hiver, des vêtements communs, un kit d'herboriste et 5 po",
+  "traits": [
+    {
+      "id": "une-vie-de-reclusion",
+      "ordre": 1,
+      "code": 5,
+      "titre": "Une vie de réclusion",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Quelle fut la raison de votre isolement et quels changements vous ont-ils permit de mettre un terme à votre solitude ? Vous pouvez vous concerter avec votre MD pour déterminer la nature exacte de votre réclusion, ou tirez au hasard dans le tableau ci-dessous pour déterminer la raison qui se cache derrière celle-ci."
+        }
+      ]
+    },
+    {
+      "id": "decouverte",
+      "ordre": 2,
+      "code": 7,
+      "titre": "Découverte",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "La paisible réclusion de votre ermitage prolongé vous a donné accès à une grande et unique découverte. La nature exacte de cette révélation dépend de la nature de votre réclusion. Il se peut que ce soit un grand secret à propos du cosmos, des dieux, de créatures venues d'autres plans ou de forces de la nature. Ce pourrait aussi être un site que personne d'autre ne connait."
+        }
+      ]
+    }
+  ]
+}

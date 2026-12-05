@@ -1,0 +1,140 @@
+{
+  "id": "domaine_de_la_nature",
+  "nom": "Domaine de la nature",
+  "classe": null,
+  "niveaux": [
+    1,
+    2,
+    6,
+    8,
+    17
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les dieux de la nature sont aussi variés que le monde naturel lui-même, qu'ils soient d'impénétrables dieux des forêts profondes (comme Sylvanus, Obad-Hai, Kislev, Balinor et Pan) ou des divinités amicales associées à des sources ou des bosquets (comme Eldath) particuliers."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les druides vénèrent la nature dans son ensemble et peuvent servir l'une de ces divinités, pratiquant des rites mystérieux et récitant des prières anciennes dans leur propre langue secrète. Mais beaucoup de ces dieux ont aussi des clercs, des champions qui prennent un rôle plus actif dans la promotion des intérêts d'un dieu de la nature en particulier. Ces clercs peuvent chasser les monstres maléfiques qui dépouillent les forêts, bénir la récolte des fidèles, ou dépérir les cultures de ceux qui mettent en colère leurs dieux."
+    }
+  ],
+  "traits": [
+    {
+      "id": "sorts-de-domaine",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 1,
+      "titre": "Sorts de domaine",
+      "contenu": [
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "Sort"
+          ],
+          "lignes": [
+            [
+              "1",
+              "amitié avec les animaux, communication avec les animaux"
+            ],
+            [
+              "3",
+              "croissance d'épines, peau d'écorce"
+            ],
+            [
+              "5",
+              "croissance végétale, mur de vent"
+            ],
+            [
+              "7",
+              "domination de bête, liane avide"
+            ],
+            [
+              "9",
+              "fléau d'insectes, passage par les arbres"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acolyte-de-la-nature",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 1,
+      "titre": "Acolyte de la nature",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 1, vous apprenez un sort mineur de druide de votre choix. Ce sort mineur compte comme un sort mineur de clerc pour vous, mais il ne compte pas dans le nombre de sorts mineurs de clerc que vous connaissez. Vous gagnez également la maîtrise d'une des compétences suivantes de votre choix : Dressage, Nature ou Survie."
+        }
+      ]
+    },
+    {
+      "id": "maitrise-supplementaire",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 1,
+      "titre": "Maîtrise supplémentaire",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 1 également, vous gagnez la maîtrise des armures lourdes."
+        }
+      ]
+    },
+    {
+      "id": "conduit-divin-charme-des-animaux-et-des-plantes",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 2,
+      "titre": "Conduit divin : charme des animaux et des plantes",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 2, vous pouvez utiliser votre Conduit divin pour charmer des animaux et de plantes. Par une action, vous présentez votre symbole sacré et invoquez le nom de votre divinité. Chaque créature du type bête ou plante qui peut vous voir et qui se situe dans un rayon de 9 mètres autour de vous doit réaliser un jet de sauvegarde de Sagesse. Si la créature rate son jet de sauvegarde, vous la charmez pendant 1 minute, ou jusqu'à ce qu'elle subisse des dégâts. Tant que vous la charmez, elle est amicale envers vous et toutes autres créatures que vous désignez."
+        }
+      ]
+    },
+    {
+      "id": "attenuation-des-elements",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 6,
+      "titre": "Atténuation des éléments",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 6, lorsque vous ou une créature située à 9 mètres ou moins de vous prend des dégâts d'acide, de froid, de feu, de foudre ou de tonnerre, vous pouvez utiliser votre réaction pour accorder à la créature une résistance à ce type de dégâts."
+        }
+      ]
+    },
+    {
+      "id": "frappe-divine",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 8,
+      "titre": "Frappe divine",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 8, vous gagnez la possibilité d'imprégner votre arme d'énergie divine. Une fois à chacun de vos tours, lorsque vous touchez une créature avec une attaque d'arme, vous pouvez infliger 1d8 dégâts supplémentaires de froid, de feu ou de foudre (selon votre choix) à la cible. Lorsque vous atteignez le niveau 14, les dégâts supplémentaires passent à 2d8."
+        }
+      ]
+    },
+    {
+      "id": "maitre-de-la-nature",
+      "ordre": 7,
+      "code": 7,
+      "niveau": 17,
+      "titre": "Maître de la nature",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 17, vous gagnez la possibilité de commander les animaux et les créatures végétales. Lorsque des créatures sont charmées par votre capacité de Charme des animaux et des plantes, vous pouvez utiliser une action bonus à votre tour pour commander verbalement ces créatures et leur indiquer ce qu'elles doivent faire durant leur prochain tour."
+        }
+      ]
+    }
+  ]
+}

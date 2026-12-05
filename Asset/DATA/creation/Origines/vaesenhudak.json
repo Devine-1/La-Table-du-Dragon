@@ -1,0 +1,83 @@
+{
+  "id": "vaesenhudak",
+  "nom": "Vaesenhudak",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Gnome"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Ces gnomes particuliers sont des exceptions au sein de leur peuple, et le nom « vaesenhudak » est prononcé avec autant de respect que de crainte. Il représente en réalité deux types d'individus."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Un veasenhudak peut être un gnome solitaire ayant depuis longtemps quitté son prajaval au point d'avoir perdu tout contact avec lui."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Certains gnomes choisissent leur statut de vaesenhudak. Ceux-là ont décidé d'explorer le monde, de se retirer de sa communauté, ou il est simplement plus aventureux que la plupart des membres de son peuple. On les admire souvent parce qu'ils font ce que les autres gnomes n'osent pas faire."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "D'autres, cependant, sont des parias, rejetés par les autres après avoir commis une faute grave envers leur propre prajaval. On les craint, car ils sontdangereux, autant pour eux-mêmes que pour les autres. Marqués par un sceau magique à leur poignet, le mot « hudak » en alphabet gnome, il sont rejetés par tous les gnomes qui ont interdiction formelle de leur adresser la parole et de les regarder dans les yeux. De plus, ils perdent leur nom de famille qu'il n'ont plus le droit d'utiliser."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "L'enfant d'un vaesenhudak est toujours, lui aussi, considéré comme un vaesenhudak, et il lui faudra toujours de grands efforts pour porter un"
+    }
+  ],
+  "augmentation_caracteristiques": "Votre Intelligence augmente de 2. Votre Charisme augmente de 1.",
+  "age": "Les gnomes vieillissent au même rythme que les humains, et la plupart passent à l'âge adulte aux alentours de 40 ans. Ils peuvent vivre 350 ans, voire jusqu'à 500 ans.",
+  "alignement": null,
+  "taille": "Les gnomes mesurent entre 90 cm et 1,20 m pour un poids aux alentours de 18 kg. Votre taille est Petite (P).",
+  "vitesse": "Votre vitesse de base est de 7,50 mètres.",
+  "langues": "Vous parlez, lisez et écrivez le commun et le gnome. La langue gnome, qui utilise l'alphabet nain, est connue pour ses traités techniques et ses catalogues de connaissances sur le monde naturel.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "vision-dans-le-noir",
+      "ordre": 1,
+      "titre": "Vision dans le noir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Habitué à vivre sous terre, vous avez une vision supérieure dans le noir et les conditions de faible éclairage. Vous pouvez voir à 18 mètres dans une lumière faible comme vous verriez avec une lumière vive, et dans le noir comme vous verriez avec une lumière faible. Dans le noir, vous ne discernez pas les couleurs, uniquement des nuances de gris."
+        }
+      ]
+    },
+    {
+      "id": "ruse-gnome",
+      "ordre": 2,
+      "titre": "Ruse gnome",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez un avantage aux jets de sauvegarde d'Intelligence, de Sagesse et de Charisme contre la magie."
+        }
+      ]
+    },
+    {
+      "id": "vie-solitaire",
+      "ordre": 3,
+      "titre": "Vie solitaire",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous effectuez un test avec la compétence Survie, et si vous maîtrisez cette compétence, vous pouvez ajouter au test le double de votre bonus de maîtrise au lieu de votre bonus normal."
+        }
+      ]
+    },
+    {
+      "id": "survivant",
+      "ordre": 4,
+      "titre": "Survivant",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez appris à survivre seul, loin des autres. Une fois par jour, vous pouvez lancer le sort baies nourricières. Ce sort, lancé de cette façon, n'utilise aucun emplacement de sort. Si vous choisissez une classe de personnage capable de lancer ce sort, il est alors considéré comme connu ou comme toujours préparé (en plus des sorts que vous êtes normalement capable de préparer). Vous pouvez alors le lancer de cette manière ou en dépensant un emplacement de sort, selon votre préférence."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "champion",
+  "nom": "Champion",
+  "classe": null,
+  "niveaux": [
+    3,
+    7,
+    10,
+    15,
+    18
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "L'archétype du champion se concentre sur le développement du pouvoir physique brut pour parvenir à la perfection mortelle. Ceux qui se basent sur cet archétype combinent une formation rigoureuse et une excellence physique pour porter des coups dévastateurs."
+    }
+  ],
+  "traits": [
+    {
+      "id": "critique-ameliore",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Critique amélioré",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 3, vos attaques avec des armes sont considérées comme un coup critique sur un jet naturel de 19 ou 20."
+        }
+      ]
+    },
+    {
+      "id": "athlete-accompli",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 7,
+      "titre": "Athlète accompli",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 7, vous pouvez ajouter la moitié de votre bonus de maîtrise (arrondi au supérieur) à tout jet de Force, Dextérité ou Constitution que vous effectuez et qui n'utilise pas déjà ce bonus de maîtrise. En outre, lorsque vous effectuez un saut en longueur, la distance que vous pouvez couvrir augmente d'une distance égale à votre modificateur de Force x 30 cm."
+        }
+      ]
+    },
+    {
+      "id": "style-de-combat-supplementaire",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 10,
+      "titre": "Style de combat supplémentaire",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 10, vous pouvez choisir une deuxième option pour la capacité de Style de combat."
+        }
+      ]
+    },
+    {
+      "id": "critique-superieur",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 15,
+      "titre": "Critique supérieur",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 15, vos attaques avec des armes sont considérées comme un coup critique sur un jet naturel de 18, 19 ou 20."
+        }
+      ]
+    },
+    {
+      "id": "survivant",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 18,
+      "titre": "Survivant",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 18, au début de chacun de vos tours, vous récupérez un nombre de points de vie égal à 5 + votre modificateur de Constitution s'il ne vous reste pas plus de la moitié de vos points de vie initiaux. Vous ne gagnez pas cet avantage si vous êtes à 0 point de vie."
+        }
+      ]
+    }
+  ]
+}

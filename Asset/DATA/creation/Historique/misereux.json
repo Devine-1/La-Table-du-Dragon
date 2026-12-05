@@ -1,0 +1,28 @@
+{
+  "id": "misereux",
+  "nom": "Miséreux",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vous vivez dans la misère, survivant grâce à la discrétion et à la débrouillardise. Vous connaissez les refuges sûrs et les moyens d'échapper aux autorités. Votre vie dans la rue vous a appris à vous fondre dans le décor. L'indigence est votre masque et la ruse votre seule richesse."
+    }
+  ],
+  "competences": "Discrétion, Escamotage.",
+  "outils": "Un type de jeu au choix, outils de voleur.",
+  "langues": null,
+  "equipement": "Couverture rapiécée, vêtements courants, paquet de cartes ou dés, bourse contenant 5 po",
+  "traits": [
+    {
+      "id": "refuge",
+      "ordre": 1,
+      "code": 4,
+      "titre": "Refuge",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez une connaissance intime des zones urbaines, qui vous permet de dénicher un refuge sûr pour vous et vos compagnons. Ce n'est pas un endroit particulièrement confortable ou accueillant, mais vous pouvez gratuitement y trouver un peu de repos sans être inquiété par les intempéries ou les autorités."
+        }
+      ]
+    }
+  ]
+}

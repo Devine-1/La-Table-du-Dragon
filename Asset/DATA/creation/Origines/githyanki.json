@@ -1,0 +1,64 @@
+{
+  "id": "githyanki",
+  "nom": "Githyanki",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Un githyanki appartient à une antique lignée d'humanoïdes militaristes résidant dans le Plan Astral, d'où ils lancent des embuscades, des raids et des guerres."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Un githyanki est un grand humanoïde, plutôt maigre, à la peau jaunâtre et rêche. En moyenne, il mesure 1,90 m pour 85 kg environ. Ses oreilles sont pointues et dentelées."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les githyankis apprécient les vêtements sophistiqués et les armures baroques."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les githyankis vénèrent leurs armes et armures, et montrent très souvent davantage d'intérêt pour leur équipement que pour un compagnon."
+    }
+  ],
+  "augmentation_caracteristiques": "Votre Intelligence augmente de 1. Votre Force augmente de 2.",
+  "age": "Les gith atteignent l'âge adulte peu avant 20 ans et vivent environ 100 ans.",
+  "alignement": "Les githyanki sont d'alignement loyal mauvais. Ils sont égocentriques, violents et arrogants, mais sont dévoués à leur reine liche Vlaakith. Certains gith renégats qui ont trahi ses volontés deviennent chaotiques.",
+  "taille": "Les gith sont plus grands et plus élancés que les humains, mesurant pour la plupart 1,80 mètre en moyenne.",
+  "vitesse": "Votre vitesse de base est de 9 mètres.",
+  "langues": "Vous pouvez parler, lire et écrire le commun et le gith.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "maitrise-opulente",
+      "ordre": 1,
+      "titre": "Maîtrise opulente",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous apprenez une langue de votre choix et maîtrisez une compétence ou un outil de votre choix. Dans la cité de Tu'narath où le temps n'existe pas, les githyanki ont tout le temps de s'intéresser à n'importe quel pan de la connaissance."
+        }
+      ]
+    },
+    {
+      "id": "guerrier-prodige",
+      "ordre": 2,
+      "titre": "Guerrier prodige",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous maîtrisez les armures légères et intermédiaires. Votre peuple est toujours prêt à guerroyer."
+        }
+      ]
+    },
+    {
+      "id": "pouvoirs-psioniques-gigthyanki",
+      "ordre": 3,
+      "titre": "Pouvoirs psioniques gigthyanki",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous connaissez le sort mineur main de mage. Lorsque vous atteignez le niveau 3, vous pouvez lancer saut une fois entre deux repos longs. Lorsque vous atteignez le niveau 5, vous pouvez lancer foulée brumeuse une fois entre deux repos longs. L'Intelligence est votre caractéristique d'incantation pour ces sorts. Vous pouvez les lancer sans utiliser de composantes."
+        }
+      ]
+    }
+  ]
+}

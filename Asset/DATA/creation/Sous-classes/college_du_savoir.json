@@ -1,0 +1,70 @@
+{
+  "id": "college_du_savoir",
+  "nom": "Collège du savoir",
+  "classe": null,
+  "niveaux": [
+    3,
+    6,
+    14
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les bardes du collège du savoir savent quelque chose sur tout, collectant des morceaux de connaissances à partir de sources aussi diverses que d'anciens livres ou des contes de paysans. Qu'ils chantent des ballades populaires dans les tavernes ou qu'ils composent dans les cours royales, ces bardes utilisent leurs dons pour tenir le public en haleine. Lorsque les applaudissements s'apaisent, les membres du public pourraient se questionner sur la véracité de ce qu'ils tenaient pour vrai, de leur foi pour la religion du temple local jusqu'à leur fidélité au roi. La loyauté de ces bardes réside dans la poursuite de la beauté et de la vérité, et non pas dans la fidélité à un monarque ou aux principes d'une divinité. Un noble qui conserve un tel barde comme héraut ou conseiller sait que le barde préférera être honnête que politicien. Les membres du collège se réunissent dans des bibliothèques et parfois dans de vrais collèges, avec des salles de classe et des dortoirs, afin de partager leur savoir avec les autres. Ils se rencontrent également lors de festivals ou d'affaires d'état, où ils peuvent mettre à jour des corruptions, démêler des mensonges ou bien encore se moquer de certaines figures de l'autorité."
+    }
+  ],
+  "traits": [
+    {
+      "id": "maitrises-supplementaires",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Maîtrises supplémentaires",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous rejoignez le collège du savoir au niveau 3, vous gagnez la maîtrise de trois compétences de votre choix."
+        }
+      ]
+    },
+    {
+      "id": "mots-cinglants",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Mots cinglants",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Également au niveau 3, vous apprenez à utiliser votre esprit pour détourner l'attention ou semer la confusion, ainsi qu'à saper la confiance et la compétence des autres. Quand une créature que vous pouvez voir dans un rayon de 18 mètres autour de vous fait un jet d'attaque, de caractéristique ou de dégâts, vous pouvez utiliser votre réaction pour dépenser une utilisation d'Inspiration bardique et soustraire votre jet du résultat de la cible. Vous pouvez choisir d'utiliser cette capacité après que la créature ait fait son jet, mais vous devez le faire avant que le MD ne dise si son jet est un succès ou un échec, ou avant que la créature inflige ses dégâts. La créature est immunisée si elle ne peut pas vous entendre ou si les charmes ne l'affectent pas."
+        }
+      ]
+    },
+    {
+      "id": "secrets-magiques-supplementaires",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 6,
+      "titre": "Secrets magiques supplémentaires",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 6, vous apprenez deux sorts de votre choix de n'importe quelle classe. Les sorts choisis doivent être d'un niveau que vous pouvez lancer, comme le montre la table du barde, ou être des sorts mineurs. Les sorts choisis comptent comme des sorts de barde pour vous, mais ne comptent pas pour le nombre de sorts de barde connus."
+        }
+      ]
+    },
+    {
+      "id": "competence-hors-pair",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 14,
+      "titre": "Compétence hors-pair",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 14, quand vous faites un jet de caractéristique, vous pouvez utiliser une Inspiration bardique. Lancez le dé d'Inspiration bardique et ajoutez le résultat à votre jet de caractéristique. Vous pouvez choisir de le faire après avoir fait votre jet de votre caractéristique, mais vous devez le faire avant que le MD ne vous indique si vous réussissez ou échouez."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "primitif",
+  "nom": "Primitif",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vous venez d'une tribu loin de la civilisation, vivant en harmonie avec la nature. Vous savez survivre dans les terres sauvages et communiquer avec les animaux. Votre mode de vie simple cache une sagesse profonde. Le monde moderne est étrange à vos yeux, mais la nature reste votre alliée."
+    }
+  ],
+  "competences": "Dressage, Survie.",
+  "outils": "Véhicules (terrestres) ou un ensemble d'outils d'artisan au choix parmi outils de tanneur, de forgeron, de tisserand ou de menuisier.",
+  "langues": "Une langue au choix.",
+  "equipement": "Sac contenant tente et couverture, bâton de marche, tenue de voyageur, sacoche contenant des pierres précieuses ou des fragments d'ivoire pour une valeur de 10 po.",
+  "traits": [
+    {
+      "id": "fils-de-la-nature",
+      "ordre": 1,
+      "code": 5,
+      "titre": "Fils de la nature",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous savez survivre dans la nature. Vous trouvez toujours les points d'eau, les buissons de baies et les lieux propices à la chasse. Vous savez lire la nature et n'êtes jamais vraiment perdu. De plus, vous savez identifier les indices attestant de la présence d'autres clans primitifs : si un tel clan, ou une tribu (ou même un individu) est présent, vous savez remonter la trace jusqu'à son campement."
+        }
+      ]
+    }
+  ]
+}

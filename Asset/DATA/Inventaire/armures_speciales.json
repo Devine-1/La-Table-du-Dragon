@@ -1,0 +1,35 @@
+[
+  {
+    "nom": "Sans armure",
+    "ca": "10 + Mod.Dex",
+    "description": "Aucune armure portée : CA = 10 + modificateur de Dextérité."
+  },
+  {
+    "nom": "Armure de barbare",
+    "ca": "10 + Mod.Dex + Mod.Con",
+    "description": "Défense sans armure du barbare : 10 + Dextérité + Constitution. Le bouclier reste autorisé.",
+    "classe": "barbare"
+  },
+  {
+    "nom": "Armure de moine",
+    "ca": "10 + Mod.Dex + Mod.Sag",
+    "sans_bouclier": true,
+    "description": "Défense sans armure du moine : 10 + Dextérité + Sagesse. Incompatible avec un bouclier.",
+    "classe": "moine"
+  },
+  {
+    "nom": "Armure de loxodon",
+    "ca": "13 + Mod.Dex",
+    "description": "Armure naturelle du loxodon."
+  },
+  {
+    "nom": "Armure de saurien",
+    "ca": "13 + Mod.Dex",
+    "description": "Armure naturelle du saurien."
+  },
+  {
+    "nom": "Armure de tortue (tortle)",
+    "ca": "17",
+    "description": "Carapace du tortle : CA fixe de 17."
+  }
+]

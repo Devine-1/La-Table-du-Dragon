@@ -1,0 +1,28 @@
+{
+  "id": "repenti",
+  "nom": "Repenti",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vous avez mené une vie de péché avant de trouver la rédemption dans la foi. Votre passé criminel vous donne des compétences uniques, mais aussi des ennemis. Vous maîtrisez à la fois les voies de la lumière et les détours de l'ombre. Votre nouvelle vie est un combat quotidien contre vos anciens démons."
+    }
+  ],
+  "competences": "Religion, Supercherie",
+  "outils": "Accessoires de déguisement, Véhicules (terrestres)",
+  "langues": null,
+  "equipement": "Symbole sacré (qui vous a été remis quand vous êtes entré dans les ordres), livre de prière ou moulin à prière, habits courants, bourse contenant 10 po.",
+  "traits": [
+    {
+      "id": "ancienne-vie",
+      "ordre": 1,
+      "code": 4,
+      "titre": "Ancienne vie",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous étiez autre chose, avant. En plus de l'aptitude de dévot, choisissez l'aptitude d'un historique approprié à refléter votre passé. Quand vous le désirez, vous pouvez reprendre momentanément votre ancienne vie et votre ancienne identité afin de pouvoir l'utiliser en plus de l'aptitude de base de dévot. Mais si votre nouvelle vie devait être découverte par l'un de vos ennemis, ou si le temple qui vous a accueilli devait se rendre compte de votre rechute, vous ne pourriez plus utiliser cette aptitude. De plus, vous ne pourrez plus non plus utiliser votre aptitude de dévot tant que vous n'aurez pas fait sincère pénitence aux yeux de ceux qui ont accepté de vous accueillir pour que vous changiez de vie."
+        }
+      ]
+    }
+  ]
+}

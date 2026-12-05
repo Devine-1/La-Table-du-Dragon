@@ -1,0 +1,97 @@
+{
+  "id": "lame_maudite",
+  "nom": "Lame maudite",
+  "classe": null,
+  "niveaux": [
+    1,
+    6,
+    10,
+    14
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vous avez passé un pacte avec une entité mystérieuse du Gisombre, une force qui se manifeste sous la forme d'armes magiques taillées dans la matière des ombres et douées de conscience. La puissante épée Noir Rasoir est la plus célèbre de ces armes, qui se sont répandues dans le multivers au cours des âges. La force ténébreuse qui se trouve à l'origine de ces armes offre des pouvoirs aux sorciers qui acceptent de passer un pacte avec elle. De nombreux sorciers magelames créent des armes qui ressemblent à celle du Gisombre, tandis que d'autres y renoncent et préfèrent charger leurs sorts de la magie noire issue de ce plan. Il est notoire que la première de ces armes a été forgée par la Reine des corbeaux, et de nombreux sages pensent donc qu'elle est l'entité à l'origine de ces autres armes et qu'elle utiliserait ces armes et les sorciers magelames pour influencer les événements du plan Matériel à des fins mystérieuses."
+    }
+  ],
+  "traits": [
+    {
+      "id": "liste-de-sorts-etendue",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 1,
+      "titre": "Liste de sorts étendue",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "La Lame maudite vous permet de choisir parmi une liste étendue de sorts lorsque vous apprenez un sort d'occultiste. Vous ajoutez les sorts suivants à la liste de sorts d'occultiste.Sorts1 bouclier, châtiment courroucé2 châtiment révélateur, flou3 arme élémentaire, clignotement4 assassin imaginaire, châtiment débilitant5 cône de froid, châtiment du ban"
+        }
+      ]
+    },
+    {
+      "id": "guerrier-maudit",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 1,
+      "titre": "Guerrier maudit",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 1, vous gagnez la maîtrise des armures intermédiaires, des boucliers et des armes de guerre. L'influence de votre patron vous permet également de canaliser mystiquement votre volonté à travers une arme particulière. Lorsque vous terminez un repos long, vous pouvez toucher une arme que vous maîtrisez et qui ne possède pas la propriété à deux mains. Lorsque vous attaquez avec cette arme, vous pouvez utiliser votre modificateur de Charisme, au lieu de celui de Force ou de Dextérité, pour les jets d'attaque et de dégâts. Cet avantage dure jusqu'à la fin d'un repos long. Si vous bénéficiez plus tard de la capacité Pacte de la Lame, cet avantage s'applique à toutes les armes de pacte que vous invoquez avec cette capacité, quel que soit le type d'arme."
+        }
+      ]
+    },
+    {
+      "id": "malediction-de-la-lame-maudite",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 1,
+      "titre": "Malédiction de la Lame maudite",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 1, vous gagnez la capacité de placer une malédiction funeste sur un ennemi. Par une action bonus, vous choisissez une créature dans un rayon de 9 mètres autour de vous. La cible est maudite pour 1 minute. La malédiction prend fin avant si la cible meurt, si vous mourez, ou si vous êtes incapable d'agir. Tant que la cible est maudite, vous gagnez les avantages suivants :- Vous gagnez un bonus égal à votre bonus de maîtrise aux jets de dégâts contre la cible maudite.- Tout jet d'attaque que vous faites contre la cible maudite est un critique pour un résultat de 19 ou 20 sur le d20.- Si la cible maudite meurt, vous regagnez un nombre de points de vie égal à votre niveau d'occultiste + votre modificateur de Charisme (minimum 1 pv).Vous ne pouvez utiliser cette capacité à nouveau avant de finir un repos court ou long."
+        }
+      ]
+    },
+    {
+      "id": "spectre-maudit",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 6,
+      "titre": "Spectre maudit",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 6, vous pouvez maudire l'âme d'une personne que vous tuez, la liant temporairement à votre service. Lorsque vous tuez un humanoïde, vous pouvez faire en sorte que son esprit sorte de son cadavre sous la forme d'un spectre. Quand le spectre apparaît, il gagne des points de vie temporaires égaux à la moitié de votre niveau d'occultiste. Lancer l'initiative pour le spectre, qui joue à son propre tour. Il obéit à vos ordres verbaux et possède un bonus spécial aux jets d'attaque égal à votre modificateur de Charisme (minimum +0).Le spectre reste à votre service jusqu'à la fin de votre prochain repos long, puis il disparaît dans l'au-delà. Une fois que vous vous êtes lié avec un spectre grâce à cette capacité, vous ne pouvez plus l'utiliser avant d'avoir terminé un repos long."
+        }
+      ]
+    },
+    {
+      "id": "armure-de-maledictions",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 10,
+      "titre": "Armure de malédictions",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 10, votre malédiction devient plus puissante. Si la cible de votre Malédiction de la Lame maudite vous touche avec un jet d'attaque, vous pouvez utiliser votre réaction pour lancer un d6. Pour un résultat de 4 ou plus, l'attaque vous rate."
+        }
+      ]
+    },
+    {
+      "id": "maitre-des-maledictions",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 14,
+      "titre": "Maître des malédictions",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 14, vous pouvez propager la malédiction de votre Malédiction de la Lame maudite sur une autre créature. Lorsque la créature maudite par votre Malédiction de la Lame maudite meurt, vous pouvez appliquer la malédiction à une autre créature que vous pouvez voir dans un rayon de 9 mètres autour de vous, à condition que vous ne soyez pas incapable d'agir. Lorsque vous appliquez la malédiction de cette manière, vous ne récupérez pas les points de vie de la créature maudite précédemment."
+        }
+      ]
+    }
+  ]
+}

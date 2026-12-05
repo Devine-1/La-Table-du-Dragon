@@ -1,0 +1,573 @@
+{
+  "id": "chasseur_de_sang",
+  "nom": "Chasseur de sang",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Marbré mais résolu, son visage grimaçant dégoulinant de sueur, un demi-orque rougit un doigt dans le sang de ses propres blessures, puis dessine un glyphe de rubis brillant dans l'air entre lui et le mastodonte sanglant qui lui fait face. Il saisit le sceau en apesanteur, le tordant pour libérer des flux d'énergie sombre qui maudissent le sang des propres veines du monstre pour égaliser les chances."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Une mystérieuse demi-elfe enveloppée dans une cape usée et une armure de cuir robuste enquête attentivement sur le site d'un massacre routier, ses yeux brillant de reconnaissance alors qu'elle médite sur les vestiges de la scène macabre. Soudain, elle saute sur ses pieds, certaine de savoir quelle créature est responsable, où elle peut être trouvée et du peu de temps qu'elle a avant qu'elle ne tue à nouveau."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Entrant dans des chambres sans lumière remplies de poussière ancienne et de chuchotements persistants, le halfelin capte l'avertissement d'un danger imminent en raclant des os et des griffes sur la pierre voisine. Elle grimace en faisant courir sa lame sur sa paume, l'acier transmutant le sang et l'essence en runes lumineuses de magie puissante, désireuse de marquer et de brûler la chair de ses ennemis."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les chasseurs de sang sont des guerriers intelligents animés par une détermination sans fin à détruire les maux anciens et nouveaux. Armés de rites de magie sanguine secrète et d'une volonté de sacrifier leur propre vitalité et leur humanité pour leur cause, ils protègent les royaumes des ombres, même s'ils restent toujours vigilants pour ne pas être attirés par les ténèbres qui consument les monstres qu'ils chassent."
+    }
+  ],
+  "traits": [
+    {
+      "id": "creer-un-chasseur-de-sang",
+      "ordre": 1,
+      "code": 99,
+      "titre": "Créer un Chasseur de sang",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous créez votre personnage de chasseur de sang, réfléchissez à la raison pour laquelle vous avez été poussé à ce style de vie et pourquoi vous vous efforcez de tout abandonner pour vivre dans les ténèbres avec les maux que vous chassez."
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Cherchez-vous un sens du but et de la sécurité, que vous avez trouvé parmi l'ordre qui vous a accueilli ?",
+            "Avez-vous toujours porté en vous une graine de ténèbres, pour que vous recherchiez des compatriotes qui puissent veiller sur vous et vous empêcher d'y succomber ?",
+            "Étiez-vous autrefois un saint guerrier qui s'est éloigné de votre foi et a été chassé, alors même que vous aspirez à vous consacrer à la cause de la protection des innocents ?",
+            "Quelle est votre relation avec les pouvoirs de l'hémocraft et les capacités qu'il promet ?",
+            "Respectez vous et craignez-vous l'ancien pouvoir qui jaillit dans vos veines, embrassant vos dons et les utilisant librement ?",
+            "Craignez-vous que ce pouvoir finisse par vous transformer en l'un des monstres que vous chassez ?",
+            "Ou votre étude vous a-t-elle inculqué la clarté confiante qui vous rend certain que vous pouvez contrôler ces dons pour le plus grand bien ?"
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "De plus, qu'est-ce qui vous a fait quitter le confort de votre ordre pour vous lancer seul?"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Avez-vous l'intention de revenir ou avez-vous décidé que vous avez plus à apprendre dans le monde ?",
+            "Quelles forces ou atouts recherchez-vous chez d'autres aventuriers qui peuvent vous aider à atteindre vos objectifs ?"
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Bien que la plupart des chasseurs de sang suivent un chemin de bien ou de neutralité dans leurs poursuites, certains sont tombés du côté sombre et séduisant de l'hémocraft. Ces chasseurs de sang utilisent leurs capacités à des fins égoïstes et perverses, conduisant souvent à leur expulsion des ordres qui les ont formés."
+        }
+      ]
+    },
+    {
+      "id": "evolution-du-chasseur-de-sang",
+      "ordre": 2,
+      "code": 12,
+      "titre": "Évolution du chasseur de sang",
+      "contenu": [
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "BM",
+            "Dés hématocraft",
+            "Capacité de sous-classe",
+            "Malédiction"
+          ],
+          "lignes": [
+            [
+              "1",
+              "+2",
+              "1D4",
+              "Malédiction du Chasseur, Malédiction de Sang",
+              "1"
+            ],
+            [
+              "2",
+              "+2",
+              "1D4",
+              "Style de Combat, Rite Pourpre",
+              "1"
+            ],
+            [
+              "3",
+              "+2",
+              "1D4",
+              "Ordre de chasseur de sang",
+              "1"
+            ],
+            [
+              "4",
+              "+2",
+              "1D4",
+              "Amélioration du Caractéristiques",
+              "1"
+            ],
+            [
+              "5",
+              "+3",
+              "1D6",
+              "Attaque supplémentaire",
+              "1"
+            ],
+            [
+              "6",
+              "+3",
+              "1D6",
+              "Marque de Châtiment, Amélioration de la Malédiction de Sang",
+              "2"
+            ],
+            [
+              "7",
+              "+3",
+              "1D6",
+              "Capacité de sous-classe, Amélioration du Rite Pourpre",
+              "2"
+            ],
+            [
+              "8",
+              "+3",
+              "1D6",
+              "Amélioration du Caractéristiques",
+              "2"
+            ],
+            [
+              "9",
+              "+4",
+              "1D6",
+              "Psychométrie Sinistre",
+              "2"
+            ],
+            [
+              "10",
+              "+4",
+              "1D6",
+              "Augmentation Ténébreuse",
+              "3"
+            ],
+            [
+              "11",
+              "+4",
+              "1D8",
+              "Capacité de sous-classe",
+              "3"
+            ],
+            [
+              "12",
+              "+4",
+              "1D8",
+              "Amélioration du Caractéristiques",
+              "3"
+            ],
+            [
+              "13",
+              "+5",
+              "1D8",
+              "Marque d'Entrave, Amélioration de la Malédiction de Sang",
+              "3"
+            ],
+            [
+              "14",
+              "+5",
+              "1D8",
+              "Âme Endurcie, Amélioration du Rite Pourpre",
+              "4"
+            ],
+            [
+              "15",
+              "+5",
+              "1D8",
+              "Capacité de sous-classe",
+              "4"
+            ],
+            [
+              "16",
+              "+5",
+              "1D8",
+              "Amélioration du Caractéristiques",
+              "4"
+            ],
+            [
+              "17",
+              "+6",
+              "1D10",
+              "Amélioration de la Malédiction de Sang",
+              "4"
+            ],
+            [
+              "18",
+              "+6",
+              "1D10",
+              "Capacité de sous-classe",
+              "5"
+            ],
+            [
+              "19",
+              "+6",
+              "1D10",
+              "Amélioration du Caractéristiques",
+              "5"
+            ],
+            [
+              "20",
+              "+6",
+              "1D10",
+              "Maîtrise Sanguine",
+              "5"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "ordre": 3,
+      "code": 1,
+      "titre": "Base",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "**Dés de Vie :** 1d10 par niveau de Chasseur de Sang"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Points de Vie au Niveau 1 :** 10 + votre modificateur de Constitution"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Armures :** Armure légère, armure intermédiaire, boucliers"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Armes :** Armes simples, armes martiales"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Outils :** Matériel d'alchimiste"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Jets de Sauvegarde :** Dextérité, Intelligence"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Compétences :** Choisissez trois parmi Acrobaties, Arcanes, Athlétisme, Histoire, Perspicacité, Investigation, Religion, et Survie"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Équipement:** Une arme martiale ou deux armes simples, Une arbalète légère et 20 carreaux, Une armure en cuir clouté ou une armure en écailles, Un sac d'explorateur et du matériel d'alchimiste"
+        }
+      ]
+    },
+    {
+      "id": "les-capacites-malediction-de-sang",
+      "ordre": 4,
+      "code": 2,
+      "titre": "Les Capacités Malédiction de Sang",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au Niveau 1, vous avez survécu à la Malédiction du Chasseur, un rituel dangereux et jalousement gardé qui altère votre sang , vous liant à jamais aux ténèbres et aiguisant vos sens contre elles."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez l'avantage sur les tests de Sagesse (Survie) pour traquer les fées, les fiélons ou les morts-vivants, ainsi que sur les tests d'Intelligence pour vous rappeler des informations sur ces créatures."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La Malédiction du Chasseur renforce également votre corps, vous permettant de contrôler et de modeler la magie de l'hémocraft, en utilisant votre propre sang et votre essence vitale pour alimenter vos capacités. Certaines de vos caractéristiques nécessitent que votre cible réussisse un jet de sauvegarde pour résister aux effets de la caractéristique."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le DD de sauvegarde de l'hémocraft est calculé comme suit :"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**DD de sauvegarde de l'hémocraft =** 8 + votre bonus de maîtrise + votre modificateur d'hémocraft (votre choix entre Intelligence ou Sagesse)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous gagnez la capacité de canaliser et de sacrifier une partie de votre essence vitale pour maudire et manipuler les créatures à travers la magie de l'hémocraft. Vous connaissez 1 malédiction de sang de votre choix. Vous apprenez 1 malédiction de sang supplémentaire aux niveaux 6, 10, 14 et 18."
+        }
+      ]
+    },
+    {
+      "id": "malediction-de-sang",
+      "ordre": 5,
+      "code": 3,
+      "titre": "Malédiction de Sang",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Toujours au niveau 1, Quand vous apprenez une nouvelle malédiction de sang, vous pouvez choisir l'une des malédictions de sang que vous connaissez et la remplacer par une autre. Lors de l'invocation, mais avant qu'elle n'affecte la cible, vous pouvez choisir d'amplifier la malédiction en subissant des dégâts nécrotiques égaux à un jet de votre dé d'hémocraft."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Ces dégâts ne peuvent être réduits. Une malédiction amplifiée gagne un effet supplémentaire. Les créatures qui n'ont pas de sang sont immunisées, sauf si vous avez amplifié la malédiction. Une fois que vous avez utilisé cette caractéristique, vous devez terminer un repos court ou long avant de pouvoir l'utiliser à nouveau."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez utiliser Malédiction de Sang 2 fois entre les repos à partir du niveau 6, 3 fois à partir du niveau 13, et 4 fois à partir du niveau 17:"
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Malédiction",
+            "Description",
+            "Ampli"
+          ],
+          "lignes": [
+            [
+              "Malédiction de l'Anxiété",
+              "Action bonus, tourmente le corps ou l'esprit d'une créature à moins de 9m, la troublant. Jusqu'à la fin de votre prochain tour, les tests de CHA (Intimidation) contre elle ont avantage;",
+              "Le prochain JDS de SAG de la créature est désavantagé."
+            ],
+            [
+              "Malédiction de Liaison",
+              "Action bonus, ligote une créature de taille Grande ou moindre visible à 9m. La créature doit réussir un JDS de FOR. En cas d'échec, vitesse est réduite à 0 et pas de réaction jusqu'à la fin de votre prochain tour;",
+              "Dure 1 min et peut affecter toute créature, quelle que soit sa taille. JDS à la fin de chacun de ses tours, y mettant fin si succès."
+            ],
+            [
+              "Malédiction de l'Agonie Enflée",
+              "Action bonus, sur créature visible à 9m, gonflant son corps jusqu'à la fin de votre prochain tour. La créature a désavantage aux tests de FOR et de DEX, et subit 1d8 dégâts nécrotiques si elle fait plus d'1 attaque pendant son tour;",
+              "Dure 1 min. JDS de CON à la fin de ses tours, y mettant fin si succès."
+            ],
+            [
+              "Malédiction de la Corrosion",
+              "prérequis: Nv 15, Ordre des Mutants): Action bonus, empoisonnement d'une créature à 9m. JDS de CON à la fin de ses tours, y mettant fin si succès;",
+              "La créature subit 4d6 dégâts nécrotiques lorsque vous l'infligez, et elle subit ces dégâts à chaque fois qu'elle rate un JDS de CON pour y mettre fin."
+            ],
+            [
+              "Malédiction de la Possession",
+              "prérequis: Niv 15, Ordre des chasseurs de spectres): Action bonus, une créature visible à 9m qui est charmée, effrayée, ou possédée. Elle n'est plus charmée, effrayée, ou possédée;",
+              "La créature qui a charmé, effrayé, ou possédé la cible subit 3d6 dégâts psychiques et doit réussir un JDS de SAG ou être paralysée jusqu'à la fin de votre prochain tour."
+            ],
+            [
+              "Malédiction de l'Exposition",
+              "Réaction, quand une créature visible à 9m subit une attaque ou un sort, vous affaiblisez sa résistance. Jusqu'à la fin de son prochain tour, elle perd la résistance aux dégâts infligés par l'attaque ou le sort (y compris l'effet déclencheur);",
+              "La cible perd son immunité aux types de dégâts déclencheurs, mais a une résistance à ces types jusqu'à la fin de son prochain tour."
+            ],
+            [
+              "Malédiction Aveuglante",
+              "Réaction, quand une créature visible à 9m fait une attaque, lancez un dé d'hémocraft et le soustraire à l'attaque. Vous pouvez l'utiliser après le jet de la cible, mais avant de savoir si l'attaque touche. La créature est immunisée si elle ne peut être aveuglée;",
+              "Vous l'appliquez à tous jets d'attaque de la créature jusqu'à la fin de son tour. Vous lancez pour chaque attaque."
+            ],
+            [
+              "Malédiction de la Marionnette Déchue",
+              "Réaction, quand une créature visible à 9m tombe à 0 PV, vous lui donnez une attaque. Elle fait de suite une attaque armée contre une cible de votre choix à portée;",
+              "Vous faites déplacer la cible à la moitié de sa vitesse, et lui donnez un bonus au jet d'attaque égal à votre mod. d'Hémocraft (min +1)."
+            ],
+            [
+              "Malédiction du Hurlement",
+              "prérequis: nv 18, Ordre des Lycans: Action, vous libérez un hurlement. Toute créature à 9m qui entend doit réussir un JDS de SAG ou être effrayée jusqu'à la fin de votre prochain tour. Si une cible échoue son JDS de 5 ou plus, elle est en + paralysée. Une créature qui réussit son JDS est immunisée contre pendant 24h. Vous choisissez qui n'est pas affectées;",
+              "La portée passe à 18m."
+            ],
+            [
+              "Malédiction de la Marque",
+              "Action bonus, marque une créature visible à 9m. Jusqu'à la fin de votre tour, à chaque touche avec une arme qui a un rite pourpre actif, lancez 1 dé d'hémocraft en + pour mettre des dégâts supplémentaires;",
+              "Le prochain jet d'attaque contre la cible avant la fin de votre tour a un avantage."
+            ],
+            [
+              "Malédiction de l'Esprit Embrouillé",
+              "Action bonus, maudissez une cible visible à 9m se concentrant sur un sort ou une capacité. Elle a un désavantage sur le prochain JDS de CON sur sa concentration avant la fin de votre prochain tour;",
+              "Elle a un désavantage sur tous les JDS de CON sur la concentration avant la fin de votre prochain tour."
+            ],
+            [
+              "Malédiction du Dévoreur d'Âmes",
+              "prérequis: Nv 18, Ordre de l'âmes profane: Réaction, quand une créature (ni artificiel, ni mort-vivant) est à 0 PV à 9m, vous offrez son énergie vitale. En échange, jusqu'à la fin de votre prochain tour, vos attaques sont avantagés et avez une résistance à tous les dégâts;",
+              "Vous regagnez un emplacement de sort de warlock utilisé. Une fois amplifié, vous devez finir un long repos avant de l'utiliser à nouveau."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adoptez-un-style-de-combat",
+      "ordre": 6,
+      "code": 4,
+      "titre": "Adoptez un style de combat",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 2, vous adoptez un style de combat comme spécialité. Choisissez l'une des options suivantes."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous ne pouvez pas choisir une option de style de combat plus d'une fois, même si vous devez choisir à nouveau plus tard."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Tir à l'Arc:** Bonus de +2 aux jets d'attaque avec une arme à distance."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Duel:** Avec une arme de mêlée à une main et aucune autre arme, bonus de +2 aux jets de dégâts."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Combat avec une Arme Lourde:** Sur un 1 ou un 2 sur un dé de dégâts sur une attaque avec une arme de mêlée à 2 mains, relancez le dé et utilisez le nouveau résultat. L'arme doit être à 2 mains ou polyvalente pour bénéficier de cet avantage."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Combat à 2 Armes:** Avec 2 armes, ajoutez votre mod. de caractéristique aux dégâts de la 2de attaque."
+        }
+      ]
+    },
+    {
+      "id": "rite-pourpre",
+      "ordre": 7,
+      "code": 4,
+      "titre": "Rite Pourpre",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au Niveau 2,Vous apprenez à invoquer un rite d'hémocraft qui infuse vos frappes d'armes avec de l'énergie élémentaire. En tant qu'action bonus, vous pouvez activer n'importe quel rite que vous connaissez sur une arme que vous tenez. L'effet du rite dure jusqu'à ce que vous terminiez un repos court ou long. Lorsque vous activez un rite, vous subissez des dégâts nécrotiques égaux à un jet de votre dé d'hémocraft."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Ces dégâts ne peuvent être réduits. Tant que le rite est actif, les attaques que vous effectuez avec cette arme sont magiques et infligent des dégâts supplémentaires égaux à votre dé d'hémocraft, du type du rite choisi. Une arme ne peut contenir qu'un seul rite actif à la fois. Vous choisissez un rite lorsque vous gagnez cette capacité pour la 1re fois."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous apprenez un rite supplémentaire au nv 7, puis à nouveau au nv 14: Rite des"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Flammes :** Les dégâts supplémentaires sont des dégâts de feu."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Rite des Glaces :** Les dégâts supplémentaires sont des dégâts de froid."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Rite de la Tempête :** Les dégâts supplémentaires sont des dégâts de foudre."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Rite des Morts :** Les dégâts supplémentaires sont des dégâts nécrotiques. (Prérequis : Nv 14)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Rite de l'Oracle :** Les dégâts supplémentaires sont des dégâts psychiques. (Prérequis : Nv 14)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Rite du Rugissement :** Les dégâts supplémentaires sont des dégâts de tonnerre. (Prérequis : Nv 14)"
+        }
+      ]
+    },
+    {
+      "id": "marque-de-chatiment",
+      "ordre": 8,
+      "code": 5,
+      "titre": "Marque de Châtiment",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au Niveau 6, lorsque vous infligez des dégâts à une créature avec une arme pour laquelle vous avez un rite pourpre actif, vous pouvez canaliser la magie de l'hémocraft pour marquer cette créature d'une marque arcanique (aucune action requise)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous savez toujours dans quelle direction se trouve la créature marquée tant qu'elle est sur le même plan d'existence que vous. De plus, chaque fois que la créature marquée vous inflige des dégâts ou inflige des dégâts à une créature que vous pouvez voir à moins de 1,5 mètre de vous, la créature marquée subit des dégâts psychiques égaux à votre modificateur d'Hémocraft (minimum de 1)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Votre marque dure jusqu'à ce que vous la dissipiez ou que vous utilisiez cette caractéristique pour appliquer une marque à une autre créature. Votre marque peut être dissipée avec <u>dissipation de la magie</u>, et est traitée comme un sort avec un niveau égal à la moitié de votre niveau de chasseur de sang (maximum niveau 9)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Une fois que vous avez utilisé cette caractéristique, vous ne pouvez pas l'utiliser à nouveau avant d'avoir terminé un repos court ou long."
+        }
+      ]
+    },
+    {
+      "id": "psychometrie-sinistre",
+      "ordre": 9,
+      "code": 6,
+      "titre": "Psychométrie Sinistre",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 6, vous pouvez utiliser votre action pour créer une potion de sang. Quand une créature la boit, elle regagne des points de vie égaux à votre niveau + votre modificateur de Constitution."
+        }
+      ]
+    },
+    {
+      "id": "armure-de-sang",
+      "ordre": 10,
+      "code": 7,
+      "titre": "Armure de sang",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous atteignez le Niveau 9, vous acquérez un talent surnaturel pour discerner les secrets entourant les artefacts mystérieux ou les lieux touchés par le mal."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Chaque fois que vous effectuez un test d'Intelligence (Histoire) pour vous souvenir d'informations sur l'histoire sinistre ou tragique d'un objet que vous touchez ou du lieu où vous vous trouvez, vous avez l'avantage sur le test."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "*À la discrétion du MJ, un jet suffisamment élevé peut amener votre personnage à vivre de brèves visions du passé liées à l'objet ou au lieu.*"
+        }
+      ]
+    },
+    {
+      "id": "augmentation-sombre",
+      "ordre": 11,
+      "code": 8,
+      "titre": "Augmentation Sombre",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du Niveau 10, la magie de l'hémocraft imprègne votre corps pour renforcer de manière permanente votre résilience. Votre vitesse augmente de 1,5 mètre, et vous bénéficiez d'un bonus aux jets de sauvegarde en Force, Dextérité et Constitution égal à votre modificateur d'Hémocraft (minimum de +1)."
+        }
+      ]
+    },
+    {
+      "id": "marque-de-liaison",
+      "ordre": 12,
+      "code": 9,
+      "titre": "Marque de Liaison",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du Niveau 13, les dégâts psychiques infligés par votre Marque de Châtiment augmentent pour atteindre deux fois votre modificateur d'Hémocraft (minimum de 2)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "De plus, une créature marquée ne peut pas effectuer l'action Foncer, et si elle tente de se téléporter ou de quitter son plan actuel par n'importe quel moyen, elle subit 4d6 dégâts psychiques et doit réussir un jet de sauvegarde de Sagesse. En cas d'échec, la tentative de téléportation ou de quitter le plan échoue."
+        }
+      ]
+    },
+    {
+      "id": "ame-endurcie",
+      "ordre": 13,
+      "code": 10,
+      "titre": "Âme Endurcie",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous atteignez le Niveau 14, vous bénéficiez de l'avantage sur les jets de sauvegarde contre les effets de charme et de peur."
+        }
+      ]
+    },
+    {
+      "id": "maitrise-sanguine",
+      "ordre": 14,
+      "code": 11,
+      "titre": "Maîtrise Sanguine",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "En atteignant le Niveau 20, votre maîtrise de la magie du sang atteint son apogée, réduisant votre sacrifice et renforçant votre expertise. Une fois par tour, chaque fois qu'une caractéristique de chasseur de sang nécessite que vous lanciez un dé d'hémocraft, vous pouvez relancer le dé et utiliser l'un ou l'autre des résultats."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "De plus, chaque fois que vous obtenez un coup critique avec une arme pour laquelle vous avez un rite pourpre actif, vous regagnez une utilisation de votre capacité Malédiction de Sang que vous aviez utilisée."
+        }
+      ]
+    }
+  ]
+}

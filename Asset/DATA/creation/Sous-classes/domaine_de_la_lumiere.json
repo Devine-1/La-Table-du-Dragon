@@ -1,0 +1,140 @@
+{
+  "id": "domaine_de_la_lumiere",
+  "nom": "Domaine de la lumière",
+  "classe": null,
+  "niveaux": [
+    1,
+    2,
+    6,
+    8,
+    17
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les dieux de la lumière (y compris Helm, Lathandre, Pholtus, Branchala, la Flamme d'argent, Bélénus, Apollo et Ré-Horakhty) promeuvent les idéaux de renaissance et de renouveau, de vérité, de vigilance et de beauté, souvent en utilisant le symbole du soleil. Certains de ces dieux sont dépeints comme le soleil lui-même ou comme le conducteur du char qui guide le soleil à travers le ciel."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "D'autres sont d'inlassables sentinelles dont les yeux percent chaque ombre et voient à travers toutes les tromperies. Certains sont des divinités de la beauté et des artistes, qui enseignent que l'art est un véhicule ou l'amélioration de l'âme. Les clercs d'un dieu de la lumière sont des âmes éclairées infusés par l'éclat et la puissance de la vision perspicace de leurs dieux, et chargés de chasser les mensonges et de brûler les ténèbres."
+    }
+  ],
+  "traits": [
+    {
+      "id": "sorts-de-domaine",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 1,
+      "titre": "Sorts de domaine",
+      "contenu": [
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "Sort"
+          ],
+          "lignes": [
+            [
+              "1",
+              "lueurs féeriques, mains brûlantes"
+            ],
+            [
+              "3",
+              "rayon ardent, sphère de feu"
+            ],
+            [
+              "5",
+              "boule de feu, lumière du jour"
+            ],
+            [
+              "7",
+              "gardien de la foi, mur de feu"
+            ],
+            [
+              "9",
+              "colonne de flamme, scrutation"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sort-mineur-supplementaire",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 1,
+      "titre": "Sort mineur supplémentaire",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous choisissez ce domaine au niveau 1, vous gagnez le sort mineur lumière si vous ne le connaissez pas déjà. Ce sort mineur ne compte pas dans le nombre de sorts mineurs de clerc que vous connaissez."
+        }
+      ]
+    },
+    {
+      "id": "illumination-protectrice",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 1,
+      "titre": "Illumination protectrice",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 1, vous pouvez interposer une lumière divine entre vous et un ennemi qui attaque. Lorsque vous êtes attaqué par une créature située à 9 mètres ou moins de vous et que vous pouvez voir, vous pouvez utiliser votre réaction pour imposer un désavantage à son jet d'attaque, en faisant éclater une lumière avant qu'il touche ou rate. Un attaquant qui ne peut pas être aveuglé est immunisé face à cette capacité. Vous pouvez utiliser cette capacité un nombre de fois égal à votre modificateur de Sagesse (minimum une fois). Vous en retrouver toutes les utilisations dépensées lorsque vous terminez un repos long."
+        }
+      ]
+    },
+    {
+      "id": "conduit-divin-radiance-de-l-aube",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 2,
+      "titre": "Conduit divin : radiance de l'aube",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 2, vous pouvez utiliser votre Conduit divin pour exploiter la lumière du soleil, bannissant les ténèbres et infligeant des dégâts radiants à vos ennemis. Par une action, vous présentez votre symbole sacré et toutes les ténèbres magiques dans un rayon de 9 mètres autour de vous sont dissipées. En outre, chaque créature hostile dans un rayon de 9 mètres autour de vous doit réaliser un jet de sauvegarde de Constitution. Une créature prend 2d10 + votre niveau de clerc dégâts radiants en cas d'échec, ou la moitié de ces dégâts en cas de réussite. Une créature qui dispose d'une couverture totale vis à vis de vous n'est pas affectée."
+        }
+      ]
+    },
+    {
+      "id": "illumination-amelioree",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 6,
+      "titre": "Illumination améliorée",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 6, vous pouvez également utiliser votre capacité de Illumination protectrice quand une créature que vous pouvez voir et située à 9 mètres ou moins de vous attaque une créature autre que vous-même."
+        }
+      ]
+    },
+    {
+      "id": "incantation-puissante",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 8,
+      "titre": "Incantation puissante",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 8, vous ajoutez votre modificateur de Sagesse aux dégâts que vous infligez avec n'importe quel sort mineur de clerc."
+        }
+      ]
+    },
+    {
+      "id": "halo-de-lumiere",
+      "ordre": 7,
+      "code": 7,
+      "niveau": 17,
+      "titre": "Halo de lumière",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 17, vous pouvez utiliser votre action pour activer une aura de lumière du soleil qui dure pendant 1 minute, ou jusqu'à ce que vous la rejetiez à l'aide d'une autre action. Vous émettez une lumière vive dans un rayon de 18 mètres, et une lumière faible sur 9 mètres supplémentaires. Vos ennemis dans la zone de lumière vive ont un désavantage aux jets de sauvegarde contre tout sort qui inflige des dégâts de feu ou des dégâts radiants."
+        }
+      ]
+    }
+  ]
+}

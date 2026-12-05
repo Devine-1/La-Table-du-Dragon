@@ -1,0 +1,117 @@
+{
+ "_aide": "Ressources de classe créées automatiquement dans « Ressources et compteurs » (clé = id de la classe). La première ressource de chaque classe occupe la ligne « ressource de classe », les suivantes deviennent des compteurs automatiques. 'rec' : repos qui remet le compteur à zéro (long, court, aucun). 'max' : {carac, plus, min} = modificateur de la caractéristique (+plus, au moins min) ; {paliers: [[niveau, valeur], …]} = valeur à partir du niveau (null = illimité) ; {niveau: true, depuis: N} = niveau du personnage à partir du niveau N, sinon 0 ; {par_niveau: N} = N × niveau. 'pas' : pas des gros boutons +/− (réserve de points). Les dons peuvent ajouter des compteurs (clé effets.compteurs dans dons_dnd.json) ; un compteur de même id s'additionne à celui de la classe.",
+ "classes": {
+  "barbare": [
+   {
+    "id": "rage",
+    "nom": "Rage",
+    "rec": "long",
+    "max": {
+     "paliers": [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       6,
+       4
+      ],
+      [
+       12,
+       5
+      ],
+      [
+       17,
+       6
+      ],
+      [
+       20,
+       null
+      ]
+     ]
+    }
+   }
+  ],
+  "barde": [
+   {
+    "id": "inspiration_bardique",
+    "nom": "Inspiration bardique",
+    "rec": "long",
+    "max": {
+     "carac": "cha",
+     "min": 1
+    }
+   }
+  ],
+  "clerc": [
+   {
+    "id": "conduit_divin",
+    "nom": "Conduit divin",
+    "rec": "court",
+    "max": {
+     "paliers": [
+      [
+       2,
+       1
+      ],
+      [
+       6,
+       2
+      ],
+      [
+       18,
+       3
+      ]
+     ]
+    }
+   }
+  ],
+  "ensorceleur": [
+   {
+    "id": "pts_sorcellerie",
+    "nom": "Points de sorcellerie",
+    "rec": "long",
+    "max": {
+     "niveau": true,
+     "depuis": 2
+    }
+   }
+  ],
+  "moine": [
+   {
+    "id": "ki",
+    "nom": "Ki",
+    "rec": "long",
+    "max": {
+     "niveau": true,
+     "depuis": 2
+    }
+   }
+  ],
+  "paladin": [
+   {
+    "id": "imposition_des_mains",
+    "nom": "Imposition des mains",
+    "rec": "long",
+    "pas": 5,
+    "max": {
+     "par_niveau": 5
+    }
+   },
+   {
+    "id": "sens_divin",
+    "nom": "Sens divin",
+    "rec": "long",
+    "max": {
+     "carac": "cha",
+     "plus": 1,
+     "min": 1
+    }
+   }
+  ]
+ }
+}

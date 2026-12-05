@@ -1,0 +1,83 @@
+{
+  "id": "college_des_esprits",
+  "nom": "Collège des esprits",
+  "classe": null,
+  "niveaux": [
+    3,
+    6,
+    14
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les histoires du passé sont puissantes ; elles racontent des leçons d'histoire, de philosophie et de magie. Les bardes du collège des esprits recherchent des récits à propos de ce qui se trouve au-delà du plan matériel. À l'aide de jeux ou d'accessoires, ils réussissent à entendre ces histoires, mais ils n'ont aucun contrôle sur ce qu'ils y apprennent."
+    }
+  ],
+  "traits": [
+    {
+      "id": "murmures-conseillants",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Murmures conseillants",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez communiquer avec des esprits qui vous guident, vous et les autres. Vous apprenez le sort mineur assistance, qui ne compte pas dans la liste des sorts appris par le barde. La portée de cette capacité est de 18 mètres."
+        }
+      ]
+    },
+    {
+      "id": "focaliseur-spirituel",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Focaliseur spirituel",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre méthode pour contacter des esprits peut employer des outils spéciaux. Vous pouvez utiliser les objets suivants en tant que focaliseur d'incantation pour vos sorts de barde : une bougie, une boule de cristal, un jeu de ouija, un jeu de tarot ou un crâne. Au niveau 6, lorsque vous lancez un sort de barde qui cause des dégâts ou redonne des points de vie grâce à votre focaliseur spirituel, lancez un d6 et ajoutez le résultat à un dé du sort."
+        }
+      ]
+    },
+    {
+      "id": "contes-de-l-au-dela",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 3,
+      "titre": "Contes de l'Au-delà",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez communiquer avec des esprits pour entendre leurs histoires. Tant que vous tenez votre focaliseur spirituel, vous pouvez par une action bonus dépenser une utilisation de votre Inspiration bardique pour lancer un dé sur la table ci-dessous et déterminer quelle histoire vous sera racontée. Vous mémorisez ce récit jusqu'à ce que son effet soit transmis ou que vous complétiez un repos court ou long. Vous pouvez utiliser une action pour désigner une créature que vous pouvez voir dans un rayon de 9 mètres autour de vous (vous y compris) comme bénéficiaire de l'effet du récit. Une fois l'effet transmis, il ne peut être transmis de nouveau avant qu'un jet de dé ne le désigne de nouveau. Vous ne pouvez mémoriser qu'une seule histoire à la fois, et tout nouveau lancer sur la table ci-dessous met immédiatement fin à l'effet d'un récit antérieur. Si une histoire demande un jet de sauvegarde, le DD est égal au DD de sauvegarde de vos sorts."
+        }
+      ]
+    },
+    {
+      "id": "seance-de-spiritisme",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 6,
+      "titre": "Séance de spiritisme",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez canaliser le pouvoir des esprits pour obtenir des prémonitions magiques. Vous pouvez mener un rituel d'une heure afin de canaliser le pouvoir des esprits (ce qui peut être fait lors d'un repos court ou long) en utilisant votre focus spirituel. Un nombre de créatures égal à votre bonus de maîtrise (y compris vous-même) peut participer au rituel. À la fin du rituel, vous apprenez temporairement un sort de votre choix de la liste de n'importe quelle classe. Ce sort doit être d'un niveau égal ou inférieur au nombre des créatures assistant au rituel, doit être d'un niveau que vous pouvez lancer et doit être de l'école de divination ou de nécromancie. Le sort choisi est considéré comme un sort de barde mais ne compte pas dans le nombre de sorts totaux connus du barde. Une fois le rituel terminé, vous ne pouvez plus utiliser cette capacité de nouveau avant de commencer un repos long, et vous connaissez le sort choisi jusqu'au début de votre prochain repos long."
+        }
+      ]
+    },
+    {
+      "id": "connexion-mystique",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 14,
+      "titre": "Connexion mystique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre connexion au monde des esprits est maintenant semi-permanente. Chaque fois que vous utilisez la capacité Récits de l'Au-delà, vous pouvez lancer un d6 et utiliser le résultat au lieu de dépenser un dé d'Inspiration bardique. Vous utilisez par contre toujours votre dé d'Inspiration bardique pour déterminer l'effet du récit, sans le dépenser."
+        }
+      ]
+    }
+  ]
+}

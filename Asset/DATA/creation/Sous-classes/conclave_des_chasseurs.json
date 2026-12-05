@@ -1,0 +1,128 @@
+{
+  "id": "conclave_des_chasseurs",
+  "nom": "Conclave des chasseurs",
+  "classe": null,
+  "niveaux": [
+    3,
+    7,
+    11,
+    15
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Certains rôdeurs cherchent à maîtriser les armes afin de mieux protéger la civilisation des terreurs des étendues sauvages. Les membres du conclave des chasseurs apprennent des techniques de combat spécialisés pour lutter contre les menaces les plus graves, des ogres déchaînés et des hordes d'orcs aux imposants géants et autres dragons terrifiants."
+    }
+  ],
+  "traits": [
+    {
+      "id": "proie-du-chasseur",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Proie du chasseur",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 3, vous gagnez l'une des capacités suivantes de votre choix."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Tueur de colosses. Votre ténacité peut user les ennemis les plus puissants. Quand vous touchez une créature lors d'une attaque avec une arme, la créature prend 1d8 dégâts supplémentaires si elle est sous son maximum de points de vie. Vous ne pouvez infliger ces dégâts supplémentaires qu'une fois par tour."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Tueur de géants. Quand une créature, de taille G ou supérieure et située à 1,50 mètre ou moins de vous, vous touche ou vous manque lors d'une attaque, vous pouvez utiliser votre réaction pour attaquer cette créature immédiatement après son attaque, à condition que vous puissiez voir la créature."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Briseur de horde. Une fois à chacun de vos tours, lorsque vous faites une attaque avec une arme, vous pouvez faire une autre attaque avec la même arme contre une créature différente qui se situe à 1,50 mètre ou moins de la cible initiale et à portée de votre arme."
+        }
+      ]
+    },
+    {
+      "id": "attaque-supplementaire",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 7,
+      "titre": "Attaque supplémentaire",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 5, vous pouvez attaquer deux fois, au lieu d'une seule, chaque fois que vous réalisez l'action Attaquer durant votre tour."
+        }
+      ]
+    },
+    {
+      "id": "tactiques-defensives",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 7,
+      "titre": "Tactiques défensives",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 7, vous gagnez l'une des capacités suivantes de votre choix."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Échapper à la horde. Les attaques d'opportunité effectuées contre vous ont un désavantage."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Défense contre les attaques multiples. Quand une créature vous touche lors d'une attaque, vous gagnez un bonus de +4 à la CA contre toutes les attaques ultérieures effectuées par cette créature pour le reste du tour."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Moral d'acier. Vous avez un avantage aux jets de sauvegarde pour ne pas être effrayé."
+        }
+      ]
+    },
+    {
+      "id": "attaques-multiples",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 11,
+      "titre": "Attaques multiples",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 11, vous gagnez l'une des capacités suivantes de votre choix."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Salve. Vous pouvez utiliser votre action pour faire une attaque à distance contre n'importe quel nombre de créatures situées à 3 mètres ou moins d'un point que vous pouvez voir et à portée de votre arme. Vous devez avoir assez de munitions pour chaque cible, logiquement, et devez faire un jet d'attaque distinct pour chaque cible."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Attaque tourbillonnante. Vous pouvez utiliser votre action pour réaliser une attaque au corps à corps contre toutes les créatures à 1,50 mètre ou moins de vous, avec un jet d'attaque distinct pour chaque cible."
+        }
+      ]
+    },
+    {
+      "id": "defense-du-chasseur-superieure",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 15,
+      "titre": "Défense du chasseur supérieure",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 15, vous gagnez l'une des capacités suivantes de votre choix."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Esquive totale. Lorsque vous êtes soumis à un effet qui vous permet de faire un jet de sauvegarde de Dextérité pour ne prendre que la moitié des dégâts, comme pour le souffle ardent d'un dragon rouge ou un sort de foudre, vous ne prenez à la place aucun dégât si vous réussissez le jet, et seulement la moitié des dégâts si vous échouez."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Retour de bâton. Quand une créature hostile vous manque lors d'une attaque au corps à corps, vous pouvez utiliser votre réaction pour forcer cette créature à répéter la même attaque contre une autre créature (autre qu'elle-même) de votre choix."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Esquive instinctive. Quand un attaquant que vous pouvez voir vous touche lors d'une attaque, vous pouvez utiliser votre réaction pour réduire de moitié les dégâts de l'attaque contre vous."
+        }
+      ]
+    }
+  ]
+}

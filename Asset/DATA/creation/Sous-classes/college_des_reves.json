@@ -1,0 +1,112 @@
+{
+  "id": "college_des_reves",
+  "nom": "Collège des rêves",
+  "classe": null,
+  "niveaux": [
+    3,
+    6,
+    14
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Tous les bardes sont des rêveurs, à des degrés divers. Ne sont-ils pas tous plus ou moins artistes ? Mais de même que certains sont devenus des spécialistes de la musique ou des arts du cirque, d'autres se sont spécialisés dans les rêves, peut-être l'art le plus subtil et le plus étrange que peut apprendre à maîtriser un conteur."
+    }
+  ],
+  "traits": [
+    {
+      "id": "message",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Message",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 3, vous apprenez le tour de magie message. Si vous l'avez déjà choisi, vous multipliez sa portée par 10 (360 mètres). Vous devez fermer les yeux lorsque vous lancez ce sort"
+        }
+      ]
+    },
+    {
+      "id": "reves-reposants",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Rêves reposants",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 3, vous pouvez utiliser une version onirique de votre capacité chant reposant. Vous influencez les rêves des dormeurs dans un rayon de 18 mètres autour de vous (vous devez vous-même dormir),et les bénéficiaires qui dépensent un ou plusieurs dés de vie durant ce repos gagnent 2d6 PV supplémentaires. Plus votre niveau de barde est élevé, plus le nombre de PV récupérés augmente : 2d8 au niveau 9, 2d10 au niveau 13 et 2d12 au niveau 28"
+        }
+      ],
+      "versions_par_niveau": [
+        {
+          "niveau": 3,
+          "contenu": [
+            {
+              "type": "paragraphe",
+              "texte": "Au niveau 3, vous pouvez utiliser une version onirique de votre capacité chant reposant. Vous influencez les rêves des dormeurs dans un rayon de 18 mètres autour de vous (vous devez vous-même dormir),et les bénéficiaires qui dépensent un ou plusieurs dés de vie durant ce repos gagnent 2d6 PV supplémentaires. Plus votre niveau de barde est élevé, plus le nombre de PV récupérés augmente : 2d8 au niveau 9, 2d10 au niveau 13 et 2d12 au niveau 17"
+            }
+          ]
+        },
+        {
+          "niveau": 6,
+          "contenu": [
+            {
+              "type": "paragraphe",
+              "texte": "Au niveau 3, vous pouvez utiliser une version onirique de votre capacité chant reposant. Vous influencez les rêves des dormeurs dans un rayon de 18 mètres autour de vous (vous devez vous-même dormir),et les bénéficiaires qui dépensent un ou plusieurs dés de vie durant ce repos gagnent 2d6 PV supplémentaires. Plus votre niveau de barde est élevé, plus le nombre de PV récupérés augmente : 2d8 au niveau 9, 2d10 au niveau 13 et 2d12 au niveau 20"
+            }
+          ]
+        },
+        {
+          "niveau": 14,
+          "contenu": [
+            {
+              "type": "paragraphe",
+              "texte": "Au niveau 3, vous pouvez utiliser une version onirique de votre capacité chant reposant. Vous influencez les rêves des dormeurs dans un rayon de 18 mètres autour de vous (vous devez vous-même dormir),et les bénéficiaires qui dépensent un ou plusieurs dés de vie durant ce repos gagnent 2d6 PV supplémentaires. Plus votre niveau de barde est élevé, plus le nombre de PV récupérés augmente : 2d8 au niveau 9, 2d10 au niveau 13 et 2d12 au niveau 28"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reves-premonitoires",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 6,
+      "titre": "Rêves prémonitoires",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 6, une fois par repos long et alors que vous dormez, vous pouvez utiliser un sort au choix parmi clairvoyance, envoi de message ou localiser une créature. Vous pouvez utiliser ces sorts même si vous ne les connaissez pas et sans dépenser d'emplacement de sort."
+        }
+      ]
+    },
+    {
+      "id": "repos-recuperateur",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 6,
+      "titre": "Repos récupérateur",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Également au niveau 6, lorsqu'une créature bénéficie de votre aptitude rêves reposants et dépense au moins un dé de vie, elle récupère aussi un niveau d'épuisement. Vous devez toutefois dépenser une utilisation de votre inspiration bardique pour chaque créature qui bénéficie de cet effet. Ces inspirations bardiques seront déduites de votre total habituel à votre réveil."
+        }
+      ]
+    },
+    {
+      "id": "reves-destructeurs",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 14,
+      "titre": "Rêves destructeurs",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 14, lorsque vous dormez, une fois par repos long, vous pouvez utiliser le sort rêve ou le sort modification de mémoire. Si vous utilisez modification de mémoire, vous pouvez affecter une cible qui n'est pas en vue, mais située à une portée maximale de 36 mètres. Si vous possédez une composante biologique de votre cible (une mèche de cheveux, un ongle, une goutte de sang), la portée maximale passe à 3 km. Vous pouvez utiliser ces sorts même si vous ne les connaissez pas et sans dépenser d'emplacement de sort"
+        }
+      ]
+    }
+  ]
+}

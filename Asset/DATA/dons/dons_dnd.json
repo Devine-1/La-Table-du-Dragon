@@ -1,0 +1,1039 @@
+[
+ {
+  "id": "acrobate",
+  "nom": "Acrobate",
+  "condition": null,
+  "description": "Vous avez passé de longues heures à pratiquer des exercices de haute voltige, d'escalade et de culbute afin d'améliorer vos performances acrobatiques. Lorsque vous ne portez pas d'armure plus lourde qu'une armure légère, vous obtenez les atouts suivants:\n- Vous pouvez utiliser votre valeur et votre modificateur de Dextérité plutôt que ceux de Force pour déterminer la distance franchie lorsque vous effectuez un saut ou pour les tests d'escalade.\n- Lorsque vous utilisez l'action se précipiter, vous ne divisez plus votre vitesse par deux si vous êtes en terrain difficile ou si vous utilisez l'escalade pour vous dé­placer.\n- Vous pouvez utiliser votre réaction pour annuler une attaque d'opportunité dirigée contre vous.\n- Vous pouvez utiliser votre réaction pour vous relever lorsque vous êtes à terre.",
+  "resume": null,
+  "effets": null
+ },
+ {
+  "id": "adepte_de_metamagie",
+  "nom": "Adepte de métamagie",
+  "condition": "Capacité Incantation ou Magie de pacte",
+  "description": "Vous avez appris à exercer votre volonté sur vos sorts pour altérer leur fonctionnement:\n- Vous apprenez deux options de Métamagie de votre choix, issues de la classe d'ensorceleur. Vous ne pouvez appliquer qu'une option de Métamagie à l'incantation d'un sort, saufsi l'option précise le contraire. Chaque fois que vous atteignez un niveau qui vous octroie l'aptitude Amélioration de caractéristique, vous pouvez remplacer l'une de ces options de Métamagie par une autre issue de la classe d'ensorceleur.\n- Vous recevez 2 points de sorcellerie pour la Métamagie (ils s'ajoutent à d'éventuels autres points de sorcellerie issus d'une autre source, mais ne peuvent servir qu'à la Métamagie). Vous récupérez tous les points de sorcellerie dépensés en terminant un repos long.",
+  "resume": "Vous apprenez deux options de métamagie et gagnez 2 points de sorcellerie.",
+  "effets": {
+   "compteurs": [
+    {
+     "id": "pts_sorcellerie",
+     "nom": "Points de sorcellerie",
+     "max": 2,
+     "rec": "long"
+    }
+   ]
+  }
+ },
+ {
+  "id": "adepte_des_robes_blanches",
+  "nom": "Adepte des Robes blanches",
+  "condition": "Niveau 4, don Initié de Haute sorcellerie (Solinari)",
+  "description": "Vous avez choisi la lune Solinari pour influencer votre magie, et votre serment d'utiliser la magie pour rendre le monde meilleur a été reconnu par l'ordre des Robes blanches, vous accordant les avantages suivants :\n- Magie protectrice. Vous apprenez un sort de niveau 2 de votre choix. Ce sort doit appartenir à l'école de magie d'abjuration ou de divination. Vous pouvez le lancer sans utiliser d'emplacement de sort et vous devez terminer un repos long avant de pouvoir le lancer à nouveau de cette manière. Vous pouvez également lancer ce sort en utilisant des emplacements de sorts dont vous disposez du niveau approprié. La capacité d'incantation du sort est celle choisie lorsque vous avez obtenu le don Initié de Haute sorcellerie.\n- Protection. Lorsque vous, ou une créature que vous pouvez voir dans un rayon de 9 mètres autour de vous, subissez des dégâts, vous pouvez utiliser votre réaction pour dépenser un emplacement de sort et tisser une magie protectrice autour de la cible. Lancez un nombre de d6 égal au niveau de l'emplacement de sort dépensé et réduisez les dégâts subis par la cible du total obtenu par ces dés + le modificateur de votre caractéristique d'incantation.",
+  "resume": "Vous apprenez un sort d'abjuration ou de divination de niveau 2 et dépensez un emplacement de sort pour réduire les dégâts.",
+  "effets": null
+ },
+ {
+  "id": "adepte_des_robes_noires",
+  "nom": "Adepte des Robes noires",
+  "condition": "Niveau 4, don Initié de Haute sorcellerie (Nuitari)",
+  "description": "Vous avez choisi la lune Nuitari pour influencer votre magie, et votre ambition et votre loyauté envers l'ordre des Robes noires ont été reconnues, vous accordant les avantages suivants :\n- Magie ambitieuse. Vous apprenez un sort de niveau 2 de votre choix. Ce sort doit appartenir à l'école de magie d'enchantement ou de nécromancie. Vous pouvez le lancer sans utiliser d'emplacement de sort et vous devez terminer un repos long avant de pouvoir le lancer à nouveau de cette manière. Vous pouvez également lancer ce sort en utilisant des emplacements de sorts dont vous disposez du niveau approprié. La capacité d'incantation du sort est celle choisie lorsque vous avez obtenu le don Initié de Haute sorcellerie.\n- Canalisation de vie. Vous pouvez canaliser votre force vitale dans le pouvoir de votre magie. Lorsqu'une créature que vous pouvez voir dans un rayon de 18 mètres autour de vous échoue à un jet de sauvegarde contre un sort que vous avez lancé, vous pouvez dépenser un nombre de dés de vie égal au niveau du sort. Lancez les dés de vie dépensés et augmentez les dégâts subis par la créature qui a déclenchée cet effet d'un montant égal au total des dés lancés.",
+  "resume": "Vous apprenez un sort d'enchantement ou de nécromancie de niveau 2 et dépensez des DV pour augmenter les dégâts de vos sorts.",
+  "effets": null
+ },
+ {
+  "id": "adepte_des_robes_rouges",
+  "nom": "Adepte des Robes rouges",
+  "condition": "Niveau 4, don Initié de Haute sorcellerie (Lunitari)",
+  "description": "Vous avez choisi la lune Lunitari pour influencer votre magie, et votre dévouement au maintien de l'équilibre a été reconnu par l'ordre des Robes rouges, vous accordant les avantages suivants :\n- Magie perspicace. Vous apprenez un sort de niveau 2 de votre choix. Ce sort doit appartenir à l'école de magie d'illusion ou de transmutation. Vous pouvez le lancer sans utiliser d'emplacement de sort et vous devez terminer un repos long avant de pouvoir le lancer à nouveau de cette manière. Vous pouvez également lancer ce sort en utilisant des emplacements de sorts dont vous disposez du niveau approprié. La capacité d'incantation du sort est celle choisie lorsque vous avez obtenu le don Initié de Haute sorcellerie.\n- Équilibre magique. Lorsque vous effectuez un jet d'attaque, de caractéristique ou de sauvegarde et que vous obtenez 9 ou moins au d20, vous pouvez utiliser votre réaction pour équilibrer le destin et traiter le jet comme un 10. Vous pouvez utiliser cette réaction un nombre de fois égal à votre bonus de maîtrise et récupérez toutes les utilisations dépensées lorsque vous terminez un repos long.",
+  "resume": "Vous apprenez un sort d'illusion ou de transmutation de niveau 2 et traitez un jet d'attaque comme un 10 (BM/jour).",
+  "effets": null
+ },
+ {
+  "id": "adepte_elementaire",
+  "nom": "Adepte élémentaire",
+  "condition": "Capacité de lancer au moins un sort",
+  "description": "Quand vous gagnez ce don, choisissez l'un des types de dégâts suivants : acide, froid, feu, foudre ou tonnerre.\nLes sorts que vous lancez ignorent la résistance aux dégâts du type choisi. En outre, lorsque vous lancez les dés de dégâts pour un sort que vous avez lancé et qui inflige des dégâts de ce type, vous pouvez traiter tout 1 aux dés comme un 2.\nVous pouvez sélectionner ce don plusieurs fois. Chaque fois que vous faites cela, vous devez choisir un type de dégâts différent.",
+  "resume": "Vos sorts ignorent la résistance aux dégâts d'un type (acide, froid, feu, foudre ou tonnerre) et aux dégâts les 1 sont des 2.",
+  "effets": null
+ },
+ {
+  "id": "adepte_martial",
+  "nom": "Adepte martial",
+  "condition": null,
+  "description": "Vous avez une formation martiale qui vous permet d'effectuer des manœuvres de combat spéciales. Vous obtenez les avantages suivants :\n- Vous apprenez deux manœuvres de votre choix parmi celles disponibles pour l'archétype de guerrier du maître de bataille. Si une manœuvre que vous utilisez nécessite que la cible fasse un jet de sauvegarde pour résister aux effets de la manœuvre, le DD du jet de sauvegarde est égal à 8 + votre bonus de maîtrise + votre modificateur de Force ou de Dextérité (selon votre choix).\n- Vous gagnez un dé de supériorité, qui est un d6 (ce dé s'ajoute à tous autres dés de supériorité que vous pourriez avoir gagnés d'une autre source). Ce dé est utilisé pour alimenter vos manœuvres. Un dé de supériorité est dépensé lorsque vous l'utilisez. Vous regagnez vos dés de supériorité dépensés lorsque vous terminez un repos court ou long.",
+  "resume": "Vous apprenez deux manœuvres du maître de bataille et gagnez un dé de supériorité (d6).",
+  "effets": null
+ },
+ {
+  "id": "adepte_occulte",
+  "nom": "Adepte occulte",
+  "condition": "Capacité Incantation ou Magie de pacte",
+  "description": "À force d'étudier l'occulte, vous avez réveillé en vous un pouvoir ésotérique : vous apprenez une option de Manifestation occulte que vous choisissez parmi les propositions de la classe d'occultiste. Si l'invocation s'accompagne de prérequis, vous ne pouvez la choisir que si vous êtes un occultiste remplissant ces prérequis.\nChaque fois que vous gagnez un niveau, vous pouvez remplacer l'invocation par une autre de la classe d'occultiste.",
+  "resume": "Vous apprenez une manifestation occulte.",
+  "effets": null
+ },
+ {
+  "id": "adresse_du_geant_des_pierres",
+  "nom": "Adresse du géant des pierres",
+  "condition": "Niveau 4, don Frappe des géants (frappe de pierre)",
+  "description": "Vous avez manifesté les talents physiques emblématiques des géants de pierre, vous conférant les avantages suivants :\nAugmentation de caractéristique. Augmentez votre Force, votre Constitution ou votre Sagesse de 1, jusqu'à un maximum de 20.\nVision caverneuse. Vous obtenez la vision dans le noir d'une portée de 18 mètres. Si vous possédez déjà la vision dans le noir grâce à une autre source, sa portée est augmentée de 18 mètres.\nJet de pierre. Par une action bonus, vous pouvez prendre une pierre et effectuer une attaque magique avec elle. Il s'agit d'une attaque de sort à distance d'une portée de 18 mètres, utilisant la caractéristique augmentée par ce don comme caractéristique d'incantation. En cas de succès, la pierre inflige 1d10 dégâts de force, et la cible doit réussir un jet de sauvegarde de Force (DD = 8 + votre bonus de maîtrise + le modificateur de caractéristique d'incantation) ou être à terre. Vous pouvez utiliser cette action bonus un nombre de fois égal à votre bonus de maîtrise, et vous récupérez toutes vos utilisations après un repos long.",
+  "resume": "+1 en For., Con. ou Sag. ; vision dans le noir 18 m ; 1d10 dégâts de force + à terre (BM/jour).",
+  "effets": null
+ },
+ {
+  "id": "agent_d_ordre",
+  "nom": "Agent d'Ordre",
+  "condition": "Niveau 4, don Héritier des plans extérieurs (plan extérieur Loyal)",
+  "description": "Vous pouvez canaliser les forces cosmiques de l'ordre pour obtenir les avantages suivants :\nAugmentation de caractéristique. Augmentez une caractéristique de votre choix de 1, jusqu'à un maximum de 20.\nFrappe de stase. Une fois par tour, lorsque vous infligez des dégâts à une créature visible à 18 mètres ou moins, vous pouvez lui infliger 1d8 dégâts de force supplémentaires. La cible doit réussir un jet de sauvegarde de Sagesse (DD égal à 8 + votre bonus de maîtrise + le modificateur de la caractéristique d'incantation choisie pour le don Descendant des Plans Extérieurs) car des liens spectraux tentent de l'immobiliser. En cas de réussite, la cible s'échappe. En cas d'échec, elle est entravée jusqu'au début de votre prochain tour. Ces liens se manifestent sous forme de chaînes ou d'un autre symbole de stase. Vous pouvez utiliser cet avantage un nombre de fois égal à votre bonus de maîtrise, et vous récupérez toutes vos utilisations après un repos long.",
+  "resume": "+1 dans une caractéristique, 1d8 dégâts extra de force, et la cible est entravée si elle échoue à son JdS (BM/jour).",
+  "effets": null
+ },
+ {
+  "id": "agilite_des_courts_sur_pattes",
+  "nom": "Agilité des courts-sur-pattes",
+  "condition": "Nain ou race de taille P",
+  "description": "Vous êtes incroyablement agile pour quelqu'un de votre race. Vous gagnez les avantages suivant :\n- Votre valeur de Force ou de Dextérité augmente de 1, jusqu'à un maximum de 20.\n- Votre vitesse au sol augmente de 1,50 mètre.\n- Vous gagnez la maîtrise de la compétenceAcrobaties ou Athlétisme (à vous de choisir).\n- Vous êtes avantagé à tous les tests de Force (Athlétisme) ou Dextérité (Acrobaties) que vous faites pour échapper à une étreinte.",
+  "resume": "+1 en For. ou Dex., votre vitesse augmente de 1,50 m, et maîtrise et avantage pour s'échapper en Acrobaties ou Athlétisme.",
+  "effets": {
+   "vitesse": 1.5
+  }
+ },
+ {
+  "id": "amateur_d_armes_a_feu",
+  "nom": "Amateur d'armes à feu",
+  "condition": null,
+  "description": "Votre main est aussi vive que votre œil est acéré lorsque vous utilisez des armes à feu, ce qui vous octroie les bénéfices suivants :\n- Votre valeur de Dextérité augmente de 1, jusqu'à un maximum de 20.\n- Vous recevez la maîtrise des armes à feu (cf. « Armes à feu » dans le Dungeon Master's Guide).\n- La propriété chargement des armes à feu ne s'applique pas à vous.\n- Le fait de vous trouver dans un rayon de 1,50 m d'une créature hostile ne vous impose pas le désavantage aux jets d'attaque à distance.",
+  "resume": "+1 en Dex., maîtrise des armes à feu, ignore la propriété rechargement de ces armes et aucun désavantage à l'attaque au contact.",
+  "effets": null
+ },
+ {
+  "id": "ambidextre",
+  "nom": "Ambidextre",
+  "condition": null,
+  "description": "Lorsque vous faites l'acquisition de ce don, choisissez trois bénéfices différents parmi les cinq présentés ci-dessous. Ce choix est définitif.\n- Vous n'êtes plus obligé d'utiliser une arme légère dans chaque main pour combattre à deux armes.\n- Lorsqu'un adversaire rate une attaque au corps-à-corps contre vous, vous obtenez une attaque d'opportunité contre lui avec votre seconde arme. Vous ne pouvez plus utiliser cette aptitude contre le même adversaire avant d'avoir terminé un repos court.\n- Vous obtenez un bonus de +1 en CA lorsque vous combattez à deux armes de corps-à-corps et sans porter d'armure plus lourde qu'une armure légère.\n- Vous pouvez utiliser une arbalète légère de poing dans l'une ou l'autre de vos mains et faire une attaque à distance avec celle-ci au prix de votre action bonus.\n- Vous êtes capable de dégainer ou de mettre au fourreau deux armes simultanément.",
+  "resume": null,
+  "effets": null
+ },
+ {
+  "id": "ame_du_geant_des_tempetes",
+  "nom": "Âme du géant des tempêtes",
+  "condition": "Niveau 4, don Frappe des géants (frappe des tempêtes)",
+  "description": "Vous avez manifesté la magie de la tempête, emblématique des géants des orages, vous conférant les avantages suivants :\nAugmentation de caractéristique. Augmentez votre Force, votre Sagesse ou votre Charisme de 1, jusqu'à un maximum de 20.\nAura du Maelström. Par une action bonus, vous vous entourez d'une aura de vent magique et d'éclairs qui s'étend sur 3 mètres autour de vous, dans toutes les directions, à l'exception des couverts. L'aura persiste jusqu'au début de votre prochain tour ou jusqu'à ce que vous soyez incapable d'agir. Tant que l'aura est active, vous êtes résistant aux dégâts de foudre et de tonnerre. De plus, les jets d'attaque contre vous sont effectués avec désavantage, et lorsqu'une autre créature commence son tour dans l'aura, vous pouvez l'obliger à effectuer un jet de sauvegarde de Force (DD = 8 + votre bonus de maîtrise + le modificateur de la caractéristique augmentée par ce don). En cas d'échec, la vitesse de la créature est réduite de moitié jusqu'au début de son prochain tour. Vous pouvez utiliser cette action bonus un nombre de fois égal à votre bonus de maîtrise, et vous récupérez toutes vos utilisations après un repos long.",
+  "resume": "+1 en For., Con. ou Sag. ; résistance aux dégâts de foudre et de tonnerre ; désavantage contre vous ; 1/2 vitesse (BM/jour).",
+  "effets": null
+ },
+ {
+  "id": "arbaletrier",
+  "nom": "Arbalétrier",
+  "condition": null,
+  "description": "Au cours de longues années de pratique, vous avez appris à transformer votre arbalète en instrument de mort, même en combat rapproché.\n- Vous pouvez ignorer le désavantage lorsque vous attaquez avec une arbalète à moins de 1,50 mètre d'un adversaire.\n- Au premier round de combat, si votre arbalète est chargée et que vous n'êtes pas surpris, vous pouvez utiliser votre réaction pour tirer sur un adversaire avant votre propre tour, jusqu'à la portée normale.\n- Lorsque vous utilisez l'action attaquer avec une arbalète, si cette action vous permet habituellement de faire plusieurs attaques, vous lancez autant de fois les dés de dégât que vous avez d'attaques pour déterminer les dégâts de votre arbalète.\n- Vous pouvez utiliser une action bonus pour viser et obtenir l'avantage en attaque.",
+  "resume": null,
+  "effets": null
+ },
+ {
+  "id": "archer",
+  "nom": "Archer",
+  "condition": null,
+  "description": "Votre longue pratique du tir à l'arc vous procure les bénéfices suivants :\n- Vous doublez la portée normale de l'arme, mais pas sa portée maximum. (Associé à Tireur d'élite, vous quadruplez cette portée.)\n- Jusqu'à 20 mètres, lorsque vous réalisez une attaque à distance avec un arc, vous pouvez tirer simultanément deux flèches au lieu d'une seule en utilisant votre réaction. Vous devez déclarer que vous utilisez votre réaction avant de lancer le dé du jet d'attaque. Vous devez viser la même cible ou deux cibles distantes de moins de 3 mètres.\n- En cas de réussite du jet d'attaque contre la CA de la seconde cible, la seconde flèche inflige seulement le dé de dégâts normal, sans aucun modificateur (caractéristique, magie ou autre dé bonus).\n- Lorsque vous obtenez un coup critique sur un jet d'attaque à l'arc, votre flèche se fiche dans le corps de votre cible et lui impose un désavantage à tous ses jets au d20 tant qu'elle ne la retire pas. Il faut utiliser une action pour retirer la flèche et cela inflige 1d4 points de dégâts perforants.",
+  "resume": null,
+  "effets": null
+ },
+ {
+  "id": "archer_monte",
+  "nom": "Archer monté",
+  "condition": null,
+  "description": "Vous avez appris à tirer à l'arc depuis le dos d'une monture en mouvement et à utiliser ce mouvement à votre avantage. Si vous êtes sur votre monture (contrôlée) et que vous n'êtes pas neutralisé, vous disposez des bénéfices suivants :\n- Vous pouvez dépenser votre réaction pour obtenir un abri partiel contre une attaque à distance ou un sort en vous abritant derrière votre monture.\n- Vous pouvez faire une attaque à distance en utilisant une action bonus si vous utilisez une arme de lancer ou un arc.\n- Vous annulez le désavantage lié au fait d'effectuer une attaque à distance au corps-à-corps.",
+  "resume": null,
+  "effets": null
+ },
+ {
+  "id": "artificier_en_herbe",
+  "nom": "Artificier en herbe",
+  "condition": null,
+  "description": "On retrouve chez vous des signes de l'inventivité de l'artificier :\n- Vous apprenez un sort mineur de votre choix issu de la liste des sorts d'artificier et un sort du 1er niveau que vous choisissez dans cette même liste. L'Intelligence est la caractéristique d'incantation pour ces sorts.\n- Vous pouvez lancer le sort du 1er niveau de ce don sans dépenser d'emplacement de sort, sachant que vous devez chaque fois terminer un repos long pour pouvoir le relancer par ce biais. Vous pouvez également lancer ce même sort avec vos éventuels emplacements de sort.\n- Vous recevez la maîtrise d'un type d'outils d'artisan de votre choix et vous pouvez vous servir de ce type d'outils comme focaliseur d'incantation pour tout sort que vous lancez avec !'Intelligence comme caractéristique d'incantation.",
+  "resume": "Vous apprenez 1 sort mineur et 1 sort de niv 1 d'artificier (à lancer sans emplacement), maîtrise d'un type d'outils d'artisan.",
+  "effets": null
+ },
+ {
+  "id": "athlete",
+  "nom": "Athlète",
+  "condition": null,
+  "description": "Vous avez suivi une forte formation physique qui vous donne les avantages suivants :\n- Augmentez votre valeur de Force ou de Dextérité de 1, pour un maximum de 20.\n- Lorsque vous êtes à terre, vous relever prend seulement 1,50 mètre de votre mouvement.\n- Escalader ne vous coûte pas de mouvement supplémentaire.\n- Vous pouvez faire un saut en longueur ou en hauteur avec seulement 1,50 mètre d'élan, au lieu de 3 mètres.",
+  "resume": "+1 en For. ou Dex., vous vous relevez et escaladez rapidement, et pouvez sauter avec seulement 1,50 mètre d'élan.",
+  "effets": null
+ },
+ {
+  "id": "attaquant_sauvage",
+  "nom": "Attaquant sauvage",
+  "condition": null,
+  "description": "Une fois par tour quand vous lancez les dégâts d'une attaque au corps à corps avec une arme, vous pouvez relancer les dégâts de l'arme et choisir le meilleur des deux résultats.",
+  "resume": "Vous pouvez relancer les dégâts d'une attaque au corps à corps avec une arme une fois par tour.",
+  "effets": null
+ },
+ {
+  "id": "bagarreur",
+  "nom": "Bagarreur",
+  "condition": null,
+  "description": "Que vous soyez adepte d'un art martial ou du combat appris à la dure dans la rue, vous êtes un expert du combat à mains nues.\n\n- Vous augmentez votre Force de 1 sans dépasser 20.\n- Vous obtenez la maîtrise des armes improvisées.\n- Lorsque vous combattez à mains nues, vous infligez 1d4 dégâts contondants.\n- Lorsqu'une créature rate une attaque de corps-à-corps contre vous et que vos deux mains sont libres, vous pouvez utiliser votre réaction pour tenter de l'empoigner ou de la bousculer.",
+  "resume": null,
+  "effets": null
+ },
+ {
+  "id": "bagarreur_de_tavernes",
+  "nom": "Bagarreur de tavernes",
+  "condition": null,
+  "description": "Habitué à vous battre comme un chiffonnier en utilisant tout ce qui vous tombe sous la main, vous obtenez les avantages suivants :\n- Augmentez votre valeur de Force ou de Constitution de 1, jusqu'à un maximum de 20.\n- Vous maîtrisez les armes improvisées.\n- Votre attaque à mains nues utilise un d4 pour les dégâts.\n- Pendant votre tour, si vous touchez une cible avec une attaque à mains nues ou une arme improvisée, vous pouvez utiliser une action bonus pour essayer d'engager une lutte avec la cible.",
+  "resume": "+1 en For. ou Con., maîtrise des armes improvisées, d4 à mains nues et engager une lutte par une action bonus.",
+  "effets": null
+ },
+ {
+  "id": "botte_secrete",
+  "nom": "Botte secrète",
+  "condition": null,
+  "description": "Au cours de vos aventures ou de votre éducation martiale, vous avez appris d'un vieux maître ou d'un adversaire vaincu une botte secrète que vous seul connaissez. Cette botte secrète est propre à un type d'arme en particulier que vous maîtrisez (épée longue, hache d'arme, etc.). La botte secrète vous confère l'avantage sur votre attaque et, en cas de succès de celle-ci, votre adversaire subit un effet de votre choix parmi les trois suivants :\n- Vous empoignez l'adversaire.\n- Vous bousculez l'adversaire.\n- Vous ajoutez aux dégâts 1d6 par point de votre bonus de maîtrise. Si votre adversaire réussit un jet de sauvegarde d'Intelligence (DD = 8 + votre bonus de maîtrise + votre modificateur de Dextérité), il divise par deux ces dégâts supplémentaires.\nAprès avoir utilisé votre botte secrète, que l'attaque soit un succès ou un échec, vous devez attendre au moins 5 minutes avant de pouvoir à nouveau en faire usage. Vous pouvez choisir un effet différent à chaque fois que vous utilisez cette aptitude.",
+  "resume": null,
+  "effets": null
+ },
+ {
+  "id": "braises_du_geant_du_feu",
+  "nom": "Braises du géant du feu",
+  "condition": "Niveau 4, don Frappe des géants (frappe du feu)",
+  "description": "Vous avez manifesté le combat enflammé emblématique des géants de feu, vous conférant les avantages suivants :\nAugmentation de caractéristique. Augmentez votre Force, votre Constitution ou votre Sagesse de 1, jusqu'à un maximum de 20.\nNé des flammes. Vous êtes résistant aux dégâts de feu.\nEmbrasement dévastateur. Lorsque vous utilisez l'action Attaquer pendant votre tour, vous pouvez remplacer une attaque par une explosion de flammes magique. Chaque créature de votre choix dans une sphère de 4,5 mètres de rayon centrée sur vous doit effectuer un jet de sauvegarde de Dextérité (DD = 8 + votre bonus de maîtrise + le modificateur de la caractéristique augmentée par ce don). En cas d'échec, la créature subit des dégâts de feu égaux à 1d8 + votre bonus de maîtrise et est aveuglée jusqu'au début de votre prochain tour. En cas de réussite, la créature ne subit que la moitié des dégâts. Vous pouvez utiliser votre Ignition Incandescente un nombre de fois égal à votre bonus de maîtrise (mais pas plus d'une fois par tour), et vous récupérez toutes les utilisations dépensées lorsque vous terminez un repos long.",
+  "resume": "+1 en For., Con. ou Sag. ; résistance aux dégâts de feu ; 1d8+BM dégâts de feu + aveuglé (rayon de 4 m ; BM/jour).",
+  "effets": null
+ },
+ {
+  "id": "broyeur",
+  "nom": "Broyeur",
+  "condition": null,
+  "description": "Vous êtes formé dans l'art de broyer l'ennemi, ce qui vous octroie les bénéfices suivants:\n- Votre valeur de Force ou Constitution augmente de 1, jusqu'à un maximum de 20.\n- Une fois par tour, lorsque vous touchez une créature avec une attaque qui inflige des dégâts contondants, vous pouvez la déplacer de 1,50 m dans un espace\ninoccupé, à condition que la catégorie de taille de la cible ne soit pas supérieure de plus d'un cran à la vôtre.\n- Lorsque vous obtenez un coup critique qui inflige des dégâts contondants à une créature, les jets d'attaque contre cette cible sont avantagés jusqu'au début de votre tour suivant.",
+  "resume": "+1 en For. ou Con., mouvement extra de 1,50 m en cas d'attaque réussie et attaques avec avantage après un coup critique.",
+  "effets": null
+ },
+ {
+  "id": "cameleon",
+  "nom": "Caméléon",
+  "condition": null,
+  "description": "Vous avez une capacité innée à vous adapter à n'importe quelle situation et à vous faire passer pour compétent dans des domaines qui vous sont inconnus.\n- Vous augmentez votre valeur de Charisme de 1 sans dépasser 20.\n- Vous disposez d'un avantage sur tous vos tests de Charisme (Persuasion) et de Charisme (Supercherie) lorsqu'il s'agit de vous faire passer pour compétent dans un domaine qui n'est pas le vôtre.\n- Lorsque vous observez quelqu'un de compétent utiliser une compétence que vous ne possédez pas, vous pouvez tenter de l'imiter. Jusqu'à la fin du round suivant, vous obtenez un avantage à votre test sur cette compétence",
+  "resume": null,
+  "effets": null
+ },
+ {
+  "id": "cartomancien",
+  "nom": "Cartomancien",
+  "condition": "Niveau 4, Capacité de lancement de sorts",
+  "description": "Vous avez appris à canaliser votre magie à travers un jeu de cartes. Vous pouvez utiliser un jeu de cartes comme support pour vos sorts et vous bénéficiez des avantages suivants :\nTours de cartes. Vous apprenez le sort mineur de Prestidigitation et pouvez l'utiliser pour créer des illusions qui reproduisent les effets de la magie scénique. En utilisant Prestidigitation de cette manière, vous pouvez dissimuler les composantes verbales et gestuelles du sort sous forme de conversation ordinaire et de manipulation de cartes.\nAs caché. Après un repos long, vous pouvez choisir un sort de la liste de sorts de votre classe et l'imprégner sur une carte. Le sort choisi doit avoir un temps d'incantation d'une action et être d'un niveau pour lequel vous disposez d'emplacements de sorts. La carte reste imprégnée de ce sort pendant 8 heures. Tant qu'elle est imprégnée, vous pouvez utiliser une action bonus pour déployer la carte et lancer le sort qu'elle contient. La carte perd alors immédiatement sa magie.",
+  "resume": "Vous avez appris à canaliser votre magie à travers un jeu de cartes. Vous pouvez utiliser un jeu de cartes comme support pour vos sorts et vous bénéficiez des avantages suivants :\n\nTours de cartes. Vous apprenez le sort mineur de Prestidigitation et pouvez l'utiliser pour créer des illusions qui reproduisent les effets de la magie scénique. En utilisant Prestidigitation de cette manière, vous pouvez dissimuler les composantes verbales et gestuelles du sort sous forme de conversation ordinaire et de manipulation de cartes.\n\nAs caché. Après un repos long, vous pouvez choisir un sort de la liste de sorts de votre classe et l'imprégner sur une carte. Le sort choisi doit avoir un temps d'incantation d'une action et être d'un niveau pour lequel vous disposez d'emplacements de sorts. La carte reste imprégnée de ce sort pendant 8 heures. Tant qu'elle est imprégnée, vous pouvez utiliser une action bonus pour déployer la carte et lancer le sort qu'elle contient. La carte perd alors immédiatement sa magie.",
+  "effets": null
+ },
+ {
+  "id": "cavalier",
+  "nom": "Cavalier",
+  "condition": null,
+  "description": "Vous n'avez besoin que de 1,50 mètre de mouvement pour monter en selle. Lorsque vous êtes sur votre monture et que vous n'êtes pas neutralisé, vous obtenez les bénéfices suivants :\n- Vous obtenez un avantage à tous vos tests pour rester en selle et, si vous êtes renversé à dos de monture, vous arrivez automatiquement debout sur vos pieds.\n- Toutes les attaques dirigées contre votre monture subissent un désavantage.\n- Lorsque votre monture subit une attaque, vous pouvez choisir de subir les dégâts à sa place.\n- Lorsqu'un sort de zone prend pour effet à la fois votre monture et vous, vous ne subissez qu'une seule fois les dégâts (vous utilisez votre propre jet de sauvegarde) et vous pouvez répartir les dégâts subis à votre guise entre vous et votre monture.",
+  "resume": null,
+  "effets": null
+ },
+ {
+  "id": "chance_abondante",
+  "nom": "Chance abondante",
+  "condition": "Halfelin",
+  "description": "Votre peuple a une chance extraordinaire, dont vous pou­vez faire mystiquement bénéficier vos compagnons quand vous les voyez faiblir. Vous ne savez pas exactement com­ment vous y arrivez. Il vous suffit de le souhaiter et cela se passe. C'est sûrement un signe que la chance vous sourit ! Lorsqu'un allié que vous pouvez voir et qui se trouve dans un rayon de 9 mètres fait un résultat de 1 au d20 d'unjet d'attaque, d'un test de caractéristique ou d'un jet de sauvegarde, vous pouvez utiliser votre réaction pour\nlui permettre de relancer le dé. Votre allié est alors obligé d'utiliser le résultat du nouveaujet de dé.Après avoir utilisé cette capacité, vousne pouvez pas utiliser votre don racial Chanceux avant la fin de votre prochain tour.",
+  "resume": "Vous pouvez faire relancer à un allié à 9 m ou moins de vous un 1 sur un d20.",
+  "effets": null
+ },
+ {
+  "id": "chanceux",
+  "nom": "Chanceux",
+  "condition": null,
+  "description": "Vous avez une chance inexplicable qui semble tomber juste au bon moment.\nVous avez 3 points de chance. Chaque fois que vous faites un jet d'attaque, de caractéristique ou de sauvegarde, vous pouvez dépenser un point de chance pour lancer un d20 supplémentaire. Vous pouvez choisir de dépenser un de vos points de chance après avoir lancé le dé mais avant que son effet soit déterminé. Vous choisissez quel d20 utiliser pour le jet d'attaque, de caractéristique ou de sauvegarde.\nVous pouvez également dépenser un point de chance quand un jet d'attaque est fait contre vous. Lancez un d20, et choisissez quel jet l'attaquant doit utiliser.\nSi plus d'une créature dépense un point de chance pour influencer le résultat d'un jet, les points s'annulent ; aucun dé supplémentaire n'est lancé.\nVous regagnez vos points de chance dépensés lorsque vous terminez un repos long.",
+  "resume": "Vous pouvez relancer un d20 ou faire relancer un jet d'attaque contre vous (3/repos long).",
+  "effets": {
+   "compteurs": [
+    {
+     "id": "chance",
+     "nom": "Chance",
+     "max": 3,
+     "rec": "long"
+    }
+   ]
+  }
+ },
+ {
+  "id": "chef_cuisinier",
+  "nom": "Chef cuisinier",
+  "condition": null,
+  "description": "Le temps passé à maîtriser les arts culinaires a payé, ce qui vous octroie les bénéfices suivants :\n- Votre valeur de Constitution ou Sagesse augmente de 1, jusqu'à un maximum de 20.\n- Vous recevez la maîtrise des ustensiles de cuisinier si vous n'en disposez pas déjà.\n- Dans le cadre d'un repos court, vous pouvez préparer un repas spécial à condition de disposer d'ingrédients culinaires et d'outils de cuisinier. Vous pouvez préparer un repas suffisant pour autant de créatures que 4 + votre bonus de maîtrise. À l'issue d'un repos court, toute créature qui a partagé ce repas et dépensé au moins un DV pour récupérer des points de vie regagne 1d8 points de vie supplémentaires.\n- Si vous y consacrez une heure de travail ou simplement lorsque vous terminez un repos long, vous pouvez préparer autant de friandises que votre bonus de maîtrise. Ces friandises spéciales gardent leurs propriétés pendant 8 heures après leur préparation. Une créature peut ingérer une telle friandise par une action bonus afin de gagner autant de points de vie temporaires que votre bonus de maîtrise.",
+  "resume": "+1 en Con. ou Sag., maîtrise des ustensiles de cuisinier et cuisine des plats qui redonnent des pv.",
+  "effets": null
+ },
+ {
+  "id": "chevalier_de_la_couronne",
+  "nom": "Chevalier de la Couronne",
+  "condition": "Niveau 4, don Écuyer solamnique",
+  "description": "Vous êtes un chevalier solamnique aligné de l'Ordre de la Couronne, un groupe qui prône les vertus de la coopération, de la loyauté et de l'obéissance. Vous excellez dans le combat de groupe et bénéficiez des avantages suivants :\n- Augmentation de caractéristique. Augmentez votre valeur de Force ou de Dextérité de 1, jusqu'à un maximum de 20.\n- Manœuvres de la Couronne. Vous apprenez la manœuvre Diversion ou la manœuvre Provocation de la sous-classe de guerrier Maître de guerre du Manuel des Joueurs (choisissez la manœuvre lorsque vous obtenez ce don). Si la manœuvre demande un jet de sauvegarde, le DD est égal à 8 + votre bonus de maîtrise + votre modificateur de Force ou de Dextérité (au choix). Chaque fois que vous terminez un repos long, vous pouvez remplacer la manœuvre que vous avez apprise grâce à ce don par l'autre manœuvre offerte par celui-ci.\n- Dé de supériorité. Vous gagnez deux dés de supériorité, que vous rajoutez aux dés du don Écuyer solamnique. Tous les dés sont maintenant des d8.",
+  "resume": "+1 en For., Dex. ou Con., et un allié attaque en réaction et inflige +1d8 dégâts (BM/jour).",
+  "effets": null
+ },
+ {
+  "id": "chevalier_de_la_rose",
+  "nom": "Chevalier de la Rose",
+  "condition": "Niveau 4, don Écuyer solamnique",
+  "description": "Vous êtes un chevalier solamnique aligné de l'Ordre de la Rose, un groupe connu pour son leadership, sa justice et sa sagesse. Votre détermination vous accorde les avantages suivants :\n- Augmentation de caractéristique. Augmentez votre valeur de Constitution ou de Charisme de 1, jusqu'à un maximum de 20.\n- Manœuvres de la Rose. Vous apprenez la manœuvre Instruction ou la manœuvre Regain de la sous-classe de guerrier Maître de guerre du Manuel des Joueurs (choisissez la manœuvre lorsque vous obtenez ce don). Si la manœuvre demande un jet de sauvegarde, le DD est égal à 8 + votre bonus de maîtrise + votre modificateur de Force ou de Dextérité (au choix). Chaque fois que vous terminez un repos long, vous pouvez remplacer la manœuvre que vous avez apprise grâce à ce don par l'autre manœuvre offerte par celui-ci.\n- Dé de supériorité. Vous gagnez deux dés de supériorité, que vous rajoutez aux dés du don Écuyer solamnique. Tous les dés sont maintenant des d8.",
+  "resume": "+1 en Con., Sag. ou Cha., et une créature gagne [1d8 + votre BM + ce modificateur de caractéristique] pv temporaires (BM/jour).",
+  "effets": null
+ },
+ {
+  "id": "chevalier_de_l_epee",
+  "nom": "Chevalier de l'Épée",
+  "condition": "Niveau 4, don Écuyer solamnique",
+  "description": "Vous êtes un chevalier solamnique aligné de l'Ordre de l'Épée, un groupe voué à l'héroïsme et au courage. La bravoure aiguise votre esprit et vous donne les avantages suivants :\n- Augmentation de caractéristique. Augmentez votre valeur d'Intelligence, de Sagesse ou de Charisme de 1, jusqu'à un maximum de 20.\n- Manœuvres de l'Épée. Vous apprenez la manœuvre Manœuvre tactique ou la manœuvre Attaque menaçante de la sous-classe de guerrier Maître de guerre du Manuel des Joueurs (choisissez la manœuvre lorsque vous obtenez ce don). Si la manœuvre demande un jet de sauvegarde, le DD est égal à 8 + votre bonus de maîtrise + votre modificateur de Force ou de Dextérité (au choix). Chaque fois que vous terminez un repos long, vous pouvez remplacer la manœuvre que vous avez apprise grâce à ce don par l'autre manœuvre offerte par celui-ci.\n- Dé de supériorité. Vous gagnez deux dés de supériorité, que vous rajoutez aux dés du don Écuyer solamnique. Tous les dés sont maintenant des d8.",
+  "resume": "+1 en Int., Sag. ou Cha., et vous pouvez effrayer une cible jusqu'à la fin de votre prochain tour (BM/jour).",
+  "effets": null
+ },
+ {
+  "id": "cohorte_du_chaos",
+  "nom": "Cohorte du Chaos",
+  "condition": "Niveau 4, don Héritier des plans extérieurs (plan extérieur Chaotique)",
+  "description": "Vous pouvez canaliser les forces cosmiques du chaos pour obtenir les avantages suivants :\nAugmentation de caractéristique. Augmentez une caractéristique de votre choix de 1, jusqu'à un maximum de 20.\nÉruption chaotique. Lorsque vous obtenez un 1 ou un 20 à un jet d'attaque ou de sauvegarde, la magie du chaos vous traverse. Lancez un d4 et consultez la table des Éruptions chaotiques pour déterminer ce qui se produit. Une éruption dure jusqu'à la fin de votre prochain tour, et une nouvelle éruption ne peut se produire qu'après la fin de la première: 1 Fureur guerrière. Une créature de votre choix que vous pouvez voir est emplie d'une fureur incontrôlable. Elle a l'avantage aux jets d'attaque et le désavantage aux tests de caractéristique. / 2 Champ de perturbation. Des vagues d'énergie se propagent autour de vous. Chaque créature qui commence son tour à moins de 1,5 mètre de vous, ou qui se déplace dans cette zone pour la première fois pendant son tour, subit 1d8 dégâts de force. / 3 Déchaîné. Lorsque vous vous déplacez, vous pouvez utiliser tout ou partie de votre vitesse de déplacement pour vous téléporter une fois, avec tout l'équipement que vous portez ou transportez, jusqu'à une distance égale à celle utilisée, vers un espace inoccupé que vous pouvez voir. / 4 Vents Gémissants. Des vents tourbillonnent dans une sphère de 4,5 mètres de rayon centrée sur vous. Vous et toutes les autres créatures dans cette zone avez un désavantage aux jets de sauvegarde de Sagesse.",
+  "resume": "+1 dans une caractéristique et événement aléatoire spécial pour un 1 ou un 20 à un jet d'attaque ou de sauvegarde.",
+  "effets": null
+ },
+ {
+  "id": "combattant_a_deux_armes",
+  "nom": "Combattant à deux armes",
+  "condition": null,
+  "description": "Vous maîtrisez le combat à deux armes, et obtenez les avantages suivants :\n- Vous gagnez un bonus de +1 à la CA si vous tenez une arme de corps à corps distincte dans chaque main.\n- Vous pouvez utiliser le combat à deux armes même si les armes de corps à corps à une main que vous tenez ne sont pas légères.\n- Vous pouvez dégainer ou rengainer deux armes à une main alors que normalement vous ne pourriez le faire que pour une seule.",
+  "resume": "+1 à la CA si vous avez une arme de CàC dans chaque main, combat à deux armes avec des armes non légères, dégainer deux armes.",
+  "effets": null
+ },
+ {
+  "id": "combattant_monte",
+  "nom": "Combattant monté",
+  "condition": null,
+  "description": "Vous êtes un dangereux ennemi à affronter lorsque vous êtes monté. Lorsque vous êtes monté et pas incapable d'agir, vous gagnez les avantages suivants :\n- Vous avez un avantage aux jets d'attaque au corps à corps contre toute créature non montée qui est plus petite que votre monture.\n- Vous pouvez forcer une attaque qui cible votre monture à vous cibler à sa place.\n- Si votre monture est soumise à un effet qui lui permet d'effectuer un jet de sauvegarde de Dextérité pour ne prendre que la moitié des dégâts, elle ne prend aucun dégât si le jet de sauvegarde est réussi, et seulement la moitié des dégâts en cas d'échec.",
+  "resume": "Avantage à l'attaque au CàC contre une créature non montée et forcer une attaque à vous cibler au lieu de cibler votre monture.",
+  "effets": null
+ },
+ {
+  "id": "comedien",
+  "nom": "Comédien",
+  "condition": null,
+  "description": "Entraîné au mimétisme et à l'art dramatique, vous gagnez les avantages suivants :\n- Augmentez votre valeur de Charisme de 1, pour un maximum de 20.\n- Vous avez un avantage aux jets de Charisme (Tromperie) et Charisme (Représentation) pour essayer de vous faire passer pour une autre personne.\n- Vous pouvez imiter le discours d'une autre personne ou les sons émis par d'autres créatures. Vous devez avoir entendu la personne qui parle, ou entendu la créature émettre le son, pendant au moins 1 minute. Un jet réussi de Sagesse (Intuition) contre votre jet de Charisme (Tromperie) permet à celui qui écoute de déterminer qu'il s'agit d'une imitation.",
+  "resume": "+1 en Cha., avantage aux jets de Tromperie et Représentation, imiter le discours d'une personne ou les sons d'une créature.",
+  "effets": null
+ },
+ {
+  "id": "competent",
+  "nom": "Compétent",
+  "condition": null,
+  "description": "Choisissez une caractéristique. Vous gagnez les avantages suivants :\n- Augmentez la valeur de cette caractéristique de 1, jusqu'à un maximum de 20.\n- Vous gagnez la maîtrise d'une compétence qui utilise la caractéristique choisie.",
+  "resume": "+1 dans une caractéristique et vous gagnez la maîtrise d'une compétence qui utilise cette caractéristique.",
+  "effets": null
+ },
+ {
+  "id": "constitution_infernale",
+  "nom": "Constitution infernale",
+  "condition": "Tieffelin",
+  "description": "Le sang fiélon qui coule dans vos veines est puissant et vous a permis de développer une résistance proche de celle de certains fiélons. Vous gagnez les avantages suivants:\n- Votre valeur de Constitution augmente de 1, jusqu'à un maximum de 20.\n- Vous êtes résistant aux dégâts de froid et de poison.\n- Vous êtes avantagéauxjets de sauvegarde contre le poison.",
+  "resume": "+1 en Con., résistance aux dégâts de froid et de poison, et avantage à vos JdS pour ne pas être empoisonné.",
+  "effets": null
+ },
+ {
+  "id": "cuir_de_dragon",
+  "nom": "Cuir de dragon",
+  "condition": "Drakéide",
+  "description": "Vous vous voyez pousser des écailles et des griffes qui rappellent vos ancêtres draconiques. Vous bénéficiez des avantages suivants:\n- Votre valeur de Force, de Constitution ou de Charisme augmente de 1,jusqu'à un maximum de 20.\n- Vos écailles durcissent. Tant que vous ne portez pas d'armure, votre CA est égale à 13 + votre modificateur de Dextérité. Vous continuez de bénéficier de cet avantage quand vous portez un bouclier.\n- Vous avez maintenant des griffes rétractiles au bout des doigts. Vous n'avez pas besoin d'utiliser d'action pour ren­trer ou sortir vos griffes. Celles-ci sont des armes natu­relles que vous pouvez utiliser pour porter des attaques à mains nues. Si vous portez un coup avec vos griffes, vous infligez une quantité de dégâts tranchants égale à ld4 + votre modificateur de Force, au lieu des dégâts conton­dants infligés normalement par les attaques à mains nues.",
+  "resume": "+1 en For., Con. ou Cha., votre CA est de 13+Mod.Dex. et vos griffes rétractables infligent 1d4+Mod.For. dégâts tranchants.",
+  "effets": {
+   "ca_sans_armure": {
+    "base": 13,
+    "carac": "dex"
+   }
+  }
+ },
+ {
+  "id": "deuxieme_chance",
+  "nom": "Deuxième chance",
+  "condition": "Halfelin",
+  "description": "La chance vous sourit quand quelqu'un tente de vous frap­per. Vous gagnez les avantages suivants: \n- Votre valeur de Dextérité, de Constitution ou de Cha­ risme augmente de 1, jusqu'à un maximum de 20.\n- Quand une créature que vous pouvez voir réussit un jet d'attaque contre vous, vous pouvez utiliser votre réaction pour la forcer à refaire sonjet. Une fois que vous avez utilisé cette capacité, vous ne pouvez plus y faire appel avant d'avoir fait un jet d'initiative au début d'un combat ou d'avoir terminé un court ou long repos.",
+  "resume": "+1 en Dex., Con. ou Cha. et vous pouvez faire relancer le d20 d'attaque lorsqu'une créature vous touche.",
+  "effets": null
+ },
+ {
+  "id": "discret",
+  "nom": "Discret",
+  "condition": "13 ou plus en Dextérité",
+  "description": "Vous êtes expert pour vous faufiler discrètement dans l'ombre. Vous obtenez les avantages suivants :\n- Vous pouvez essayer de vous cacher d'une créature quand vous êtes dans une zone dont la visibilité est réduite pour elle.\n- Lorsque vous êtes caché d'une créature et que vous ratez une attaque à distance avec une arme, l'attaque ne révèle pas votre position.\n- Une lumière faible n'impose pas un désavantage à vos jets de Sagesse (Perception) en relation avec la vue.",
+  "resume": "Attaquer à distance avec une arme ne révèle pas votre position et possiblité de se cacher dans une zone à visibilité réduite.",
+  "effets": null
+ },
+ {
+  "id": "don_des_dragons_chromatiques",
+  "nom": "Don des dragons chromatiques",
+  "condition": null,
+  "description": "Vous avez manifesté certains des pouvoirs des dragons chromatiques, ce qui vous offre les avantages suivants :\n- Par une action bonus, vous pouvez toucher une arme simple ou de guerre et lui imprégner l'un des types de dégâts suivants : acide, froid, feu, foudre ou poison. Pendant la minute suivante, l'arme inflige 1d4 dégâts supplémentaires du type choisi lorsqu'elle touche. Une fois que vous avez utilisé cette capacité, vous devez terminer un repos long avant de pouvoir l'utiliser à nouveau.\n- Lorsque vous subissez des dégâts d'acide, de froid, de feu, de foudre ou de poison, vous pouvez utiliser votre réaction pour vous donner une résistance à ce type de dégâts. Vous pouvez utiliser cette réaction un nombre de fois égal à votre bonus de maîtrise, et vous récupérez toutes les utilisations dépensées lorsque vous terminez un repos long.",
+  "resume": "1d4 dégâts extra d'acide, froid, feu, foudre ou poison pendant 1 min (action bonus). Résistance à 1 de ces dégâts (réaction).",
+  "effets": null
+ },
+ {
+  "id": "don_des_dragons_diamantins",
+  "nom": "Don des dragons diamantins",
+  "condition": null,
+  "description": "Vous avez manifesté certains des pouvoirs des dragons diamantins, ce qui vous offre les avantages suivants :\n- Augmentez votre valeur d'Intelligence, de Sagesse ou de Charisme de 1, jusqu'à un maximum de 20.\n- Lorsque vous subissez des dégâts d'une créature qui se trouve à 3 mètres ou moins de vous, vous pouvez utiliser votre réaction pour émettre de l'énergie télékinésique. La créature qui vous a infligé ces dégâts doit réussir un jet de sauvegarde de Force (DD égal à 8 + votre bonus de maîtrise + le modificateur de la caractéristique augmentée par ce don) ou subir 2d8 dégâts de force et être repoussée à 3 mètres de vous. Vous pouvez utiliser cette réaction un nombre de fois égal à votre bonus de maîtrise, et vous récupérez toutes les utilisations dépensées lorsque vous terminez un repos long.",
+  "resume": "+1 en Int., Sag. ou Cha., JdS de Force ou 2d8 dégâts de force et repoussé de 3 m en réaction à une attaque (BM/jour).",
+  "effets": null
+ },
+ {
+  "id": "don_des_dragons_metalliques",
+  "nom": "Don des dragons métalliques",
+  "condition": null,
+  "description": "Vous avez manifesté certains des pouvoirs des dragons métalliques, ce qui vous offre les avantages suivants :\n- Vous apprenez le sort soins. Vous pouvez lancer ce sort sans dépenser d'emplacement de sort. Une fois que vous avez lancé ce sort de cette manière, vous devez terminer un repos long avant de pouvoir le lancer de nouveau. Vous pouvez également lancer ce sort en utilisant des emplacements de sorts dont vous disposez. La caractéristique d'incantation est l'Intelligence, la Sagesse ou le Charisme lorsque vous le lancez avec ce don (vous la choisissez quand vous prenez le don).\n- Vous pouvez faire apparaître des ailes protectrices qui peuvent vous protéger ou protéger les autres des attaques. Lorsque vous, ou une autre créature que vous pouvez voir à 1,50 mètre ou moins de vous, êtes touché par un jet d'attaque, vous pouvez utiliser votre réaction pour faire apparaître des ailes spectrales dans votre dos pour un petit moment. Lancez un d4 et accordez à la cible un bonus à la CA égal au nombre obtenu, ce qui pourrait faire rater l'attaque. Vous pouvez utiliser cette réaction un nombre de fois égal à votre bonus de maîtrise, et vous récupérez toutes les utilisations dépensées lorsque vous terminez un repos long.",
+  "resume": "Vous pouvez lancer soins (1/repos long). En réaction à une attaque, des ailes vous donnent +BM à votre CA (BM/jour).",
+  "effets": {
+   "compteurs": [
+    {
+     "id": "soin_dragon",
+     "nom": "Soin (don des dragons métalliques)",
+     "max": 1,
+     "rec": "long"
+    }
+   ]
+  }
+ },
+ {
+  "id": "doue",
+  "nom": "Doué",
+  "condition": null,
+  "description": "Vous gagnez la maîtrise de trois compétences ou outils de votre choix, avec la combinaison que vous souhaitez.",
+  "resume": "Vous gagnez la maîtrise de trois compétences ou outils.",
+  "effets": null
+ },
+ {
+  "id": "duelliste_defensif",
+  "nom": "Duelliste défensif",
+  "condition": "13 ou plus en Dextérité",
+  "description": "Lorsque vous tenez une arme de finesse que vous maîtrisez et qu'une autre créature vous touche avec une attaque au corps à corps, vous pouvez utiliser votre réaction pour ajouter votre bonus de maîtrise à votre CA pour cette attaque, ce qui pourrait faire que l'attaque vous rate.",
+  "resume": "Vous pouvez ajouter votre bonus de maîtrise à votre CA si vous tenez une arme de finesse, en réaction à une attaque au CàC.",
+  "effets": null
+ },
+ {
+  "id": "ecuyer_solamnique",
+  "nom": "Écuyer solamnique",
+  "condition": "Campagne Dragonlance, classe de guerrier ou paladin ou historique Chevalier solamnique",
+  "description": "Votre formation dans les voies des Chevaliers solamniques vous donne les avantages suivants :\n- Monter. Monter ou descendre d'une monture ne vous coûte que 1,50 mètre de déplacement.\n- Manœuvres d'écuyer. Vous apprenez la manœuvre Fente, la manœuvre Attaque précise ou la manœuvre Repousser de la sous-classe de guerrier Maître de guerre du Manuel des Joueurs (choisissez la manœuvre lorsque vous obtenez ce don). Si la manœuvre demande un jet de sauvegarde, le DD est égal à 8 + votre bonus de maîtrise + votre modificateur de Force ou de Dextérité (au choix). Chaque fois que vous terminez un repos long, vous pouvez remplacer la manœuvre que vous avez apprise grâce à ce don par l'une des autres manœuvres offertes par celui-ci.\n- Dé de supériorité. Vous gagnez un nombre de dés de supériorité égal à votre bonus de maîtrise. Ces dés sont des d6, et vous ne pouvez les utiliser qu'avec la manœuvre que vous gagnez grâce à ce don et avec toutes les manœuvres que vous gagnez grâce aux dons qui ont ce don comme prérequis. Un dé de supériorité est dépensé lorsque vous l'utilisez, et vous récupérez tous les dés de supériorité dépensés lorsque vous terminez un repos long.",
+  "resume": "Avantage à l'attaque avec une arme et +1d8 aux dégâts (BM/jour), et 1,50 m de mouvement pour monter ou descendre d'une monture.",
+  "effets": null
+ },
+ {
+  "id": "effacement",
+  "nom": "Effacement",
+  "condition": "Gnome",
+  "description": "Votre peuple est intelligent et possède un talent inné pour la magie de l'illusion. Vous avez appris un tour de magie qui vous permet de disparaître quand vous êtes blessé. Vous gagnez les avantages suivants:\n- Votre valeur de Dextérité ou d'Intelligence augmente de 1, jusqu'à un maximum de 20.\n- Immédiatement après avoir subi des dégâts, vous pouvez utiliser une réaction pour devenir magiquement invisible jusqu'à la fin de votre prochain tour ou jusqu'à ce que vous attaquiez une créature, lui infligiez des dégâts ou la forciez à effectuer un jet de sauvegarde. Une fois que vous avez utilisé cette capacité, vous ne pouvez plus le faire tant que vous n'avez pas terminé un court ou long repos.",
+  "resume": "+1 en Dex. ou Int. et vous pouvez utiliser votre réaction pour devenir invisible si vous subissez des dégâts.",
+  "effets": null
+ },
+ {
+  "id": "empaleur",
+  "nom": "Empaleur",
+  "condition": null,
+  "description": "Vous avez atteint une telle précision pour empaler durant au combat, que cela vous confère les avantages suivants :\n- Augmentez votre valeur de Force ou de Dextérité de 1, jusqu'à un maximum de 20.\nUne fois par tour, lorsque vous touchez une créature avec une attaque qui inflige des dégâts perforants, vous pouvez relancer l'un des dés de dégâts de l'attaque, et devez alors utiliser le nouveau jet.\n- Lorsque vous réalisez un coup critique qui inflige des dégâts perforants à une créature, vous pouvez lancer un dé de dégâts supplémentaire pour déterminer les dégâts perforants supplémentaires subis par la cible.",
+  "resume": "+1 en For. ou Dex., relance un dé de dégâts en cas d'attaque réussie et un dé de dégâts supplémentaire en cas de coup critique.",
+  "effets": null
+ },
+ {
+  "id": "empoisonneur",
+  "nom": "Empoisonneur",
+  "condition": null,
+  "description": "Vous savez préparer et administrer des poisons mortels, ce qui vous octroie les bénéfices suivants :\n- Lorsque vous effectuez un jet de dégâts qui inflige des dégâts de poison, ce jet ne tient pas compte de la résistance aux dégâts de poison.\n- Vous pouvez enduire une arme ou un projectile de poison par une action bonus, au lieu d'une action.\n- Vous recevez la maîtrise du matériel d'empoisonneur si vous n'en disposez pas déjà. Une heure de travail avec du matériel d'empoisonneur et une dépense de 50 po d'ingrédients vous permettent de préparer des doses de poison puissant, autant que votre bonus de maîtrise. Une fois appliqué sur une arme ou munition, le poison reste efficace pendant 1 minute tant que vous n'avez pas touché de cible avec l'arme ou le\nprojectile. Quand une créature subit des dégâts en raison de l'arme ou munition empoisonnée, elle doit réussir un jet de sauvegarde de Constitution DD 14, sous peine de subir 2d8 dégâts de poison et d'être empoisonnée jusqu'à la fin de votre tour suivant.",
+  "resume": "Maîtrise du kit d'empoisonneur, application par une action bonus et vos attaques ignorent la résistance aux dégâts de poison.",
+  "effets": null
+ },
+ {
+  "id": "endurant",
+  "nom": "Endurant",
+  "condition": null,
+  "description": "Robuste et résistant, vous gagnez les avantages suivants :\n- Augmentez votre valeur de Constitution de 1, jusqu'à un maximum de 20.\n- Lorsque vous lancez un dé de vie pour regagner des points de vie, le nombre minimum de points de vie que vous regagnez de ce jet est égal à deux fois votre modificateur de Constitution (minimum 2).",
+  "resume": "+1 en Con. et pour chaque Dé de Vie vous regagnez un minimum de pv égal à 2 x votre modificateur de Constitution.",
+  "effets": null
+ },
+ {
+  "id": "envoye_des_terres_exterieures",
+  "nom": "Envoyé des Terres extérieures",
+  "condition": "Niveau 4, don Héritier des plans extérieurs (les Terres extérieures)",
+  "description": "Vous avez passé beaucoup de temps à Sigil ou dans les Terres Extérieures, carrefour du multivers. Cette immersion dans la convergence des énergies planaires vous confère les avantages suivants :\nAugmentation de caractéristique. Augmentez une caractéristique de votre choix de 1, jusqu'à un maximum de 20.\nÉmissaire du Carrefour. Vous apprenez les sorts Pas brumeux et Langues. Vous pouvez lancer chaque sort une fois grâce à ce don, sans utiliser d'emplacement de sort. Vous devez terminer un repos long avant de pouvoir le lancer à nouveau de cette manière. Lorsque vous lancez Langues grâce à ce don, vous n'avez besoin d'aucun composant matériel. Vous pouvez également lancer ces sorts en utilisant les emplacements de sorts du niveau approprié. La caractéristique d'incantation des sorts est celle choisie lorsque vous avez acquis le don Descendant des Plans Extérieurs.",
+  "resume": "+1 dans une caractéristique et vous apprenez foulée brumeuse et don des langues (1/repos long).",
+  "effets": {
+   "compteurs": [
+    {
+     "id": "foulee_brumeuse_envoye",
+     "nom": "Foulée brumeuse",
+     "max": 1,
+     "rec": "long"
+    },
+    {
+     "id": "don_des_langues",
+     "nom": "Don des langues",
+     "max": 1,
+     "rec": "long"
+    }
+   ]
+  }
+ },
+ {
+  "id": "esprit_affute",
+  "nom": "Esprit affûté",
+  "condition": null,
+  "description": "Vous avez un esprit qui permet de repérer le temps, les directions et les détails avec une précision étonnante. Vous obtenez les avantages suivants :\n- Augmentez votre valeur d'Intelligence de 1, jusqu'à un maximum de 20.\n- Vous savez toujours où est le nord.\n- Vous savez toujours le nombre d'heures restantes avant le lever du soleil suivant ou le coucher du soleil.\n- Vous pouvez vous rappeler avec précision ce que vous avez vu ou entendu au cours du mois passé.",
+  "resume": "+1 en Int., vous savez où est le nord, quand va se lever/se coucher le soleil et avez la mémoire des événements du mois passé.",
+  "effets": null
+ },
+ {
+  "id": "etincelle_divine",
+  "nom": "Étincelle divine",
+  "condition": "Niveau 4, campagne Dragonlance",
+  "description": "Un dieu vous a choisi pour porter une étincelle de son pouvoir divin. Vous apprenez un sort mineur de clerc de votre choix et un sort de niveau 1 basé sur l'alignement de votre personnage, comme spécifié dans le tableau ci-dessous. Vous apprenez également le sort augure.\nVous pouvez lancer le sort de niveau 1 choisi et le sort augure sans utiliser un emplacement de sort et vous devez terminer un repos long avant de pouvoir lancer à nouveau l'un de ces sorts de cette manière. Vous pouvez également lancer le sort en utilisant n'importe quel emplacement de sort dont vous disposez. Votre caractéristique d'incantation pour les sorts de ce don est l'Intelligence, la Sagesse ou le Charisme (au choix, lorsque vous sélectionnez ce don).\nAlignement Sort de niveau 1\nMauvais      Choisissez un sort d'occultiste de niveau 1.\nBon            Choisissez un sort de clerc de niveau 1.\nNeutre        Choisissez un sort de druide de niveau 1.\nDe plus, vous pouvez utiliser un symbole sacré comme focaliseur d'incantation pour tout sort que vous lancez et qui utilise la caractéristique d'incantation que vous avez choisi au moment de sélectionner ce don.",
+  "resume": "Vous apprenez un sort mineur de clerc, augure et un sort de niveau 1 parmi une liste déterminée par votre alignement.",
+  "effets": null
+ },
+ {
+  "id": "expert",
+  "nom": "Expert",
+  "condition": null,
+  "description": "Votre maîtrise de certaines compétences est si grande que vous recevez les bénéfices suivants :\n- Une valeur de caractéristique de votre choix augmente de 1, jusqu'à un maximum de 20.\n- Vous recevez la maîtrise d'une compétence de votre choix.\n- Choisissez une compétence dont vous avez la maîtrise. Vous recevez l'expertise de cette compétence, si bien que votre bonus de maîtrise est doublé pour tous vos tests de caractéristique associés à cette compétence. La compétence choisie ne doit pas déjà bénéficier d'une aptitude, comme Expertise, qui double votre bonus de maîtrise.",
+  "resume": "+1 dans une caractéristique, maîtrise d'une compétence et expertise dans une autre que vous maîtrisez.",
+  "effets": null
+ },
+ {
+  "id": "expert_de_la_charge",
+  "nom": "Expert de la charge",
+  "condition": null,
+  "description": "Lorsque vous utilisez votre action pour Foncer, vous pouvez utiliser une action bonus pour faire une attaque au corps à corps avec une arme ou bousculer une créature.\nSi vous vous déplacez d'au moins 3 mètres en ligne droite juste avant de prendre cette action bonus, vous gagnez soit un bonus de +5 aux dégâts de l'attaque (si vous avez choisi d'effectuer une attaque au corps à corps et que vous touchez), soit vous repoussez la cible jusqu'à 3 mètres de vous (si vous avez choisi de la bousculer et que vous réussissez).",
+  "resume": "Vous pouvez lors de l'action Foncer faire une attaque au CàC avec un bonus de +5 si vous avez au moins 3 m d'élan.",
+  "effets": null
+ },
+ {
+  "id": "explorateur_de_donjons",
+  "nom": "Explorateur de donjons",
+  "condition": null,
+  "description": "Vigilant face aux pièges cachés et portes secrètes que l'on trouve dans de nombreux donjons, vous obtenez les avantages suivants :\n- Vous avez un avantage aux jets de Sagesse (Perception) et Intelligence (Investigation) effectués pour détecter la présence de portes secrètes.\n- Vous avez un avantage aux jets de sauvegarde pour éviter ou résister aux pièges.\n- Vous obtenez la résistance aux dégâts infligés par les pièges.\n- Vous déplacer à un rythme rapide ne vous inflige pas le malus de -5 à votre valeur de Sagesse (Perception) passive.",
+  "resume": "Avantage aux jets de Perception et Investigation, aux JdS contre les pièges, et recherche de pièges à vitesse normale.",
+  "effets": null
+ },
+ {
+  "id": "faconneur_de_runes",
+  "nom": "Façonneur de runes",
+  "condition": "Capacité Incantation ou historique Ciseleur de runes",
+  "description": "Vous avez étudié la magie des runes géantes, ce qui vous confère les avantages suivants : Compréhension des langues. Vous apprenez le sort Compréhension des langues. Vous pouvez lancer ce sort sans dépenser d’emplacement de sort, et vous devez terminer un repos long avant de pouvoir le lancer à nouveau de cette manière. Vous pouvez également lancer ce sort en utilisant n’importe quel emplacement de sort disponible.\nMagie runique. Vous connaissez un nombre de runes égal à la moitié de votre bonus de maîtrise (arrondi à l’inférieur), choisi dans le tableau des sorts runiques. Après chaque repos long, vous pouvez inscrire chaque rune que vous connaissez sur une arme, une armure, un vêtement ou tout autre objet non magique que vous touchez. Vous apprenez temporairement les sorts de niveau 1 correspondant aux runes inscrites, comme indiqué dans le tableau des sorts runiques, et vous connaissez ces sorts jusqu’à la fin de votre prochain repos long, après quoi les runes disparaissent. Tant que vous portez ou transportez un objet marqué de runes, vous pouvez lancer les sorts associés à ces runes en utilisant n’importe quel emplacement de sort disponible. Vous pouvez également invoquer une rune inscrite sur un objet que vous portez ou transportez et lancer le sort associé sans dépenser d'emplacement de sort ni utiliser de composantes matérielles. Une fois le sort lancé de cette manière, vous ne pouvez plus le faire avant d'avoir terminé un repos long. Votre caractéristique d'incantation pour ce don est l'Intelligence, la Sagesse ou le Charisme (à choisir lors de la sélection de ce don). À chaque fois que vous gagnez un niveau, vous pouvez remplacer une rune que vous connaissez par une autre des sorts runiques.\nNuage : Nuage de brouillard / Mort : Blessures infligées / Dragon : Orbe chromatique / Ennemi : Déguisement / Feu : Mains brûlantes / Ami : Communication avec les animaux / Givre : Armure d'Agathys / Colline : Baie nourricière / Voyage : Foulée longue / Roi : Commandement / Montagne : Enchevêtrement / Pierre: Sanctuaire / Tempête : Vague de tonnerre",
+  "resume": "Vous apprenez compréhension des langues et 1/2 BM sorts de niveau 1 (lancé avec rune ou emplacement de sort).",
+  "effets": null
+ },
+ {
+  "id": "faveur_des_fees",
+  "nom": "Faveur des fées",
+  "condition": null,
+  "description": "Votre exposition à la magie de la Féerie vous a changé, ce qui vous confère les avantages suivants :\n- Augmentez votre valeur d'Intelligence, de Sagesse ou de Charisme de 1, jusqu'à un maximum de 20.\n- Vous apprenez le sort foulée brumeuse et un sort de niveau 1 de votre choix. Le sort de niveau 1 doit être de l'école de magie de divination ou d'enchantement. Vous pouvez lancer chacun de ces sorts sans dépenser d'emplacement de sort. Une fois que vous avez lancé l'un de ces sorts de cette manière, vous ne pouvez plus le lancer de cette manière tant que vous n'avez pas terminé un repos long. Vous pouvez également lancer ces sorts en utilisant des emplacements de sorts du niveau approprié. La caractéristique d'incantation de ces sorts est la caractéristique augmentée par ce don.",
+  "resume": "+1 en Int., Sag. ou Cha., et vous apprenez foulée brumeuse et un sort de divination ou d'enchantement de niveau 1.",
+  "effets": null
+ },
+ {
+  "id": "faveur_des_ombres",
+  "nom": "Faveur des ombres",
+  "condition": null,
+  "description": "Votre exposition à la magie de la Grisombre vous a changé, ce qui vous confère les avantages suivants :\n- Augmentez votre valeur d'Intelligence, de Sagesse ou de Charisme de 1, jusqu'à un maximum de 20.\n- Vous apprenez le sort invisibilité et un sort de niveau 1 de votre choix. Le sort de niveau 1 doit être de l'école de magie d'illusion ou de nécromancie. Vous pouvez lancer chacun de ces sorts sans dépenser d'emplacement de sort. Une fois que vous avez lancé l'un de ces sorts de cette manière, vous ne pouvez plus le lancer de cette manière tant que vous n'avez pas terminé un repos long. Vous pouvez également lancer ces sorts en utilisant des emplacements de sorts du niveau approprié. La caractéristique d'incantation de ces sorts est la caractéristique augmentée par ce don.",
+  "resume": "+1 en Int., Sag. ou Cha., et vous apprenez invisibilité et un sort d'illusion ou de nécromancie de niveau 1.",
+  "effets": null
+ },
+ {
+  "id": "flammes_de_phlegethos",
+  "nom": "Flammes de Phlégéthos",
+  "condition": "Tieffelin",
+  "description": "Vous apprenez à faire appel au feu de l'enfer et à le com­mander. Vous gagnez les avantages suivants:\n- Votre valeur d'Intelligence ou de Charisme augmente de 1, jusqu'à un maximum de 20.\n- Quand vous lancez des dés pour calculer les dégâts de feu d'un sort que vous avez lancé, vous pouvez relancer n'importe quel dé qui a fait 1,mais vous devez utiliser le nouveau résultat, même s'il s'agit d'un autre 1.\n- Chaque fois que vous lancez un sort qui inflige des dégâts de feu, vous pouvez vous parer d'un voile de flammes jusqu'à la fin de votre prochain tour. Ces flammes ne vous\nblessent pas ni n'endommagent vos possessions et elles projettent une lumière vive dansun rayon de 9 mètres et une lumière faible sur 9 mètres supplémentaires. Tant que vous êtes entouré par ces flammes, toute créature qui se trouve dans un rayon de 1,50 mètre et vous frappe avec une attaque de corps à corps subit ld4 points de dégâts de feu.",
+  "resume": "+1 en Int. ou Cha., relancer les 1 pour des dégâts de feu, et vous entourer de flammes lorsque vous lancez un sort de feu.",
+  "effets": null
+ },
+ {
+  "id": "frappe_des_geants",
+  "nom": "Frappe des géants",
+  "condition": "Maîtrise des armes de guerre ou historique Gigantin",
+  "description": "Vous avez absorbé une magie primordiale qui vous confère un écho de la puissance des géants. Lorsque vous choisissez ce don, sélectionnez l'un des avantages ci-dessous. Une fois par tour, lorsque vous touchez une cible avec une attaque au corps à corps ou une attaque à distance avec une arme de jet, vous pouvez imprégner l'attaque d'un effet supplémentaire selon l'avantage choisi :\nFrappe des nuages : La cible subit 1d4 dégâts de tonnerre supplémentaires. Si la cible est une créature, elle doit réussir un jet de sauvegarde de Sagesse, sinon vous devenez invisible à ses yeux jusqu'au début de votre prochain tour ou jusqu'à ce que vous effectuiez immédiatement un jet d'attaque ou lanciez un sort. / Frappe de feu : La cible subit 1d10 dégâts de feu supplémentaires. / Frappe de givre : La cible subit 1d6 dégâts de froid supplémentaires. Si la cible est une créature, elle doit réussir un jet de sauvegarde de Constitution, sinon sa vitesse est réduite à 0 jusqu'au début de votre prochain tour. / Frappe de la colline : La cible subit 1d6 dégâts supplémentaires du type de l'arme. Si la cible est une créature, elle doit réussir un jet de sauvegarde de Force ou être à terre. / Frappe de pierre. La cible subit 1d6 dégâts de force supplémentaires. Si la cible est une créature, elle doit réussir un jet de sauvegarde de Force ou être repoussée de 3 mètres (10 pieds) en ligne droite. / Frappe de tempête. La cible subit 1d6 dégâts de foudre supplémentaires. Si la cible est une créature, elle doit réussir un jet de sauvegarde de Constitution ou subir un désavantage aux jets d'attaque jusqu'au début de votre prochain tour.\nLe DD du jet de sauvegarde pour ces effets est égal à 8 + votre bonus de maîtrise + votre modificateur de Force ou de Constitution.Vous pouvez utiliser ce don un nombre de fois égal à votre bonus de maîtrise, et vous récupérez toutes vos utilisations après un repos long.",
+  "resume": "Dégâts extra et effet additionnel si l'on touche lors d'une attaque avec une arme, selon le type de géant choisi (BM/jour).",
+  "effets": null
+ },
+ {
+  "id": "fureur_du_geant_du_givre",
+  "nom": "Fureur du géant du givre",
+  "condition": "Niveau 4, don Frappe des géants (frappe du givre)",
+  "description": "Vous avez manifesté la puissance glaciale emblématique des géants de givre, vous conférant les avantages suivants :\nAugmentation de caractéristique. Augmentez votre Force, votre Constitution ou votre Sagesse de 1, jusqu'à un maximum de 20.\nNé de la glace. Vous êtes résistant aux dégâts de froid.\nRiposte glaciale. Immédiatement après qu'une créature que vous pouvez voir à 9 mètres ou moins vous touche avec un jet d'attaque et vous inflige des dégâts, vous pouvez utiliser votre réaction pour riposter avec une explosion de glace conjurée. La créature doit effectuer un jet de sauvegarde de Constitution (DD = 8 + votre bonus de maîtrise + le modificateur de la caractéristique augmentée par ce don). En cas d'échec, la créature subit des dégâts de froid égaux à 1d8 + votre bonus de maîtrise, et sa vitesse est réduite à 0 jusqu'à la fin de son prochain tour. Vous pouvez utiliser cette réaction un nombre de fois égal à votre bonus de maîtrise, et vous récupérez toutes vos utilisations après un repos long.",
+  "resume": "+1 en For., Con. ou Sag. ; résistance aux dégâts de froid ; 1d8+BM dégâts de froid + vitesse à 0 (BM/jour).",
+  "effets": null
+ },
+ {
+  "id": "fureur_orc",
+  "nom": "Fureur orc",
+  "condition": "Demi-orc",
+  "description": "Vous bouillonnez perpétuellement de fureur. Vous gagnez les avantages suivants :\n- Votre valeur de Force ou de Constitution augmente de 1, jusqu'à unmaximum de 20.\n- Quand une de vos attaques, portée avec une arme cou­rante ou de guerre, est un succès, vous pouvez lancez l'un des dés de dégâts de l'arme une fois supplémentaire et considérer ce résultat comme des dégâts supplémen­ taires du même type que ceux infligés par l'arme. Une fois que vous avez utilisé cette capacité, vous ne pouvez plus le faire avant d'avoir terminé un court ou long repos.\n- Immédiatement après avoir utilisé votre trait Acharne­ment, vous pouvez utiliser votre réaction pour porter une attaque d'arme.",
+  "resume": "+1 en For. ou Con., relancer un nouveau dé de dégâts avec une arme, et attaquer après avoir utilisé Endurance implacable.",
+  "effets": null
+ },
+ {
+  "id": "haute_magie_drow",
+  "nom": "Haute magie drow",
+  "condition": "Elfe (drow)",
+  "description": "Vous approfondissez votre connaissance dans la magie ma­niée généralement par les elfes noirs. Vous apprenez le sort détection de la magie, que vous pouvez lancerà volonté sans dépenser d'emplacement de sort. Vous apprenez également les sorts lévitation et dissipation de la magie, que vous pou­vez lancer une fois sans dépenser d'emplacement de sort. Vous pouvez de nouveau lancer ces deuxsorts ainsi une fois que vous avez terminé un long repos. Votre caractéristique d'incantation pour ces trois sorts est le Charisme.",
+  "resume": "Vous pouvez lancer détection de la magie (à volonté), lévitation et dissipation de la magie (1/repos long).",
+  "effets": {
+   "compteurs": [
+    {
+     "id": "levitation",
+     "nom": "Lévitation",
+     "max": 1,
+     "rec": "long"
+    },
+    {
+     "id": "dissipation_magie",
+     "nom": "Dissipation de la magie",
+     "max": 1,
+     "rec": "long"
+    }
+   ]
+  }
+ },
+ {
+  "id": "heritier_des_plans_exterieurs",
+  "nom": "Héritier des plans extérieurs",
+  "condition": "Campagne Planescape",
+  "description": "Votre connexion à un plan extérieur vous imprègne de son énergie. Choisissez un type de plan parmi ceux listés dans le Tableau d'Infusion Planétaire. Ce choix vous confère une résistance à un type de dégâts et la capacité de lancer un sort mineur, comme indiqué dans le tableau. Vous pouvez lancer ce sort mineur sans composantes matérielles, et votre caractéristique d'incantation est l'Intelligence, la Sagesse ou le Charisme (à choisir lors de la sélection de ce don).\nInfusion planaire\nPlan                               Résistance      Cantrip\nPlan extérieur chaotique  Poison            Illusion mineure\nPlan extérieur maléfique  nécrotique      Toucher froid\nBon plan extérieur          Radiant           Flamme sacrée\nPlan extérieur légal         Force              Message\nLes Terres Désolées        Psychique       Main du mage",
+  "resume": "Résistance à un type de dégât et capacité de lancer un sort mineur, selon le type de plan choisi.",
+  "effets": null
+ },
+ {
+  "id": "heritier_funeste",
+  "nom": "Héritier funeste",
+  "condition": "Niveau 4, don Héritier des plans extérieurs (plan extérieur Mauvais)",
+  "description": "Vous pouvez canaliser les forces cosmiques du mal pour obtenir les avantages suivants :\nAugmentation de caractéristique. Augmentez une caractéristique de votre choix de 1, jusqu'à un maximum de 20.\nEmprise de l'avarice. Une fois par tour, lorsque vous infligez des dégâts à une créature que vous pouvez voir à 18 mètres ou moins, vous pouvez également lui infliger des dégâts nécrotiques. Ces dégâts nécrotiques sont égaux à 1d6 + votre bonus de maîtrise, et vous récupérez un nombre de points de vie égal aux dégâts nécrotiques infligés. Vous pouvez utiliser cet avantage un nombre de fois égal à votre bonus de maîtrise, et vous récupérez toutes vos utilisations après un repos long.",
+  "resume": "+1 dans une caractéristique, 1d6+BM dégâts extra nécrotiques, et vous regagnez des pv (BM/jour).",
+  "effets": null
+ },
+ {
+  "id": "heritier_juste",
+  "nom": "Héritier juste",
+  "condition": "Niveau 4, don Héritier des plans extérieurs (plan extérieur Bon)",
+  "description": "Vous pouvez canaliser les forces cosmiques du bien pour obtenir ces avantages :\nAugmentation de caractéristique. Augmentez une caractéristique de votre choix de 1, jusqu'à un maximum de 20.\nApaisement de la douleur. Lorsqu'une créature située à moins de 9 mètres de vous subit des dégâts, vous pouvez utiliser votre réaction pour réduire ces dégâts de 1d10 + votre bonus de maîtrise. Vous pouvez utiliser cet avantage un nombre de fois égal à votre bonus de maîtrise, et vous récupérez toutes vos utilisations après un repos long.",
+  "resume": "+1 dans une caractéristique et réduit 1d10+BM dégâts à une créature en réaction (BM/day).",
+  "effets": null
+ },
+ {
+  "id": "initie_a_la_magie",
+  "nom": "Initié à la magie",
+  "condition": null,
+  "description": "Choisissez une classe : barde, clerc, druide, ensorceleur, magicien ou occultiste. Vous apprenez deux sorts mineurs de votre choix parmi la liste de sorts de cette classe.\nEn outre, choisissez un sort de niveau 1 à apprendre dans cette même liste. En utilisant ce don, vous pouvez lancer le sort à son niveau le plus bas et devez ensuite terminer un repos long avant de pouvoir le lancer à nouveau de cette manière.\nVotre caractéristique d'incantation pour ces sorts dépend de la classe que vous avez choisie : Charisme pour barde, ensorceleur ou occultiste ; Sagesse pour clerc ou druide ; Intelligence pour magicien.",
+  "resume": "Vous apprenez deux sorts mineurs et un sort de niveau 1 d'une classe.",
+  "effets": null
+ },
+ {
+  "id": "initie_au_combat",
+  "nom": "Initié au combat",
+  "condition": "Maîtrise des armes de guerre",
+  "description": "Votre entraînement martial vous a permis de développer un style de combat particulier. En conséquence, vous apprenez une option de Style de combat de votre choix de la classe de guerrier. Si vous avez déjà un style, celui que vous choisissez doit être différent.\nChaque fois que vous atteignez un niveau qui accorde la capacité Amélioration de caractéristiques, vous pouvez remplacer le style de combat de ce don par un autre de la classe de guerrier que vous n'avez pas.",
+  "resume": "Vous apprenez une option de Style de combat de la classe de guerrier.",
+  "effets": null
+ },
+ {
+  "id": "initie_de_haute_sorcellerie",
+  "nom": "Initié de Haute sorcellerie",
+  "condition": "Campagne Dragonlance, classe d'ensorceleur ou magicien ou historique Mage de Haute sorcellerie",
+  "description": "Vous avez reçu une formation de la part de personnes affiliés aux mages de Haute sorcellerie. Choisissez laquelle des trois lunes de Krynn influe sur votre magie : la lune noire (Nuitari), la lune rouge (Lunitari) ou la lune blanche (Solinari). Vous apprenez un sort mineur de votre choix et deux sorts de niveau 1 en fonction de la lune choisie, comme indiqué dans le tableau ci-dessous. Vous pouvez lancer chacun des sorts de niveau 1 choisis sans utiliser un emplacement de sort et vous devez terminer un repos long avant de pouvoir les lancer à nouveau de cette manière. Vous pouvez également lancer ces sorts en utilisant n'importe quel emplacement de sort dont vous disposez. Votre caractéristique d'incantation pour les sorts de ce don est l'Intelligence, la Sagesse ou le Charisme (au choix, lorsque vous sélectionnez ce don).\nLune     Sort de niveau 1\nNuitari  Choisissez deux sorts parmi murmures dissonants, simulacre de vie, maléfice et rayon empoisonné.\nLunitari Choisissez deux sorts parmi couleurs dansantes, déguisement, chute de plume et grande foulée\nSolinari Choisissez deux sorts parmi compréhension des langues, détection du mal et du bien, protection contre le mal et le bien, et bouclier",
+  "resume": "Vous apprenez un sort mineur de magicien et deux sorts de niveau 1 parmi une liste déterminée par votre lune.",
+  "effets": null
+ },
+ {
+  "id": "linguiste",
+  "nom": "Linguiste",
+  "condition": null,
+  "description": "Vous avez étudié les langues et les codes, et bénéficiez des avantages suivants :\n- Augmentez votre valeur d'Intelligence de 1, jusqu'à un maximum de 20.\n- Vous apprenez trois langues de votre choix.\n- Vous pouvez coder des messages avec compétence. D'autres personnes ne peuvent déchiffrer un code que vous avez créé à moins que vous le leur ayez enseigné, qu'elles réussissent un jet d'Intelligence (DD égal à votre valeur d'Intelligence + votre bonus de maîtrise) ou qu'elles utilisent la magie pour le déchiffrer.",
+  "resume": "+1 en Int, vous apprenez trois langues, et vous pouvez coder des messages efficacement.",
+  "effets": null
+ },
+ {
+  "id": "lutteur",
+  "nom": "Lutteur",
+  "condition": "13 ou plus en Force",
+  "description": "Vous avez développé les compétences nécessaires pour vous défendre tout seul dans les combats de rues. Vous obtenez les avantages suivants :\n- Vous avez un avantage aux jets d'attaque contre une créature avec laquelle vous êtes engagé dans une lutte.\n- Vous pouvez utiliser votre action pour tenter de bloquer une créature avec qui vous avez engagé une lutte. Dans ce cas, faites un nouveau jet de lutte. Si vous réussissez, vous et la créature êtes tous deux entravés jusqu'à ce que la lutte se termine.",
+  "resume": "Vous avez un avantage aux jets d'attaque lorsque vous luttez et pouvez tenter d'entraver une créature avec qui vous luttez.",
+  "effets": null
+ },
+ {
+  "id": "mage_de_guerre",
+  "nom": "Mage de guerre",
+  "condition": "Capacité de lancer au moins un sort",
+  "description": "Vous avez pratiqué le lancer de sorts au milieu d'un combat, apprenant des techniques que vous accordent les avantages suivants :\n- Vous avez un avantage aux jets de sauvegarde de Constitution pour maintenir votre concentration sur un sort lorsque vous subissez des dégâts.\n- Vous pouvez effectuer les composantes somatiques d'un sort même si vous avez des armes ou un bouclier dans les mains.\n- Lorsque le mouvement d'une créature hostile provoque une attaque d'opportunité pour vous, vous pouvez utiliser votre réaction pour lancer un sort à la créature, plutôt que d'effectuer une attaque d'opportunité. Le sort doit avoir un temps d'incantation de 1 action et ne doit viser que cette créature.",
+  "resume": "Vous avez un avantage aux JdS pour maintenir la concentration et pouvez lancer certains sorts en réaction au cours d'une AO.",
+  "effets": null
+ },
+ {
+  "id": "mage_offensif",
+  "nom": "Mage offensif",
+  "condition": "Capacité de lancer au moins un sort",
+  "description": "Vous avez appris des techniques pour améliorer vos attaques avec certains types de sorts, et vous obtenez les avantages suivants :\n- Lorsque vous lancez un sort qui vous oblige à faire un jet d'attaque, la portée du sort est doublée.\n- Vos attaques à distance avec un sort ignorent les abris partiels et les abris importants.\n- Vous apprenez un sort mineur qui nécessite un jet d'attaque. Choisissez un sort mineur de la liste de sorts de barde, clerc, druide, ensorceleur, magicien ou occultiste. Votre caractéristique d'incantation pour ce sort mineur dépend de la liste de sorts que vous avez choisie : Charisme pour barde, ensorceleur ou occultiste ; Sagesse pour clerc ou druide ; Intelligence pour magicien.",
+  "resume": "Portée des sorts d'attaque doublée, ces sorts ignorent certains abris, et vous apprenez un sort mineur d'attaque.",
+  "effets": null
+ },
+ {
+  "id": "magie_des_elfes_des_bois",
+  "nom": "Magie des elfes des bois",
+  "condition": "Elfe (bois)",
+  "description": "Vous apprenez la magie des bois primitifs qui sont vénérés et défendus par votre peuple. Vous apprenez un tour de ma­gie de druide de votre choix. Vous apprenez également les sorts grande foulée et passage sans trace, que vous pouvez chacun lancer une fois sans dépenser d'emplacement de sort. Vous récupérez la capacité de lancer ces deux sorts ainsi après avoir terminé un long repos. Votre caractéris­tique d'incantation pour ces trois sorts est la Sagesse.",
+  "resume": "Vous apprenez un sort mineur de druide et pouvez lancer grande foulée et passage sans trace (1/repos long).",
+  "effets": {
+   "compteurs": [
+    {
+     "id": "grande_foulee",
+     "nom": "Grande foulée",
+     "max": 1,
+     "rec": "long"
+    },
+    {
+     "id": "passage_sans_trace",
+     "nom": "Passage sans trace",
+     "max": 1,
+     "rec": "long"
+    }
+   ]
+  }
+ },
+ {
+  "id": "magie_du_sang",
+  "nom": "Magie du sang",
+  "condition": "Capacité de lancer au moins un sort",
+  "description": "Vous avez appris à utiliser votre sang pour récupérer vos emplacements de sorts utilisés de niveau 5 ou inférieur.\nPar une action vous pouvez sacrifier un nombre de points de vie égal à la valeur maximum de votre plus grand dé de vie multipliée par le niveau de l'emplacement de sort que vous voulez récupérer. Les points de vie perdus de cette manière ne peuvent être récupérés, même magiquement, jusqu'à ce que vous ne terminiez un repos long.",
+  "resume": "Sacrifiez des points de vie et récupérez des emplacement de sorts de niveau 5 ou inférieur.",
+  "effets": null
+ },
+ {
+  "id": "magie_rituelle",
+  "nom": "Magie rituelle",
+  "condition": "13 ou plus en Intelligence ou Sagesse",
+  "description": "Vous avez appris un certain nombre de sorts que vous pouvez lancer comme des rituels. Ces sorts sont écrits dans un livre de rituels, que vous devez avoir en main lorsque vous lancez l'un d'entre eux.\nLorsque vous choisissez ce don, vous entrez en possession d'un livre de rituels qui comporte deux sorts de niveau 1 de votre choix. Choisissez l'une des classes suivantes : barde, clerc, druide, ensorceleur, magicien ou occultiste. Vous devez choisir vos sorts de la liste de sorts de cette classe, et les sorts que vous choisissez doivent avoir l'étiquette rituel. La classe que vous choisissez détermine également votre caractéristique d'incantation pour ces sorts : Charisme pour barde, ensorceleur ou occultiste ; Sagesse pour clerc ou druide ; Intelligence pour magicien.\nSi vous tombez sur un sort sous une forme écrite, comme un parchemin de sort magique ou le grimoire d'un magicien, vous pouvez être en mesure de l'ajouter à votre livre de rituels. Le sort doit être sur la liste de sorts de la classe que vous avez choisie, le niveau du sort ne peut être supérieur à la moitié de votre niveau (arrondi au supérieur), et il doit avoir l'étiquette rituel. Le processus de copie du sort dans votre livre de rituels prend 2 heures par niveau du sort, au prix de 50 po par niveau. Le coût représente les composantes matérielles que vous dépensez lors d'expériences pour maîtriser le sort, ainsi que les fines encres dont vous avez besoin pour la copie.",
+  "resume": "Vous possédez un grimoire avec deux sorts rituel de niv 1 d'une classe et pouvez ensuite ajouter d'autres sorts rituel trouvés.",
+  "effets": null
+ },
+ {
+  "id": "maitre_d_armes",
+  "nom": "Maître d'armes",
+  "condition": null,
+  "description": "Vous avez énormément pratiqué avec une grande variété d'armes, et obtenez les avantages suivants :\n- Augmentez votre valeur de Force ou de Dextérité de 1, jusqu'à un maximum de 20.\n- Vous gagnez la maîtrise de quatre armes de votre choix. Chacune d'elles doit être une arme courante ou une arme de guerre.",
+  "resume": "+1 en For. ou Dex. et vous gagnez la maîtrise de quatre armes.",
+  "effets": null
+ },
+ {
+  "id": "maitre_des_armes_a_deux_mains",
+  "nom": "Maître des armes à deux mains",
+  "condition": null,
+  "description": "Vous avez appris à tirer avantage du poids d'une arme, laissant son élan augmenter l'efficacité de vos frappes. Vous obtenez les avantages suivants :\n- À votre tour, lorsque vous réalisez un coup critique avec une arme de corps à corps ou faîtes tomber les points de vie d'une créature à 0 avec ce type d'arme, vous pouvez réaliser une attaque au corps à corps avec une arme comme action bonus.\n- Avant d'effectuer une attaque au corps à corps avec une arme lourde que vous maîtrisez, vous pouvez choisir de prendre un malus de -5 au jet d'attaque. Si l'attaque réussit, vous ajoutez +10 aux dégâts de l'attaque.",
+  "resume": "Attaque bonus après un critique au corps à corps et possible -5 à l'attaque pour +10 aux dégâts avec une arme lourde.",
+  "effets": null
+ },
+ {
+  "id": "maitre_des_armes_intermediaires",
+  "nom": "Maître des armes intermédiaires",
+  "condition": null,
+  "description": "Vous avez appris à manier avec brio les armes intermédiaires (toute arme ni lourde, ni légère) et à tirer partie de leur équilibre pour faire des estocs soudaines et mortelles, même si quelques fois moins précises. Vous obtenez les avantages suivants :\n- Lorsque vous ratez un jet d'attaque avec une arme intermédiaire, vous pouvez relancer le dé et devez alors utiliser ce nouveau résultat. Une fois cette capacité utilisée, vous devez terminer un repos court ou long avant de pouvoir la réutiliser.\n- Avant d'effectuer une attaque au corps à corps avec une arme intermédiaire que vous maîtrisez, vous pouvez choisir de prendre un malus de -3 au jet d'attaque. Si l'attaque réussit, vous ajoutez +6 aux dégâts de l'attaque.",
+  "resume": "Vous pouvez relancer un jet d'attaque et possible -3 à l'attaque pour +6 aux dégâts avec une arme intermédiaire.",
+  "effets": null
+ },
+ {
+  "id": "maitre_des_armures_intermediaires",
+  "nom": "Maître des armures intermédiaires",
+  "condition": "Maîtrise des armures intermédiaires",
+  "description": "Vous avez pratiqué le déplacement avec une armure intermédiaire pour obtenir les avantages suivants :\n- Porter une armure intermédiaire n'impose pas de désavantage à vos jets de Dextérité (Discrétion).\n- Lorsque vous portez une armure intermédiaire, vous pouvez ajouter 3, au lieu de 2, à votre CA si vous avez une Dextérité de 16 ou plus.",
+  "resume": "Pas de désavantage aux jets de Discrétion en armure intermédiaire et bonus max de Dextérité à +3 au lieu de +2.",
+  "effets": null
+ },
+ {
+  "id": "maitre_des_armures_lourdes",
+  "nom": "Maître des armures lourdes",
+  "condition": "Maîtrise des armures lourdes",
+  "description": "Vous pouvez utiliser votre armure pour détourner des attaques qui en auraient tué plus d'un. Vous obtenez les avantages suivants :\n- Augmentez votre valeur de Force de 1, pour un maximum de 20.\n- Lorsque vous portez une armure lourde, les dégâts contondants, perforants et tranchants que vous recevez d'attaques non magiques sont réduits de 3.",
+  "resume": "+1 en For. et les dégâts contondants, perforants et tranchants sont réduits de 3 si vous portez une armure lourde.",
+  "effets": null
+ },
+ {
+  "id": "maitre_des_boucliers",
+  "nom": "Maître des boucliers",
+  "condition": null,
+  "description": "Vous utilisez les boucliers non seulement pour vous protéger, mais aussi de manière offensive. Vous obtenez les avantages suivants lorsque vous portez un bouclier :\n- Si vous prenez l'action Attaquer à votre tour, vous pouvez utiliser une action bonus pour essayer de bousculer une créature située à 1,50 mètre ou moins de vous avec votre bouclier.\n- Si vous n'êtes pas incapable d'agir, vous pouvez ajouter le bonus à la CA de votre bouclier à tout jet de sauvegarde de Dextérité contre tout sort ou autre effet nocif qui vous prend pour cible.\n- Si vous êtes soumis à un effet qui vous permet d'effectuer un jet de sauvegarde de Dextérité pour ne prendre que la moitié des dégâts, vous pouvez utiliser votre réaction pour ne prendre aucun dommage si vous réussissez le jet de sauvegarde, en interposant votre bouclier entre vous et la source de l'effet.",
+  "resume": "Attaquer permet aussi de bousculer, bonus du bouclier aux JdS de Dex. contre les sorts, et annule les 1/2 dégâts si JdS réussi.",
+  "effets": null
+ },
+ {
+  "id": "maitre_d_hast",
+  "nom": "Maître d'hast",
+  "condition": null,
+  "description": "Vous pouvez garder vos ennemis à distance avec des armes à allonge. Vous obtenez les avantages suivants :\n- Lorsque vous prenez l'action Attaquer et attaquez avec seulement une coutille, une hallebarde, un bâton ou une lance, vous pouvez utiliser une action bonus pour effectuer une attaque au corps à corps avec l'extrémité opposée de l'arme. Cette attaque utilise le même modificateur de caractéristique que l'attaque initiale. Le dé de dégâts pour cette attaque est un d4, et l'attaque inflige des dégâts contondants.\n- Lorsque vous portez une coutille, une hallebarde, une pique, un bâton ou une lance, vous pouvez effectuer une attaque d'opportunité lorsqu'une créature entre à portée de votre allonge.",
+  "resume": "Vous pouvez réaliser une deuxième attaque avec une arme d'hast, et effectuer une AO si une créature entre dans votre allonge.",
+  "effets": null
+ },
+ {
+  "id": "maitre_arbaletrier",
+  "nom": "Maître-arbalétrier",
+  "condition": null,
+  "description": "Grâce à votre longue pratique de l'arbalète, vous gagnez les avantages suivants :\n- Vous ignorez la propriété chargement des arbalètes que vous maîtrisez.\n- Être à 1,50 mètre ou moins d'une créature hostile n'impose pas un désavantage à vos jets d'attaque à distance.\n- Lorsque vous utilisez l'action Attaquer et attaquez avec une arme à une main, vous pouvez utiliser une action bonus pour attaquer avec une arbalète de poing si vous en tenez une.",
+  "resume": "Vous ignorez la propriété chargement des arbalètes et n'avez pas de désavantage pour tirer en étant au contact d'une créature.",
+  "effets": null
+ },
+ {
+  "id": "meneur_exaltant",
+  "nom": "Meneur exaltant",
+  "condition": "13 ou plus en Charisme",
+  "description": "Vous pouvez passer 10 minutes à inspirer vos compagnons, confortant leur détermination à se battre. Lorsque vous faites cela, choisissez jusqu'à six créatures amicales (vous pouvez en faire partie) dans un rayon de 9 mètres autour de vous, qui peuvent vous voir ou vous entendre, et qui peuvent vous comprendre. Chaque créature peut gagner un nombre de points de vie temporaires égal à votre niveau + votre modificateur de Charisme. Une créature ne peut pas gagner de nouveaux points de vie temporaires grâce à ce don jusqu'à ce qu'elle ait fini un repos court ou long.",
+  "resume": "Jusqu'à 6 créatures autour de vous peuvent gagner un nombre de pv temporaires égal à votre niveau + votre modificateur de Cha.",
+  "effets": null
+ },
+ {
+  "id": "mobile",
+  "nom": "Mobile",
+  "condition": null,
+  "description": "Vous êtes exceptionnellement rapide. Vous gagnez les avantages suivants :\n- Votre vitesse augmente de 3 mètres.\n- Lorsque vous utilisez l'action Foncer, un terrain difficile ne vous coûte pas de mouvement supplémentaire pour ce tour.\n- Lorsque vous effectuez une attaque au corps à corps contre une créature, vous ne provoquez pas d'attaques d'opportunité pour cette créature pour le reste du tour, que vous touchiez ou pas.",
+  "resume": "Votre vitesse augmente de 3 m, vous pouvez Foncer en terrain difficile sans malus, et vous ne provoquez pas d'AO au CàC.",
+  "effets": {
+   "vitesse": 3
+  }
+ },
+ {
+  "id": "observateur",
+  "nom": "Observateur",
+  "condition": null,
+  "description": "Vous notez rapidement des détails dans votre environnement. Vous gagnez les avantages suivants :\n- Augmentez votre valeur d'Intelligence ou de Sagesse de 1, jusqu'à un maximum de 20.\n- Si vous pouvez voir la bouche d'une créature alors qu'elle parle une langue que vous comprenez, vous pouvez interpréter ce qu'elle dit en lisant ses lèvres.\n- Vous avez un bonus de +5 à vos jets de Sagesse (Perception) passive et d'Intelligence (Investigation) passive.",
+  "resume": "+1 en Int. ou Sag., vous pouvez lire sur les lèvres, et bonus de +5 en Perception passive et Investigation passive.",
+  "effets": {
+   "perception_passive": 5,
+   "investigation_passive": 5
+  }
+ },
+ {
+  "id": "peur_du_dragon",
+  "nom": "Peur du dragon",
+  "condition": "Drakéide",
+  "description": "Lorsque vous êtes en colère, l'air autour de vous devient lourd de menaces. Vous gagnez les avantages suivants :\n- Votre valeur de Force,de Constitution ou de Charisme augmente de 1, jusqu'à un maximum de 20.\n- Au lieu de cracher de l'énergie destructrice, vous pouvez dépenser une utilisation de votre souffle pour rugir et for­cer chaque créature de votre choix qui se trouve dans un rayon de 9 mètres de vous à faire un jet de sauvegarde de Sagesse (DD 8 + votre bonus de maîtrise+ votre modi­ficateur de Charisme). Si une des cibles ne vous voit pas ou ne vous entend pas, elle réussit automatiquement son jet de sauvegarde. Sur un échec, une cible est terrifiée par vous pendant 1 minute. Si la cible terrifiée subit des dégâts, elle peut refaire le jet de sauvegarde et mettre fin à l'effet de terreur sur un succès.",
+  "resume": "+1 en For., Con. ou Cha. et votre Arme de souffle peut effrayer au lieu d'infliger des dégâts.",
+  "effets": null
+ },
+ {
+  "id": "pourfendeur",
+  "nom": "Pourfendeur",
+  "condition": null,
+  "description": "Vous savez où trancher pour obtenir les meilleurs résultats, ce qui vous confère les avantages suivants :\n- Augmentez votre valeur de Force ou de Dextérité de 1, jusqu'à un maximum de 20.\nUne fois par tour, lorsque vous touchez une créature avec une attaque qui inflige des dégâts tranchants, vous pouvez réduire la vitesse de la cible de 3 mètres jusqu'au début de votre prochain tour.\n- Si vous réalisez un coup critique qui inflige des dégâts tranchants à une créature, vous la blessez grièvement. Jusqu'au début de votre prochain tour, la cible a un désavantage à tous les jets d'attaque.",
+  "resume": "+1 en For. ou Dex., réduit la vitesse de 3 m en cas d'attaque réussie et désavantage aux jets d'attaque après un coup critique.",
+  "effets": null
+ },
+ {
+  "id": "precision_elfique",
+  "nom": "Précision elfique",
+  "condition": "Elfe ou demi-elfe",
+  "description": "La précision des elfes est légendaire et particulièrement celle de leurs archers et lanceurs de sorts. L'incroyable précision de vos tirs repose sur la finesse plutôt que la force\nbrute. Vous gagnez les avantages suivants:\n- Votre valeur de Dextérité,d'Intelligence, de Sagesse ou de Charisme augmente de 1, jusqu'à un maximum de 20.\n- Si vous êtes avantagé à un jet d'attaque faisant appel à votre Dextérité,Intelligence, Sagesse ou Charisme, vous pouvez relancer l'un des dés une fois.",
+  "resume": "+1 en Dex., Int., Sag. ou Cha., et vous pouvez relancer un dé d'attaque si vous avez un avantage.",
+  "effets": null
+ },
+ {
+  "id": "prodige",
+  "nom": "Prodige",
+  "condition": "Demi-elfe, demi-orc ou humain",
+  "description": "Vous avez un don pour apprendre de nouvelles choses. Vous gagnez les avantages suivants:\n- Vous gagnez la maîtrise d'une compétence de votre choix, la maîtrise d'un outil de votre choix et vous apprenez à parler couramment un langage de votre choix.\n- Choisissez une compétence que vous maîtrisez. Vous en gagnez l'expertise, ce qui signifie que votre bonus de maî­trise est doublé à chaque fois que vous faites un test de caractéristique qui y fait appel. La compétence que vous choisissez ne doit pas déjà bénéficier d'une aptitude qui, comme expertise, double votre bonus de maîtrise.",
+  "resume": "Vous gagnez la maîtrise d'une compétence, d'un outil et d'une langue, et gagnez l'expertise dans une compétence.",
+  "effets": null
+ },
+ {
+  "id": "protection_intermediaire",
+  "nom": "Protection intermédiaire",
+  "condition": "Maîtrise des armures légères",
+  "description": "Vous avez été formé pour maîtriser l'utilisation des armures intermédiaires et des boucliers, et vous bénéficiez des avantages suivants :\n- Augmentez votre valeur de Force ou de Dextérité de 1, pour un maximum de 20.\n- Vous gagnez la maîtrise des armures intermédiaires et des boucliers.",
+  "resume": "+1 en For. ou Dex. et vous gagnez la maîtrise des armures intermédiaires et des boucliers.",
+  "effets": null
+ },
+ {
+  "id": "protection_legere",
+  "nom": "Protection légère",
+  "condition": null,
+  "description": "Vous avez été formé pour maîtriser l'utilisation des armures légères, et vous bénéficiez des avantages suivants :\n- Augmentez votre valeur de Force ou de Dextérité de 1, pour un maximum de 20.\n- Vous gagnez la maîtrise des armures légères.",
+  "resume": "+1 en For. ou Dex. et vous gagnez la maîtrise des armures légères.",
+  "effets": null
+ },
+ {
+  "id": "protection_lourde",
+  "nom": "Protection lourde",
+  "condition": "Maîtrise des armures intermédiaires",
+  "description": "Vous avez été formé pour maîtriser l'utilisation des armures lourdes, et vous bénéficiez des avantages suivants :\n- Augmentez votre valeur de Force de 1, pour un maximum de 20.\n- Vous gagnez la maîtrise des armures lourdes.",
+  "resume": "+1 en For. et vous gagnez la maîtrise des armures lourdes.",
+  "effets": null
+ },
+ {
+  "id": "resilient",
+  "nom": "Résilient",
+  "condition": null,
+  "description": "Choisissez une caractéristique. Vous gagnez les avantages suivants :\n- Augmentez la valeur de cette caractéristique de 1, jusqu'à un maximum de 20.\n- Vous gagnez la maîtrise des jets de sauvegarde qui utilisent la caractéristique choisie.",
+  "resume": "+1 dans une caractéristique et vous gagnez la maîtrise des JdS qui utilisent cette caractéristique.",
+  "effets": null
+ },
+ {
+  "id": "robuste",
+  "nom": "Robuste",
+  "condition": null,
+  "description": "Votre maximum de points de vie augmente d'un montant égal au double de votre niveau quand vous gagnez ce don.\nChaque fois que vous gagnez un niveau par la suite, votre maximum de points de vie augmente de 2 points de vie supplémentaires.",
+  "resume": "Vos points de vie max augmentent d'un montant égal au double de votre niveau puis de +2 à chaque niveau.",
+  "effets": {
+   "pv_par_niveau": 2
+  }
+ },
+ {
+  "id": "ruse_du_geant_des_nuages",
+  "nom": "Ruse du géant des nuages",
+  "condition": "Niveau 4, don Frappe des géants (frappe des nuages)",
+  "description": "Vous avez manifesté la magie mystérieuse emblématique des géants des nuages, vous conférant les avantages suivants :\nAugmentation de caractéristique. Augmentez votre Force, votre Constitution ou votre Charisme de 1, jusqu'à un maximum de 20.\nÉvasion nuageuse. Lorsqu'une créature que vous pouvez voir vous touche avec un jet d'attaque, vous pouvez utiliser votre réaction pour vous conférer une résistance aux dégâts de cette attaque. Vous vous téléportez alors dans un espace libre que vous pouvez voir à moins de 9 mètres de vous. Vous pouvez utiliser cette réaction un nombre de fois égal à votre bonus de maîtrise, et vous récupérez toutes vos utilisations après un repos long.",
+  "resume": "+1 en For., Con. ou Sag. ; résistance aux dégâts de l'attaque ; téléportation dans un rayon de 9 m (BM/jour).",
+  "effets": {
+   "compteurs": [
+    {
+     "id": "evasion_nuageuse",
+     "nom": "Téléportation de 9 m (évasion nuageuse)",
+     "max": "bm",
+     "rec": "long"
+    }
+   ]
+  }
+ },
+ {
+  "id": "sentinelle",
+  "nom": "Sentinelle",
+  "condition": null,
+  "description": "Vous maîtrisez les techniques pour tirer avantage de chaque faiblesse dans la garde de tout ennemi, et bénéficiez des avantages suivants :\n- Lorsque vous touchez une créature avec une attaque d'opportunité, la vitesse de la créature devient 0 pour le reste du tour.\n- Vous pouvez effectuer une attaque d'opportunité même si une créature prend l'action Se désengager avant de se mettre hors de portée de votre allonge.\n- Quand une créature à 1,50 mètre ou moins de vous fait une attaque contre une cible autre que vous (et que cette cible n'a pas ce don), vous pouvez utiliser votre réaction pour réaliser une attaque au corps à corps avec une arme contre la créature attaquante.",
+  "resume": "Une AO réussi empêche l'ennemi de bouger pour le tour et possibilité de faire une AO même si l'ennemi Se désengage.",
+  "effets": null
+ },
+ {
+  "id": "soigneur",
+  "nom": "Soigneur",
+  "condition": null,
+  "description": "Vous êtes un habile médecin, ce qui vous permet de guérir les blessures rapidement pour que vos alliés puissent retourner au combat. Vous gagnez les avantages suivants :\n- Lorsque vous utilisez une trousse de soins pour stabiliser une créature mourante, cette créature regagne également 1 point de vie.\n- Par une action, vous pouvez dépenser une utilisation d'une trousse de soins pour soigner une créature et lui redonner 1d6 + 4 points de vie, plus un nombre de points de vie supplémentaires égal au nombre maximum de dés de vie de la créature. La créature ne peut pas bénéficier de vos soins de nouveau jusqu'à ce qu'elle termine un repos court ou long.",
+  "resume": "Vous pouvez stabiliser une créature et lui redonner 1 pv, ou la soigner et lui redonner [1d6+4+son nombre de dés de vie] pv.",
+  "effets": null
+ },
+ {
+  "id": "telekinesiste",
+  "nom": "Télékinésiste",
+  "condition": null,
+  "description": "Vous apprenez à déplacer des objets avec votre esprit, ce qui vous confère les avantages suivants :\n- Augmentez votre valeur d'Intelligence, de Sagesse ou de Charisme de 1, jusqu'à un maximum de 20.\n- Vous apprenez le sort main du mage. Vous pouvez le lancer sans composante verbale ou somatique, et pouvez rendre la main spectrale invisible. Si vous connaissez déjà ce sort, sa portée augmente de 9 mètres lorsque vous le lancez. Sa caractéristique d'incantation est la caractéristique augmentée par ce don.\n- Par une action bonus, vous pouvez essayer de pousser par télékinésie une créature que vous pouvez voir à 9 mètres ou moins de vous. Dans ce cas, la cible doit réussir un jet de sauvegarde de Force (DD 8 + votre bonus de maîtrise + le modificateur de la caractéristique augmentée par ce don) ou être attirée ou repoussée de 1,50 mètre. Une créature peut volontairement rater ce jet de sauvegarde.",
+  "resume": "+1 en Int., Sag. ou Cha., vous apprenez main de mage et pouvez tenter de pousser mentalement une créature (1,50 m).",
+  "effets": null
+ },
+ {
+  "id": "telepathe",
+  "nom": "Télépathe",
+  "condition": null,
+  "description": "Vous développez la faculté d'entrer en contact mental avec autrui, ce qui vous octroie les bénéfices suivants :\n- Votre valeur d'intelligence, Sagesse ou Charisme augmente de 1,jusqu'à un maximum de 20.\n- Vous pouvez vous adresser par télépathie à toute créature que vous voyez dans un rayon de 18 m. Ces paroles télépathiques se font dans une langue que vous parlez, si bien que la créature ne les comprend que si elle parle aussi cette langue. Cette communication ne confère pas à la créature la faculté de vous répondre par télépathie.\n- Vous pouvez lancer le sort détection des pensées sans emplacement de sort ni composantes, après quoi vous devez terminer un repos long pour pouvoir le relancer par ce biais. La caractéristique d'incantation associée à ce sort est celle que le don a augmentée. Si vous disposez d'emplacements de sort du 2e niveau ou supérieur, vous pouvez lancer le sort en les utilisant.",
+  "resume": "+1 en Int., Sag. ou Cha., vous pouvez lancer détection des pensées et parler télépathiquement à une créature à 18 m.",
+  "effets": null
+ },
+ {
+  "id": "teleportation_feerique",
+  "nom": "Téléportation féerique",
+  "condition": "Elfe (haut)",
+  "description": "Vous avez étudié les connaissances des hauts-elfes et avez découvert comment utiliser des pouvoirs féeriques que peu d'autres elfes savent manier, à l'exception de vos cousins éladrins. En faisant appel à vos origines féeriques, vous pouvez brièvement traverser le Feywild pour vous rendre plus rapidement d'un endroit à l'autre. Vous gagnez les avantages suivants.\n- Votre valeur d'intelligence ou de Charisme augmente\nde 1,jusqu'à unmaximum de 20.\n- Vous apprenez à parler,à lire et à écrire en sylvestre.\n- Vous apprenez le sort pas brumeux et vous pouvez le lan­cer une fois sans dépenser d'emplacement de sort. Vous pouvez de nouveau le lancerainsi aprèsavoir terminé un court ou long repos. Votre caractéristique d'incantation pour ce sort est l'intelligence.",
+  "resume": "+1 en Int. ou Cha., vous parlez le sylvestre, et vous pouvez lancer le sort foulée brumeuse (1/repos court).",
+  "effets": {
+   "compteurs": [
+    {
+     "id": "foulee_brumeuse_feerique",
+     "nom": "Foulée brumeuse (téléportation féerique)",
+     "max": 1,
+     "rec": "court"
+    }
+   ]
+  }
+ },
+ {
+  "id": "tireur_d_elite",
+  "nom": "Tireur d'élite",
+  "condition": null,
+  "description": "Vous êtes un maître du combat à distance et pouvez faire des tirs que d'autres penseraient impossible. Vous obtenez les avantages suivants :\n- Attaquer à longue portée n'impose pas de désavantage à vos jets d'attaque à distance avec une arme.\n- Vos attaques à distance avec une arme ignorent les abris partiels et les abris importants.\n- Avant d'effectuer une attaque avec une arme à distance que vous maîtrisez, vous pouvez choisir de prendre un malus de -5 au jet d'attaque. Si l'attaque réussit, vous ajoutez +10 aux dégâts de l'attaque.",
+  "resume": "Vos tirs ignorent certains abris, pas de désavantage à longue portée, et possible -5 à l'attaque pour +10 aux dégâts à distance.",
+  "effets": null
+ },
+ {
+  "id": "tueur_de_mages",
+  "nom": "Tueur de mages",
+  "condition": null,
+  "description": "Vous avez pratiqué des techniques utiles en combat au corps à corps contre les lanceurs de sorts, et vous bénéficiez des avantages suivants :\n- Quand une créature dans un rayon de 1,50 mètre autour de vous lance un sort, vous pouvez utiliser votre réaction pour effectuer une attaque au corps à corps avec une arme contre cette créature.\n- Si vous touchez une créature qui se concentre sur un sort, cette créature a un désavantage à son jet de sauvegarde pour maintenir sa concentration.\n- Vous avez un avantage aux jets de sauvegarde contre les sorts lancés par les créatures dans un rayon de 1,50 mètre autour de vous.",
+  "resume": "Vous pouvez par une réaction attaquer au CàC une créature qui lance un sort et avantage aux JdS contre les sorts au contact.",
+  "effets": null
+ },
+ {
+  "id": "vagabond_planaire",
+  "nom": "Vagabond planaire",
+  "condition": "Niveau 4, don Héritier des plans extérieurs",
+  "description": "Vous pouvez puiser dans les forces du multivers pour survivre aux extrêmes cosmiques et parcourir ses royaumes infinis, ce qui vous confère les avantages suivants :\nAdaptation planaire. Après un repos long, vous gagnez une résistance aux dégâts d'acide, de froid ou de feu (à votre choix) jusqu'à votre prochain repos long.\nOuverture de portails. Votre expérience des portails vous permet de les ouvrir sans clé. Par une action, vous pouvez vous concentrer sur un portail dont vous avez conscience à moins de 1,5 mètre et effectuer un jet d'Intelligence (Arcanes) DD 20. En cas d'échec, vous subissez 3d8 dégâts psychiques et ne pouvez plus utiliser cet avantage sur ce portail avant d'avoir terminé un repos long. En cas de réussite, vous pouvez forcer l'ouverture ou la fermeture du portail pendant 1 heure. Durant cette durée, le portail ne répond pas à sa clé, sauf si une créature utilisant la clé réussit un jet d'Intelligence (Arcanes) DD 20 par une action.\nPerception des portails. Vous connaissez la direction du dernier portail planaire que vous avez utilisé tant que vous vous trouvez sur le même plan d'existence que ce portail. De plus, par une action, vous pouvez détecter l'emplacement de tout portail situé à moins de 9 mètres de vous et qui n'est pas totalement à couvert. Une fois que vous avez détecté un portail grâce à cette action, vous ne pouvez plus l'utiliser avant d'avoir terminé un repos long.",
+  "resume": "Résistance à une énergie et jet d'Int. pour ouvrir ou fermer un portail durant 1 heure (3d8 de dégâts en cas d'échec).",
+  "effets": null
+ },
+ {
+  "id": "vigilant",
+  "nom": "Vigilant",
+  "condition": null,
+  "description": "Toujours en train de guetter le danger, vous gagnez les avantages suivants :\n- Vous gagnez un bonus de +5 à l'initiative.\n- Vous ne pouvez pas être surpris tant que vous êtes conscient.\n- Les autres créatures n'ont pas un avantage aux jets d'attaque contre vous du fait que vous ne les voyez pas.",
+  "resume": "+5 à l'initiative, vous ne pouvez pas être surpris, et les créatures que vous ne voyez pas n'ont pas d'avantage contre vous.",
+  "effets": {
+   "init": 5
+  }
+ },
+ {
+  "id": "vigueur_du_geant_des_collines",
+  "nom": "Vigueur du géant des collines",
+  "condition": "Niveau 4, don Frappe des géants (frappe des collines)",
+  "description": "Vous avez manifesté la résilience emblématique des géants des collines, vous conférant les avantages suivants :\nAugmentation de caractéristique. Augmentez votre Force, votre Constitution ou votre Sagesse de 1, jusqu'à un maximum de 20.\nRempart. Lorsque vous subissez un effet qui vous déplacerait d'au moins 1,5 mètre ou vous mettrait à terre, vous pouvez utiliser votre réaction pour vous stabiliser. Vous n'êtes ni déplacé ni à terre.\nEstomac de fer. Chaque fois que vous mangez lors d'un court repos et dépensez un ou plusieurs dés de vie pour récupérer des points de vie, vous récupérez des points de vie supplémentaires égaux à votre modificateur de Constitution + votre bonus de maîtrise.",
+  "resume": "+1 en For., Con. ou Sag. ; résistance pour ne pas tomber à terre ; Dé de Vie pour regagner mod.Con.+BM pv additionnels.",
+  "effets": null
+ },
+ {
+  "id": "vigueur_naine",
+  "nom": "Vigueur naine",
+  "condition": "Nain",
+  "description": "Le sang des héros nains coule dans vos veines. Vous ga­gnez les avantages suivants\n- Votre valeur de Constitution augmente de 1,jusqu'à un maximum de 20.\n- À chaque fois que vous choisissez l'action esquiver pen­dant un combat, vous pouvez dépenser un dé de vie pour vous soigner. Lancez le dé,ajoutez votre modificateur de Constitution au résultat obtenu,et regagnez un nombre de points de vie égal au total (avec un minimum de 1).",
+  "resume": "+1 en Con. et vous pouvez dépenser un dé de vie pour vous soigner en utilisant l'action Esquiver.",
+  "effets": null
+ },
+ {
+  "id": "audace_desinvolte",
+  "nom": "Audace désinvolte",
+  "condition": "Aptitude de classe (effet de fiche)",
+  "description": "Voir l’aptitude correspondante.",
+  "resume": null,
+  "effets": {
+   "init_carac": "cha"
+  }
+ },
+ {
+  "id": "touche_a_tout",
+  "nom": "Touche-à-tout",
+  "condition": "Aptitude de classe (effet de fiche)",
+  "description": "Voir l’aptitude correspondante.",
+  "resume": null,
+  "effets": {
+   "demi_maitrise": "bas"
+  }
+ },
+ {
+  "id": "athlete_accompli",
+  "nom": "Athlète accompli",
+  "condition": "Aptitude de classe (effet de fiche)",
+  "description": "Voir l’aptitude correspondante.",
+  "resume": null,
+  "effets": {
+   "demi_maitrise": "haut",
+   "caracs": [
+    "for",
+    "dex",
+    "con"
+   ]
+  }
+ }
+]

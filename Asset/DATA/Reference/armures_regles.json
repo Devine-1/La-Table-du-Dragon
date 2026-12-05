@@ -1,0 +1,137 @@
+{
+  "_aide": "Règles d'armure lues par index.html. categories : catégorie du catalogue d'équipement -> libellé de maîtrise. sans_metal : armures acceptées par les maîtrises « sans métal » (druide). maitrises_classe : maîtrises d'armure de la première classe. maitrises_sous_classe et maitrises_dons : maîtrises gagnées en plus. dons_sans_desavantage_discretion : don -> catégorie d'armure qui n'impose plus de désavantage en Discrétion. Les maîtrises ajoutées à la main dans « Maîtrises et langues » sont aussi prises en compte.",
+  "categories": {
+    "Armures légères": "Légère",
+    "Armures intermédiaires": "Intermédiaire",
+    "Armures lourdes": "Lourde"
+  },
+  "sans_metal": [
+    "Matelassée",
+    "Cuir",
+    "Cuir clouté",
+    "Peaux"
+  ],
+  "maitrises_classe": {
+    "artificier": [
+      "Légère",
+      "Intermédiaire",
+      "Bouclier"
+    ],
+    "barbare": [
+      "Légère",
+      "Intermédiaire",
+      "Bouclier"
+    ],
+    "barde": [
+      "Légère"
+    ],
+    "chasseur_de_sang": [
+      "Légère",
+      "Intermédiaire",
+      "Bouclier"
+    ],
+    "clerc": [
+      "Légère",
+      "Intermédiaire",
+      "Bouclier"
+    ],
+    "druide": [
+      "Légère sans métal",
+      "Intermédiaire sans métal",
+      "Bouclier"
+    ],
+    "ensorceleur": [],
+    "guerrier": [
+      "Légère",
+      "Intermédiaire",
+      "Lourde",
+      "Bouclier"
+    ],
+    "magicien": [],
+    "moine": [],
+    "occultiste": [
+      "Légère"
+    ],
+    "paladin": [
+      "Légère",
+      "Intermédiaire",
+      "Lourde",
+      "Bouclier"
+    ],
+    "rodeur": [
+      "Légère",
+      "Intermédiaire",
+      "Bouclier"
+    ],
+    "roublard": [
+      "Légère"
+    ]
+  },
+  "maitrises_sous_classe": {
+    "armurier": [
+      "Lourde"
+    ],
+    "chantelame": [
+      "Légère"
+    ],
+    "college_de_la_vaillance": [
+      "Intermédiaire",
+      "Bouclier"
+    ],
+    "college_des_herauts": [
+      "Intermédiaire"
+    ],
+    "domaine_de_l_ordre": [
+      "Lourde"
+    ],
+    "domaine_de_la_forge": [
+      "Lourde"
+    ],
+    "domaine_de_la_guerre": [
+      "Lourde"
+    ],
+    "domaine_de_la_nature": [
+      "Lourde"
+    ],
+    "domaine_de_la_tempete": [
+      "Lourde"
+    ],
+    "domaine_de_la_tombe": [
+      "Lourde"
+    ],
+    "domaine_de_la_vie": [
+      "Lourde"
+    ],
+    "domaine_du_crepuscule": [
+      "Lourde"
+    ],
+    "lame_maudite": [
+      "Intermédiaire",
+      "Bouclier"
+    ],
+    "le_bois_ancien": [
+      "Bouclier"
+    ],
+    "seigneur_de_l_ombre": [
+      "Intermédiaire"
+    ],
+    "sorcellerie_de_la_pierre": [
+      "Bouclier"
+    ]
+  },
+  "maitrises_dons": {
+    "protection_legere": [
+      "Légère"
+    ],
+    "protection_intermediaire": [
+      "Intermédiaire",
+      "Bouclier"
+    ],
+    "protection_lourde": [
+      "Lourde"
+    ]
+  },
+  "dons_sans_desavantage_discretion": {
+    "maitre_des_armures_intermediaires": "Intermédiaire"
+  }
+}

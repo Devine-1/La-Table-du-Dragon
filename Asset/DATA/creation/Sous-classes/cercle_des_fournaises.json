@@ -1,0 +1,199 @@
+{
+  "id": "cercle_des_fournaises",
+  "nom": "Cercle des fournaises",
+  "classe": null,
+  "niveaux": [
+    2,
+    6,
+    10,
+    14
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les adeptes du Cercle des Fournaises comprennent la nécessité de la destruction, comme lorsqu'un incendie de forêt relance la croissance végétale."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Ces druides se lient avec un esprit primitif aux tendances à la fois destructrices et créatrices, ce qui leur permet de produire des flammes maîtrisées qui calcinent une chose pour donner vie à une autre."
+    }
+  ],
+  "traits": [
+    {
+      "id": "sorts-de-cercle",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 2,
+      "titre": "Sorts de cercle",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 2, vous nouez un lien mystique avec un esprit des fournaises, un être primitif de création et de destruction. Votre lien avec cet esprit vous donne accès à certains sorts. Au niveau 2, vous apprenez le sort mineur trait de feu. Lorsque vous atteignez certains niveaux dans cette classe, vous connaissez les sorts indiqués dans la table ci-dessous. Une fois ces sorts acquis, ils sont toujours préparés et ne comptent pas dans le nombre maximum de sorts que vous pouvez préparer chaque jour. Ils sont considérés comme des sorts de druide pour vous."
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "Sort"
+          ],
+          "lignes": [
+            [
+              "3",
+              "localisation d'animaux ou de plantes, rayon ardent"
+            ],
+            [
+              "5",
+              "boule de feu, croissance végétale"
+            ],
+            [
+              "7",
+              "aura de vie, bouclier de feu"
+            ],
+            [
+              "9",
+              "colonne de flamme, rappel à la vie"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "invocation-d-un-esprit-des-fournaises",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 2,
+      "titre": "Invocation d'un esprit des fournaises",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 2, vous pouvez invoquer l'esprit primitif lié à votre âme. Au prix d'une action, vous pouvez dépenser une utilisation de votre capacité Forme sauvage pour invoquer votre esprit des fournaises au lieu de prendre une forme de bête. L'esprit apparaît dans un espace inoccupé de votre choix que vous pouvez à 9 mètres ou moins de vous. Lorsqu'il apparaît, toute créature autre que vous située dans un rayon de 3 mètres autour de l'esprit doit réussir un jet de sauvegarde de Dextérité contre le DD de vos sorts ou subir 2d10 dégâts de feu."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "L'esprit des fournaises est amical avec vous et vos compagnons et obéit à vos ordres. Vous déterminez l'apparence de l'esprit. Certains prennent la forme d'un humanoïde fait de branches noueuses recouvertes de flammes, d'autres ressemblent à des bêtes entourées de feu. En combat, l'esprit des fournaises joue à votre initiative, immédiatement après vous. La seule action qu'il effectue à son tour est Esquiver, à moins que vous ne preniez une action bonus à votre tour pour lui ordonner d'effectuer l'une des actions de son bloc de stat ou d'effectuer l'action Foncer, Se désengager, Aider ou Se cacher. L'esprit se manifeste pendant 1 heure, jusqu'à ce qu'il soit tombe à 0 point de vie ou jusqu'à ce que vous utilisiez à nouveau votre Forme sauvage."
+        }
+      ]
+    },
+    {
+      "id": "esprit-des-fournaises",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 2,
+      "titre": "Esprit des fournaises",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Élémentaire de taille P, tout alignement chaotique,"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Classe d'armure** 13 (armure naturelle),"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Point de vie** égaux au modificateur de Constitution de votre esprit sauvage + votre modificateur de Sagesse + 5 fois votre niveau dans cette classe,"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Vitesse** 7,50 m, vol 9 m (stationnaire)"
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "FOR",
+            "DEX",
+            "CON",
+            "INT",
+            "SAG",
+            "CHA"
+          ],
+          "lignes": [
+            [
+              "10 (+0)",
+              "14 (+2)",
+              "14 (+2)",
+              "13 (+1)",
+              "15 (+2)",
+              "11 (+0)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Sauvegarde** Dex +4, Con +4, Sag +4,"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Compétences** Nature +4,"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Immunités** aux dégâts feu, Immunités aux états charmé, effrayé, agrippé, à terre, entravé,"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Sens vision dans** le noir 18 m, **Perception passive** 12,"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Langues** comprend les langues que vous parlez"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Lien de l'âme.** Les chiffres suivants augmentent de 1 lorsque votre bonus de maîtrise augmente de 1 : les bonus de compétence de l'esprit et les jets de sauvegarde ci-dessus, les bonus au toucher et aux dégâts de sa Germe de flamme et le bonus aux dégâts de sa Téléportation fougueuse."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**ACTIONS** *(Requiert votre action bonus)*"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Germe de flamme.** Attaque à distance avec une arme : +4 au toucher, portée 9 m, une cible que vous pouvez voir. Touché : 1d6 + 2 dégâts de feu."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Téléportation fougueuse.** (recharge après un repos court ou long). L'esprit et toute créature consentante de votre choix à 1,50 m ou moins de lui se téléportent jusqu'à 9 m dans des espaces inoccupés que vous pouvez voir. Chaque créature à 3 m ou moins de l'espace laissé libre par l'esprit doit réussir sur un jet de sauvegarde de Dextérité contre le DD de vos sorts ou subir 1d6 + 2 dégâts de feu."
+        }
+      ]
+    },
+    {
+      "id": "lien-ameliore",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 6,
+      "titre": "Lien amélioré",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 6, le lien avec votre esprit des fournaises améliore vos sorts de destruction et de restauration. Chaque fois que vous lancez un sort qui inflige des dégâts de feu ou restitue des points de vie alors que votre esprit des fournaises est invoqué, lancez un d8. Vous gagnez un bonus à un jet du sort égal au nombre obtenu. De plus, lorsque vous lancez un sort avec une portée autre que personnelle, le sort peut provenir de vous ou de votre esprit des fournaises."
+        }
+      ]
+    },
+    {
+      "id": "flammes-de-vie",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 10,
+      "titre": "Flammes de vie",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 10, vous pouvez transformer la mort en flammes de vitalité. Quand une créature de taille P ou supérieure que vous pouvez voir meurt à 9 m ou moins de vous ou de votre esprit des fournaises, vous pouvez utiliser votre réaction pour faire jaillir des flammes primitives du corps. Quand une créature que vous pouvez voir touche ces flammes, la créature regagne des points de vie ou subit des dégâts de feu (selon votre choix) égaux à 2d10 + votre modificateur de Sagesse. Les flammes disparaissent après qu'une créature les ait touchées ou après 1 minute. Vous pouvez utiliser cette capacité un nombre de fois égal à votre modificateur de Sagesse (minimum une fois). Vous récupérez toutes les utilisations lorsque vous terminez un repos long."
+        }
+      ]
+    },
+    {
+      "id": "endurance-flamboyante",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 14,
+      "titre": "Endurance flamboyante",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 14, le lien avec votre esprit des fournaises est tellement fort que les coups fatals ne font que renforcer votre résistance. Si vous tombez à 0 point de vie et que vous ne mourez pas immédiatement, vous passez en fait à 1 point de vie, gagnez des points de vie temporaires égaux à cinq fois votre niveau de druide et toutes les créatures de votre choix dans un rayon de 9 mètres autour de vous et que vous pouvez voir subissent des dégâts de feu égaux à 2d10 + votre niveau de druide. Une fois que vous avez utilisé cette capacité, vous devez terminer un repos long avant de pouvoir l'utiliser de nouveau."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "githzerai",
+  "nom": "Githzerai",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Un githzerai appartient à une antique lignée d'humanoïdes vivant dans les Limbes, à l'abri de monastères cachés."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Un githzerai est un grand humanoïde assez mince, mesurant en moyenne 1,80 m pour un poids moyen de 80 kg. Il affiche des traits anguleux, un visage allongé et des yeux jaunes, parfois gris."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Strictes et austères, les githzerais apprécient la sobriété, qui se reflète aussi bien dans leur personnalité que dans leur habillement. Ils sont habituellement silencieux et gardent leurs conseils pour eux. En dehors de leurs semblables, ils font confiance à peu de monde."
+    }
+  ],
+  "augmentation_caracteristiques": "Votre Intelligence augmente de 1. Votre Sagesse augmente de 2.",
+  "age": "Les gith atteignent l'âge adulte peu avant 20 ans et vivent environ 100 ans.",
+  "alignement": "Les githzerai sont d'alignement loyal neutre. Leur capacités psychiques sont entraînées avec rigueur et requièrent une implacable discipline mentale.",
+  "taille": "Les gith sont plus grands et plus élancés que les humains, mesurant pour la plupart 1,80 mètre en moyenne.",
+  "vitesse": "Votre vitesse de base est de 9 mètres.",
+  "langues": "Vous pouvez parler, lire et écrire le commun et le gith.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "entrainement-monacal",
+      "ordre": 1,
+      "titre": "Entraînement monacal",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez un bonus de +1 à la CA lorsque vous ne portez pas d'armure intermédiaire ou lourde et n'utilisez pas de bouclier. Tous les githzerai reçoivent un entraînement monacal, et ceux qui deviennent moines sont pourvus de capacités défensives inégalées."
+        }
+      ]
+    },
+    {
+      "id": "pouvoirs-psioniques-githzerai",
+      "ordre": 2,
+      "titre": "Pouvoirs psioniques githzerai",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous connaissez le sort mineur main de mage. Lorsque vous atteignez le niveau 3, vous pouvez lancer bouclier une fois entre deux repos longs. Lorsque vous atteignez le niveau 5, vous pouvez lancer détection des pensées une fois entre deux repos longs. La Sagesse est votre caractéristique d'incantation pour ces sorts. Vous pouvez les lancer sans composantes."
+        }
+      ]
+    }
+  ]
+}

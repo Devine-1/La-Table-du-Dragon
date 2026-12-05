@@ -1,0 +1,66 @@
+{
+  "id": "voie_des_quatre_elements",
+  "nom": "Voie des quatre éléments",
+  "classe": null,
+  "niveaux": [
+    3
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vous suivez une tradition monastique qui vous apprend à exploiter les éléments."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Lorsque vous concentrez votre ki, vous pouvez entrer en connexion avec les forces créatrices et plier les quatre éléments à votre volonté, les maniant comme de véritables extensions de votre propre corps. Certains membres de cette tradition se consacrent à un seul élément, mais d'autres combinent les éléments ensembles. De nombreux moines de cette tradition tatouent leur corps avec des représentations de leurs pouvoirs ki, dont les plus communes sont des dragons enroulés, mais aussi des phénix, des poissons, des plantes, des montagnes et des vagues auréolées d'écume."
+    }
+  ],
+  "traits": [
+    {
+      "id": "disciple-des-elements",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Disciple des éléments",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous choisissez cette tradition au niveau 3, vous apprenez des techniques magiques qui exploitent le pouvoir des quatre éléments. Une technique requiert que vous dépensiez des points ki à chaque fois que vous l'utilisez. Vous connaissez la technique Lien élémentaire et une autre technique de la section suivante. Vous apprenez une nouvelle technique élémentaire de votre choix aux niveau 6, 11 et 17. Chaque fois que vous apprenez une nouvelle technique élémentaire, vous pouvez également remplacer l'une de celles que vous avez déjà apprise par une technique différente."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Lancer un sort élémentaire. Certaines disciplines élémentaires vous permettent de lancer des sorts. Pour lancer l'un de ces sorts, vous utilisez son temps d'incantation ainsi que les autres règles qui s'appliquent à ce sort, mais vous n'avez pas besoin d'avoir les composantes matérielles qu'il nécessite en temps normal. Lorsque vous atteignez le niveau 5 de moine, vous pouvez dépenser des points ki supplémentaires pour augmenter le niveau d'un sort de technique élémentaire que vous lancez, à condition que le sort puisse voir son effet amélioré lorsqu'il est lancé à un niveau supérieur, comme pour le sort mains brûlantes. Le niveau du sort augmente de 1 pour chaque point ki supplémentaire que vous dépensez."
+        }
+      ]
+    },
+    {
+      "id": "disciplines-elementaires",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Disciplines élémentaires",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Les disciplines élémentaires sont présentées par ordre alphabétique. Si l'une d'elles requiert un niveau, vous devez avoir ce niveau dans la classe de moine pour pouvoir l'apprendre."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Crochets du serpent de feu. Lorsque vous utilisez l'action Attaquer durant votre tour, vous pouvez dépenser 1 point ki pour créer des vrilles de flammes qui prolongent vos poings et vos pieds. Votre allonge avec vos attaques à mains nues augmente de 3 mètres pour cette action, ainsi que pour le reste du tour. Si vous touchez lors d'une telle attaque, vous infligez des dégâts de feu à la place de dégâts contondants, et si vous dépensez 1 point ki lorsque votre attaque touche, elle inflige également 1d10 dégâts de feu supplémentaires."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Défense de la montagne éternelle (niveau 17 requis). Vous pouvez dépenser 5 points ki pour lancer sur vous-même le sort peau de pierre."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Destrier des vents (niveau 11 requis). Vous pouvez dépenser 4 points ki pour lancer le sort vol, en vous ciblant."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Étreinte du vent du nord (niveau 6 requis). Vous pouvez dépenser 3 points ki pour lancer immobilisation de personne."
+        }
+      ]
+    }
+  ]
+}
