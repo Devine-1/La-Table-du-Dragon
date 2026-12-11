@@ -1,0 +1,146 @@
+{
+  "id": "yuan_ti",
+  "nom": "Yuan-Ti",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les yuan-tis, également appelés têtes de serpent, sont des créatures ophidiennes que l'on dit dénuées de compassion, vivant au coeur de temples isolés et offrant des sacrifices à leurs dieux serpents. Ils sont réputés pour être presque impossible à influencer à moins d'avoir recourt à la magie, alors qu'eux même assouvissent leur emprise sur les autres créatures par la terreur et le plaisir. Rusés et impitoyables, ils ne s'embarrassent pas de savoir s'ils combattent à la loyale, n'hésitant pas à frapper les premiers."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "L'apparence des yuan-ti varient énormément d'un individu à un autre. Certains ont un aspect humain, d'autres naissent avec la moitié inférieure du corps semblable à une queue de serpent, ou ont simplement une tête ophidienne. Plus un yuan-ti ressemble à la race que les dieux serpents ont voulu créer, plus haute est sa place dans l'échelle de la société."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Sous-types principaux"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les yuan-tis véritables se présentent sous trois formes et castes distinctes: abomination, malison, et sang-pur. De ces trois formes principales, seules les malisons et les abominations ont le pouvoir de se transformer en serpents géants."
+    },
+    {
+      "type": "liste",
+      "elements": [
+        "Abomination yuan-ti",
+        "Malison",
+        "Yuan-ti sang-pur"
+      ]
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Sous-types secondaires"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les anathèmes ont également leur place dans la hiérarchie. S'ajoutent deux espèces de subordonnés, qui ne sont ni-totalement humains, ni complètement des yuan-tis : les corrompus et les gardes des couvées."
+    },
+    {
+      "type": "liste",
+      "elements": [
+        "Anathème yuan-ti",
+        "Corrompu yuan-ti",
+        "Garde des couvées yuan-ti"
+      ]
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Autres"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Des types de yuan-tis aux fonctions bien spécifiques:"
+    },
+    {
+      "type": "liste",
+      "elements": [
+        "Gardien sacré yuan-ti",
+        "Oratrice des cauchemars",
+        "Tueur de mages yuan-ti"
+      ]
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Tous les types de yuan-tis véritables peuvent procréer entre eux, même s'ils se cantonnent généralement à leurs semblables. Les yuan-tis pondent des oeufs à la manière des reptiles. Les petits atteignent l'âge adulte vers 12 ans. Les yuan-tis vivent en moyenne jusqu'à 80 ans, mais certains individus peuvent vivre jusqu'à 120 ans."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les yuan-tis sont intelligents, égocentriques, patients et calculateurs. Ils se considèrent eux même comme les êtres les plus intelligents de la surface de Toril. Convaincus d'être les maîtres légitimes de Faerûn, ils pensent n'avoir qu'à agir avec adresse et prudence pour atteindre leur objectif de domination totale."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Certains yuan-tis qui opèrent seuls ou en compagnie de serviteurs Écaillés deviennent parfois fous et totalement inconscients."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Certains yuan-ti estiment que quiconque ose les défier mérite la mort, ou à défaut doit apprendre à leur obéir. Néanmoins, le but des yuan-tis est de conquérir et d'asservir, pas de supprimer toute forme de vie. Car même si les yuan-tis voient les autres créatures comme étant inférieures, celles-ci sont utiles dans le rôle d'esclaves. Selon les préceptes de Sseth, leur peuple est destiné à régner sur le monde, pas de la détruire."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Des divergences de points de vue s'opèrent au fil de l'âge chez les yuan-tis. Les plus vieux s'intéressent plus à la diversité trouvée sur Faerûn que leurs cadets, mais se montrent bien plus intolérants vis à vis des différences religieuses et du progrès social. Les plus jeunes s'enquièrent souvent de la vision du monde des autres créatures, ne s'y retrouvant que rarement. Mais cela leur permet de mieux manipuler les autres races."
+    }
+  ],
+  "augmentation_caracteristiques": null,
+  "age": null,
+  "alignement": null,
+  "taille": "Votre taille est Moyenne (M) ou Petite (P). Vous choisissez la taille lorsque vous sélectionnez cette race.",
+  "vitesse": "Votre vitesse de base est de 9 mètres",
+  "langues": null,
+  "type_creature": "Vous êtes un humanoïde.",
+  "traits": [
+    {
+      "id": "vision-dans-le-noir",
+      "ordre": 1,
+      "titre": "Vision dans le noir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez voir à 18 mètres dans une lumière faible comme vous verriez avec une lumière vive, et dans le noir comme vous verriez avec une lumière faible. Dans le noir, vous ne discernez pas les couleurs, uniquement des nuances de gris."
+        }
+      ]
+    },
+    {
+      "id": "magie-ophidienne",
+      "ordre": 2,
+      "titre": "Magie ophidienne",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous connaissez le sort mineur bouffée de poison. Vous pouvez lancer amitié avec les animaux aussi souvent que vous le souhaitez par ce trait, mais ne pouvez cibler que des serpents. A partir du niveau 3, vous pouvez également lancer suggestion par ce trait. Une fois ce sort ainsi lancé, vous devez terminer un repos long pour pouvoir y recourir de nouveau. Vous pouvez également lancer ce même sort avec vos éventuels emplacements de sort du 2e niveau ou plus."
+        }
+      ]
+    },
+    {
+      "id": "resilience-au-poison",
+      "ordre": 3,
+      "titre": "Résilience au poison",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous êtes avantagé aux jets de sauvegarde visant à éviter l'état empoisonné ou à y mettre un terme. Vous bénéficiez également de la résistance aux dégâts de poison. L'intelligence, la sagesse ou le charisme est votre caractéristique d'incantation pour lancer ces sorts (décidez laquelle au moment de choisir cette race)."
+        }
+      ]
+    },
+    {
+      "id": "resistance-a-la-magie",
+      "ordre": 4,
+      "titre": "Résistance à la magie",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous êtes avantagé aux jets de sauvegarde contre les sorts"
+        }
+      ]
+    },
+    {
+      "id": "vision-dans-le-noir-2",
+      "ordre": 5,
+      "titre": "Vision dans le noir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez voir à 18 mètres dans une lumière faible comme vous verriez avec une lumière vive, et dans le noir comme vous verriez avec une lumière faible. Dans le noir, vous ne discernez pas les couleurs, uniquement des nuances de gris."
+        }
+      ]
+    }
+  ]
+}

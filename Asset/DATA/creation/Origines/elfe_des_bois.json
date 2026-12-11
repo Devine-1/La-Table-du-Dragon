@@ -1,0 +1,100 @@
+{
+  "id": "elfe_des_bois",
+  "nom": "Elfe des bois",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "En tant qu'elfe des bois, vous avez des sens aiguisés et une forte intuition. Vous vous déplacez rapidement et discrètement dans vos forêts. Les elfes des bois (également appelés elfes sauvages, elfes verts ou elfes des forêts) sont reclus et méfiants envers les non-elfes."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "La peau des elfes des bois tend à être cuivrée, parfois avec des traces de vert. Leurs cheveux tendent vers le brun et le noir, mais peuvent parfois aussi être blonds ou cuivrés. Leurs yeux sont verts, bruns ou noisette."
+    }
+  ],
+  "augmentation_caracteristiques": "Votre valeur de Dextérité augmente de 2. Votre valeur de sagesse augmente de 1.",
+  "age": "Bien que les elfes atteignent leur maturité physique environ au même âge que les humains, ils considèrent qu'être un adulte dépasse ce simple aspect et prend en compte l'expérience de la vie. Un elfe se déclare généralement adulte vers 100 ans et choisit à ce moment-là son nom d'adulte. Les elfes peuvent vivre jusqu'à 750 ans.",
+  "alignement": "Les elfes sont épris de liberté, de diversité et d'expression individuelle. C'est pourquoi ils tendent fortement vers les aspects les plus modérés du chaos. La liberté des autres a autant de valeur à leurs yeux que la leur et ils sont plutôt enclins à faire le bien. Les elfes de sang sont une exception. Leur exil les a rendus vicieux et dangereux et, en ce qui les concerne, ils sont plutôt enclins à faire le mal.",
+  "taille": "Les elfes mesurent généralement entre 1,50 et 1,80 mètre, et sont minces. Ils sont de taille moyenne.",
+  "vitesse": null,
+  "langues": "Vous pouvez parler, lire et écrire en commun et en elfe. Le langage des elfes est fluide, avec des intonations subtiles et une grammaire élaborée. La littérature elfique est riche et variée, et leurs chansons et poèmes sont populaires parmi les autres races. De nombreux bardes apprennent à parler elfe afin de pouvoir ajouter des ballades elfiques à leur répertoire.\nVous pouvez parler, lire et écrire une langue supplémentaire de votre choix.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "foulee-legere",
+      "ordre": 1,
+      "titre": "Foulée légère",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre vitesse au sol de base est de 10,5 mètres."
+        }
+      ]
+    },
+    {
+      "id": "vision-dans-le-noir",
+      "ordre": 2,
+      "titre": "Vision dans le noir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Habitué à la pénombre des forêts et au ciel nocturne, vous jouissez d'une vision supérieure dans l'obscurité et dans la lumière faible. Dans un rayon de 18 mètres, vous pouvez voir dans une zone de lumière faible comme s'il s'agissait d'une lumière vive et dans l'obscurité comme s'il s'agissait d'une lumière faible. Par contre, vous ne distinguez pas les couleurs dans l'obscurité, seulement des nuances de gris."
+        }
+      ]
+    },
+    {
+      "id": "sens-aiguises",
+      "ordre": 3,
+      "titre": "Sens aiguisés",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous maîtrisez la compétence Perception."
+        }
+      ]
+    },
+    {
+      "id": "ascendance-feerique",
+      "ordre": 4,
+      "titre": "Ascendance féerique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous obtenez un avantage sur les jets de sauvegarde contre l'effet charmé et un effet magique ne peut pas vous plonger dans le sommeil."
+        }
+      ]
+    },
+    {
+      "id": "transe",
+      "ordre": 5,
+      "titre": "Transe",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Les elfes n'ont pas besoin de dormir. À la place, ils passent 4 heures par jour dans un état de méditation profonde, tout en restant semi-conscients. Le mot qui décrit cette méditation en langage commun est « transe ». Pendant cette méditation, vous pouvez avoir un équivalent de rêves. De tels rêves sont en réalité des exercices mentaux qui sont devenus des réflexes au bout de plusieurs années de pratique. En vous reposant ainsi, vous obtenez les mêmes bénéfices que ceux d'un sommeil de 8 heures pour un humain. Toutefois, il faut toujours 8 heures à un elfe pour obtenir les effets d'un repos long."
+        }
+      ]
+    },
+    {
+      "id": "entrainement-aux-armes-elfiques",
+      "ordre": 6,
+      "titre": "Entraînement aux armes elfiques",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous maîtrisez les épées longues, les épées courtes, les arcs longs et les arcs courts."
+        }
+      ]
+    },
+    {
+      "id": "tour-de-magie",
+      "ordre": 7,
+      "titre": "Tour de magie",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous connaissez un tour de magie de votre choix parmi la liste de sorts de barde. Votre caractéristique d'incantation pour ce tour de magie est le charisme."
+        }
+      ]
+    }
+  ]
+}

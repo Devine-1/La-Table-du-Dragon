@@ -1,0 +1,83 @@
+{
+  "id": "voie_de_la_paume",
+  "nom": "Voie de la paume",
+  "classe": null,
+  "niveaux": [
+    3,
+    6,
+    11,
+    17
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les moines de la voie de la main paume sont les maîtres ultimes du combat d'arts martiaux, qu'il soit à mains nues ou non."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Ils apprennent des techniques pour pousser et faire tomber leurs opposants, manipulent le ki pour soigner leurs blessures, et pratiquent une méditation avancée qui les protège de tout dommage."
+    }
+  ],
+  "traits": [
+    {
+      "id": "technique-de-la-paume",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Technique de la paume",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Dès que vous choisissez cette tradition au niveau 3, vous pouvez manipuler le ki de votre ennemi tout en utilisant le vôtre. À chaque fois que vous touchez une créature avec l'une des attaques offertes par Déluge de coups, vous pouvez affliger votre cible de l'un des effets suivants :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Elle doit réussir un jet de sauvegarde de Dextérité sous peine de tomber à terre.",
+            "Elle doit réussir un jet de sauvegarde de Force. En cas d'échec, vous pouvez la repousser de 4,50 mètres.",
+            "Elle ne peut utiliser de réaction jusqu'à la fin de votre prochain tour."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plenitude-physique",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 6,
+      "titre": "Plénitude physique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 6, vous gagnez la capacité de vous soigner vous-même. Par une action, vous pouvez récupérer un nombre de points de vie égal à trois fois votre niveau de moine. Vous devez terminer un repos long avant de pouvoir utiliser de nouveau cette capacité."
+        }
+      ]
+    },
+    {
+      "id": "tranquillite",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 11,
+      "titre": "Tranquillité",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 11, vous pouvez entrer dans une méditation spéciale qui vous enveloppe dans une aura de paix. À la fin d'un repos long, vous gagnez l'effet du sort sanctuaire jusqu'au début de votre prochain repos long (le sort peut se terminer prématurément comme n'importe quel sort de sanctuaire). Le DD de sauvegarde pour ce sort est égal à 8 + votre modificateur de Sagesse + votre bonus de maîtrise."
+        }
+      ]
+    },
+    {
+      "id": "paume-fremissante",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 17,
+      "titre": "Paume frémissante",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 17, vous gagnez la capacité de transmettre des vibrations létales au corps de quelqu'un. Lorsque vous touchez une créature avec une attaque à mains nues, vous pouvez dépenser 3 points ki pour déclencher ces vibrations imperceptibles, qui restent en place un nombre de jour égal à votre niveau de moine. Les vibrations sont inoffensives tant que vous n'utilisez pas d'action pour les arrêter. Pour ce faire, vous et votre cible devez vous trouver dans le même plan d'existence. Lorsque vous utilisez cette action, la créature doit effectuer un jet de sauvegarde de Constitution. Si elle l'échoue, elle tombe à 0 point de vie. Si elle réussit, elle subit 10d10 dégâts nécrotiques. Vous ne pouvez affliger de cet effet qu'une seule créature à la fois. Vous pouvez choisir de mettre fin aux vibrations de manière inoffensive pour la cible, et ce sans dépenser d'action."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "sang_bleu",
+  "nom": "Sang bleu",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Issu d'une lignée noble et ancienne, vous portez les privilèges de la naissance. Votre statut vous ouvre les portes du pouvoir et vous vaut le respect des gens du peuple. Vous avez été élevé dans le luxe et l'art de gouverner. Votre sang est votre garantie, mais aussi votre fardeau."
+    }
+  ],
+  "competences": "Histoire, Persuasion.",
+  "outils": "Véhicules (terrestres).",
+  "langues": "Une langue au choix",
+  "equipement": "Habits de bonne qualité, monture, chevalière portant le sceau familial, bourse contenant 20 po",
+  "traits": [
+    {
+      "id": "de-la-haute",
+      "ordre": 1,
+      "code": 5,
+      "titre": "De la haute",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous êtes à l'aise dans les cercles de la haute société, et votre statut est aisément reconnaissable. Dès que l'on sait que vous êtes de noble lignage, les gens du peuple ont tendance à vous traiter avec déférence et respect, par devant tout du moins. Les miliciens et les gardes vous laissent tranquille, et les portes des grandes maisons et des cercles de pouvoir s'ouvrent plus facilement, pour peu que vous y mettiez les formes."
+        }
+      ]
+    }
+  ]
+}

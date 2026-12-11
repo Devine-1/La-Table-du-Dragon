@@ -1,0 +1,147 @@
+{
+  "id": "ordre_des_mutants",
+  "nom": "Ordre des mutants",
+  "classe": null,
+  "niveaux": [
+    3,
+    7,
+    11,
+    15,
+    18
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Le processus d'entreprendre le rituel Hunter's Bane est une expérience douloureuse, cicatrisante et parfois fatale. Ceux qui survivent sont irrévocablement changés, et pas toujours pour le mieux. Au fil des générations d'expérimentation, un ordre dissident de chasseurs de sang a affiné la façon dont l'hémoartisanat modifie le corps, en utilisant une alchimie corrompue et des élixirs toxiques pour altérer encore plus leur sang."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Au fil du temps, ils ont modifié leurs capacités au combat, devenant quelque chose au-delà de ce qu'ils étaient autrefois. Se faisant appeler l'Ordre du Mutant, ces chasseurs de sang se spécialisent désormais dans l'évaluation des forces et des faiblesses de leurs ennemis, modifiant leur biologie pour être mieux préparés à tout conflit."
+    }
+  ],
+  "traits": [
+    {
+      "id": "formules",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Formules",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous commencez à découvrir des formules alchimiques interdites qui modifient temporairement vos capacités mentales et physiques. En commençant au 3ème niveau, vous choisissez d'apprendre trois formules mutagènes. Vos options de formule sont détaillées à la fin de cette description de l'ordre."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous gagnez une formule supplémentaire au 7ème niveau, 10ème niveau, 15ème niveau et 18ème niveau. De plus, lorsque vous obtenez une nouvelle formule mutagène, vous pouvez choisir l'une des formules que vous connaissez déjà et la remplacer par une autre formule mutagène."
+        }
+      ]
+    },
+    {
+      "id": "fabrication-d-un-mutagene",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Fabrication d'un mutagène",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au 3ème niveau, vous pouvez prendre un court repos pour concocter un mutagène unique. La consommation d'un seul mutagène nécessite une action bonus, et les effets (y compris les effets secondaires) durent jusqu'à ce que vous preniez un court ou long repos pour méditer et éliminer les toxines de votre système. Les mutagènes sont conçus pour votre biologie. Ils n'ont aucun effet sur les Grandes ou Très Grandes créatures, et ne transmettent les effets secondaires qu'à d'autres créatures Moyennes ou plus petites qui boivent la totalité du mutagène. Ils sont également instables par nature, perdant leur puissance avec le temps et devenant inertes s'ils ne sont pas avalés avant la fin de votre prochain repos court ou long. Votre corps commencera à mieux exploiter les toxines que vous lui inculquez au fur et à mesure que vous grandissez en puissance et en expérience. Ces mutations progressives sont indiquées par un score de mutation."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Score de mutation = votre niveau de chasseur de sang divisé par 4 et arrondi au supérieur"
+        }
+      ]
+    },
+    {
+      "id": "mutagenes",
+      "ordre": 3,
+      "code": 7,
+      "niveau": 3,
+      "titre": "Mutagènes",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Éthéré. Prérequis :10ème niveau. Vous gagnez une vitesse de vol de 6 m. Effet secondaire : Vous avez un désavantage sur tous les tests de Force et de Dextérité."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Célérité. Votre score de Dextérité augmente d'un montant égal à votre score de mutation, tout comme votre maximum de Dextérité. Effet secondaire : Votre score de Sagesse diminue d'un montant égal à votre score de mutation."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Renseigné. Vous gagnez un avantage sur les tests d'Intelligence. Effet secondaire : Vous avez un désavantage sur les tests de Charisme."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Cruauté. Prérequis : 10ème niveau. Vous obtenez une action supplémentaire à chacun de vos tours."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Cette action ne peut être utilisée que pour l'action Attaque (une seule arme). Effet secondaire : Vous avez un désavantage sur tous les jets de sauvegarde."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Imperméable. Vous gagnez en résistance aux dégâts de perforation. Effet secondaire : Vous gagnez en vulnérabilité aux dégâts tranchants."
+        }
+      ]
+    },
+    {
+      "id": "fabrication-de-mutagenes-avances",
+      "ordre": 4,
+      "code": 3,
+      "niveau": 7,
+      "titre": "Fabrication de mutagènes avancés",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "En atteignant le 7ème niveau, lorsque vous prenez un court repos pour concocter un mutagène, vous pouvez maintenant en créer deux. Les mutagènes doivent être des formules différentes et peuvent être ingérés avec des effets qui se chevauchent et qui durent jusqu'à la fin de votre prochain repos court ou long. Chaque mutagène prend toujours une action bonus séparée pour l'ingérer."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Une fois que vous atteignez le 15ème niveau, vous pouvez maintenant créer trois mutagènes pendant un court repos."
+        }
+      ]
+    },
+    {
+      "id": "physiologie-robuste",
+      "ordre": 5,
+      "code": 4,
+      "niveau": 11,
+      "titre": "Physiologie robuste",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au 10ème niveau, votre corps a commencé à s'adapter aux toxines et aux venins, ignorant leurs effets corrosifs. Vous gagnez l'immunité contre les dommages causés par le poison et l'état empoisonné."
+        }
+      ]
+    },
+    {
+      "id": "metabolisme-etrange",
+      "ordre": 6,
+      "code": 5,
+      "niveau": 15,
+      "titre": "Métabolisme étrange",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "A partir du 15ème niveau, vous êtes devenu résistant aux effets négatifs de certains de vos propres mutagènes. Lors de l'ingestion d'un mutagène, vous pouvez choisir d'ignorer l'effet secondaire de ce mutagène pendant toute sa durée. Une fois que vous utilisez cette caractéristique, vous devez terminer un court ou long repos avant de pouvoir l'utiliser à nouveau."
+        }
+      ]
+    },
+    {
+      "id": "mutation-exaltee",
+      "ordre": 7,
+      "code": 6,
+      "niveau": 18,
+      "titre": "Mutation exaltée",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au 18ème niveau, votre corps a commencé à produire naturellement une de vos toxines. Choisissez l'une de vos formules mutagènes connues. Vous bénéficiez des avantages et des effets secondaires de ce mutagène en permanence, à tout moment. Cet effet ne peut pas être altéré ou ignoré par votre caractéristique métabolisme étrange. Vous ne pouvez pas modifier ce choix de formule après l'acquisition de cette caractéristique."
+        }
+      ]
+    }
+  ]
+}

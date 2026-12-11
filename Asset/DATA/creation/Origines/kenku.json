@@ -1,0 +1,76 @@
+{
+  "id": "kenku",
+  "nom": "Kenku",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Hommes-oiseaux bipèdes qui ont perdu leur faculté de voler suite à une ancestrale punition, les kenku errent dans le monde comme des vagabonds, en marge des villes construites par les humains."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Physiologie"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les kenku ressemblent à un corbeau humanoïde avec un grand bec sombre et deux bras aux mains griffues. Ils revêtent généralement des habits humains de couleur sombre, mesurent entre 1,50 m et 1,60 m de haut et pèsent de 40 à 55 kilos. Leur plumage qui couvre la tête et le torse est majoritairement brun, avec parfois quelques traces blanches sur le visage, mais leurs jambes et leurs bras sont dépourvus de plumes. Leurs yeux sont jaune ou noir. Bien qu'ils ressemblent beaucoup à des oiseaux, ils n'ont aucune aile et sont incapables de voler, capacité qu'ils rêvent toutefois tous de retrouver et qui virent souvent à l'obsession pour eux. Généralement un peu moins forts que les humains, ils sont par contre plus agiles qu'eux."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Un kenku est incapable de parler mais peut reproduire des sons qu'il a entendus et comprend le commun. Ils sont également doués pour le mime et s'expriment souvent par signes. Ils aiment aussi se déguiser et se faire passer pour des humains, bien que leur physionomie les force souvent à arborer un nez plus long que la moyenne."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "La lumière du jour ne leur fait pas mal et ils ne voient pas mieux dans le noir qu'un humain, mais un kenku préfère s'aventurer en ville à la tombée de la nuit plutôt qu'en pleine journée, sa coloration l'aidant à être encore plus discret."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Cycle de vie"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "En ce qui concerne leur reproduction, une femelle pond entre 2 et 4 oeufs qui éclosent au bout de 60 jours (un oeuf de kenku peut se vendre jusqu'à 250 pièces d'or). Les nouveau-nés, dénués de plumes, grandissent alors rapidement, mais seul la moitié d'entre eux en moyenne survivront aux premiers mois. Au bout de moins d'un an, leur plumage s'est formé. Puis ils commencent à acquérir les talents dont ils auront besoin une fois adulte, après leur douzième année, lorsqu'ils quitteront le nid pour rallier un petit groupe de kenku dont l'état d'esprit est similaire au leur. Notez que si les jeunes kenku sont souvent téméraires, leurs aînés sont plus rusés et plus réservés. Leur espérance de vie n'est que de 60 ans."
+    }
+  ],
+  "augmentation_caracteristiques": "Votre Dextérité augmente de 2 et votre Sagesse augmente de 1.",
+  "age": "Les Kenkus ont une durée de vie plus courte que les humains. Ils atteignent leur maturité vers 12 ans et peuvent vivre jusqu'à 60 ans.",
+  "alignement": "Largement préoccupés par leur propre survie, de nombreux kenkus sont neutres. Cependant, en tant que race composée principalement de criminels et de voleurs, beaucoup ont tendance à un alignement chaotique.",
+  "taille": "Votre taille est moyenne.",
+  "vitesse": "Votre vitesse de base est de 9 mètres.",
+  "langues": "Vous comprenez le commun et l'aérien, mais vous ne pouvez parler que par votre trait de mimétisme.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "embuscade",
+      "ordre": 1,
+      "titre": "Embuscade",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez l'avantage sur les jets d'attaque contre toute créature que vous avez prit par surprise."
+        }
+      ]
+    },
+    {
+      "id": "mimetisme",
+      "ordre": 2,
+      "titre": "Mimétisme",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez imiter tous les sons que vous avez entendus, y compris les voix. Ce talent s'étend à l'écriture manuscrite. Une créature qui entend vos sons peut dire qu'il s'agit d'imitations avec un test de Sagesse (Perception) réussi, et une créature qui voit vos copies peut dire qu'il s'agit d'un copie avec un test réussi d'Intelligence (Investigation). Les DD de ces tests sont chacun égaux à 8 + votre modificateur de Charisme + votre bonus de compétence."
+        }
+      ]
+    },
+    {
+      "id": "voix-de-tromperie",
+      "ordre": 3,
+      "titre": "Voix de tromperie",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous maîtrisez la compétence Tromperie."
+        }
+      ]
+    }
+  ]
+}

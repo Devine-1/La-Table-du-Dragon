@@ -1,0 +1,84 @@
+{
+  "id": "magie_du_sang",
+  "nom": "Magie du sang",
+  "classe": null,
+  "niveaux": [
+    2,
+    6,
+    10,
+    14
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vous étudiez une forme peu commune d'école de magie connue sous le nom de sangromancie ou magie du sang et crée dans les pyramides rouges de Qazar. En dépit de sa sombre réputation, il n'y a rien d'intrinsèquement maléfique dans la pratique de la sangromancie, même si le prix à payer pour les praticiens est plutôt macabre. En tant que sangromancien, votre magie de prédilection demande plus que du savoir -elle demande également des sacrifices. Les autres magiciens peuvent être sceptique à votre égard voir carrément hostile, mais nul ne peut nier le potentiel de votre art."
+    }
+  ],
+  "traits": [
+    {
+      "id": "canalisation-du-sang",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 2,
+      "titre": "Canalisation du sang",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous choisissez cette tradition arcanique au niveau 2, vous devenez capable d'utiliser votre propre essence de vie perdue pour concentrer vos capacités magiques. Chaque fois que vos points de vie actuels sont inférieurs à vos points de vie maximum, vous pouvez utiliser votre propre corps comme focaliseur arcanique. De plus, lorsque vous lancez un sort de sorcier nécessitant une composante matérielle coûteuse, vous pouvez renoncer à cette composante en subissant 1d10 dégâts nécrotiques par tranche de 50 po de son coût (minimum 1d10). Ces dégâts ne peuvent être réduits d'aucune manière. Si ces dégâts réduisent vos points de vie à 0, le sort échoue, mais l'emplacement de sort n'est pas dépensé."
+        }
+      ]
+    },
+    {
+      "id": "ardeur-sanguine",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 2,
+      "titre": "Ardeur sanguine",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Toujours au niveau 2, vous apprenez à mêler votre force vitale aux sorts que vous lancez, augmentant leur intensité au prix de votre vitalité. Chaque fois que vous effectuez un jet de dégâts pour un sort de 1er niveau ou supérieur que vous avez lancé, vous pouvez choisir de subir des dégâts nécrotiques égaux au niveau du sort pour relancer autant de dés de dégâts que votre modificateur d'Intelligence (minimum 1). Ces dégâts ne peuvent être réduits d'aucune manière, et vous devez utiliser les nouveaux résultats."
+        }
+      ]
+    },
+    {
+      "id": "lien-de-souffrance-mutuelle",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 6,
+      "titre": "Lien de souffrance mutuelle",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 6, lorsque l'attaque d'une créature que vous pouvez voir vous touche, vous pouvez jouer votre réaction pour lier votre vitalité à l'attaquant et le forcer à partager votre douleur. Il subit alors des dégâts égaux aux vôtres. Cette aptitude ne peut pas être utilisée contre les créatures artificielles ou les morts-vivants. Vous pouvez utiliser cette aptitude une fois, et devrez ensuite terminer un repos court ou long avant de pouvoir l'utiliser à nouveau. Au niveau 14, vous pouvez utiliser cette aptitude deux fois entre chaque repos."
+        }
+      ]
+    },
+    {
+      "id": "glyphe-d-hemorragie",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 10,
+      "titre": "Glyphe d'hémorragie",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 10, lorsque vous infligez des dégâts à une créature grâce à un sort, vous pouvez choisir de maudire cette créature pendant une minute. Tant que la malédiction perdure, chaque fois que la créature est touchée par une attaque, elle subit 1d6 dégâts nécrotiques supplémentaires. À la fin de chacun de ses tours, la créature peut effectuer un jet de sauvegarde de Constitution contre votre DD de sauvegarde des sorts, mettant fin à la malédiction en cas de succès. Cette aptitude ne peut pas être utilisée contre des créatures mortes-vivantes ou des créatures artificielles. Une fois que vous avez utilisé cette aptitude, vous ne pouvez pas y avoir recours à nouveau avant d'avoir terminé un repos court ou long."
+        }
+      ]
+    },
+    {
+      "id": "plus-epais-que-l-eau",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 14,
+      "titre": "Plus épais que l'eau",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 14, le sang qui coule dans vos veines s'enrichit d'une vigueur arcanique capable de réparer les blessures et de vous maintenir en vie. Chaque fois qu'un sort ou un effet magique vous redonne des points de vie, vous regagnez un nombre supplémentaire de points de vie égal à votre bonus de maîtrise. De plus, lorsque vous vous concentrez sur un sort, vous bénéficiez d'une résistance aux dégâts contondants, perforants et tranchants des attaques non magiques."
+        }
+      ]
+    }
+  ]
+}

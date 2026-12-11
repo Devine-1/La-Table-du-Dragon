@@ -1,0 +1,28 @@
+{
+  "id": "devot",
+  "nom": "Dévot",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Pilier de votre foi, vous avez consacré votre vie au service d'une divinité. Vous pouvez célébrer les rites et recevez l'hospitalité dans les lieux saints. Votre dévotion inébranlable vous vaut le respect des croyants. Vous êtes le lien entre le monde divin et les mortels."
+    }
+  ],
+  "competences": "Perspicacité, Religion.",
+  "outils": null,
+  "langues": "Deux langues au choix.",
+  "equipement": "Symbole sacré (qui vous a été remis quand vous êtes entré dans les ordres), livre de prière ou moulin à prière, 5 bâtons d'encens, tenue de cérémonie, habits courants, bourse contenant 10 po.",
+  "traits": [
+    {
+      "id": "refuge-du-pelerin",
+      "ordre": 1,
+      "code": 4,
+      "titre": "Refuge du pélerin",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous êtes un acolyte et recevez le respect de ceux qui partagent votre foi. Vous pouvez accomplir les cérémonies religieuses liées à votre déité. Vous et vos compagnons d'aventure pouvez espérer recevoir des soins gratuits dans les temples, autels et autres endroits dédiés à la divinité que vous vénérez. Cela ne vous dispense par contre pas de fournir les ingrédients nécessaires au lancement des sorts. Ceux qui partagent votre religion peuvent aussi vous donner (mais seulement à vous) de quoi mener un train de vie modeste."
+        }
+      ]
+    }
+  ]
+}

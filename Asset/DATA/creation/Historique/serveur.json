@@ -1,0 +1,57 @@
+{
+  "id": "serveur",
+  "nom": "Serveur",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vous avez travaillé dans les tavernes, allant et venant entre les tables. Vous avez entendu mille histoires de terres lointaines et de trésors cachés. Votre expérience vous permet de vous attirer les faveurs des tenanciers. Vous savez comment obtenir des informations en servant une chopine."
+    }
+  ],
+  "competences": "Athlétisme, Représentation.",
+  "outils": "Ustensiles de cuisinier ou un type de jeu au choix.",
+  "langues": "Une langue au choix",
+  "equipement": "Habits courants, dés ou paquet de cartes ou ustensiles de cuisinier, bouteille d'alcool fort, bourse contenant 10 po",
+  "traits": [
+    {
+      "id": "histoires-de-terres-lointaines",
+      "ordre": 1,
+      "code": 5,
+      "titre": "Histoires de terres lointaines",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous ne comptez plus le nombre d'histoires de terres inconnues et lointaines que vous avez entendues alors que vous alliez et veniez entre les tables. Même si vous n'avez jamais vu aucune de ces régions mystérieuses, vous avez l'impression d'en connaître certaines intimement. Lorsque vous voyagez vers une contrée inconnue, vous pouvez demander au MJ de vous fournir des informations de base sur votre destination. De plus, lorsque vous et vos compagnons vous trouvez dans une taverne ou une auberge, vous pouvez vous attirer les faveurs du tenancier et de quelques clients en racontant vos histoires ou en profitant de votre expérience. Cela peut vous permettre de glaner quelques informations ou une aide ponctuelle."
+        }
+      ]
+    },
+    {
+      "id": "signe-du-destin",
+      "ordre": 2,
+      "code": 6,
+      "titre": "Signe du destin",
+      "contenu": [
+        {
+          "type": "tableau",
+          "colonnes": [
+            "1D3",
+            "Description"
+          ],
+          "lignes": [
+            [
+              "1",
+              "Vous êtes persuadé d'avoir été choisi par l'une des divinités du panthéon afin d'être le récipiendaire d'une vision prophétique."
+            ],
+            [
+              "2",
+              "Vous avez été enrôlé de force dans une armée, et y avez fait la preuve de vos capacités."
+            ],
+            [
+              "3",
+              "Votre communauté a subi une épidémie ou une invasion, que vous avez aidé à combattre."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

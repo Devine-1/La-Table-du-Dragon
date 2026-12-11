@@ -1,0 +1,88 @@
+{
+  "id": "tradition_de_l_ame_de_cobalt",
+  "nom": "Tradition de l'âme de Cobalt",
+  "classe": null,
+  "niveaux": [
+    3,
+    6,
+    11,
+    17
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Portée par la recherche du savoir et par le culte que les érudits vouent à la Tutrice Savante, la bibliothèque de l'Âme de Cobalt constitue l'un des lieux d'archivage d'ouvrages, de l'histoire et de l'information les plus respectés et les mieux gardés de tout Exandria. Des individus de tous les pays se rendent à la bibliothèque en quête de connaissances, et les plus dévoués aux vertus de la vérité engagent souvent leur esprit et leur corps dans la cause de l'Âme de Cobalt. Devenir membre de l'Âme de Cobalt signifie se lancer dans une quête dédiée à la révélation des mystères de la vie, en mettant en lumière les secrets enfouis du mal et en défendant les vérités les plus puissantes et les plus dangereuses face à ceux qui pourraient engendrer la mort et la souffrance d'autrui dans leur soif malsaine de connaissance"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les moines de l'Âme de Cobalt représentent l'incarnation de l'adage : « Connais ton ennemi ». Ils s'opposent aux incessantes vagues du mal grâce à des recherches acharnées, et apprennent par un entraînement rigoureux à briser les défenses mentales et physiques de leurs ennemis. Puis, lorsque le combat prend fin, ils reportent leurs découvertes afin qu'elles soient étudiées par les futures générations de moines"
+    }
+  ],
+  "traits": [
+    {
+      "id": "extraits-de-l-aspect",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Extraits de l'aspect",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 3, vous pouvez frapper des points de pression pour obtenir des informations cruciales sur un ennemi. Lorsque vous touchez une créature avec l'une des attaques permises par votre Déluge de coups, vous pouvez l'analyser. Si une créature analysée vous rate avec une attaque, vous pouvez immédiatement utiliser votre réaction pour porter une attaque à mains nues contre elle si elle est à portée. Cet avantage dure jusqu'à la fin d'un repos court ou long. De plus, lorsque vous analysez une créature, vous apprenez toutes ses vulnérabilités aux dégâts, ses résistances aux dégâts, ses immunités aux dégâts et ses immunités aux conditions."
+        }
+      ]
+    },
+    {
+      "id": "extorquer-la-verite",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 6,
+      "titre": "Extorquer la vérité",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 6, vous pouvez frapper avec précision un point névralgique caché chez une créature, l'empêchant temporairement de dissimuler ses véritables pensées et intentions. Lorsque vous touchez une créature avec une attaque à mains nues, vous pouvez dépenser 1 point de ki pour la contraindre à effectuer un jet de sauvegarde de Charisme. En cas d'échec, la créature est incapable de mentir délibérément, et tous les jets de Charisme dirigés contre elle sont effectués avec avantage pendant 10 minutes maximum. Vous savez s'il a réussi ou échoué à son jet de sauvegarde. La créature affectée est consciente de l'effet et peut ainsi éviter de répondre aux questions auxquelles elle répondrait normalement par un mensonge. Elle peut rester évasive dans ses réponses tant que l'effet persiste. Si vous souhaitez appliquer cet effet à une créature sans la blesser, vous pouvez l'attaquer de manière à simplement la toucher, sans lui infliger de dégâts en cas de coup réussi."
+        }
+      ]
+    },
+    {
+      "id": "erudition-mystique",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 6,
+      "titre": "Érudition mystique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 6, vous avez également étudié en profondeur l'histoire et les traditions des archives de l'Âme de Cobalt. Vous apprenez une langue de votre choix et vous gagnez la maîtrise d'une des compétences suivantes : Arcanes, Histoire, Investigation, Nature ou Religion. Si vous maîtrisez déjà l'une de ces compétences, vous pouvez choisir de doubler votre bonus de maîtrise pour tout jet de caractéristique utilisant cette compétence. Vous obtenez une langue supplémentaire et une compétence supplémentaire parmi la liste ci-dessus (ou vous pouvez doubler le bonus d'une compétence existante parmi la liste) aux niveaux 11 et 17."
+        }
+      ]
+    },
+    {
+      "id": "l-esprit-de-mercure",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 11,
+      "titre": "L'esprit de Mercure",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 11, votre perception et vos réflexes sont affinés grâce à vos aptitudes mentales et à votre capacité à reconnaître des schémas. Une fois par tour, si vous avez déjà effectué votre réaction, vous pouvez dépenser 1 point de ki pour en effectuer une supplémentaire. Vous ne pouvez utiliser qu'une seule réaction par effet déclencheur."
+        }
+      ]
+    },
+    {
+      "id": "barrage-debilitant",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 17,
+      "titre": "Barrage débilitant",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 17, vous avez acquis la capacité de manipuler le ki d'une créature pour affaiblir sa résistance. Lorsque vous touchez une créature avec une attaque à mains nues, vous pouvez dépenser 3 points de ki pour la rendre vulnérable à un type de dégâts de votre choix pendant 1 minute, ou jusqu'à la fin d'un tour au cours duquel elle a subi des dégâts de ce type. Si une créature possède une résistance au type de dégâts choisi, cette résistance est supprimée pendant 1 minute au lieu de la rendre vulnérable. Une créature immunisée contre ce type de dégâts n'est pas affectée. Une créature affectée par cet effet ne peut plus l'être pendant 24 heures."
+        }
+      ]
+    }
+  ]
+}

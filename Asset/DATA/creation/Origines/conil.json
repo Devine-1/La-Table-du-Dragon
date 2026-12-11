@@ -1,0 +1,67 @@
+{
+  "id": "conil",
+  "nom": "Conil",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Traversant les étendues sauvages, l'homme-lapin de la Féerie incarne un esprit de liberté et de voyage. Les homme-lapins sont bipèdes, avec les pieds longs caractéristiques de l'animal, comme leurs variétés de teintes de fourrure."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Ils partagent les sens aigus et les jambes puissantes des léporidés et sont pleins d'énergie, tels des ressorts. Les homme-lapins bénéficient d'un peu de la chance des fées, et ils se trouvent souvent par quelques Pas chanceux hors des dangers lors de leurs aventures."
+    }
+  ],
+  "augmentation_caracteristiques": null,
+  "age": null,
+  "alignement": null,
+  "taille": "Votre taille est Moyenne (M) ou Petite (P). Vous choisissez cette taille à la création.",
+  "vitesse": "Votre vitesse de base est de 9 mètres.",
+  "langues": null,
+  "type_creature": "Vous êtes un humanoïde.",
+  "traits": [
+    {
+      "id": "demarrage-du-lievre",
+      "ordre": 1,
+      "titre": "Démarrage du lièvre",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous ajoutez votre bonus de maîtrise à votre dé d'initiative."
+        }
+      ]
+    },
+    {
+      "id": "sens-leporides",
+      "ordre": 2,
+      "titre": "Sens léporidés",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous gagnez la maîtrise de la compétence perception."
+        }
+      ]
+    },
+    {
+      "id": "pas-chanceux",
+      "ordre": 3,
+      "titre": "Pas chanceux",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Quand vous ratez un jet de sauvegarde de Dextérité, vous pouvez utiliser votre réaction pour lancer 1d4 et l'ajouter au résultat, pour potentiellement transformer l'échec en succès."
+        }
+      ]
+    },
+    {
+      "id": "saut-de-lapin",
+      "ordre": 4,
+      "titre": "Saut de lapin",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Une fois par tour, quand vous marchez d'au moins 1,50 m, vous pouvez sauter. Lancez 1d4 et déplacez-vous d'autant de mètres dans la direction de votre choix (ou 1d3 cases). Cette distance supplémentaire ne coûte pas de mouvement, mais vous pouvez sauter seulement si votre vitesse n'est pas nulle."
+        }
+      ]
+    }
+  ]
+}

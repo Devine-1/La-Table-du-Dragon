@@ -1,0 +1,410 @@
+[
+ {
+  "id": "aarakocra",
+  "nom": "Aarakocra"
+ },
+ {
+  "id": "aasimar",
+  "nom": "Aasimar"
+ },
+ {
+  "id": "aasimar_agramnon",
+  "nom": "Aasimar Agramnon"
+ },
+ {
+  "id": "aasimar_dekra",
+  "nom": "Aasimar dekrâ"
+ },
+ {
+  "id": "aasimar_exori",
+  "nom": "Aasimar exori"
+ },
+ {
+  "id": "alseide",
+  "nom": "Alséide"
+ },
+ {
+  "id": "autognome",
+  "nom": "Autognome"
+ },
+ {
+  "id": "centaure",
+  "nom": "Centaure"
+ },
+ {
+  "id": "changelin",
+  "nom": "Changelin"
+ },
+ {
+  "id": "conil",
+  "nom": "Conil"
+ },
+ {
+  "id": "darakhul",
+  "nom": "Darakhul"
+ },
+ {
+  "id": "delchin",
+  "nom": "Delchin"
+ },
+ {
+  "id": "demi_elfe",
+  "nom": "Demi-Elfe"
+ },
+ {
+  "id": "demi_ogre",
+  "nom": "Demi-Ogre"
+ },
+ {
+  "id": "demi_ogre_sorcereux",
+  "nom": "Demi-Ogre Sorcereux"
+ },
+ {
+  "id": "demi_orc",
+  "nom": "Demi-Orc"
+ },
+ {
+  "id": "dhampire",
+  "nom": "Dhampire"
+ },
+ {
+  "id": "drakeide",
+  "nom": "Drakéide"
+ },
+ {
+  "id": "duergar",
+  "nom": "Duergar"
+ },
+ {
+  "id": "eladrin",
+  "nom": "Eladrin"
+ },
+ {
+  "id": "elfe_aquatique",
+  "nom": "Elfe aquatique"
+ },
+ {
+  "id": "elfe_astral",
+  "nom": "Elfe astral"
+ },
+ {
+  "id": "elfe_d_aether",
+  "nom": "Elfe d'aether"
+ },
+ {
+  "id": "elfe_de_fer",
+  "nom": "Elfe de fer"
+ },
+ {
+  "id": "elfe_des_bois",
+  "nom": "Elfe des bois"
+ },
+ {
+  "id": "elfe_des_roches",
+  "nom": "Elfe des roches"
+ },
+ {
+  "id": "elfe_des_sylves",
+  "nom": "Elfe des sylves"
+ },
+ {
+  "id": "elfe_des_vagues",
+  "nom": "Elfe des vagues"
+ },
+ {
+  "id": "elfe_du_souffle",
+  "nom": "Elfe du souffle"
+ },
+ {
+  "id": "elfe_noir",
+  "nom": "Elfe noir"
+ },
+ {
+  "id": "fadette",
+  "nom": "Fadette"
+ },
+ {
+  "id": "feilh_hyss",
+  "nom": "Feilh'hyss"
+ },
+ {
+  "id": "feral",
+  "nom": "Féral"
+ },
+ {
+  "id": "firbolg",
+  "nom": "Firbolg"
+ },
+ {
+  "id": "forgelier",
+  "nom": "Forgelier"
+ },
+ {
+  "id": "gel_absu",
+  "nom": "Gel'absu"
+ },
+ {
+  "id": "genasi_de_l_air",
+  "nom": "Génasi de l'air"
+ },
+ {
+  "id": "genasi_de_l_eau",
+  "nom": "Génasi de l'eau"
+ },
+ {
+  "id": "genasi_de_la_terre",
+  "nom": "Génasi de la terre"
+ },
+ {
+  "id": "genasi_du_feu",
+  "nom": "Génasi du feu"
+ },
+ {
+  "id": "giff",
+  "nom": "Giff"
+ },
+ {
+  "id": "githyanki",
+  "nom": "Githyanki"
+ },
+ {
+  "id": "githzerai",
+  "nom": "Githzerai"
+ },
+ {
+  "id": "gnome_des_fees",
+  "nom": "Gnome des fées"
+ },
+ {
+  "id": "gnome_des_forets",
+  "nom": "Gnome des forêts"
+ },
+ {
+  "id": "gnome_des_profondeurs",
+  "nom": "Gnome des profondeurs"
+ },
+ {
+  "id": "gnome_des_roches",
+  "nom": "Gnome des roches"
+ },
+ {
+  "id": "gobelin",
+  "nom": "Gobelin"
+ },
+ {
+  "id": "gobelours",
+  "nom": "Gobelours"
+ },
+ {
+  "id": "goliath",
+  "nom": "Goliath"
+ },
+ {
+  "id": "hadozi",
+  "nom": "Hadozi"
+ },
+ {
+  "id": "halfelin_de_maison",
+  "nom": "Halfelin de maison"
+ },
+ {
+  "id": "halfelin_grand_sabot",
+  "nom": "Halfelin Grand-Sabot"
+ },
+ {
+  "id": "halfelin_p_relinne",
+  "nom": "Halfelin P'relinne"
+ },
+ {
+  "id": "halfelin_pied_leger",
+  "nom": "Halfelin Pied-Léger"
+ },
+ {
+  "id": "halfelin_robuste",
+  "nom": "Halfelin robuste"
+ },
+ {
+  "id": "halfelin_sagespectre",
+  "nom": "Halfelin Sagespectre"
+ },
+ {
+  "id": "haut_elfe",
+  "nom": "Haut-Elfe"
+ },
+ {
+  "id": "hiboulin",
+  "nom": "Hiboulin"
+ },
+ {
+  "id": "hobgobelin",
+  "nom": "Hobgobelin"
+ },
+ {
+  "id": "homme_lezard",
+  "nom": "Homme-Lézard"
+ },
+ {
+  "id": "humain",
+  "nom": "Humain"
+ },
+ {
+  "id": "humain_don",
+  "nom": "Humain (don)"
+ },
+ {
+  "id": "hybride_simic",
+  "nom": "Hybride Simic"
+ },
+ {
+  "id": "kahchin",
+  "nom": "Kahchin"
+ },
+ {
+  "id": "kalashtar",
+  "nom": "Kalashtar"
+ },
+ {
+  "id": "kehay_kheun",
+  "nom": "Kehay-kheun"
+ },
+ {
+  "id": "kenku",
+  "nom": "Kenku"
+ },
+ {
+  "id": "kobold",
+  "nom": "Kobold"
+ },
+ {
+  "id": "kubea_ghinduk",
+  "nom": "Kubea ghinduk"
+ },
+ {
+  "id": "kubea_ssyere",
+  "nom": "Kubea ssyere"
+ },
+ {
+  "id": "lignee_sur_mesure",
+  "nom": "Lignée sur mesure"
+ },
+ {
+  "id": "loxodon",
+  "nom": "Loxodon"
+ },
+ {
+  "id": "minotaure",
+  "nom": "Minotaure"
+ },
+ {
+  "id": "muqadal_wali",
+  "nom": "Muqadal'wali"
+ },
+ {
+  "id": "mushtaral_wali",
+  "nom": "Mushtaral'wali"
+ },
+ {
+  "id": "na_saqwu",
+  "nom": "Na'saqwu"
+ },
+ {
+  "id": "nain_des_collines",
+  "nom": "Nain des collines"
+ },
+ {
+  "id": "nain_des_laves",
+  "nom": "Nain des laves"
+ },
+ {
+  "id": "nain_des_montagnes",
+  "nom": "Nain des montagnes"
+ },
+ {
+  "id": "nain_des_pierres",
+  "nom": "Nain des pierres"
+ },
+ {
+  "id": "nain_des_tertres",
+  "nom": "Nain des tertres"
+ },
+ {
+  "id": "orc",
+  "nom": "Orc"
+ },
+ {
+  "id": "phelun_kheun",
+  "nom": "Phelun-kheun"
+ },
+ {
+  "id": "plasmoide",
+  "nom": "Plasmoïde"
+ },
+ {
+  "id": "ressuscite",
+  "nom": "Ressuscité"
+ },
+ {
+  "id": "sang_maudit",
+  "nom": "Sang Maudit"
+ },
+ {
+  "id": "satyre",
+  "nom": "Satyre"
+ },
+ {
+  "id": "shadar_kai",
+  "nom": "Shadar-kaï"
+ },
+ {
+  "id": "sulchin",
+  "nom": "Sulchin"
+ },
+ {
+  "id": "tabaxi",
+  "nom": "Tabaxi"
+ },
+ {
+  "id": "taivastotta",
+  "nom": "Taïvastotta"
+ },
+ {
+  "id": "thri_kreen",
+  "nom": "Thri-Kreen"
+ },
+ {
+  "id": "tieffelin",
+  "nom": "Tieffelin"
+ },
+ {
+  "id": "torte",
+  "nom": "Torte"
+ },
+ {
+  "id": "triton",
+  "nom": "Triton"
+ },
+ {
+  "id": "uttuk_emu",
+  "nom": "Uttuk'emu"
+ },
+ {
+  "id": "vaesenhudak",
+  "nom": "Vaesenhudak"
+ },
+ {
+  "id": "vaesenkaebae",
+  "nom": "Vaesenkaebae"
+ },
+ {
+  "id": "vedalken",
+  "nom": "Vedalken"
+ },
+ {
+  "id": "viashino",
+  "nom": "Viashino"
+ },
+ {
+  "id": "yuan_ti",
+  "nom": "Yuan-Ti"
+ }
+]

@@ -1,0 +1,78 @@
+{
+  "id": "kalashtar",
+  "nom": "Kalashtar",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les kalashtars sont une race composée créée à partir de l'union de l'humanité avec des esprits renégats du plan des rêves, des esprits appelés les quoriens. Les kalashtars sont souvent perçus comme des personnes sages et spirituelles qui ont une grande compassion pour les autres."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Mais les kalashtars sont immanquablement des extraterrestres, et ils sont hantés par les conflits de leurs esprits d'un autre monde."
+    }
+  ],
+  "augmentation_caracteristiques": "Votre Sagesse et votre Charisme augmentent de 1. De plus, vous augmentez une caractéristique de votre choix de 1.",
+  "age": "Les kalashtars grandissent au même rythme que les humains et ont une espérance de vie similaire.",
+  "alignement": "L'esprit noble lié à un kalashtar le pousse vers un comportement loyal et bon. La plupart des kalashtars combinent l'autodiscipline avec la compassion pour tous les êtres sensibles, mais certains kalashtars résistent à l'influence vertueuse de leur esprit.",
+  "taille": "Les kalashtars sont semblables en constitution aux humains, bien qu'ils soient typiquement quelques centimètres plus grands. Votre taille est Moyenne.",
+  "vitesse": "Votre vitesse de base est de 9 mètres.",
+  "langues": "Vous pouvez parler, lire et écrire le commun, le quorien et une autre langue de votre choix.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "dualite",
+      "ordre": 1,
+      "titre": "Dualité",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous effectuez un jet de sauvegarde de Sagesse, vous pouvez utiliser votre réaction pour obtenir un avantage sur le jet. Vous pouvez utiliser ce trait immédiatement avant ou après avoir lancé les dés, mais avant que les effets du jet ne se produisent."
+        }
+      ]
+    },
+    {
+      "id": "discipline-mental",
+      "ordre": 2,
+      "titre": "Discipline mental",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez la résistance aux dégâts psychiques."
+        }
+      ]
+    },
+    {
+      "id": "lien-de-l-esprit",
+      "ordre": 3,
+      "titre": "Lien de l'esprit",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez parler télépathiquement à n'importe quelle créature que vous pouvez voir dans un rayon de 18 mètres autour de vous. Vous n'avez pas besoin d'avoir une langue en commun avec la créature pour qu'elle comprenne vos messages télépathiques, mais la créature doit être capable de comprendre au moins une langue ou être elle-même télépathe. Par une action bonus, lorsque vous parlez par télépathie à une créature, vous pouvez lui donner la possibilité de vous parler télépathiquement jusqu'au début de votre prochain tour. Pour utiliser cette capacité, la créature doit être à 18 mètres ou moins de vous et être capable de vous voir."
+        }
+      ]
+    },
+    {
+      "id": "glamour-psychique",
+      "ordre": 4,
+      "titre": "Glamour psychique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Choisissez l'une des compétences suivantes : Intimidation, Intuition, Représentation ou Persuasion. Vous avez un avantage à tous vos jets de caractéristique faits avec cette compétence."
+        }
+      ]
+    },
+    {
+      "id": "separe-des-reves",
+      "ordre": 5,
+      "titre": "Séparé des rêves",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Les kalashtars dorment mais ne se connectent pas au plan des rêves comme les autres créatures. Au lieu de cela, leur esprit puise dans les souvenirs de leur esprit d'un autre monde pendant leur sommeil. En tant que tel, vous êtes immunisé contre les sorts et autres effets magiques qui vous obligent à rêver, comme le sort rêve, mais pas aux sorts et aux effets qui vous endorment, comme le sort de sommeil."
+        }
+      ]
+    }
+  ]
+}

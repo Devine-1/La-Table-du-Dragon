@@ -1,0 +1,28 @@
+{
+  "id": "archeologue",
+  "nom": "Archéologue",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vous explorez les ruines anciennes à la recherche des secrets du passé. Votre expertise vous permet de dater et d'identifier les vestiges de civilisations disparues. Vous portez en vous la soif de découvrir ce que l'histoire a enfoui. Chaque donjon est pour vous un livre d'histoire à déchiffrer."
+    }
+  ],
+  "competences": "Histoire, Survie",
+  "outils": "Outils de cartographe ou instruments de navigateur",
+  "langues": "Une au choix",
+  "equipement": "Une boite en bois contenant une carte indiquant l'emplacement d'une ruine ou d'un donjon, une lanterne soude, une pioche de mineur, une tenue de voyageur, une pelle, une tente pour deux personnes, une babiole récupérée sur un site de fouille et une bourse contenant 25 PO (plus un objet au choix: perche de 3m, pied de biche, couvre-chef, lanterne à capote, médaillon, pelle, masse ou fouet)",
+  "traits": [
+    {
+      "id": "connaissances-historiques",
+      "ordre": 1,
+      "code": 5,
+      "titre": "Connaissances historiques",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Quand vous rentrez dans une ruine ou un donjon, vous pouvez déterminer sans vous tromper sa fonction d'origine et identifier ses bâtisseurs, qu'ils soient nains, elfes, humains, yuan-tis, membres d'une autre race connue. De plus, vous pouvez estimer la valeur monétaire des objets d'art anciens de plus d'un siècle."
+        }
+      ]
+    }
+  ]
+}

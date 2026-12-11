@@ -1,0 +1,60 @@
+{
+  "id": "pisteur",
+  "nom": "Pisteur",
+  "classe": null,
+  "niveaux": [
+    3,
+    15
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Le pisteur a un tour de main mystérieux pour tracer des chemins, un talent qui lui permet de trouver les routes les plus faciles, de réduire les durées des voyages, et d'éviter les risques naturels. Son sens précis de la direction minimise ses chances de se perdre. Il peut estimer le nombre de kilomètres qu'il a couvert avec une précision renversante. Le pisteur est un guide inestimable, aidant à assurer une traversée sûre et efficace."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Bien que les pisteurs viennent de toutes les conditions sociales, la plupart ont leur patrie dans des terrains peu colonisés, ou exceptionnellement hostiles, où apprendre à trouver son chemin peut faire la différence entre la vie et la mort. Un pisteur démontre, habituellement tôt dans son existence, une aptitude à ouvrir des voies, mais une pratique diligente est nécessaire pour affiner ses compétences. Souvent, un jeune pisteur exerce ses compétences en demandant à un compagnon de lui bander les yeux, de le conduire dans une zone sauvage inexplorée, puis de l'abandonner. Il faut que le pisteur trouve le chemin du retour en n'utilisant que son astuce. Les pisteurs expérimentés se lancent parfois dans ce jeu pour dérouiller leur technique, ou pour impressionner des clients potentiels."
+    }
+  ],
+  "traits": [
+    {
+      "id": "rustique",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Rustique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 3, vous négligez l'apprentissage de la magie au profit de compétences plus pratiques. Vous remplacez votre niveau de personnage par votre bonus de maîtrise pour déterminer le nombre de sorts que vous apprenez et que vous pouvez lancer dans la table d'évolution du rôdeur. Autrement dit, vous lancez des sorts comme un rôdeur d'un niveau égal à votre bonus de maîtrise (si vous êtes multiclassé, déterminez votre bonus de maîtrise pour cette capacité en comptant uniquement vos niveaux de rôdeur, et non votre niveau global). Par exemple, au niveau 15 (bonus de maîtrise de +5), vous utilisez la magie comme le ferait normalement un rôdeur de niveau 5, ce qui vous permet d'apprendre quatre sorts et de lancer quatre sorts de niveau 1 et un sort de niveau 2."
+        }
+      ]
+    },
+    {
+      "id": "expert-en-survie",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Expert en survie",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Également au niveau 3, en remplacement de l'aptitude vigilance primitive, vous obtenez la maîtrise de deux compétences supplémentaires au choix issues de la liste de rôdeur. De plus, vous choisissez deux compétences issues de cette liste parmi celles que vous maîtrisez déjà, et vous doublez leur bonus de maîtrise"
+        }
+      ]
+    },
+    {
+      "id": "style-de-combat-supplementaire",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 15,
+      "titre": "Style de combat supplémentaire",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 13, vous pouvez choisir un deuxième style de combat."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "id": "eladrin",
+  "nom": "Eladrin",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les éladrins sont des elfes natifs de la Féerie, un royaume où la magie est imprévisible et sans limites. En tant que MD, vous pouvez autoriser vos joueurs à opter pour un éladrin en tant que sous-race elfique à la place d'une autre sous-race proposée dans le Manuel des Joueurs. En tant que créature de la Féerie, un éladrin peut se révéler d'une extravagante imprévisibilité. Ils sont généralement d'alignement chaotique neutre, mariant l'amour de la liberté et l'égocentrisme. Les éladrins d'alignement bon ou mauvais suivent leurs principes à l'extrême, devenant alors de grands défenseurs de la justice ou de terrifiants scélérats."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les quatre saisons"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Un éladrin a quatre états de personnalité distincts, un pour chaque saison, entre lesquels ils évoluent lorsqu'ils éprouvent une forte émotion."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "L'automne est la saison de la paix et de la bonne volonté, où l'on partage ensemble les récoltes de l'été. Les éladrins adoptent cette personnalité lorsqu'ils sont emplis de satisfaction."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "L'hiver est la saison de la douleur, où l'énergie vibrante du monde sommeille. C'est le temps de la tristesse et du regret, où l'éladrin pénètre lorsqu'il est submergé par le chagrin."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Le printemps est la saison de la gaieté, où l'on célèbre le bris des glaces hivernales qui libère la joie et le bonheur trop longtemps endormis. L'éladrin entre dans cet état lorsqu'il éprouve une joie intense."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "L'été est la saison de l'audace et de l'agressivité, le temps où se déchaînent les énergies. Les éladrins adoptent cette personnalité lorsqu'ils ressentent une immense fureur."
+    }
+  ],
+  "augmentation_caracteristiques": null,
+  "age": null,
+  "alignement": null,
+  "taille": "Vous êtes de taille M",
+  "vitesse": "Votre vitesse de base au sol est de 9m",
+  "langues": null,
+  "type_creature": "Vous êtes un humanoïde. Vous êtes considéré comme un elfe lorsqu'un prérequis ou un effet vous demande de l'être",
+  "traits": [
+    {
+      "id": "ascendance-feerique",
+      "ordre": 1,
+      "titre": "Ascendance féérique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous êtes avantagé aux jets de sauvegarde visant à éviter l'état charmé ou à y mettre un terme"
+        }
+      ]
+    },
+    {
+      "id": "foulee-feerique",
+      "ordre": 2,
+      "titre": "Foulée féérique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Par une action bonus, vous pouvez vous téléporter d'un maximum de 9m dans un espace inoccupé que vous voyez. Vous pouvez le faire autant de fois que votre bonus de maitrise et vous récupérez ce quota en terminant un repos long."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous atteignez le niveau 3, votre foulée féérique a un effet supplémentaire dépendant de votre saison; si l'effet impose un JDS, le DD est égal à 8 + votre bonus de maîtrise + votre modificateur d'intelligence, sagesse ou charisme:"
+        }
+      ]
+    },
+    {
+      "id": "printemps",
+      "ordre": 3,
+      "titre": "Printemps",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous recourez à Foulée féérique, vous pouvez touchez toucher physiquement une créature consentante dans un rayon de 1,5m de vous. La créature se téléporte alors à votre place pour apparaître en un espace inoccupé que vous voyez et choisissez dans un rayon de 9m de vous."
+        }
+      ]
+    },
+    {
+      "id": "ete",
+      "ordre": 4,
+      "titre": "Eté",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Aussitôt après votre utilisation de Foulée féérique, chaque créature que vous choisissez parmi celles que vous voyez dans un rayon de 1,5m subit des dégâts de feu égaux à votre bonus de maîtrise."
+        }
+      ]
+    },
+    {
+      "id": "automne",
+      "ordre": 5,
+      "titre": "Automne",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Aussitôt après votre utilisation de Foulée féérique, jusqu'à deux créatures de votre choix, parmi celles que vous voyez dans un rayon de 3m, doivent réussir un jet de sauvegarde de sagesse sous peine d'être charmée par vous pendant 1 minute ; l'effet prend fin dès que vous ou vos compagnons infligez des dégâts à ces créatures"
+        }
+      ]
+    },
+    {
+      "id": "hiver",
+      "ordre": 6,
+      "titre": "Hiver",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous recourez à Foulée féérique, une créature de votre choix, parmi celles que vous voyez dans un rayon de 1,5m avant votre téléportation, doit réussir un JDS de sagesse sous peine d'être effrayée par vous jusqu'à la fin de votre tour suivant"
+        }
+      ]
+    },
+    {
+      "id": "sens-aiguises",
+      "ordre": 7,
+      "titre": "Sens aiguisés",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous disposez de la maîtrise de la compétence Perception"
+        }
+      ]
+    },
+    {
+      "id": "transe",
+      "ordre": 8,
+      "titre": "Transe",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous vous passez de sommeil et les sorts ne peuvent vous endormir . Vous pouvez terminer un repos long en 4h par une transe."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A chaque fin de transe, vous pouvez changer de saison et acquérir la maitrise de 2 compétences ou outil de votre choix. Quand vous changez de saison, vous perdezla maitrise de ces 2 compétences ou outils contre 2 autres."
+        }
+      ]
+    },
+    {
+      "id": "vision-dans-le-noir",
+      "ordre": 9,
+      "titre": "Vision dans le noir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Dans un rayon de 18m, vous voyez en conditions de lumière faible comme si la lumière était vive, et dans les ténèbres comme sous une lumière faible. Dans les ténèbres, vous discernez les couleurs comme des nuances de gris."
+        }
+      ]
+    }
+  ]
+}

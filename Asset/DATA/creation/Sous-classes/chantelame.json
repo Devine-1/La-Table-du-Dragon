@@ -1,0 +1,84 @@
+{
+  "id": "chantelame",
+  "nom": "Chantelame",
+  "classe": null,
+  "niveaux": [
+    2,
+    6,
+    10,
+    14
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les chantelames maîtrisent une tradition magique mariant l'escrime et la danse. Création des elfes, cette voie a depuis été adoptée par d'autres cultures, qui lui font honneur et ont su ajouter leur touche personnelle. Au combat, un chantelame recourt à diverses manoeuvres sophistiquées et élégantes qui permettent d'éviter les coups et de concentrer la magie en attaques dévastatrices ou parades ingénieuses. Quiconque a pu observer un chantelame à l'ouvre se souvient de l'un des plus beaux spectacles de son existence, mettant en scène une chorégraphie splendide rythmée par une lame mélodieuse."
+    }
+  ],
+  "traits": [
+    {
+      "id": "formation-martiale-et-artistique",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 2,
+      "titre": "FORMATION MARTIALE ET ARTISTIQUE",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous recevez la maîtrise des armures légères et celle d'un type d'arme de corps à corps à une main de votre choix. Vous recevez aussi la maîtrise de la compétence Représentation si vous n'en disposez pas déjà."
+        }
+      ]
+    },
+    {
+      "id": "chant-de-lame",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 2,
+      "titre": "CHANT DE LAME",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez invoquer une forme de magie elfique appelée Chant de lame, à condition que vous ne portiez pas d'armure lourde ni intermédiaire et n'utilisiez pas de bouclier. Cet effet vous confère vitesse et agilité, et renforce votre attention. Par une action bonus, vous pouvez entonner le Chant de lame, qui persiste pendant 1 minute. L'effet prend fin prématurément si vous êtes neutralisé, si vous enfilez une armure lourde ou intermédiaire, si vous vous servez d'un bouclier ou si vous utilisez vos deux mains pour porter une attaque avec une arme. Vous pouvez en outre révoquer le Chant de lame à tout moment (pas d'action requise). Tant que le Chant de lame est actif, vous recevez les bénéfices suivants : Vous recevez à la CA un bonus égal à votremodificateur d'intelligence (minimum de +l), Votre vitesse au sol augmente de 3 m, Vous êtes avantagé aux tests de Dextérité (Acrobaties); Vous recevez un bonus à tout jet de sauvegarde deConstitution visant à maintenir votre concentration sur un sort. Ce bonus est égal à votre modificateur d'intelligence (minimum de +l). Vous pouvez recourir à cette aptitude autant de fois que votre bonus de maîtrise et vous récupérez ce quota en terminant un repos long."
+        }
+      ]
+    },
+    {
+      "id": "attaque-supplementaire",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 6,
+      "titre": "ATTAQUE SUPPLÉMENTAIRE",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez attaquer deux fois au lieu d'une seule lorsque vous entreprenez l'action Attaquer à votre tour. En outre, vous pouvez lancer l'un de vos sorts mineurs à la place de l'une de ces attaques."
+        }
+      ]
+    },
+    {
+      "id": "chant-de-defense",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 10,
+      "titre": "CHANT DE DÉFENSE",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez orienter votre magie pour que votre Chant de lame actif absorbe les dégâts. Lorsque vous subissez des dégâts, vous pouvez jouer votre réaction pour dépenser un emplacement de sort afin de réduire ces dégâts du quintuple du niveau de l'emplacement."
+        }
+      ]
+    },
+    {
+      "id": "chant-de-victoire",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 14,
+      "titre": "CHANT DE VICTOIRE",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Tant que votre Chant de lame est actif, vous pouvez ajouter votre modificateur d'Intelligence (minimum de +1) aux dégâts de vos attaques d'arme de corps à corps."
+        }
+      ]
+    }
+  ]
+}

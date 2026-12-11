@@ -1,0 +1,88 @@
+{
+  "id": "voleur",
+  "nom": "Voleur",
+  "classe": null,
+  "niveaux": [
+    3,
+    9,
+    13,
+    17
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vous perfectionnez vos compétences dans les arts du larcin."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Cambrioleurs, bandits, coupe-bourses et autres criminels suivent généralement cet archétype, de même que les roublards qui se considèrent eux-mêmes comme des chercheurs de trésors professionnels, des explorateurs ou des investigateurs. En plus d'améliorer votre agilité et votre furtivité, vous apprenez des compétences utiles pour pénétrer dans des ruines antiques, lire des langues inconnues ou utiliser des objets magiques que vous ne pourriez normalement pas employer."
+    }
+  ],
+  "traits": [
+    {
+      "id": "mains-lestes",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Mains lestes",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 3, vous pouvez utiliser l'action bonus accordée par votre Ruse pour réaliser un jet de Dextérité (Escamotage), utiliser vos outils de voleur pour désarmer un piège ou ouvrir une serrure, ou prendre l'action Utiliser un objet."
+        }
+      ]
+    },
+    {
+      "id": "monte-en-l-air",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Monte-en-l'air",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 3, vous gagnez la possibilité d'escalader plus vite que la normale ; escalader ne vous coûte aucun mouvement supplémentaire. En outre, lorsque vous effectuez un saut en longueur, la distance que vous pouvez couvrir augmente d'une distance égale à votre modificateur de Dextérité x 30 cm."
+        }
+      ]
+    },
+    {
+      "id": "discretion-supreme",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 9,
+      "titre": "Discrétion suprême",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 9, vous avez un avantage à tous vos jets de Dextérité (Discrétion) si vous ne vous déplacez pas de plus de la moitié de votre vitesse durant le même tour."
+        }
+      ]
+    },
+    {
+      "id": "utilisation-d-objets-magiques",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 13,
+      "titre": "Utilisation d'objets magiques",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 13, vous en savez assez sur le fonctionnement de la magie pour pouvoir utiliser des objets même s'ils ne vous sont pas destinés. Ignorez toutes les exigences de classe, de race et de niveau pour l'utilisation d'objets magiques."
+        }
+      ]
+    },
+    {
+      "id": "reflexes-de-voleur",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 17,
+      "titre": "Réflexes de voleur",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 17, vous pouvez jouer deux tours lors du premier round d'un combat. Vous prenez votre premier tour suivant votre initiative normale et votre deuxième tour à votre initiative moins 10. Vous ne pouvez pas utiliser cette capacité si vous êtes surpris."
+        }
+      ]
+    }
+  ]
+}

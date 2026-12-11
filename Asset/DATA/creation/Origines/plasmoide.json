@@ -1,0 +1,78 @@
+{
+  "id": "plasmoide",
+  "nom": "Plasmoïde",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les plasmoïdes sont des êtres amorphes sans forme typique. En présence d'autres personnes, ils adoptent souvent une forme similaire, mais il y a peu de chance de confondre un plasmoïde avec autre chose. Ils consomment de la nourriture par osmose, comme une amibe, et excrètent les déchets par de minuscules pores. Ils respirent en absorbant l'oxygène à travers un autre ensemble de pores, et leurs membres sont suffisamment forts et flexibles pour saisir et manipuler des armes et des outils. Bien que la plupart des plasmoïdes soient gris translucide, ils peuvent altérer leur couleur et leur translucidité en absorbant les colorants à travers leurs pores."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les plasmoïdes n'ont pas d'organes internes normaux. Leur corps est composé de cellules, de fibres, de suintement semblable à du plasma et d'amas de nerfs appelés ganglions. Ces nerfs permettent à un plasmoïde de détecter la lumière, la chaleur, la texture, le son, la douleur et les vibrations. Les plasmoïdes peuvent raidir les couches externes de leur corps pour conserver une forme humaine, ce qui leur permet de porter des vêtements et des accessoires. Ils parlent en forçant l'air à sortir de cavités tubulaires qui se resserrent pour produire du son. Lorsque les plasmoïdes dorment, ils perdent leur rigidité, s'étalent, et sont parfois confondus avec une roche ou une autre caractéristique de l'environnement."
+    }
+  ],
+  "augmentation_caracteristiques": null,
+  "age": null,
+  "alignement": null,
+  "taille": "Votre taille est Moyenne (M) ou Petite (P). Vous choisissez la taille lorsque vous sélectionnez cette race.",
+  "vitesse": "Votre vitesse de base est de 9 mètres",
+  "langues": null,
+  "type_creature": "Vous êtes une vase.",
+  "traits": [
+    {
+      "id": "amorphe",
+      "ordre": 1,
+      "titre": "Amorphe",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez vous déplacer au travers d'espaces larges de 2,50 cm, à condition que vous ne portiez rien. Vous avez également un avantage aux jets de caractéristique que vous effectuez pour commencer ou vous échapper d'une lutte."
+        }
+      ]
+    },
+    {
+      "id": "vision-dans-le-noir",
+      "ordre": 2,
+      "titre": "Vision dans le noir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez voir à 18 mètres dans une lumière faible comme vous verriez avec une lumière vive, et dans le noir comme vous verriez avec une lumière faible. Dans le noir, vous ne discernez pas les couleurs, uniquement des nuances de gris."
+        }
+      ]
+    },
+    {
+      "id": "retenir-son-souffle",
+      "ordre": 3,
+      "titre": "Retenir son souffle",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez retenir votre souffle pendant 1 heure."
+        }
+      ]
+    },
+    {
+      "id": "resistance-naturelle",
+      "ordre": 4,
+      "titre": "Résistance naturelle",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez la résistance aux dégâts d'acide et de poison, et un avantage aux jets de sauvegarde pour ne pas être empoisonné."
+        }
+      ]
+    },
+    {
+      "id": "modifier-sa-forme",
+      "ordre": 5,
+      "titre": "Modifier sa forme",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Si vous n'êtes pas incapable d'agir, vous pouvez remodeler votre corps pour vous donner une tête, un ou deux bras, une ou deux jambes et des mains et des pieds de fortune, ou vous pouvez revenir à une forme flasque sans membres (aucune action requise). Par une action bonus, vous pouvez extruder un pseudopode mesurant jusqu'à 15 cm de large et 3 mètres de long ou le réabsorber dans votre corps. Vous pouvez utiliser ce pseudopode pour manipuler un objet, ouvrir une porte ou un conteneur non-verrouillé, ranger ou récupérer un objet dans un conteneur ouvert ou verser le contenu d'un conteneur. Le pseudopode ne peut pas attaquer, activer des objets magiques ou transporter plus de 5 kilos."
+        }
+      ]
+    }
+  ]
+}

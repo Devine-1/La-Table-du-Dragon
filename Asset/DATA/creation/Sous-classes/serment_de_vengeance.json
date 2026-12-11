@@ -1,0 +1,165 @@
+{
+  "id": "serment_de_vengeance",
+  "nom": "Serment de vengeance",
+  "classe": null,
+  "niveaux": [
+    3,
+    7,
+    15,
+    20
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Le serment de Vengeance est un engagement solennel de punir ceux qui ont commis de graves crimes. Lorsque les forces du mal attaquent des villageois sans défense, quand tout un peuple se retourne contre la volonté des dieux, lorsque la guilde de voleurs devient trop puissante, quand un dragon saccage une campagne, dans des moments comme ceux-ci, des paladins se lèvent et font serment de vengeance pour rétablir ce qui a été défait."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Pour ces paladins  parfois appelés vengeur ou chevalier noir sont prêt à sacrifier leurs puretés pour promulguer la justice."
+    }
+  ],
+  "traits": [
+    {
+      "id": "preceptes-de-vengeance",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Préceptes de vengeance",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Chaque serment de vengeance est différent, mais tous ont en commun de punir les fautifs à tout prix et par tous les moyens nécessaires. Toutefois, bien que les serments soient presque toujours fait pour punir les méchants, les paladins qui font le serment de vengeance sont eux-mêmes généralement d'alignement neutre ou loyal neutre. Les principes fondamentaux des principes sont brutalement simples."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Combattre le plus grand des maux. Face au choix de combattre mes ennemis jurés ou de lutter contre un mal mineur, je choisis le plus grand mal."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pas de pitié pour les malfaisants. Des adversaires ordinaires peuvent gagner ma miséricorde, mais pas mes ennemis jurés."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Par tous les moyens nécessaires. Mes états d'âme ne doivent pas intervenir dans mon intention d'exterminer mes ennemis."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Compensation. Si mes ennemis causent la ruine dans le monde, c'est parce que je n'ai pas réussi à les arrêter. Je dois aider ceux qui ont souffert de leurs méfaits."
+        }
+      ]
+    },
+    {
+      "id": "sorts-de-serment",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Sorts de serment",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous gagnez des sorts de serment aux niveaux de paladin indiqués."
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "Sort"
+          ],
+          "lignes": [
+            [
+              "3",
+              "fléau, marque du chasseur"
+            ],
+            [
+              "5",
+              "foulée brumeuse, immobilisation de personne"
+            ],
+            [
+              "9",
+              "hâte, protection contre une énergie"
+            ],
+            [
+              "13",
+              "bannissement, porte dimensionnelle"
+            ],
+            [
+              "17",
+              "immobilisation de monstre, scrutation"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conduit-divin",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 3,
+      "titre": "Conduit divin",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Quand vous prêtez votre serment au niveau 3, vous gagnez les deux options suivantes de Conduit divin:"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Conspuer l'ennemi.** Au prix d'une action, vous présentez votre symbole sacré tout en psalmodiant une prière de dénonciation, utilisant votre Conduit divin. Choisissez une créature à 18 mètres ou moins de vous et que vous pouvez voir. Cette créature doit faire un jet de sauvegarde de Sagesse, à moins qu'elle ne soit immunisée contre la condition effrayé. Un fiélon ou un mort-vivant a un désavantage à son jet de sauvegarde. Si la créature rate son jet de sauvegarde, elle est effrayée pendant 1 minute ou jusqu'à ce qu'elle **prenne des dégâts.** La vitesse de déplacement d'une créature effrayée est de 0 et elle ne peut profiter d'aucun bonus de vitesse. Si la créature réussit son jet de sauvegarde, sa vitesse est divisée par deux pendant 1 minute ou jusqu'à ce qu'elle prenne des dégâts."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Voeu d'hostilité. Au prix d'une action bonus, vous pouvez prononcer un voeu d'hostilité contre une créature à 3 mètres ou moins de vous en utilisant votre Conduit divin. Vous bénéficiez alors d'un avantage aux jets d'attaque contre cette créature pendant 1 minute ou jusqu'à ce qu'elle tombe à 0 point de vie ou qu'elle tombe inconsciente."
+        }
+      ]
+    },
+    {
+      "id": "vengeur-implacable",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 7,
+      "titre": "Vengeur implacable",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 7, votre concentration surnaturelle vous permet de contrer la retraite d'un adversaire. Lorsque vous touchez une créature lors d'une attaque d'opportunité, vous pouvez vous déplacer de la moitié de votre vitesse de déplacement dès l'attaque terminée et dans cette même réaction. Ce déplacement ne provoque pas d'attaque d'opportunité."
+        }
+      ]
+    },
+    {
+      "id": "ame-vengeresse",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 15,
+      "titre": "Âme vengeresse",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 15, l'autorité avec laquelle vous prononcez votre voeu d'hostilité vous donne plus de puissance contre votre adversaire. Quand la créature sous l'effet de votre voeu d'hostilité réalise une attaque, vous pouvez utiliser une réaction pour faire une attaque contre cette créature si elle est à portée."
+        }
+      ]
+    },
+    {
+      "id": "ange-de-la-vengeance",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 20,
+      "titre": "Ange de la vengeance",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 20, vous pouvez vous transformer en ange de la vengeance. En utilisant une action, vous subissez une transformation qui dure 1 heure. Pendant cette durée, vous gagnez les avantages suivants :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Des ailes poussent dans votre dos et vous confère une vitesse de vol de 18 mètres.",
+            "Vous émettez une aura de menace de 9 mètres de rayon. La première fois qu'une créature rentre dans votre aura ou si elle y commence son tour pendant une bataille, la créature doit réussir un jet de sauvegarde de Sagesse ou être effrayée pendant 1 minute ou jusqu'à ce que la créature prenne des dégâts. Les jets d'attaque contre la créature effrayée bénéficient d'un avantage."
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Une fois cette capacité utilisée, vous devez terminer un repos long pour pouvoir l'utiliser de nouveau."
+        }
+      ]
+    }
+  ]
+}

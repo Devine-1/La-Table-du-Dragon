@@ -1,0 +1,28 @@
+{
+  "id": "fugitif",
+  "nom": "Fugitif",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vous fuyez un passé qui vous rattrape, vivant dans la clandestinité. Vous avez appris à survivre seul, loin des villes et de la civilisation. Votre langage codé permet de communiquer avec d'autres marginaux. Chaque jour est un combat pour rester libre et en vie."
+    }
+  ],
+  "competences": "Survie, Supercherie",
+  "outils": "Un type de jeu au choix, un ensemble d'outils d'artisan au choix, vestiges de sa vie passée.",
+  "langues": "Une langue au choix",
+  "equipement": "Sac avec tente et couverture, vêtements de voyageur, outils d'artisan, boîte à amadou, outre d'eau, bourse contenant 10 po.",
+  "traits": [
+    {
+      "id": "signes-de-piste",
+      "ordre": 1,
+      "code": 5,
+      "titre": "Signes de piste",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous évoluez dans votre milieu naturel de prédilection, vous savez lire les multiples signes de la nature qui sont invisibles à un oeil moins averti que le vôtre. De plus, vous pratiquez un langage codé qui permet de laisser des indices à ceux qui, comme vous, ont embrassé le brigandage. Cela vous permet d'éviter la plupart des dangers et des embûches qui guettent souvent le voyageur dans les régions les moins civilisées du monde, et de communiquer avec d'autres brigands sans attirer l'attention."
+        }
+      ]
+    }
+  ]
+}

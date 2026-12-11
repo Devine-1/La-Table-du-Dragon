@@ -1,0 +1,306 @@
+{
+  "id": "chevalier_occulte",
+  "nom": "Chevalier occulte",
+  "classe": null,
+  "niveaux": [
+    3,
+    7,
+    10,
+    15,
+    18
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "L'archétype chevalier occulte combine la maîtrise martiale commune à tous les combattants avec une étude attentive de la magie."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les chevaliers occultes utilisent des techniques magiques similaires à celles pratiquées par les magiciens, et concentrent leurs études sur deux des huit écoles de magie : abjuration et évocation. Les sorts d'abjuration accordent une protection supplémentaire au chevalier occulte dans la bataille, et les sorts d'évocation infligent des dégâts à plusieurs ennemis à la fois, augmentant la portée du guerrier en combat. Ces chevaliers apprennent un nombre relativement restreint de sorts, ce qui leur permet de les mémoriser au lieu de les garder dans un grimoire."
+    }
+  ],
+  "traits": [
+    {
+      "id": "incantation",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Incantation",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous atteignez le niveau 3, vous augmentez vos prouesses martiales avec la possibilité de lancer des sorts."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Sorts mineurs.** Vous apprenez deux sorts mineurs de votre choix dans la liste de sorts de magicien. Vous apprenez un autre sort mineur de votre choix au niveau 10."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Emplacements de sorts.** La table ci-dessous montre de combien d'emplacements de sorts vous disposez pour lancer vos sorts de magicien de niveau 1 et supérieur. Pour lancer un de ces sorts, vous devez dépenser un emplacement du niveau du sort ou supérieur. Vous regagnez tous les emplacements de sorts dépensés lorsque vous terminez un repos long. Par exemple, si vous connaissez le sort de niveau 1 bouclier et qu'il vous reste un emplacement de niveau 1 et un emplacement de niveau 2, vous pouvez jeter ce sort deux fois."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Sorts connus de niveau 1 et supérieur.** Vous connaissez trois sorts de magicien de niveau 1 de votre choix, dont deux que vous devez choisir dans les écoles d'abjuration et d'évocation. La colonne Sorts connus indique à quel niveau vous apprenez plus de sorts de magicien de niveau 1 ou supérieur. Chacun de ces sorts doit être des écoles d'abjuration ou d'évocation, au choix, et doit être d'un niveau pour lequel vous avez des emplacements de sorts. Par exemple, lorsque vous atteignez le niveau 7 dans cette classe, vous pouvez apprendre un nouveau sort de niveau 1 ou 2. Les sorts que vous apprenez aux niveaux 8, 14 et 20 peuvent appartenir à n'importe école de magie."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Chaque fois que vous gagnez un niveau dans cette classe, vous pouvez choisir un sort de magicien que vous connaissez et le remplacer par un autre sort choisi dans la liste de sorts de magicien. Le nouveau sort doit être également d'un niveau pour lequel vous possédez des emplacements de sorts, et appartenir à l'école d'abjuration ou d'évocation, à moins que vous ne remplaciez le sort que vous avez acquis au niveau 3, 8, 14 ou 20 de n'importe quelle école de magie."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Caractéristique d'incantation.** L'Intelligence est votre caractéristique d'incantation pour vos sorts de magicien, car vous apprenez vos sorts à travers l'étude et la mémorisation. Vous utilisez votre Intelligence chaque fois qu'un sort se réfère à votre capacité de lancer des sorts. En outre, vous utilisez votre modificateur d'Intelligence pour définir le DD du jet de sauvegarde d'un sort de magicien que vous lancez, ou pour le jet d'attaque de celui-ci."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**DD de sauvegarde des sorts** = 8 + votre bonus de maîtrise + votre modificateur d'Intelligence"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Modificateur aux attaques avec un sort** = votre bonus de maîtrise + votre modificateur d'Intelligence"
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niv",
+            "Sorts mineurs",
+            "Sorts connus",
+            "Slots Niv1",
+            "Slots Niv2",
+            "Slots Niv3",
+            "Slots Niv4"
+          ],
+          "lignes": [
+            [
+              "3",
+              "2",
+              "3",
+              "2",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "4",
+              "2",
+              "4",
+              "3",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "5",
+              "2",
+              "4",
+              "3",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "6",
+              "2",
+              "4",
+              "3",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "7",
+              "2",
+              "5",
+              "4",
+              "2",
+              "-",
+              "-"
+            ],
+            [
+              "8",
+              "2",
+              "6",
+              "4",
+              "2",
+              "-",
+              "-"
+            ],
+            [
+              "9",
+              "2",
+              "6",
+              "4",
+              "2",
+              "-",
+              "-"
+            ],
+            [
+              "10",
+              "3",
+              "7",
+              "4",
+              "3",
+              "-",
+              "-"
+            ],
+            [
+              "11",
+              "3",
+              "8",
+              "4",
+              "3",
+              "-",
+              "-"
+            ],
+            [
+              "12",
+              "3",
+              "8",
+              "4",
+              "3",
+              "-",
+              "-"
+            ],
+            [
+              "13",
+              "3",
+              "9",
+              "4",
+              "3",
+              "2",
+              "-"
+            ],
+            [
+              "14",
+              "3",
+              "10",
+              "4",
+              "3",
+              "2",
+              "-"
+            ],
+            [
+              "15",
+              "3",
+              "10",
+              "4",
+              "3",
+              "2",
+              "-"
+            ],
+            [
+              "16",
+              "3",
+              "11",
+              "4",
+              "3",
+              "3",
+              "-"
+            ],
+            [
+              "17",
+              "3",
+              "11",
+              "4",
+              "3",
+              "3",
+              "-"
+            ],
+            [
+              "18",
+              "3",
+              "11",
+              "4",
+              "3",
+              "3",
+              "-"
+            ],
+            [
+              "19",
+              "3",
+              "12",
+              "4",
+              "3",
+              "3",
+              "1"
+            ],
+            [
+              "20",
+              "3",
+              "13",
+              "4",
+              "3",
+              "3",
+              "1"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lien-avec-une-arme",
+      "ordre": 2,
+      "code": 4,
+      "niveau": 3,
+      "titre": "Lien avec une arme",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 3, vous apprenez un rituel qui crée un lien magique entre vous et une arme. Vous effectuez le rituel pendant 1 heure, ce qui peut être effectué pendant un repos court. L'arme doit être à votre portée tout au long du rituel, à l'issue duquel vous touchez l'arme et forgez le lien. Une fois que vous vous êtes lié avec une arme, vous ne pouvez pas être désarmé de cette arme, sauf si vous êtes incapable d'agir. Si l'arme se trouve sur le même plan d'existence que vous, vous pouvez invoquer cette arme par une action bonus à votre tour, l'amenant à se téléporter instantanément dans votre main. Vous pouvez être lié à un maximum de deux armes, mais ne pouvez en invoquer qu'une seule à la fois avec votre action bonus. Si vous essayez de vous lier à une troisième arme, vous devez rompre le lien avec l'une des deux autres."
+        }
+      ]
+    },
+    {
+      "id": "magie-de-guerre",
+      "ordre": 3,
+      "code": 5,
+      "niveau": 7,
+      "titre": "Magie de guerre",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 7, lorsque vous utilisez votre action pour lancer un sort mineur, vous pouvez effectuer une attaque avec une arme en tant qu'action bonus."
+        }
+      ]
+    },
+    {
+      "id": "frappe-occulte",
+      "ordre": 4,
+      "code": 6,
+      "niveau": 10,
+      "titre": "Frappe occulte",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 10, vous apprenez comment passer la résistance à vos sorts d'une créature, grâce à votre attaque avec une arme. Lorsque vous touchez une créature avec une attaque d'arme, cette créature a un désavantage au prochain jet de sauvegarde contre un sort que vous lancez avant la fin de votre prochain tour."
+        }
+      ]
+    },
+    {
+      "id": "charge-arcanique",
+      "ordre": 5,
+      "code": 7,
+      "niveau": 15,
+      "titre": "Charge arcanique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 15, vous gagnez la capacité de vous téléporter jusqu'à 9 mètres dans un espace inoccupé que vous pouvez voir, lorsque vous utilisez votre Fougue. Vous pouvez vous téléporter avant ou après l'action supplémentaire."
+        }
+      ]
+    },
+    {
+      "id": "magie-de-guerre-amelioree",
+      "ordre": 6,
+      "code": 8,
+      "niveau": 18,
+      "titre": "Magie de guerre améliorée",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 18, lorsque vous utilisez votre action pour lancer un sort, vous pouvez effectuez une attaque avec une arme en tant qu'action bonus."
+        }
+      ]
+    }
+  ]
+}

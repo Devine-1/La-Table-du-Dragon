@@ -1,0 +1,525 @@
+{
+  "id": "moine",
+  "nom": "Moine",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Ses paumes floues alors qu'elles dévient une pluie de flèches, une demi-elfe saute par-dessus la barricade et se jette au beau milieu des rangs d'hobgobelins massés de l'autre côté. Elle tournoie parmi eux, les frappant dans les côtes et les envoyant tituber, jusqu'à ce qu'elle se retrouve la dernière debout. Prenant une profonde inspiration, un humain recouvert de tatouages se met en position de combat. Alors que les premiers orcs qui chargent l'atteignent, il souffle, et un déferlement de flammes jaillit de sa bouche, submergeant ses ennemis. Se déplaçant aussi silencieusement que la nuit, une halfeline toute vêtue de noir s'enfonce dans l'ombre d'une arcade et émerge d'une autre nappe d'ombre sur un balcon, à un jet de pierre de distance. Elle glisse sa lame hors de son fourreau enveloppé de tissus et passe par la fenêtre de la chambre du prince tyrannique, tellement vulnérable dans les bras de Morphée."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Quelle que soit leur discipline, les moines sont unis dans leur aptitude à exploiter magiquement l'énergie qui parcourt leur corps. Canalisée en une remarquable démonstration de prouesse martiale ou en une subtile augmentation de capacité défensive et de vitesse, cette énergie imprègne tout ce que fait le moine."
+    }
+  ],
+  "traits": [
+    {
+      "id": "creer-un-moine",
+      "ordre": 1,
+      "code": 1,
+      "titre": "Créer un moine",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous créez un moine, pensez aux liens qui l'unissent au monastère où il a appris ses disciplines et passé ses années de formation."
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Était-il un orphelin ou un enfant abandonné sur le parvis du monastère ?",
+            "Ses parents l'avaient-ils promis au monastère en remerciement des bons soins dispensés par les moines ?",
+            "Est-il entré dans une vie de réclusion pour cacher un crime qu'il a commis ?",
+            "Ou a-t-il choisi cette vie monastique de lui-même ? Déterminez également le pourquoi de son départ. Est-ce que le dirigeant du monastère l'a choisi pour une mission particulièrement importante en dehors du cloître ?",
+            "Peut-être a-t-il été mis à la porte après avoir violé les règles de la communauté. Est-il parti avec angoisse, ou était-il heureux de s'en aller ?",
+            "Y a-t-il quelque chose qu'il espère accomplir à l'extérieur du monastère ?",
+            "Est-il désireux de retourner de chez lui ?"
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "En conséquence de la vie ordonnée d'une communauté monastique et de la discipline requise pour maîtriser le ki, les moines sont presque toujours d'alignement loyal."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "ordre": 2,
+      "code": 1,
+      "titre": "Base",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "**Dés de vie:** 1d8 par niveau de moine"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Points de vie au niveau 1 :** 8 + Mod. de CON"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Armures:** aucune / **Armes:** armes courantes, épées courtes"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Outils :** choisissez un type d'outils d'artisan ou un instrument de musique"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Jets de sauvegarde :** Force, Dextérité"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Compétences :** choisissez deux compétences parmi : Acrobaties, Athlétisme, Histoire, Perspicacité, Religion et Discrétion"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Équipement**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "(a) une épée courte ou (b) n'importe quelle arme courante; (a) un paquetage d'exploration souterraine ou (b) un paquetage d'explorateur; 10 fléchettes"
+        }
+      ]
+    },
+    {
+      "id": "defense-sans-armure",
+      "ordre": 3,
+      "code": 3,
+      "titre": "Défense sans armure",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Dès le niveau 1, si vous ne portez pas d'armure ni de bouclier, votre CA est égal à 10 + votre modificateur de Dextérité + votre modificateur de Sagesse."
+        }
+      ]
+    },
+    {
+      "id": "arts-martiaux",
+      "ordre": 4,
+      "code": 1,
+      "titre": "Arts martiaux",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Dès le niveau 1, votre pratique des arts martiaux vous permet de maîtriser différents styles de combat, à mains nues ou avec des armes de moine, c'est-à-dire les épées courtes et toutes les armes courantes qui n'ont pas la propriété à deux mains ou lourde. Tant que vous ne portez ni armure ni bouclier et que vous combattez à mains nues ou avec des armes de moine, vous disposez des avantages suivants :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Vous pouvez utiliser votre Dextérité au lieu de votre Force pour vos jets d'attaque et de dégâts.",
+            "Vous pouvez lancer un d4 au lieu du dé de dégâts normal de vos attaques à mains nues ou avec une arme de moine. Ce dé évolue en fonction de votre niveau",
+            "Quand vous utilisez l'action attaquer pour porter un coup à mains nues ou avec une arme de moine pendant votre tour, vous pouvez porter une attaque à mains nues par une action bonus."
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Par exemple, si vous optez pour l'action attaquer et dépensez votre action pour frapper avec un bâton, vous pouvez aussi faire une attaque à mains nues comme action bonus, si vous n'avez pas déjà utilisé d'action bonus lors de ce tour."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "*Certains monastères utilisent des versions particulières d'armes.*"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Par exemple, vous pouvez utiliser un gourdin qui se présente sous la forme de deux morceaux de bois reliés par une chaîne (appelé un nunchaku) ou une serpe avec une lame plus petite et plus droite (appelée un kama)."
+        }
+      ]
+    },
+    {
+      "id": "evolution-du-moine",
+      "ordre": 5,
+      "code": 15,
+      "titre": "Évolution du moine",
+      "contenu": [
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "BM",
+            "Arts martiaux",
+            "KI",
+            "Mouvement sans armure",
+            "Capacités"
+          ],
+          "lignes": [
+            [
+              "1",
+              "2",
+              "1d4",
+              "-",
+              "-",
+              "Défense sans armure, Arts martiaux"
+            ],
+            [
+              "2",
+              "2",
+              "1d4",
+              "2",
+              "+ 3 m",
+              "Ki, Déplacement sans armure"
+            ],
+            [
+              "3",
+              "2",
+              "1d4",
+              "3",
+              "+ 3 m",
+              "Tradition monastique, Parade de projectiles"
+            ],
+            [
+              "4",
+              "2",
+              "1d4",
+              "4",
+              "+ 3 m",
+              "Amélioration de caractéristiques, Chute ralentie"
+            ],
+            [
+              "5",
+              "3",
+              "1d6",
+              "5",
+              "+ 3 m",
+              "Attaque supplémentaire, Frappe étourdissante"
+            ],
+            [
+              "6",
+              "3",
+              "1d6",
+              "6",
+              "+ 4,50 m",
+              "Frappes de ki, Capacité de la tradition monastique"
+            ],
+            [
+              "7",
+              "3",
+              "1d6",
+              "7",
+              "+ 4,50 m",
+              "Esquive totale, Sérénité"
+            ],
+            [
+              "8",
+              "3",
+              "1d6",
+              "8",
+              "+ 4,50 m",
+              "Amélioration de caractéristiques"
+            ],
+            [
+              "9",
+              "4",
+              "1d6",
+              "9",
+              "+ 4,50 m",
+              "Déplacement sans armure amélioré"
+            ],
+            [
+              "10",
+              "4",
+              "1d6",
+              "10",
+              "+ 6 m",
+              "Pureté physique"
+            ],
+            [
+              "11",
+              "4",
+              "1d8",
+              "11",
+              "+ 6 m",
+              "Capacité de la tradition monastique"
+            ],
+            [
+              "12",
+              "4",
+              "1d8",
+              "12",
+              "+ 6 m",
+              "Amélioration de caractéristiques"
+            ],
+            [
+              "13",
+              "5",
+              "1d8",
+              "13",
+              "+ 6 m",
+              "Langue du soleil et de la lune"
+            ],
+            [
+              "14",
+              "5",
+              "1d8",
+              "14",
+              "+ 7,50 m",
+              "Âme de diamant"
+            ],
+            [
+              "15",
+              "5",
+              "1d8",
+              "15",
+              "+ 7,50 m",
+              "Jeunesse éternelle"
+            ],
+            [
+              "16",
+              "5",
+              "1d8",
+              "16",
+              "+ 7,50 m",
+              "Amélioration de caractéristiques"
+            ],
+            [
+              "17",
+              "6",
+              "1d10",
+              "17",
+              "+ 7,50 m",
+              "Capacité de la tradition monastique"
+            ],
+            [
+              "18",
+              "6",
+              "1d10",
+              "18",
+              "+ 9 m",
+              "Désertion de l'âme"
+            ],
+            [
+              "19",
+              "6",
+              "1d10",
+              "19",
+              "+ 9 m",
+              "Amélioration de caractéristiques"
+            ],
+            [
+              "20",
+              "6",
+              "1d10",
+              "20",
+              "+ 9 m",
+              "Perfection de l'être"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ki",
+      "ordre": 6,
+      "code": 2,
+      "titre": "Ki",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 2,votre entraînement vous permet d'utiliser l'énergie mystique du ki. Votre capacité à puiser dans cette énergie se présente sous forme d'un nombre de points de ki, qui dépend de votre niveau de moine (voir la colonne Points de ki du tableau d'évolution du moine)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Ces points vous permettent d'utiliser certaines aptitudes qui fonctionnent avec le ki. Vous ne pouvez plus dépenser les points de ki utilisés avant d'avoir terminé un court repos ou un long repos, ce repos vous permettant de régénérer toutes vos utilisations de ki. Pour regagner vos points de ki, vous devez méditer pendant au moins 30 minutes lors de votre période de repos."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Certaines de vos aptitudes liées au ki permettent à votre cible de faire un jet de sauvegarde pour résister à leurs effets. Le DD du jet de sauvegarde est calculé ainsi:"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**DD de sauvegarde contre le ki =** 8 + BM + Mod. de SAG."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**DÉFENSE PATIENTE**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez dépenser un point de ki pour utiliser l'action esquiver comme action bonus lors de votre tour. DÉLUGE DE COUPS: Immédiatement après avoir choisi l'action attaquer lors de votre tour, vous pouvez dépenser un point de ki pour porter deux attaques à mains nues comme action bonus."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**DÉPLACEMENT AÉRIEN:**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez dépenser un point de ki pour utiliser l'action se désengager ou se précipiter comme action bonus lors de votre tour et votre distance de saut est doublée pendant ce tour."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "***Aptitude optionnelle TASHA***"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**DÉPLACEMENT SANS ARMURE:**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 2, votre vitesse augmente de 3 mètres tant que vous ne portez pas d'armure ni de bouclier. Ce bonus s'accroît en même temps que vos niveaux, comme indiqué dans le tableau d'évolution du moine. Au niveau 9, vous apprenez à parcourir des surfaces verticales ou liquides pendant la durée d'un déplacement sans chuter."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "***Aptitude optionnelle TASHA***"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**ARME DÉDIÉE:**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous savez adapter vos techniques monastiques à de nombreuses armes et non seulement aux armes courantes de corps à corps et aux épées courtes. Chaque fois que vous terminez un repos court ou long, vous pouvez toucher une arme pour y concentrer votre ki et considérez l'arme comme une arme de moine jusqu'à ce que vous réutilisiez cette aptitude. L'arme choisie doit remplir les critères suivants : Il doit s 'agir d'une arme courante ou de guerre; Vous devez en avoir la maîtrise; Elle ne doit pas avoir la propriété lourde ou spéciale."
+        }
+      ]
+    },
+    {
+      "id": "parade-de-projectiles",
+      "ordre": 7,
+      "code": 5,
+      "titre": "Parade de projectiles",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 3, vous pouvez utiliser votre réaction pour parer ou attraper un projectile quand vous êtes touché par une attaque venant d'une arme à distance. Quand vous utilisez cette aptitude, les dégâts que vous subissez sont réduits de **1d10 + votre modificateur de Dextérité + votre niveau de moine.**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Si cela vous permet de réduire les dégâts subis à 0, vous pouvez attraper le projectile si vous avez une main de libre et qu'il est assez petit pour tenir dans cette main. Si vous réussissez à attraper un projectile de cette manière, vous pouvez dépenser un point de ki pour faire, toujours lors de la même réaction, une attaque à distance avec l'arme ou la munition que vous venez d'attraper."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Cette attaque est considérée comme maîtrisée, peu importe quelles armes vous maîtrisez ou non, et le projectile est considéré comme une arme de moine pour cette attaque, avec une portée normale de 6 mètres et une longue portée de 18 mètres."
+        }
+      ]
+    },
+    {
+      "id": "chute-ralentie",
+      "ordre": 8,
+      "code": 6,
+      "titre": "Chute ralentie",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 4, quand vous êtes en train de chuter, vous pouvez utiliser votre réaction afin de réduire les dégâts de chute que vous subissez d'un montant égal à cinq fois votre niveau de moine."
+        }
+      ]
+    },
+    {
+      "id": "guerison-acceleree",
+      "ordre": 9,
+      "code": 61,
+      "titre": "Guérison accélérée",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "***Aptitude optionnelle TASHA***"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 4, au prix d'une action, vous pouvez dépenser 2 points ki pour lancer un dé d'Arts martiaux. Vous récupérez autant de points de vie que le nombre obtenu plus votre bonus de maîtrise."
+        }
+      ]
+    },
+    {
+      "id": "frappe-etourdissante",
+      "ordre": 10,
+      "code": 7,
+      "titre": "Frappe étourdissante",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 5 vous pouvez interférer avec le flux du ki d'un de vos adversaires. Quand vous frappez une autre créature avec une arme de corps à corps, vous pouvez dépenser 1 point de ki pour tenter une frappe étourdissante. La cible doit réussir un jet de sauvegarde de Constitution, sans quoi elle est étourdie jusqu'à la fin de votre prochain tour."
+        }
+      ]
+    },
+    {
+      "id": "visee-focalisee",
+      "ordre": 11,
+      "code": 71,
+      "titre": "Visée focalisée",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "***Aptitude optionnelle TASHA***"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 5; lorsque vous ratez un jet d'attaque, vous pouvez dépenser entre 1 et 3 points ki pour augmenter le résultat du jet de 2 par point dépensé, ce qui peut transformer l'échec en réussite."
+        }
+      ]
+    },
+    {
+      "id": "purete-du-corps",
+      "ordre": 12,
+      "code": 8,
+      "titre": "Pureté du corps",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 10, la maîtrise du ki qui vous anime vous immunise contre les maladies et les poisons."
+        }
+      ]
+    },
+    {
+      "id": "langage-du-soleil-et-de-la-lune",
+      "ordre": 13,
+      "code": 8,
+      "titre": "Langage du soleil et de la lune",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 13, vous apprenez à entrer en contact avec le ki d'autres esprits, ce qui vous permet de comprendre toutes les langues. De plus, n'importe quelle créature capable de comprendre une langue comprend ce que vous dites."
+        }
+      ]
+    },
+    {
+      "id": "ame-de-diamant",
+      "ordre": 14,
+      "code": 9,
+      "titre": "Âme de diamant",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 14, votre maîtrise du ki vous permet de maîtriser tous les jets de sauvegarde."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "De plus, quand vous faites un jet de sauvegarde et échouez, vous pouvez dépenser un point de ki pour le retenter et sélectionner le deuxième résultat."
+        }
+      ]
+    },
+    {
+      "id": "jeunesse-eternelle",
+      "ordre": 15,
+      "code": 10,
+      "titre": "Jeunesse éternelle",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 15, votre ki empêche de souffrir des désagréments de la vieillesse et vous ne pouvez pas non plus vieillir suite à un effet magique. Vous pouvez toujours mourir de vieillesse, cela dit. De plus, vous n'avez plus besoin de boire ni de manger."
+        }
+      ]
+    },
+    {
+      "id": "corps-vide",
+      "ordre": 16,
+      "code": 11,
+      "titre": "Corps vide",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 18, vous pouvez utiliser une action et 4 points de ki pour devenir invisible pendant 1 minute. Pendant ce laps de temps, vous devenez résistant à tous les types de dégâts sauf les dégâts de force. De plus, vous pouvez utiliser 8 points de ki pour lancer le sort projection astrale sans avoir besoin de composantes matérielles. Néanmoins, vous ne pouvez pas emmener d'autres créatures avec vous."
+        }
+      ]
+    },
+    {
+      "id": "perfection",
+      "ordre": 17,
+      "code": 12,
+      "titre": "Perfection",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 20, si vous lancez votre dé d'initiative et que vous n'avez plus de points de ki en réserve, vous regagnez automatiquement 4 points de ki."
+        }
+      ]
+    }
+  ]
+}

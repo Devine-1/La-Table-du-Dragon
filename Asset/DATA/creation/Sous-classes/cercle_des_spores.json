@@ -1,0 +1,126 @@
+{
+  "id": "cercle_des_spores",
+  "nom": "Cercle des spores",
+  "classe": null,
+  "niveaux": [
+    2,
+    6,
+    10,
+    14
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les adeptes du Cercle des Spores savent apprécier la beauté de la décomposition. Quand ils observent de la moisissure ou des étendues fongiques, ils entrevoient la possibilité de transformer la matière inerte en forme de vie abondante, aussi étrange soit-elle. Pour ces druides, la vie et la mort font partie d'un grand cycle dans lequel l'une mène à l'autre et réciproquement. La mort ne signe pas la fin du vivant, mais annonce un changement par lequel la vie prendra une forme nouvelle."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Ces druides entretiennent une relation complexe avec les morts-vivants. Contrairement à la plupart de leurs pairs, ils ne perçoivent rien de foncièrement mauvais dans la fausse vie, qui n'est selon eux que la compagne de la vie et de la mort. Ils estiment toutefois que le cycle naturel demeure plus sain lorsque ses étapes se montrent dynamiques et changeantes. Les morts-vivants qui cherchent à remplacer la vie par leur simulacre ou qui se soustraient au repos final ne font que violer le cycle ; il faut les en empêcher."
+    }
+  ],
+  "traits": [
+    {
+      "id": "sorts-de-cercle",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 2,
+      "titre": "Sorts de cercle",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre lien symbiotique avec les champignons et votre capacité à exploiter le cycle de la vie et de la mort vous permet d'accéder à certains sorts. Au niveau 2, vous connaissez le sort mineur contact glacial. Aux niveaux 3, 5, 7 et 9 vous connaissez les sorts indiqués dans la table ci-dessous. Une fois ces sorts acquis, ils sont toujours préparés et ne comptent pas dans le nombre maximum de sorts que vous pouvez préparer chaque jour. Ils sont considérés comme des sorts de druide pour vous."
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "Sort"
+          ],
+          "lignes": [
+            [
+              "3",
+              "préservation des morts, rayon affaiblissant"
+            ],
+            [
+              "5",
+              "animation des morts, forme gazeuse"
+            ],
+            [
+              "7",
+              "flétrissement, confusion"
+            ],
+            [
+              "9",
+              "brume mortelle, contagion"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "halo-de-spores",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 2,
+      "titre": "Halo de spores",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 2, vous pouvez lancer des spores toxiques sur d'autres créatures. Pour cela, vous utilisez votre réaction pour infliger 3 dégâts de poison à une créature que vous pouvez voir située à 3 mètres ou moins de vous. Les dégâts augmentent à 6 au niveau 6, 9 au niveau 10 et 12 au niveau 14."
+        }
+      ]
+    },
+    {
+      "id": "entite-symbiotique",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 2,
+      "titre": "Entité symbiotique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 2, vous gagnez la capacité de canaliser la magie émanant des spores qui sommeillent en vous. Lorsque vous utilisez votre capacité Forme sauvage, vous pouvez choisir de réveiller ces spores à la place. Vous gagnez alors 3 points de vie temporaires par niveau de druide, les dégâts infligés par la capacité Halo de spores sont doublés, et vos attaque au corps à corps avec une arme infligent 1d6 de dégâts de poison supplémentaires à chaque cible touchée. Ces facultés durent pendant 10 minutes où jusqu'à ce que vous utilisiez votre Forme sauvage à nouveau."
+        }
+      ]
+    },
+    {
+      "id": "infestation-fongique",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 6,
+      "titre": "Infestation fongique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 6, vous spores gagnent la capacité d'infecter le corps d'un humanoïde et de l'animer. Si vous tuez un humanoïde grâce aux dégâts infligés par Halo de spores, la créature devient un zombie à la fin de votre tour. Elle possède 1 point de vie. En combat, son tour débute immédiatement après le vôtre. Elle obéit à vos ordres mentaux et peut seulement faire une attaque de corps à corps. Après une heure, elle s'effondre et meurt."
+        }
+      ]
+    },
+    {
+      "id": "dispersion-de-spores",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 10,
+      "titre": "Dispersion de spores",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 10, vous gagnez la capacité de semer des spores mortelles. Par une action bonus, vous lancez à 9 mètres maximum des spores qui se mettent à tourbillonner, formant un cube de 3 mètres d'arête pendant une minute. Tant que le cube persiste, vous ne pouvez pas utiliser votre capacité Halo de spores, mais chaque créature qui débute son tour dans le cube subit les dégâts du Halo de spores. Le cube disparaît après une minute ou lorsque vous utilisez cette capacité une nouvelle fois."
+        }
+      ]
+    },
+    {
+      "id": "corps-fongique",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 14,
+      "titre": "Corps fongique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 14, les spores fongiques présentes dans votre corps altèrent votre organisme. Vous ne pouvez plus être aveuglé, assourdi, effrayé ou empoissonné, et les coups critiques que vous subissez ne vous infligent pas de dégâts supplémentaires."
+        }
+      ]
+    }
+  ]
+}

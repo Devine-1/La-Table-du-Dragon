@@ -1,0 +1,138 @@
+{
+  "id": "traqueur_des_tenebres",
+  "nom": "Traqueur des ténèbres",
+  "classe": null,
+  "niveaux": [
+    3,
+    7,
+    11,
+    15
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "C'est dans les endroits sombres que les traqueurs des ténèbres se sentent le plus à l'aise, qu'il s'agisse de cavernes souterraines, de ruelles sombres ou de forêts primitives, bref, partout où la lumière est faible."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "La plupart des gens pénètrent dans ce genre d'endroits avec une certaine inquiétude, mais ce n'est pas le cas des traqueurs des ténèbres, qui plongent vaillamment dans l'obscurité pour y tendre des embuscades aux monstres qui s'y trouvent avant qu'ils n'atteignent le vaste monde. On trouve souvent de tels rôdeurs dans l'Underdark, mais ils se rendent partout où le mal se cache dans les ombres."
+    }
+  ],
+  "traits": [
+    {
+      "id": "magie-de-traqueur-des-tenebres",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "MAGIE DE TRAQUEUR DES TÉNÈBRES",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 3, vous apprenez un sort supplémentaire lorsque vous atteignez certains niveaux de cette classe, comme indiqué dans la table de sorts du traqueur des ténèbres. Ce sort est considéré comme un sort de rôdeur en ce qui vous concerne, mais il n'est pas comptabilisé parmi les sorts de rôdeur que vous connaissez."
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "Sort"
+          ],
+          "lignes": [
+            [
+              "3",
+              "Déguisement"
+            ],
+            [
+              "5",
+              "Corde enchantée"
+            ],
+            [
+              "9",
+              "Peur"
+            ],
+            [
+              "13",
+              "Invisibilité supérieure"
+            ],
+            [
+              "17",
+              "Apparence trompeuse"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "embuscade-effrayante",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "EMBUSCADE EFFRAYANTE",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 3, vous êtes devenu maître dans l'art de l'embuscade. Vous pouvez ainsi gagner un bonus à vos jets d'initiative d'une valeur égale à votre modificateur de Sagesse."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour chaque combat, au début de votre premier tour, votre vitesse au sol augmente de 3 mètres jusqu'à la fin de ce tour. Si vous choisissez l'action attaquer au cours de ce tour, vous bénéficiez d'une attaque d'arme supplémentaire dans le cadre de cette action. Si cette attaque touche sa cible, celle-ci subit 1d8 points de dégâts supplémentaires, du même type que ceux infligés par l'arme."
+        }
+      ]
+    },
+    {
+      "id": "vision-des-ombres",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 3,
+      "titre": "VISION DES OMBRES",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 3, vous obtenez vision dans le noir sur une distance de 18 mètres. Si vous possédez déjà vision dans le noir du fait de votre race, sa portée est augmentée de 9 mètres."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous êtes également devenu maître dans l'art d'échapper aux créatures qui dépendent de leur vision dans le noir. Dans les ténèbres, vous êtes invisible aux yeux de toute créature qui tente de vous repérer à l'aide de vision dans le noir."
+        }
+      ]
+    },
+    {
+      "id": "mental-d-acier",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 7,
+      "titre": "MENTAL D'ACIER",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 7, vous avez amélioré votre capacité à résister aux effets mentaux que peut utiliser votre proie contre vous. Vous gagnez la maîtrise des jets de sauvegarde de Sagesse. Si vous possédez déjà cette maîtrise, vous gagnez alors une maîtrise des jets de sauvegarde d'Intelligence ou de Charisme (choisissez l'un des deux)."
+        }
+      ]
+    },
+    {
+      "id": "rafale-du-traqueur",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 11,
+      "titre": "RAFALE DU TRAQUEUR",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 11, vous apprenez à attaquer avec une telle rapidité que vous pouvez transformer un échec en un autre coup. Une fois lors de chacun de vos tours, lorsque vous ratez une attaque d'arme, vous pouvez porter une autre attaque d'arme dans le cadre de la même action."
+        }
+      ]
+    },
+    {
+      "id": "esquive-des-ombres",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 15,
+      "titre": "ESQUIVE DES OMBRES",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 15, vous devenez capable d'esquiver de manière imprévisible grâce aux volutes d'ombres surnaturelles qui évoluent autour de vous. Chaque fois qu'une créature fait un jet d'attaque qui vous prend pour cible et qu'elle n'est pas avantagée à ce jet, vous pouvez utiliser votre réaction pour lui imposer un désavantage. Vous devez utiliser cette aptitude avant de connaître le résultat du jet d'attaque."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "vaesenkaebae",
+  "nom": "Vaesenkaebae",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Gnome"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les vaesenkaebae sont certainement les gnomes les plus rares de tous. Ils vivent au coeur des terres sauvages. Ces prajavals nomades se déplacent avec les saisons, installés sur la carapace de leur idhayoba, une immense tortue géante. La bête se déplace lentement, ne dérangeant jamais les habitations construites sur sa carapace recouverte d'herbe, de mousse et d'arbustes. Régulièrement, elle s'arrête et se repose. Le prajaval donne alors l'impression d'avoir été construit sur une simple butte. Dans les zones désertiques, l'idhayoba semble se confondre avec la roche ou le sable. On en trouve aussi parfois en mer, ce qui est alors l'objet d'une confusion entre la bête et un îlot se déplaçant selon sa propre volonté."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les vaesenkaebae sont rares et peu de personnes peuvent se vanter d'avoir déjà croisé leurs prajavals."
+    }
+  ],
+  "augmentation_caracteristiques": "Votre Intelligence augmente de 2. Votre Sagesse augmente de 1.",
+  "age": "Les gnomes vieillissent au même rythme que les humains, et la plupart passent à l'âge adulte aux alentours de 40 ans. Ils peuvent vivre 350 ans, voire jusqu'à 500 ans.",
+  "alignement": null,
+  "taille": "Les gnomes mesurent entre 90 cm et 1,20 m pour un poids aux alentours de 18 kg. Votre taille est Petite (P).",
+  "vitesse": "Votre vitesse de base est de 7,50 mètres.",
+  "langues": "Vous parlez, lisez et écrivez le commun et le gnome. La langue gnome, qui utilise l'alphabet nain, est connue pour ses traités techniques et ses catalogues de connaissances sur le monde naturel.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "vision-dans-le-noir",
+      "ordre": 1,
+      "titre": "Vision dans le noir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Habitué à vivre sous terre, vous avez une vision supérieure dans le noir et les conditions de faible éclairage. Vous pouvez voir à 18 mètres dans une lumière faible comme vous verriez avec une lumière vive, et dans le noir comme vous verriez avec une lumière faible. Dans le noir, vous ne discernez pas les couleurs, uniquement des nuances de gris."
+        }
+      ]
+    },
+    {
+      "id": "ruse-gnome",
+      "ordre": 2,
+      "titre": "Ruse gnome",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez un avantage aux jets de sauvegarde d'Intelligence, de Sagesse et de Charisme contre la magie."
+        }
+      ]
+    },
+    {
+      "id": "artisan-emerite",
+      "ordre": 3,
+      "titre": "Artisan émérite",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous obtenez la maîtrise d'un type d'outils d'artisan de votre choix."
+        }
+      ]
+    },
+    {
+      "id": "ami-des-animaux",
+      "ordre": 4,
+      "titre": "Ami des animaux",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez depuis tout petit un rapport particulier aux animaux et à votre idhayoba. Vous avez appris à entendre et à comprendre leur langage. Une fois par jour, vous pouvez lancer le sort communication avec les animaux. Ce sort, lancé de cette façon, n'utilise aucun emplacement de sort. Si vous choisissez une classe de personnage capable de lancer ce sort, il est alors considéré comme connu ou comme toujours préparé (en plus des sorts que vous connaissez ou que vous êtes normalement capable de préparer)."
+        }
+      ]
+    }
+  ]
+}

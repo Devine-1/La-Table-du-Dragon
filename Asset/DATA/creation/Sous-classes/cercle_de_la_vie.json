@@ -1,0 +1,142 @@
+{
+  "id": "cercle_de_la_vie",
+  "nom": "Cercle de la vie",
+  "classe": null,
+  "niveaux": [
+    2,
+    6,
+    10,
+    14
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Certains druides, particulièrement violents, intègrent le redoutable Cercle des Châtiments. Ils punissent les ennemis de la Nature et traquent ceux qui en brisent les lois et en corrompent les êtres. D'autres consacrent cependant leur vie à la bienveillance, aidant tous ceux qui en ont besoin."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les membres du Cercle de la Vie, parfois appelés les Pacifistes, rechignent à utiliser la violence. Ils soignent, protègent ceux qui sont dans le besoin et savent se faire respecter quand c'est nécessaire."
+    }
+  ],
+  "traits": [
+    {
+      "id": "pacifiste",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 2,
+      "titre": "Pacifiste",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 2, vous décidez d'adopter une nouvelle attitude et de ne plus volontairement attaquer vos adversaires, car la violence ne résout rien. Vous n'ajoutez plus votre bonus de maîtrises à vos jets d'attaque, qu'ils soient magiques ou non. De plus lorsque vous faites le résultat maximal d'un dé de dégâts vous devez lancer de nouveau ce dé et utiliser le nouveau résultat. En échange, vous avez appris comment dissuader vos ennemis de vous attaquer. Vous pouvez lancer le sort sanctuaire sur vous-même sans dépenser d'emplacement de sort. Lorsque vous le lancez de la sorte, vous doublez votre bonus de maîtrise afin de déterminer la difficulté du jet de sauvegarde de Sagesse nécessaire à y résister. Vous devez effectuer un repos long avant de pouvoir utiliser de nouveau cette capacité. Le sort sanctuaire n'est cependant pas considéré comme faisant partie de votre liste de sorts et vous ne pouvez pas le lancer en utilisant un emplacement de sort. Au niveau 10, vous pouvez utiliser cette capacité sur un allié situé dans un rayon de 9 mètres. Au niveau 14, vous pouvez utiliser cette capacité une fois entre deux repos courts."
+        }
+      ]
+    },
+    {
+      "id": "guerisseur-emerite",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 2,
+      "titre": "Guérisseur émérite",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Toujours au niveau 2, vous obtenez la maîtrise de la compétence Médecine. Si vous l'avez déjà, vous doublez votre bonus de maîtrise quand vous l'utilisez. Vous pouvez dépenser une de vos métamorphoses afin de lancer le sort soin des blessures. Il est considéré comme étant lancé avec un emplacement d'un niveau égal à la moitié de votre bonus de maîtrise, arrondi à l'inférieur. Enfin, quand vous lancez un sort de soins, vous ajoutez votre bonus de maîtrise au nombre de points de vie que vous rendez"
+        }
+      ]
+    },
+    {
+      "id": "sorts-de-vie",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 2,
+      "titre": "Sorts de Vie",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez appris à canaliser la magie afin de régénérer les esprits, les corps et les plantes. Du niveau 2 au niveau 9, vous obtenez accès aux sorts suivants. Ces sorts sont toujours préparés et ils ne comptent pas dans le nombre maximal de sorts que vous pouvez préparer. Si vous apprenez un sort qui n'apparaît pas dans la liste de sorts de druide, considérez-le quand même comme un sort de druide."
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "Sort"
+          ],
+          "lignes": [
+            [
+              "2",
+              "soin des blessures, mot de guérison"
+            ],
+            [
+              "3",
+              "immobiliser un humanoïde"
+            ],
+            [
+              "4",
+              "prière de soins"
+            ],
+            [
+              "5",
+              "croissance végétale, lever une malédiction"
+            ],
+            [
+              "6",
+              "esprits gardiens"
+            ],
+            [
+              "7",
+              "liberté de mouvement"
+            ],
+            [
+              "8",
+              "protection contre la mort"
+            ],
+            [
+              "9",
+              "restauration supérieure, immobiliser un monstre"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aide-precieuse",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 6,
+      "titre": "Aide précieuse",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 6, lorsque que vous lancez un sort sur un allié et que ce dernier possède une durée supérieure à « instantanée », vous doublez sa durée. Si le sort requiert de maintenir votre concentration, vous devez toujours la maintenir pendant toute la durée du sort."
+        }
+      ]
+    },
+    {
+      "id": "reaction-rapide",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 10,
+      "titre": "Réaction rapide",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 10, vous êtes toujours prompt à aider vos alliés. Quand l'un de vos alliés subit des dommages, vous pouvez utiliser votre réaction afin de lancer soin des blessures ou mot de guérison. Si votre allié devait tomber à 0 PV, il serait alors considéré comme ayant un nombre de PV égal au résultat de votre sort de soins et ne tombe pas inconscient. Vous devez cependant utiliser un emplacement de sort. Vous pouvez, à la place, utiliser votre capacité guérisseur émérite et dépenser une métamorphose afin de lancer soin des blessures."
+        }
+      ]
+    },
+    {
+      "id": "esprit-apaise",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 14,
+      "titre": "Esprit apaisé",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 14, vous êtes immunisé aux états charmé et terrorisé."
+        }
+      ]
+    }
+  ]
+}

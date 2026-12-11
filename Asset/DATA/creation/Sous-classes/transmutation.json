@@ -1,0 +1,84 @@
+{
+  "id": "transmutation",
+  "nom": "Transmutation",
+  "classe": null,
+  "niveaux": [
+    2,
+    6,
+    10,
+    14
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vous êtes un étudiant des sorts qui modifient l'énergie et la matière. Pour vous, le monde n'est pas une chose fixe ; il est au contraire éminemment modifiable, et vous éprouvez un grand plaisir à être un agent de son changement. Vous maniez l'étoffe brute de la création et apprenez à modifier à la fois les formes physiques et les qualités mentales. Votre magie vous donne les outils pour devenir un forgeron sur la forge de la réalité. Certains transmutateurs sont des bricoleurs et des farceurs qui transforment les gens en crapauds et le cuivre en argent, pour le plaisir ou un occasionnel profit. D'autres poursuivent leurs études magiques avec un grand sérieux, cherchant à atteindre la puissance des dieux pour faire et défaire le monde."
+    }
+  ],
+  "traits": [
+    {
+      "id": "transmutateur-erudit",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 2,
+      "titre": "Transmutateur érudit",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 2, lorsque vous choisissez cette école, l'or et le temps que vous devez dépenser pour copier un sort de transmutation dans votre grimoire est réduit de moitié."
+        }
+      ]
+    },
+    {
+      "id": "alchimie-mineure",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 2,
+      "titre": "Alchimie mineure",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 2 vous pouvez altérer temporairement les propriétés physiques d'un objet non magique, transformant sa substance en une autre. Vous exécutez un processus alchimique spécial sur un objet composé entièrement de bois, de pierre (non-précieuse), de fer, de cuivre ou d'argent, pour le transmuter en un autre de ces matériaux. Pour chaque tranche de 10 minutes passée à exécuter le processus, vous pouvez transformer un cube de 30 cm d'arête de matériaux. Au bout de 1 heure, ou si vous perdez votre concentration (de la même manière que si vous vous concentriez sur un sort), la matière retrouve sa substance originale."
+        }
+      ]
+    },
+    {
+      "id": "pierre-du-transmutateur",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 6,
+      "titre": "Pierre du transmutateur",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 6, vous pouvez passer 8 heures pour créer une pierre du transmutateur capable de contenir de la magie de transmutation. Vous pouvez utiliser la pierre vous-même ou la donner à une autre créature. Une créature gagne un avantage de votre choix tant que la pierre est en sa possession. Quand vous créez la pierre, choisissez son avantage parmi les options suivantes :- Augmentation de la vitesse de 3 mètres quand la créature n'est pas encombrée- Maîtrise des jets de sauvegarde de Constitution- Résistance à l'acide, au feu, à la foudre, au froid ou au tonnerre (à choisir en même temps que l'avantage)- Vision dans le noir à une distance de 18 mètres, telle que décrit dans le chapitre Partir à l'aventureChaque fois que vous lancez un sort de transmutation de niveau 1 ou plus, vous pouvez changer l'effet de votre pierre si celle-ci est en votre possession. Si vous créez une nouvelle pierre du transmutateur, celle précédemment créée cesse de fonctionner."
+        }
+      ]
+    },
+    {
+      "id": "metamorphe",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 10,
+      "titre": "Métamorphe",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 10, vous ajoutez le sort métamorphose dans votre livre de sorts, s'il n'y est pas déjà inscrit. Vous pouvez lancer métamorphose sans dépenser d'emplacement de sort. En lançant le sort de cette manière, vous ne pouvez que vous cibler vous-même et vous transformer en une bête dont le facteur puissance est de 1 ou moins. Après avoir lancé métamorphose de cette manière, vous ne pouvez plus le faire jusqu'à ce que vous terminiez un repos court ou long, bien que vous puissiez le lancer normalement en utilisant un emplacement de sort disponible."
+        }
+      ]
+    },
+    {
+      "id": "maitre-transmutateur",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 14,
+      "titre": "Maître transmutateur",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 14, vous pouvez utiliser votre action pour consumer la réserve de magie de transmutation stockée dans votre pierre du transmutateur en une seule explosion d'énergie. En agissant ainsi, choisissez l'un des effets suivants. Votre pierre du transmutateur est alors détruite et ne peut être recréée avant que vous ne terminiez un repos long.Jouvence. Vous touchez avec la pierre du transmutateur une créature consentante, et l'âge apparent de cette créature est réduit de 3d10 années, jusqu'à un minimum de 13 ans d'âge. Cet effet n'augmente pas l'espérance de vie de la créature.Panacée. Vous mettez fin à toutes les maladies, malédictions et poisons qui affectent une créature en contact avec la pierre du transmutateur. La créature regagne également tous ses points de vie.Restitution de vie. Vous lancez le sort rappel à la vie sur une créature que vous touchez au moyen de la pierre du transmutateur, sans avoir besoin d'utiliser un emplacement de sort ou d'avoir le sort écrit dans votre livre de sorts.Transformation majeure. Vous pouvez transmuter un objet non-magique (pas plus grand qu'un cube de 1,50 mètre d'arêtes) en un autre objet non-magique d'une taille et d'une masse similaires et d'une valeur égale ou inférieure. Vous devez passer 10 minutes à manipuler l'objet pour pouvoir le transformer."
+        }
+      ]
+    }
+  ]
+}

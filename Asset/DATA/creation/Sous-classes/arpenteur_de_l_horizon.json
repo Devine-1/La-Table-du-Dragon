@@ -1,0 +1,130 @@
+{
+  "id": "arpenteur_de_l_horizon",
+  "nom": "Arpenteur de l'horizon",
+  "classe": null,
+  "niveaux": [
+    3,
+    7,
+    11,
+    15
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les arpenteurs de l'horizon protègent le monde des menaces venant d'autres plans ou qui cherchent à ravager les royaumes mortels à l'aide d'une magie surnaturelle. Ils dénichent des portails planaires et les surveillent, s'aventurant au besoin dans les plans Intérieurs et Extérieurs pour y poursuivre leurs ennemis."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Ces rôdeurs entretiennent de bonnes relations avec toutes les forces du multivers qui contribuent à préserver la vie et l'ordre des plans, notamment des dragons, des fées et des élémentaires bienveillants."
+    }
+  ],
+  "traits": [
+    {
+      "id": "magie-planaire",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Magie planaire",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 3, vous apprenez un sort supplémentaire quand vous atteignez certains niveaux dans cette classe, comme indiqué dans la table ci-dessous. Ces sorts sont considérés comme des sorts de rôdeur pour vous, et ne comptent pas dans la limite des sorts de rôdeur connus."
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "Sort"
+          ],
+          "lignes": [
+            [
+              "3",
+              "protection contre le mal et le bien"
+            ],
+            [
+              "5",
+              "modification d'apparence"
+            ],
+            [
+              "9",
+              "protection contre une énergie"
+            ],
+            [
+              "13",
+              "bannissement"
+            ],
+            [
+              "17",
+              "cercle de téléportation"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "guerrier-planaire",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Guerrier planaire",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 3, vous apprenez à puiser dans l'énergie des plans pour augmenter la puissance de vos attaques. Par une action bonus, vous choisissez une créature que vous pouvez voir dans un rayon de 6 mètres autour de vous. Jusqu'à la fin de ce tour, vos attaques contre cette créature ignorent sa résistance aux dommages, et la prochaine fois que vous la touchez durant ce tour, elle subit 1d6 dégâts de force supplémentaires."
+        }
+      ]
+    },
+    {
+      "id": "connaissance-des-portails",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 3,
+      "titre": "Connaissance des portails",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 3, vous gagnez la capacité de détecter la présence des portails planaires. Par une action, vous détectez la distance et la direction des portails situés dans un rayon de 300 mètres autour de vous. Vous sentez également à quel plan d'existence il conduit. Néanmoins, si une magie masque des particularités du portail, cette capacité ne les révèle pas. Une fois que vous avez utilisé cette capacité, vous devez terminer un repos court ou long avant de pouvoir l'utiliser à nouveau, ou dépenser un emplacement de sort de niveau 2 ou supérieur. Voir la section « Planar Travel » du chapitre 2 du Guide du Maître pour des exemples de portails planaires."
+        }
+      ]
+    },
+    {
+      "id": "pas-ethere",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 7,
+      "titre": "Pas éthéré",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 7, vous apprenez à marcher à travers le plan éthéré. Par une action bonus à votre tour, vous pouvez lancer le sort forme éthérée grâce à cette capacité, mais le sort se termine à la fin de votre tour. Une fois que vous avez utilisé cette capacité, vous devez terminer un repos court ou long avant de pouvoir l'utiliser à nouveau."
+        }
+      ]
+    },
+    {
+      "id": "frappe-lointaine",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 11,
+      "titre": "Frappe lointaine",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 11, vous gagnez la capacité de traverser les plans en un clin d'oeil. Lorsque vous utilisez l'action Attaquer, vous pouvez vous téléporter jusqu'à 3 mètres avant chaque attaque. Vous devez être capable de voir la destination de votre téléportation. Si vous attaquez au moins deux créatures différentes avec l'action, vous pouvez réaliser une attaque supplémentaire contre une troisième créature."
+        }
+      ]
+    },
+    {
+      "id": "defense-spectrale",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 15,
+      "titre": "Défense spectrale",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 15, votre capacité à vous déplacer entre les plans devient plus précise. Par une réaction lorsque vous subissez des dégâts, vous pouvez réduire ces dommages de moitié. Pendant un instant, vous glissez à la frontière du plan pour amoindrir la douleur."
+        }
+      ]
+    }
+  ]
+}

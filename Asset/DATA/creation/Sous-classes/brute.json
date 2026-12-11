@@ -1,0 +1,101 @@
+{
+  "id": "brute",
+  "nom": "Brute",
+  "classe": null,
+  "niveaux": [
+    3,
+    7,
+    10,
+    15,
+    18
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les brutes sont de simples guerriers qui utilisent de puissantes attaques et leur résistance physique pour combattre leurs ennemis. Certaines brutes combinent cette puissance physique avec une habileté tactique tandis que d'autres frappent jusqu'à ce que l'ennemi ne réponde plus."
+    }
+  ],
+  "traits": [
+    {
+      "id": "force-de-la-brute",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Force de la brute",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 3, vous êtes capable d'utiliser vos armes avec une force particulièrement brutale. Lorsque vous touchez une cible avec une arme que vous maîtrisez et que vous lui infligez des dégâts, ceux-ci augmentent selon votre niveau de guerrier."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Niveau de guerrier 3: Augmentation des dégâts 1d4"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Niveau de guerrier 10: Augmentation des dégâts 1d6"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Niveau de guerrier 16: Augmentation des dégâts 1d8"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Niveau de guerrier 20: Augmentation des dégâts 1d10"
+        }
+      ]
+    },
+    {
+      "id": "resistance-de-la-brute",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 7,
+      "titre": "Résistance de la brute",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 7, votre ténacité vous permet d'ignorer des assauts qui auraient dévastés d'autres héros. Lorsque vous effectuez un jet de sauvegarde, jetez 1d6 et ajoutez le résultat au jet de sauvegarde. Si cela vous permet d'atteindre un total de 20 ou plus sur un jet de sauvegarde contre la mort, considérez le résultat comme un 20 naturel."
+        }
+      ]
+    },
+    {
+      "id": "style-de-combat-supplementaire",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 10,
+      "titre": "Style de combat supplémentaire",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 10, vous pouvez choisir un second Style de combat."
+        }
+      ]
+    },
+    {
+      "id": "critique-devastateur",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 15,
+      "titre": "Critique dévastateur",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 15, lorsque vous réalisez un coup critique avec une attaque effectuée avec une arme, vous gagnez un bonus au jet de dégâts égal à votre niveau de guerrier."
+        }
+      ]
+    },
+    {
+      "id": "survivant",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 18,
+      "titre": "Survivant",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 18, votre résistance au combat atteint son apogée. Au début de chacun de vos tours en combat, vous regagnez des points de vie égaux à 5 + votre modificateur de Constitution (minimum 1 point de vie). Vous perdez cette capacité si vous avez 0 point de vie ou si vous avez encore plus de la moitié de vos points de vie."
+        }
+      ]
+    }
+  ]
+}

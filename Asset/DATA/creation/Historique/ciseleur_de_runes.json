@@ -1,0 +1,142 @@
+{
+  "id": "ciseleur_de_runes",
+  "nom": "Ciseleur de runes",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Artisan des anciennes runes géantes, vous inscrivez des symboles de pouvoir sur des objets. Vous maîtrisez la langue des géants et les secrets de la magie runique. Chaque rune que vous gravez est un sort en puissance, attendant d'être déclenché. Votre art relie le monde mortel aux forces primordiales."
+    }
+  ],
+  "competences": "Histoire, Perception",
+  "outils": "un type d'outil d'artisan",
+  "langues": "Gigant",
+  "equipement": "Un jeu d'outil d'artisan de votre choix, un petit couteau, une pierre à aiguiser, des vêtements ordinaires et une sacoche contenant 10 PO",
+  "traits": [
+    {
+      "id": "styles-runiques",
+      "ordre": 1,
+      "code": 5,
+      "titre": "Styles runiques",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Chaque ciseleur de runes a son propre style et son support de prédilection. Pour savoir comment vous ciselez vos runes, vous pouvez lancer le dé et consulter la table de style runique"
+        }
+      ]
+    },
+    {
+      "id": "table-de-style-runique",
+      "ordre": 2,
+      "code": 6,
+      "titre": "Table de style runique",
+      "contenu": [
+        {
+          "type": "tableau",
+          "colonnes": [
+            "1D6",
+            "Style"
+          ],
+          "lignes": [
+            [
+              "1",
+              "Vous inscrivez vos runes dans la cire ou l'argile au moyen d'un fin stylet métallique"
+            ],
+            [
+              "2",
+              "Vous taillez des morceaux de bois pour en tirer des figurines que vous ciselez de runes"
+            ],
+            [
+              "3",
+              "Vous gravez vos runes sur des perles de verre avant de les enfiler sur des colliers ou des bracelets"
+            ],
+            [
+              "4",
+              "Vous brodez de runes les ourlets de vêtements"
+            ],
+            [
+              "5",
+              "Vous ciselez des runes sur des ossements d'animaux pour pouvoir les lancer selon diverses formations"
+            ],
+            [
+              "6",
+              "Vous dessinez des runes sur des bougies en faisant fondre la cire pour un rendu plus homogène"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faconneur-de-runes",
+      "ordre": 3,
+      "code": 7,
+      "titre": "Façonneur de runes",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous recevez le don façonneur de runes. Vous pouvez lancer compréhension des langues une fois par jour. Vous connaissez autant de runes que la moitié de votre BM. A la fin de votre repos long, vous pouvez les inscrire sur un objet non magique. Les sorts, sur les objets portés, peuvent être lancés une fois par jour ou par des emplacements de sort. L'intelligence, la sagesse ou le charisme est votre caractéristique d'incantation. A chaque montée de niveau, vous pouvez échanger une des runes apprises"
+        }
+      ]
+    },
+    {
+      "id": "sorts-runiques",
+      "ordre": 4,
+      "code": 8,
+      "titre": "Sorts runiques",
+      "contenu": [
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Runes",
+            "Sort"
+          ],
+          "lignes": [
+            [
+              "Collines",
+              "Baies nourricières"
+            ],
+            [
+              "Cordiale",
+              "communication avec les animaux"
+            ],
+            [
+              "Draconique",
+              "orbe chromatique ou Feu: mains brûlantes"
+            ],
+            [
+              "Funeste",
+              "Blessure ou Givre: armure d'Agathys"
+            ],
+            [
+              "Hostile",
+              "Déguisement"
+            ],
+            [
+              "Montagnes",
+              "enchevêtrement"
+            ],
+            [
+              "Nuages",
+              "nappe de brouillard"
+            ],
+            [
+              "Pierres",
+              "Sanctuaire"
+            ],
+            [
+              "Royale",
+              "injonction"
+            ],
+            [
+              "Tempêtes",
+              "vague tonnante"
+            ],
+            [
+              "Voyages",
+              "grande foulée"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

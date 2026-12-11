@@ -1,0 +1,70 @@
+{
+  "id": "college_de_criminologie",
+  "nom": "Collège de criminologie",
+  "classe": null,
+  "niveaux": [
+    3,
+    6,
+    14
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les bardes récoltent toutes sortes d'informations au fur et à mesure qu'ils parcourent les terres. Certains bardes se concentrent sur un certain type d'information, comme la poésie épique, les ballades d'amour ou les chansons à boire grivoises. D'autres, cependant, se tournent vers l'occupation obscure de la criminologie. Ces bardes utilisent leur don pour rassembler des informations afin d'en apprendre sur les criminels et les justiciers, leurs tactiques et leurs faiblesses. Certains criminologistes travaillent avec des agents de la loi pour capturer des criminels, mais les membres plus troubles de ce collège utilisent leurs sombres connaissances pour imiter les malfaiteurs qu'ils ont étudiés pendant si longtemps."
+    }
+  ],
+  "traits": [
+    {
+      "id": "maitrises-supplementaires",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Maîtrises supplémentaires",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 3, quand vous rejoignez le collège de criminologie, vous gagnez la maîtrise de la compétence Perspicacité et deux compétences au choix parmi Acrobatie, Discrétion, Escamotage, Investigation et Supercherie."
+        }
+      ]
+    },
+    {
+      "id": "lecture-rapide",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Lecture rapide",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 3, votre connaissance des tactiques déloyales vous permet de mieux comprendre les stratégies de vos ennemis. Par une action bonus, vous pouvez dépenser un dé d'inspiration bardique pour faire un test de Sagesse (perspicacité) contre une créature que vous pouvez voir dans un rayon de 9 mètres, opposé à un test de Charisme (supercherie). Vous pouvez lancer le dé d'inspiration bardique et l'ajouter au résultat de votre test. Vous avez un désavantage sur votre test si la cible n'est pas un humanoïde, et le test échoue automatiquement contre les créatures ayant un score d'Intelligence de 3 ou moins. En cas de réussite, vous bénéficiez de l'un des atouts suivants :La cible a un désavantage aux jets d'attaque contre vous pendant 1 minute.Vous avez l'avantage aux jets de sauvegarde contre les sorts et effets magiques de la cible pendant 1 minute.Vous avez l'avantage aux jets d'attaque contre la cible pendant 1 minute."
+        }
+      ]
+    },
+    {
+      "id": "instinct-bardique",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 6,
+      "titre": "Instinct bardique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "A partir du niveau 6, vous pouvez étendre votre connaissance des comportements criminels à vos compagnons. Lorsqu'une créature ayant un dé d'inspiration bardique que vous lui avez actroyé subit des dégâts suite à l'attaque d'une créature hostile, elle peut utiliser sa réaction pour lancer le dé d'inspiration bardique et réduire les dégâts de deux fois le nombre obtenu. Si cela réduit les dégâts de l'attaque à 0, la créature que vous avez inspirée peut effectuer une attaque de mêlée unique contre son attaquant dans le cadre de la même réaction."
+        }
+      ]
+    },
+    {
+      "id": "traque",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 14,
+      "titre": "Traque",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 14, lorsqu'une créature échoue à un jet de sauvegarde contre l'un de vos sorts de barde, vous pouvez la désigner comme votre proie pendant 24 heures. Vous connaissez la direction de votre proie à tout moment, sauf si elle se trouve dans un champ antimagie, si elle est protégée par un effet empêchant la scrutation tel que la non-détection, ou si une barrière de plomb d'au moins 2,5 cm d'épaisseur vous sépare. De plus, lorsque votre proie effectue un jet d'attaque ou que vous effectuez un jet de sauvegarde contre l'un de ses sorts ou effets, vous pouvez dépenser un dé d'inspiration bardique et ajouter ou soustraire le résultat du dé au jet. Vous pouvez choisir de le faire après que le d20 ait été lancé mais avant la résolution de l'action."
+        }
+      ]
+    }
+  ]
+}

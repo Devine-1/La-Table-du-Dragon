@@ -1,0 +1,115 @@
+{
+  "id": "voie_de_l_astre_interieur",
+  "nom": "Voie de l'astre intérieur",
+  "classe": null,
+  "niveaux": [
+    3,
+    6,
+    11,
+    17
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les moines qui suivent cette voie sont convaincus que leur corps est une illusion. Ils perçoivent leur ki comme une représentation de leur forme véritable, un soi astral."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Cette version d'eux-mêmes peut servir l'ordre ou le chaos ; certains monastères enseignent à leurs disciples comment contrôler leur pouvoir pour protéger les faibles, d'autres poussent leurs membres à donner libre cours à leurs pulsions au service des puissants."
+    }
+  ],
+  "traits": [
+    {
+      "id": "bras-de-l-astre-interieur",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Bras de l'astre intérieur",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 3, votre maîtrise du ki vous permet d'invoquer une portion de votre astre intérieur. À votre tour, vous pouvez dépenser 2 points ki par une action bonus pour invoquer les bras de votre astre intérieur pendant 10 minutes. Ces bras spectraux flottent près de vos épaules. Vous décidez de l'apparence des bras, en fonction des caractéristiques de votre personnage. Tant que les bras astraux sont invoqués, vous gagnez les avantages suivants :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Vous pouvez utiliser votre modificateur de Sagesse à la place de votre modificateur de Force quand vous effectuez un jet de Force ou un jet de sauvegarde de Force.",
+            "Les bras sont des armes de moines et ont une allonge de 3 mètres. Les bras font des dégâts radiants ou nécrotiques (selon votre choix). De plus, quand vous attaquez avec les bras, vous pouvez utiliser votre modificateur de Sagesse à la place de votre modificateur de Force ou de Dextérité pour les jets d'attaque et de dégâts.",
+            "Immédiatement après que vous ayez utilisé l'action Attaquer avec vos bras astraux, à votre tour, vous pouvez faire une attaque supplémentaire avec vos bras astraux par une action bonus. Le nombre d'attaques supplémentaires augmente quand vous atteignez certains niveaux dans cette classe ; il passe à deux au niveau 11 et à trois au niveau 17."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "visage-de-l-astre-interieur",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 6,
+      "titre": "Visage de l'astre intérieur",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 6, vous pouvez invoquer le visage de votre astre intérieur. À votre tour, vous pouvez dépenser 1 point ki par une action bonus, ou l'intégrer à l'invocation des bras astraux, pour invoquer ce visage pendant 10 minutes. Le visage spectral couvre votre face comme un casque ou un masque. Vous décidez de l'apparence du visage, en fonction des caractéristiques de votre personnage. Tant que le visage astral est invoqué, vous gagnez les avantages suivants :"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Sagesse de l'esprit. Vous avez un avantage aux jets de Sagesse (Intuition) et Charisme (Intimidation)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vue astrale. Vous pouvez voir normalement dans les ténèbres, quelles soient magiques ou non, sur une distance de 36 mètres."
+        }
+      ]
+    },
+    {
+      "id": "eveil-de-l-astre-interieur",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 11,
+      "titre": "Éveil de l'astre intérieur",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 11, vous exploitez une part plus importante du pouvoir de votre astre intérieur. Quand vous avez à la fois vos bras et votre visage astraux invoqué, vous gagnez les avantages suivants :"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Déviation d'énergie. Quand vous subissez des dégâts d'acide, de froid, de feu, de foudre ou de force, vous pouvez utiliser votre réaction pour les dévier. Les dégâts sont alors réduits de 1d10 + votre modificateur de Sagesse + votre niveau de moine."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Bras puissants. Une fois par tour, quand vous touchez une cible avec vos bras astraux, vous pouvez infliger à la cible des dégâts supplémentaires égaux à votre dé d'Arts martiaux."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Mot de l'esprit. Quand vous parlez à travers votre visage astral, vous pouvez diriger vos paroles vers une créature de votre choix, que vous pouvez voir, à 9 mètres ou moins de vous. Seule cette créature peut vous entendre. Vous pouvez aussi amplifier votre voix de manière à ce que toutes les créatures dans un rayon de 180 mètres puissent vous entendre."
+        }
+      ]
+    },
+    {
+      "id": "astre-interieur-complet",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 17,
+      "titre": "Astre intérieur complet",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 17, votre connexion à l'astre intérieur est parfaite, vous permettant de l'invoquer entièrement. À votre tour, vous pouvez dépenser 10 points ki par une action bonus pour invoquer les bras, le visage et le corps de votre astre intérieur pendant 10 minutes. Ce corps spectral couvre votre forme physique comme une armure, connectée avec les bras et le visage. Vous déterminez son apparence en fonction des caractéristiques de votre personnage. Tant que votre astre intérieur est invoqué, vous gagnez les avantages suivants :"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Armure de l'esprit. Vous gagnez un bonus de +2 à la CA si vous n'êtes pas incapable d'agir."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Barrage Astral. Chaque fois que vous utilisez la capacité Attaque supplémentaire pour attaquer deux fois, vous pouvez ai lieu de cela attaquer trois fois en utilisant vos bras astraux."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Consommation de ki. Quand une créature dans un rayon de 3 mètres est réduite à 0 point de vie, vous pouvez utiliser votre réaction pour regagner un nombre de points ki égal à votre modificateur de Sagesse (minimum 1)."
+        }
+      ]
+    }
+  ]
+}

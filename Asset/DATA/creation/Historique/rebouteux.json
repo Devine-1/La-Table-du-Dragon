@@ -1,0 +1,28 @@
+{
+  "id": "rebouteux",
+  "nom": "Rebouteux",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Guérisseur des campagnes, vous soignez par les plantes, les gris-gris et les prières. Vous exercez à la fois fascination et crainte sur les paysans. Votre présence attire le regard et votre réputation vous précède. Vous marchez sur la ligne fine entre la médecine et la magie."
+    }
+  ],
+  "competences": "Médecine, Nature ou Religion.",
+  "outils": "Deux au choix parmi matériel d'herboriste, d'empoisonneur et d'alchimiste.",
+  "langues": null,
+  "equipement": "Habits courants, bâton, des grisgris ou des fioles contenant d'étranges décoctions, bourse contenant 10 po.",
+  "traits": [
+    {
+      "id": "aime-et-deteste",
+      "ordre": 1,
+      "code": 4,
+      "titre": "Aimé et Détesté",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous exercez à la fois fascination et répulsion sur les gens du commun. Lorsque vous êtes en leur présence, vous avez la capacité d'attirer leur regard. Quand vous choisissez de le faire, vous êtes alors, l'espace d'un instant, le centre de l'attention. Les personnes réagissent en fonction de leurs personnalités respectives (pouvant ainsi vous rejeter, voire se montrer grossières ou violentes), mais, pendant un court moment, elles ne se préoccupent plus de ce qui les entoure (à moins qu'on les agresse ou leur porte ouvertement tort)."
+        }
+      ]
+    }
+  ]
+}

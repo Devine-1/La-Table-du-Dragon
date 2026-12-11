@@ -1,0 +1,379 @@
+{
+  "id": "roublard",
+  "nom": "Roublard",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Signifiant à ses compagnons d'attendre, un halfelin avance lentement dans la salle du donjon. Il colle son oreille à la porte, puis sort un jeu d'outils et crochète la serrure en un clin d'œil. Il disparaît ensuite dans l'ombre, lorsque son ami guerrier avance pour frapper la porte ouverte. Un humain se cache dans l'ombre d'une ruelle tandis que son complice se prépare pour l'embuscade. Quand leur cible, un esclavagiste notoire, passe en face de la ruelle, le complice crie, l'esclavagiste vient voir ce qui se passe, et la lame de l'assassin lui coupe la gorge avant qu'il ne puisse faire le moindre bruit. Une gnome agite ses doigts et soulève par magie le trousseau de clés à la ceinture du garde. En un instant, les clés sont dans sa main, la porte de la cellule est ouverte, et elle et ses compagnons sont libres de prendre la fuite."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les roublards s'appuient sur la compétence, la discrétion et les faiblesses de leurs ennemis pour prendre la main dans n'importe quelle situation. Ils ont le don de trouver la solution à n'importe quel problème, démontrant une ingéniosité et une polyvalence qui est la pierre angulaire de toute aventure réussie."
+    }
+  ],
+  "traits": [
+    {
+      "id": "creer-un-roublard",
+      "ordre": 1,
+      "code": 99,
+      "titre": "Créer un roublard",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous créez votre roublard, pensez à la relation du personnage avec la loi."
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Avez-vous un passé... ou un présent... criminel ?",
+            "Êtes-vous en fuite, recherché par les autorités ou par le maître d'une guilde de voleurs en colère ?",
+            "Ou avez-vous quitté votre guilde à la recherche de plus grands risques et de récompenses plus importantes ?",
+            "Est-ce la cupidité qui vous pousse dans vos aventures, ou bien un désir ou un idéal ?",
+            "Quel a été le déclic qui vous a éloigné de votre précédente vie ?",
+            "Peut-être avez-vous été chanceux et un vol réussi vous a donné les moyens dont vous aviez besoin pour échapper à la misère de votre vie. Ou l'envie de voyager vous a menée à quitter votre domicile ?",
+            "Peut-être vous êtes-vous trouvé tout à coup coupé de votre famille ou de votre mentor, et il vous a alors fallu trouver de nouveaux moyens de soutien. Ou peut-être vous êtes-vous fait un nouvel ami qui vous a montré de nouvelles possibilités pour gagner sa vie en employant vos talents particuliers."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "ordre": 2,
+      "code": 1,
+      "titre": "Base",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "**Dés de vie:** 1d8 par niveau de roublard"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Points de vie au niveau 1 :** 8 + Mod. de CON"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Armures:** armures légères / **Armes :**armes courantes, arbalète de poing, épée longue, rapière, épées courte"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Outils :**outils de voleur"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Jets de sauvegarde :** Dextérité, Intelligence"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Compétences:** choisissez quatre compétences parmi les suivantes : Acrobaties, Athlétisme, Discrétion, Escamotage, Intimidation, Investigation, Perception, Perspicacité, Persuasion, Représentation et Supercherie."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Équitement**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "(a) une rapière ou (b) une épée courte; (a) un arc court et un carquois avec 20 flèches ou (b) une épée courte; (a) un paquetage de cambrioleur, (b) un paquetage d'exploration souterraine, ou (c) un paquetage d'explorateur; (a) une armure de cuir, deux dagues et des outils de voleur"
+        }
+      ]
+    },
+    {
+      "id": "evolution-du-roublard",
+      "ordre": 3,
+      "code": 15,
+      "titre": "Évolution du roublard",
+      "contenu": [
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "Bonus de maîtrise",
+            "Attaque sournoise",
+            "Aptitudes"
+          ],
+          "lignes": [
+            [
+              "1",
+              "2",
+              "1d6",
+              "Expertise, Attaque sournoise, Jargon des voleurs"
+            ],
+            [
+              "2",
+              "2",
+              "1d6",
+              "Ruse"
+            ],
+            [
+              "3",
+              "2",
+              "2d6",
+              "Archétype de roublard"
+            ],
+            [
+              "4",
+              "2",
+              "2d6",
+              "Amélioration de caractéristiques"
+            ],
+            [
+              "5",
+              "3",
+              "3d6",
+              "Esquive instinctive"
+            ],
+            [
+              "6",
+              "3",
+              "3d6",
+              "Expertise"
+            ],
+            [
+              "7",
+              "3",
+              "4d6",
+              "Esquive totale"
+            ],
+            [
+              "8",
+              "3",
+              "4d6",
+              "Amélioration de caractéristiques"
+            ],
+            [
+              "9",
+              "4",
+              "5d6",
+              "Capacité de l'archétype de roublard"
+            ],
+            [
+              "10",
+              "4",
+              "5d6",
+              "Amélioration de caractéristiques"
+            ],
+            [
+              "11",
+              "4",
+              "6d6",
+              "Savoir-faire"
+            ],
+            [
+              "12",
+              "4",
+              "6d6",
+              "Amélioration de caractéristiques"
+            ],
+            [
+              "13",
+              "5",
+              "7d6",
+              "Capacité de l'archétype de roublard"
+            ],
+            [
+              "14",
+              "5",
+              "7d6",
+              "Perception aveugle"
+            ],
+            [
+              "15",
+              "5",
+              "8d6",
+              "Esprit fuyant"
+            ],
+            [
+              "16",
+              "5",
+              "8d6",
+              "Amélioration de caractéristiques"
+            ],
+            [
+              "17",
+              "6",
+              "9d6",
+              "Capacité de l'archétype de roublard"
+            ],
+            [
+              "18",
+              "6",
+              "9d6",
+              "Insaisissable"
+            ],
+            [
+              "19",
+              "6",
+              "10d6",
+              "Amélioration de caractéristiques"
+            ],
+            [
+              "20",
+              "6",
+              "10d6",
+              "Coup de chance"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "expertise",
+      "ordre": 4,
+      "code": 1,
+      "titre": "Expertise",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 1, choisissez deux compétences que vous maîtrisez ou une compétence que vous maîtrisez et votre maîtrise des outils de voleurs. Votre bonus de maîtrise pour les deux capacités choisies est doublé pour tous les tests de compétences. Au niveau 6, vous pouvez choisir deux autres maîtrises (parmi vos compétences ou les outils de voleur) et leur appliquer cet avantage."
+        }
+      ]
+    },
+    {
+      "id": "attaque-sournoise",
+      "ordre": 5,
+      "code": 2,
+      "titre": "Attaque sournoise",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Dès le niveau 1 vous savez comment frapper subtilement et exploiter les moments d'inattention d'un adversaire. Une fois par tour, vous pouvez infliger ld6 dégâts supplémentaires à une créature que vous avez touchée avec une attaque si vous êtes avantagé sur le jet d'attaque."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Votre attaque doit être portée avec une arme de finesse ou une arme à distance. Vous n'avez pas besoin d'être avantagé sur le jet d'attaque si un autre ennemi de votre cible se trouve dans un rayon de 1,50 mètre autour d'elle, à condition que cet ennemi ne soit pas neutralisé et que vous ne soyez pas désavantagé sur votre jet d'attaque."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La quantité de dégâts supplémentaires que vous infligez évolue au fur et à mesure que vous progressez dans les niveaux, comme indiqué dans la colonne attaque sournoise du tableau d'évolution du roublard."
+        }
+      ]
+    },
+    {
+      "id": "argot-des-voleurs",
+      "ordre": 6,
+      "code": 3,
+      "titre": "Argot des voleurs",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Pendant votre entraînement de roublard, vous avez appris l'argot des voleurs, un mélange secret de dialecte, de jargon et de codes qui vous permet de cacher des messages dans des conversations en apparence innocentes. Seule une autre créature qui connaît l'argot des voleurs peut comprendre de tels messages. Il faut quatre fois plus de temps pour transmettre un message de cette manière que pour l'exprimer clairement. De plus, vous comprenez un ensemble de signes et de symboles qui permettent de transmettre des messages courts et simples, qui indiquent par exemple si une zone est dangereuse, si vous entrez sur le territoire d'une guilde des voleurs, si un trésor se trouve à proximité, si des personnes qui habitent dans le coin sont des proies faciles ou s'ils accepteront de cacher des voleurs en fuite..."
+        }
+      ]
+    },
+    {
+      "id": "visee-appliquee",
+      "ordre": 7,
+      "code": 13,
+      "titre": "Visée appliquée",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "***Aptitude optionnelle TASHA***"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Par une action bonus, vous vous donnez l'avantage à votre prochain jet d'attaque du tour. Vous ne pouvez recourir à cette action bonus que si vous ne vous êtes pas déplacé à ce tour et votre vitesse est réduite à 0 aussitôt après l'action bonus, jusqu'à la fin du tour."
+        }
+      ]
+    },
+    {
+      "id": "ruse",
+      "ordre": 8,
+      "code": 4,
+      "titre": "Ruse",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 2, votre vivacité d'esprit et votre agilité vous permettent de vous déplacer et d'agir rapidement. Vous pouvez faire une action bonus à chacun de vos tours de combat. Par contre, cette action sert uniquement à accomplir les actions se précipiter, se désengager ou se cacher."
+        }
+      ]
+    },
+    {
+      "id": "esquive-instinctive",
+      "ordre": 9,
+      "code": 6,
+      "titre": "Esquive instinctive",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 5, quand un attaquant que vous pouvez voir réussit une attaque contre vous, vous pouvez utiliser votre réaction pour réduire les dégâts causés par cette attaque de moitié"
+        }
+      ]
+    },
+    {
+      "id": "derobade",
+      "ordre": 10,
+      "code": 7,
+      "titre": "Dérobade",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 7, votre agilité vous permet d'éviter instinctivement certaines zones d'effets, comme le souffle enflammé d'un dragon rouge ou un sort de tempête de grêle. Si vous subissez un effet qui vous permet de faire un jet de sauvegarde de Dextérité pour ne subir que la moitié des dégâts en cas de succès, vous subissez à la place la moitié des dégâts sur un échec et aucun sur un succès."
+        }
+      ]
+    },
+    {
+      "id": "talent",
+      "ordre": 11,
+      "code": 8,
+      "titre": "Talent",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 11, vous avez affiné vos compétences de prédilection à un point proche de la perfection. À chaque fois que vous faites un test de caractéristiques qui vous permet d'ajouter votre bonus de maîtrise au jet, si vous obtenez 9 ou moins sur le d20, vous pouvez considérer que vous avez fait 10."
+        }
+      ]
+    },
+    {
+      "id": "ouie-fine",
+      "ordre": 12,
+      "code": 9,
+      "titre": "Ouïe fine",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 14, tant que vous entendez ce qui passe autour de vous, VOUS êtes en mesure de déterminer la position de toute créature invisible ou cachée qui se trouve dans un rayon de 3 mètres."
+        }
+      ]
+    },
+    {
+      "id": "esprit-impenetrable",
+      "ordre": 13,
+      "code": 10,
+      "titre": "Esprit impénétrable",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 15, votre force mentale s'est notablement renforcée. Vous maîtrisez maintenant les jets de sauvegarde de Sagesse."
+        }
+      ]
+    },
+    {
+      "id": "insaisissable",
+      "ordre": 14,
+      "code": 11,
+      "titre": "Insaisissable",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 18, vous êtes tellement agile que vos ennemis ont rarement le dessus quand ils vous affrontent. Tant que vous n'êtes pas neutralisé, aucun jet d'attaque qui vous cible ne peut être avantagé."
+        }
+      ]
+    },
+    {
+      "id": "coup-de-chance",
+      "ordre": 15,
+      "code": 12,
+      "titre": "Coup de chance",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 20, vous avez acquis la mystérieuse faculté d'obtenir un franc-succès quand vous en avez le plus besoin. Si vous attaquez une cible qui se trouve à votre portée et que vous ratez votre jet d'attaque, vous pouvez transformer cet échec en une réussite. Alternativement, si vous échouez à un test de caractéristique, vous pouvez transformer le résultat du d20en 20."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Une fois que vous avez utilisé cette aptitude, vous devez terminer un long repos avant de pouvoir l'utiliser de nouveau."
+        }
+      ]
+    }
+  ]
+}

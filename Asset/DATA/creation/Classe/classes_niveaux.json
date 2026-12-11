@@ -1,0 +1,2013 @@
+{
+ "artificier": [
+  {
+   "niveau": 1,
+   "nouveau": [
+    {
+     "nom": "Base",
+     "description": "Dés de vie: 1d8 par niveau d'artificier\nPV au niveau 1: 8+ Mod. de CON\nArmures: légères, intermédiaires, bouclier / Armes: courantes\nOutils: outils de bricoleur, outils de voleur, un type d'outils d'artisan de votre choix\nJets de sauvegarde: Constitution, Intelligence\nCompétences: deux au choix parmi Arcanes, Escamotage, Histoire, Investigation, Médecine, Nature, Perception\nEQUIPEMENT DE DEPART\nDeux armes courantes de votre choix; une arbalète légère et 20 carreaux; au choix : une armure de cuir clouté ou une armure d'écailles; des outils de voleur et un paquetage d'exploration souterraine \nSi vous renoncez à cet équipement de départ ainsi qu'aux objets octroyés par votre historique, vous débutez avec 4 x 10 po pour vous acheter du matériel."
+    },
+    {
+     "nom": "Bricolage Magique",
+     "description": "Vous insufflez une étincelle de magie aux objets. Pour cela, vous devez vous munir d'outils de voleur ou d'outils d'artisan. Vous touchez un objet non magique de taille TP au prix d'une action pour lui conférer l'une des propriétés magiques suivantes, au choix : Lumière vive dans un rayon de 1,50 m et une lumière faible sur 1,50 m de plus. / Chaque fois qu'une créature tapote dessus, un message enregistré, audible dans un rayon maximal de 3 m. Vous prononcez ce message de 6 secondes au moment de conférer cette propriété à l'objet. / Odeur permanente de votre choix ou un son non verbal (vent, vagues, gazouillis, etc.). Le phénomène est perceptible dans un rayon de 3 m. / Un effet visuel statique sur l'une des surfaces de l'objet: une image, un texte jusqu'à 25 mots, des lignes et des formes ou une combinaison de ces éléments.\nLa propriété choisie persiste indéfiniment. Au prix d'une action, vous pouvez toucher l'objet et mettre fin à la propriété. Vous pouvez octroyer ce type de magie à plusieurs objets (maximum égal au modificateur d'intelligence, un minimum) ; il vous suffit d'en toucher un à chaque utilisation de l'aptitude, mais un même objet ne peut bénéficier que d'une seule propriété à la fois. Si vous dépassez cette limite, la propriété la plus ancienne prend fin et la nouvelle s'applique."
+    },
+    {
+     "nom": "Sorts",
+     "description": "OUTILS REQUIS: Vous produisez vos effets de sort d'artificier par le biais d'outils. Vous devez disposer d'un focaliseur d'incantation, dans votre cas des outils de voleur ou des outils d'artisan d'un genre ou l'autre, que vous devez tenir pour pouvoir lancer un sort par l'intermédiaire de cette aptitude Sorts (ce qui impose d'emblée la composante « M » à tout sort\nainsi lancé). Vous devez avoir la maîtrise de l'outil concerné. Reportez-vous au chapitre Équipement du Player's Handbook pour plus de détails sur ces outils.Une fois que vous avez acquis l'aptitude Influx d'objet au niveau 2, vous pouvez également utiliser tout objet portant l'un de vos influx comme focaliseur d'incantation.\nSORTS MINEURS: Vous connaissez deux sorts mineurs que vous choisissez dans la liste des sorts d'artificier. Vous en apprenez d'autres que vous choisissez à plus haut niveau, comme le montre la colonne « Sorts mineurs connus » de la table « L'artificier ». Lorsque vous gagnez un niveau dans cette classe, vous pouvez remplacer l'un des sorts mineurs d'artificier que vous connaissez par un autre sort mineur de la liste de sorts de l'artificier."
+    },
+    {
+     "nom": "Incantation",
+     "description": "PRÉPARATION ET INCANTATION DES SORTS: Dépensez un emplacement d'un niveau égal à celui du sort. Récupération des emplacements dépensés en terminant un repos long. Vous préparez la liste des sorts disponibles dans la liste des sorts d'artificier. Choisissez autant de sorts que votre mod. d'INT + la moitié du niveau d'artificier (min. un sort). Ces sorts doivent être d'un niveau pour lequel vous disposez d'emplacements. Exemple : Artificier niveau 5, vous avez 4 emplacements de nv 1 et de 2 emplacements de  nv2. Avec une Intelligence de 14, vous préparez une liste contenant 4 sorts de nv 1 ou 2, selon votre choix. Vous modifiez votre liste de sorts préparés lorsque vous terminez un repos long. \nCARACTÉRISTIQUE D'INCANTATION: Intelligence.  Vous utilisez votre mod. d'INT pour le DD de sauvegarde des sorts d'artificier que vous lancez, ainsi que lorsqu'un tel sort entraîne un jet d'attaque de votre part.\nDD de sauvegarde des sorts= 8 + BM + votre mod. d'INT\nModificateur d'attaque des sorts= BM + votre mod. d'INT\nINCANTATION RITUELLE: Vous pouvez lancer comme rituel un sort d'artificier"
+    }
+   ]
+  },
+  {
+   "niveau": 2,
+   "nouveau": [
+    {
+     "nom": "Influx D'Objet",
+     "description": "INFLUX CONNUS: Vous imprégnez des objets ordinaires d'influx pour en faire des objets magiques. À l'acquisition de cette aptitude, choisissez 4 influx d'artificier à apprendre. Vous en apprenez d'autres en atteignant certains niveaux de cette classe. Quand vous gagnez un niveau, vous pouvez remplacer l'un des influx d'artificier que vous avez appris par un nouveau. \nIMPRÉGNER UN OBJET: En terminant un repos long, vous touchez un objet pour l'imprégner de l'un de vos influx d'artificier et en faire un objet magique. Un influx donné ne fonctionne que sur certains objets. Si l'objet demande l'harmonisation, vous le faites avec lui au moment où vous l'imprégnez de l'influx. Sinon, elle devra se faire selon la procédure normale. Votre influx reste indéfiniment, mais si vous mourez, il se disperse au bout d'un nombre de jours égal à votre modificateur d'intelligence (minimum de 1 jour). L'influx se disperse si vous remplacez votre influx par un autre. Vous imprégnez plusieurs objets ordinaires à la fin d'un repos long. Le nombre d'objets imprégnés vous est limité. Touchez chacun des objets pour les imprégner et chaque influx ne peut en imprégner qu'un. L'influx le plus ancien prend fin et le nouveau s'applique. Quand il prend fin sur un objet qui contient d'autres choses, comme un sac sans fond, son contenu apparaît sans dommages dans son espace et autour."
+    }
+   ]
+  },
+  {
+   "niveau": 3,
+   "nouveau": [
+    {
+     "nom": "Artificier Spécialisé",
+     "description": "Choisissez votre type de spécialiste : Alchimiste,\nArmurier, Artilleur ou Forgeron de guerre, sous-classes décrites en fin de description de la classe. Votre choix vous octroie des aptitudes aux niveaux 3, 5, 9 et 15."
+    },
+    {
+     "nom": "L'Outil De Circonstance",
+     "description": "Vous avez appris à confectionner l'outil idéal pour une tâche donnée : que vous soyez équipé d'outils de voleur ou d'outils d'artisan, vous pouvez créer magiquement un exemplaire d'outils d'artisan dans un espace inoccupé à 1,50 m ou moins de vous. Cette confection vous demande 1 heure de travail ininterrompu, que vous pouvez coupler avec un repos court ou long. Bien que ces outils soient le fruit de la magie, ils ne sont eux-mêmes pas magiques et disparaissent lorsque vous\nutilisez à nouveau cette aptitude."
+    }
+   ]
+  },
+  {
+   "niveau": 4,
+   "nouveau": [
+    {
+     "nom": "Amélioration De Caractéristique",
+     "description": "Lorsque vous atteignez le niveau 4 (puis à nouveau aux niveaux 8, 12, 16 et 19), vous pouvez augmenter de 2 la valeur de caractéristique de votre choix, ou augmenter de 1 deux valeurs de caractéristique de votre choix. Conformément à la règle habituelle, cette aptitude ne vous permet pas de porter une valeur au-delà de 20."
+    }
+   ]
+  },
+  {
+   "niveau": 5,
+   "nouveau": []
+  },
+  {
+   "niveau": 6,
+   "nouveau": [
+    {
+     "nom": "Expertise De L'Outillage",
+     "description": "Lorsque votre bonus de maîtrise avec un outil est\ncensé s'appliquer à un test de caractéristique que vous effectuez, ce bonus est désormais doublé."
+    }
+   ]
+  },
+  {
+   "niveau": 7,
+   "nouveau": [
+    {
+     "nom": "Trait De Génie",
+     "description": "Vous avez reçu la capacité de trouver des solutions\nen conditions de stress. Lorsqu'une créature que vous voyez dans un rayon de 9 m (ou vous-même) effectue un test de caractéristique ou un jet de sauvegarde, vous pouvez jouer votre réaction pour ajouter votre modificateur d'Intelligence au jet.\nVous pouvez utiliser c'ette aptitude autant de fois que votre modificateur d'Intelligence (minimum d'une fois). Vous récupérez ce quota en terminant un repos long."
+    }
+   ]
+  },
+  {
+   "niveau": 8,
+   "nouveau": []
+  },
+  {
+   "niveau": 9,
+   "nouveau": []
+  },
+  {
+   "niveau": 10,
+   "nouveau": [
+    {
+     "nom": "Adepte Des Objets Magiques",
+     "description": "Vous avez acquis une connaissance profonde du fonctionnement et de l'utilisation des objets magiques :\n- Vous pouvez être harmonisé avec un maximum de quatre objets à la fois.\n- Lorsque vous confectionnez un objet magique courant ou peu courant, la création ne vous demande que le quart du temps normal et ne vous coûte que la moitié des dépenses en or habituelles."
+    }
+   ]
+  },
+  {
+   "niveau": 11,
+   "nouveau": [
+    {
+     "nom": "Objet De Stockage De Sort",
+     "description": "Vous pouvez désormais placer un sort dans un objet. Chaque fois que vous terminez un repos long, vous pouvez toucher une arme courante ou de guerre, ou un objet que vous pouvez employer comme focaliseur d'incantation, pour y stocker un sort du 1er ou 2eniveau de la liste des sorts d'artificier, à condition que son incantation demande 1 action (vous n'êtes pas tenu de l'avoir préparé).\nTant qu'elle tient l'objet, une créature peut produireles effets du sort par son biais au prix d'une action,en prenant votre modificateur de caractéristique d'incantation. Si le sort exige la concentration, c'est la créature qui doit se concentrer. Le sort reste dans l'objet jusqu'à ce qu'on l'ait utilisé autant de fois que le double\nde votre modificateur d'Intelligence (minimum deux fois) ou que vous employiez de nouveau cette aptitude pour stocker un sort dans un objet."
+    }
+   ]
+  },
+  {
+   "niveau": 12,
+   "nouveau": []
+  },
+  {
+   "niveau": 13,
+   "nouveau": []
+  },
+  {
+   "niveau": 14,
+   "nouveau": [
+    {
+     "nom": "Érudit Des Objets Magiques",
+     "description": "Votre affinité avec les objets magiques se précise :\n• Vous pouvez désormais être harmonisé avec un\nmaximum de cinq objets magiques à la fois.\n• Vous ne tenez pas compte des contraintes de classe, de race, de sort et de niveau lorsqu'il s'agit de s'harmoniser avec un objet magique ou de l'utiliser."
+    }
+   ]
+  },
+  {
+   "niveau": 15,
+   "nouveau": []
+  },
+  {
+   "niveau": 16,
+   "nouveau": []
+  },
+  {
+   "niveau": 17,
+   "nouveau": []
+  },
+  {
+   "niveau": 18,
+   "nouveau": [
+    {
+     "nom": "Maître Des Objets Magiques",
+     "description": "Vous pouvez désormais être harmonisé avec\nun maximum de six objets magiques à la fois."
+    }
+   ]
+  },
+  {
+   "niveau": 19,
+   "nouveau": []
+  },
+  {
+   "niveau": 20,
+   "nouveau": [
+    {
+     "nom": "Âme De L'Artifice",
+     "description": "Vous avez développé avec vos objets magiques un lien mystique dans lequel puiser pour vous protéger :\n• Vous recevez à tous les jets de sauvegarde un bonus de +1 par objet magique avec lequel vous êtes actuellement harmonisé.\n• Si vous tombez à Opoint de vie sans être tué sur-\nie-champ, vous pouvez jouer votre réaction pour\nmettre un terme à l'un de vos influx d'artificier et vous retrouver alors à 1 point de vie au lieu de O."
+    }
+   ]
+  }
+ ],
+ "barbare": [
+  {
+   "niveau": 1,
+   "nouveau": [
+    {
+     "nom": "Base",
+     "description": "Dés de vie : 1d12 par niveau de barbare\nPoints de vie au niveau 1 : 12 + Mod. de CON\nArmures: armures légères, armures intermédiaires, bouclier / Armes : armes courantes, armes de guerre\nOutils : aucun\nJets desauvegarde: Force, Constitution\nCompétences : deux au choix parmi : Athlétisme, Dressage,\nIntimidation, Nature, Perception et Survie\nÉQUIPEMENT\n(a) une hache à deux mains ou (b) n'importe quelle arme de\nguerre de corps à corps ; (a) deux hachettes ou (b) n'importe quelle arme courante ; un paquetage d'explorateur et quatre javelines"
+    },
+    {
+     "nom": "Rage",
+     "description": "Quand vous vous trouvez au cœur de la bataille, vous êtes animé d'une férocité animale. Lors de votre tour, vous pouvez utiliser une action bonus pour être pris de rage. Tant que vous êtes enragé et si vous ne portez pas d'armure lourde, vous bénéficiez des avantages suivants:\n• Vous êtes avantagé sur les tests de Force et les jets de sauve­garde de Force.\n• Quand vous portez une attaque basée sur la Force avec une arme de corps à corps, vous gagnez un bonus au jet de dégâts. Ce bonus augmente en même temps que votre niveau de barbare\n•Vous devenez résistant aux dégâts contondants, perforants et tranchants. Par contre, tant que vous êtes enragé, vous ne pouvez pas lancer de sorts ni vous concentrer sur des sorts, même si vous\nen avez normalement la capacité. Votre rage dure 1 minute. Cet état prend fin plus tôt si vous êtes assommé ou si votre tour se termine et que vous n'avez pas attaqué de créature hostile ni subi de dégât depuis la fin de votre dernier tour. Vous pouvez aussi utiliser une action bonus pour mettre fin à votre rage pendant votre tour. Une fois que vous êtes entré en état de rage le nombre de fois permis par votre niveau, vous devez terminer un long repos avant de pouvoir entrer en rage de nouveau."
+    },
+    {
+     "nom": "Défense Sans Armure",
+     "description": "Tant que vous ne portez pas d'armure, votre classe d'armure est égale à 10 + votre modificateur de Dextérité + votre modificateur de Constitution. Vous bénéficiez quand même de cette aptitude si vous utilisez un bouclier."
+    }
+   ]
+  },
+  {
+   "niveau": 2,
+   "nouveau": [
+    {
+     "nom": "Témérité\nEt\nSens Du Danger",
+     "description": "TÉMÉRITÉ\nÀ partir du niveau 2, vous pouvez abandonner toute volonté de vous défendre pour attaquer avec une férocité désespérée. Lors de votre tour, quand vous faites votre première attaque, vous pouvez décider d'attaquer avec témérité. Vous êtes alors avantagé sur tous les jets d'attaque de corps à corps basés sur la Force pendant ce tour, mais les attaques dirigées contre vous sont toutes avantagées jusqu'à votre prochain tour.\nSENS DU DANGER\nQuand vous atteignez le niveau 2, vous développez un don surnaturel pour remarquer quand quelque chose ne va pas autour de vous, ce qui vous donne un temps d'avance pour tenter d'esquiver un danger. Vous êtes avantagé sur vos jets de sauvegarde de Dextérité contre les dangers que vous pouvez voir, comme les pièges et les sorts. Pour pouvoir bénéficier de cette aptitude, vous ne devez pas être aveuglé, assourdi ou neutralisé."
+    }
+   ]
+  },
+  {
+   "niveau": 3,
+   "nouveau": [
+    {
+     "nom": "Voie Primitive",
+     "description": "Au niveau 3, vous choisissez une voie qui détermine la nature de votre rage. Vous pouvez choisir la voie que vous souhaitez. Votre choix vous donne de nouvelles aptitudes aux niveaux 6, 10 et 14."
+    },
+    {
+     "nom": "SAVOIR PRIMAL\n(Aptitude optionnelle TASHA)",
+     "description": "Lorsque vous atteignez le niveau 3, puis encore au\nniveau 10, vous recevez la maîtrise d'une compétence de votre choix parmi la liste des compétences accessibles aux barbares de niveau 1."
+    }
+   ]
+  },
+  {
+   "niveau": 4,
+   "nouveau": [
+    {
+     "nom": "Amélioration De Caractéristiques",
+     "description": "Quand vous atteignez les niveaux 4, 8, 12, 16 et 19, vous gagnez un bonus de +2 ou deux bonus de +1 aux valeurs de caractéristiques de votre choix. Cette aptitude ne vous permet pas de dépasser 20 dans une valeur de caractéristique."
+    }
+   ]
+  },
+  {
+   "niveau": 5,
+   "nouveau": [
+    {
+     "nom": "Attaque Supplémentaire",
+     "description": "À partir du niveau 5, vous pouvez attaquer deux fois au lieu d'une quand vous choisissez l'action attaquer lors de votre tour."
+    },
+    {
+     "nom": "Déplacement Rapide",
+     "description": "Àpartir du niveau 5, votre vitesse augmente de 3 mètres tant que vous ne portez pas d'armure lourde."
+    }
+   ]
+  },
+  {
+   "niveau": 6,
+   "nouveau": []
+  },
+  {
+   "niveau": 7,
+   "nouveau": [
+    {
+     "nom": "Instinct Sauvage",
+     "description": "Au niveau 7, votre instinct s'est affiné au point que vous êtes avantagé sur vosjets d'initiative.\nDe plus, si vous êtes surpris au début d'un combat mais que vous n'êtes pas neutralisé, vous avez la possibilité d'agir normalement pendant votre premier tour, mais seulement si vous le commencez en devenant enragé."
+    },
+    {
+     "nom": "BOND INSTINCTIF\n(Aptitude optionnelle TASHA)",
+     "description": "Dans le cadre de l'action bonus entreprise pour entrer en rage, vous pouvez vous déplacer jusqu'à la moitié de votre vitesse."
+    }
+   ]
+  },
+  {
+   "niveau": 8,
+   "nouveau": []
+  },
+  {
+   "niveau": 9,
+   "nouveau": [
+    {
+     "nom": "Critique Brutal",
+     "description": "À partir du niveau 9, vous pouvez lancer un dé de dégâts additionnel quand vous déterminez les dégâts supplémentaires causés par un coup critique lors d'une attaque de corps à corps.\nÀ partir du niveau 13, vous lancez deux dés additionnels et, à partir du niveau 17, trois dés."
+    }
+   ]
+  },
+  {
+   "niveau": 10,
+   "nouveau": []
+  },
+  {
+   "niveau": 11,
+   "nouveau": [
+    {
+     "nom": "Rage Implacable",
+     "description": "À partir du niveau 11, votre rage vous permet de continuer à combattre même quand vous êtes grièvement blessé. Si vous êtes enragé et tombez à 0 point de vie en combat, mais que vous ne mourrez pas sur-le-champ, vous pouvez faire un jet de sauvegarde de Constitution DD 10. Si vous réussissez, vous conservez 1 point de vie. Par la suite, à chaque fois que vous utilisez cette aptitude, le DD augmente de 5. Il revient à 10 après un court ou un long repos."
+    }
+   ]
+  },
+  {
+   "niveau": 12,
+   "nouveau": []
+  },
+  {
+   "niveau": 13,
+   "nouveau": []
+  },
+  {
+   "niveau": 14,
+   "nouveau": []
+  },
+  {
+   "niveau": 15,
+   "nouveau": [
+    {
+     "nom": "Rage Ininterrompue",
+     "description": "À partir du niveau 15, vous êtes habité d'une telle rage qu'elle prend fin prématurément uniquement si vous perdez conscience ou si vous choisissez d'y mettre fin."
+    }
+   ]
+  },
+  {
+   "niveau": 16,
+   "nouveau": []
+  },
+  {
+   "niveau": 17,
+   "nouveau": []
+  },
+  {
+   "niveau": 18,
+   "nouveau": [
+    {
+     "nom": "Puissance Indomptable",
+     "description": "À partir du niveau 18, si le total que vous obtenez à un test de Force est moins élevé que votre valeur de Force, vous pouvez utiliser votre valeur de Force à la place du résultat du test."
+    }
+   ]
+  },
+  {
+   "niveau": 19,
+   "nouveau": []
+  },
+  {
+   "niveau": 20,
+   "nouveau": [
+    {
+     "nom": "Champion Primitif",
+     "description": "Au niveau 20, vous devenez unevéritable incarnation de la puissance des étendues sauvages. Vos valeurs de Force et de Constitution augmentent de 4. Le maximum que vous pouvez atteindre pour ces caractéristiques est maintenant de 24."
+    }
+   ]
+  }
+ ],
+ "barde": [
+  {
+   "niveau": 1,
+   "nouveau": [
+    {
+     "nom": "Base",
+     "description": "Dés de vie: 1d8 par niveau de barde\nPoints de vie au niveau 1 : 8 + votre Mod. de CON\nArmures: armures légères / Armes: armes courantes, arbalète de poing, épée, rapière, épée courte\nOutils: trois instruments de musique de votre choix\nJets de sauvegarde : Dextérité, Charisme\nCompétences: trois au choix\nÉQUIPEMENT\n(a) une rapière, (b) une épée longue ou (c) n'importe quelle\narme courante; (a) un paquetage de diplomate ou (b) un paquetage d'artiste; (a) un luth ou (b) n'importe quel autre instrument de musique; une armure de cuir et une dague"
+    },
+    {
+     "nom": "Incantations",
+     "description": "Vous avez appris à défaire la trame de la réalité et à la remodeler en harmonie avec vos souhaits et votre musique. Vos sorts sont une partie intégrante de votre vaste répertoire, une magie que vous pouvez adapter en fonction des différentes\nsituations.\nTOURS DE MAGIE\nVous connaissez deux tours de magie de votre choix parmi les sorts de barde. Vous apprendrez d'autres tours de magie de barde aux niveaux 4 et 10.\nEMPLACEMENTS DE SORTS\nPour lancer un sort, vous devez dépenser un emplacement de sort d'un niveau équivalent ou supérieur. Après une long repos, vous récupérez tous les emplacements de sort dépensés. Par exemple, si vous connaissez le sort de niveau 1 soin des blessures et avez un emplacement de sort de niveau 1 et un emplacement de sort de niveau 2 disponibles, vous pouvez utiliser au choix l'un de ces deux emplacements pour lancer\nsoin des blessures."
+    },
+    {
+     "nom": "Inspiration Bardique",
+     "description": "La simple force de vos mots ou de votre musique vous permet d'inspirer les autres. Pour accomplir cela, vous devez utiliser une action bonus lors de votre tour et choisir une créature autre que vous qui se trouve dans un rayon de 18 mètres et qui vous entende. Cette créature gagne un dé d'inspiration bardique, c'est-à-dire un d6.\nDans les 10 minutes qui suivent, cette créature pourra lancer une fois ce dé et ajouter son résultat à un test de caractéristique, à un jet d'attaque ou à un jet de sauvegarde. La créature peut attendre d'avoir lancé son d20 avant de choisir d'utiliser son\ndé d'inspiration bardique, mais elle doit se décider avant que le MD annonce si son jet de dé se solde par une réussite ou un échec. Une foisque le dé d'inspiration bardique a été utilisé, il est perdu. Une créature nepeut avoir qu'un seul dé d'inspiration bardique à la fois. \nVous pouvez utiliser cette aptitude un nombre de fois égal à votre modificateur de Charisme (avec un minimum de 1). Ce compteurse remet à zéro à la fin d'un long repos. Votre dé d'inspiration bardique évolue avec vous et devient un d8 au niveau 5, un d10 au niveau 10 et un d12 au niveau 15."
+    }
+   ]
+  },
+  {
+   "niveau": 2,
+   "nouveau": [
+    {
+     "nom": "Touche-À-Tout",
+     "description": "À partir du niveau 2, vous pouvez ajouter la moitié de votre bonus de maîtrise (arrondi à l'entier inférieur) à tous vos tests de caractéristiques qui ne prennent pas déjà en compte votre bonus de maîtrise."
+    },
+    {
+     "nom": "Chant Reposant",
+     "description": "À partir du niveau 2, vous pouvez utiliser une musique ou des mots apaisants pour aider vos alliés blessés à profiter pleinement d'un court repos. Si vous ou des créatures amicales à même d'entendre votre prestation regagnez des points de vie à la fin du court repos en dépensant un ou plusieurs dés de vie, chacune des créatures concernées gagne ld6 points de vie supplémentaires.\nPlus vous augmentez de niveau dans cette classe, plus vous offrez de points de vie supplémentaires: 1d8 au niveau 9, 1d10 au niveau 13 et 1d12 au niveau 17."
+    },
+    {
+     "nom": "INSPIRATION MAGIQUE\n(Aptitude optionnelle TASHA)",
+     "description": "Si une créature qui dispose d'un dé d'inspiration bardique conféré par vous lance un sort qui fait récupérer des points de vie ou inflige des dégâts, elle peut lancer ce dé en sélectionnant une cible affectée par son sort. Ajoutez le nombre obtenu comme bonus aux points de vie rendus ou aux dégâts infligés. L'inspiration bardique est alors perdue."
+    }
+   ]
+  },
+  {
+   "niveau": 3,
+   "nouveau": [
+    {
+     "nom": "Collège Bardique",
+     "description": "Au niveau 3, vous vous penchez sur les techniques avancées d'un collège bardique de votre choix.\nVotre choix vous donne accès à des aptitudes\nparticulières aux niveaux 3, 6 et 14."
+    },
+    {
+     "nom": "Expertise",
+     "description": "Au niveau 3, sélectionnez deux compétences que vous maîtrisez. Àchaque fois que vous utiliserez l'une ou l'autre lors d'un test, votre bonus de maîtrise est doublé.\nAu niveau 10, vous pouvez choisir deux compétences maîtrisées supplémentaires et les utiliser de la même manière."
+    }
+   ]
+  },
+  {
+   "niveau": 4,
+   "nouveau": [
+    {
+     "nom": "Amélioration De Caractéristiques",
+     "description": "Quand vous atteignez les niveaux 4, 8, 12, 16 et 19, vous gagnez un bonus de +2 ou deux bonus de +1 aux valeurs de caractéristiques de votre choix. Cette aptitude ne vous permet pas de dépasser 20 dans une valeur de caractéristique."
+    },
+    {
+     "nom": "POLYVALENCE BARDIQUE\n(Aptitude optionnelle TASHA)",
+     "description": "Chaque fois que vous atteignez dans cette classe\nun niveau qui vous octroie l'aptitude Amélioration de caractéristique, vous pouvez opter pour l'un des bénéfices suivants, représentant l'évolution de votre savoir-faire et de votre utilisation de la magie :\n• Remplacez l'une des compétences associées à l'aptitude Expertise par une autre de vos compétences maîtrisées qui n'est pas associée à Expertise.\n• Remplacez un sort mineur appris par l'aptitude Sorts de cette classe par un autre sort mineur de la liste de sorts du barde."
+    }
+   ]
+  },
+  {
+   "niveau": 5,
+   "nouveau": [
+    {
+     "nom": "Source D'Inspiration",
+     "description": "Dès le niveau 5, dès que vous terminez un court ou un long repos, vous récupérez toutes les utilisations bardiques préalablement dépensées."
+    }
+   ]
+  },
+  {
+   "niveau": 6,
+   "nouveau": [
+    {
+     "nom": "Contre-Charme",
+     "description": "Au niveau 6, vous apprenez à utiliser des notes de musique ou des mots de pouvoir pour interrompre des effets qui affectent la pensée d'une créature. Vous pouvez utiliser une action pour vous lancer dans une représentation qui durera jusqu'à la fin de votre prochain tour. Pendant le temps que dure cette représentation, vous et toute créature amicale dans un rayon de 9 mètres êtes avantagés sur les jets de sauvegarde contre les effets terrorisé et charmé. Une créature qui veut bénéficier de cet avantage doit être en mesure de vous entendre. La représentation est interrompue si vous êtes neutralisé, réduit au silence ou si vous décidez d'y mettre fin volontairement (cela ne\nvous coûte pas d'action)."
+    }
+   ]
+  },
+  {
+   "niveau": 7,
+   "nouveau": []
+  },
+  {
+   "niveau": 8,
+   "nouveau": []
+  },
+  {
+   "niveau": 9,
+   "nouveau": []
+  },
+  {
+   "niveau": 10,
+   "nouveau": [
+    {
+     "nom": "Secrets Magiques",
+     "description": "Au niveau 10, vous avez exploré de nombreuses disciplines magiques et en avez tiré des connaissances. Choisissez deux sorts de n'importe quelle classe, y compris celle-ci. Vous devez choisir uniquement des sorts ou des tours de magie que vous êtes en mesure de lancer, comme indiqué dans le tableau d'évolution du barde.\nLes sorts que vous choisissez fonctionnent pour vous comme des sorts de barde et sont comptabilisés dans le nombre de sorts connus indiqué dans la colonne du même nom dans le\ntableau d'évolution du barde.\nVous pouvez apprendre deux sorts supplémentaires de la classe de votre choix au niveau 14 et deux autres au niveau 18."
+    }
+   ]
+  },
+  {
+   "niveau": 11,
+   "nouveau": []
+  },
+  {
+   "niveau": 12,
+   "nouveau": []
+  },
+  {
+   "niveau": 13,
+   "nouveau": []
+  },
+  {
+   "niveau": 14,
+   "nouveau": []
+  },
+  {
+   "niveau": 15,
+   "nouveau": []
+  },
+  {
+   "niveau": 16,
+   "nouveau": []
+  },
+  {
+   "niveau": 17,
+   "nouveau": []
+  },
+  {
+   "niveau": 18,
+   "nouveau": []
+  },
+  {
+   "niveau": 19,
+   "nouveau": []
+  },
+  {
+   "niveau": 20,
+   "nouveau": [
+    {
+     "nom": "Inspiration Supérieure",
+     "description": "Au niveau 20, quand vous faites un jet d'initiative alors qu'il ne vous reste plus d'inspiration bardique, vous en regagnez une."
+    }
+   ]
+  }
+ ],
+ "clerc": [
+  {
+   "niveau": 1,
+   "nouveau": [
+    {
+     "nom": "Base",
+     "description": "Dés de vie : 1d8 par niveau de clerc\nPoints de vie au niveau 1 : 8 + Mod de CON\nArmures : armures légères, armures intermédiaires, boucliers / Armes: armes courantes\nOutils : aucun\nJets de sauvegarde : Sagesse, Charisme\nCompétences : choisissez deux compétences parmi les suivantes : Histoire, Médecine, Perspicacité, Persuasion, Religion\nÉQUIPEMENT\n(a) une masse d'armes ou (b) un marteau de guerre (si vous\nmaîtrisez cette arme); (a) une armure d'écailles, (b) une armure de cuir ou (c) une cotte de maille (si vous maîtrisez son port); (a) une arbalète légère avec 20 carreaux ou (b) n'importe quelle arme courante; (a) un paquetage d'ecclésiastique ou (b) un paquetage d'explorateur; un bouclier et un symbole sacré"
+    },
+    {
+     "nom": "Incantation",
+     "description": "En tant que conduit de transit de la puissance divine, vous êtes à même de lancer des sorts de clerc. \nTOURS DE MAGIE\nAu niveau 1, vous connaissez trois tours de magie que vous choisissez. Vous apprendrez\nd'autres tours de magie aux niveaux 4 et 10.\nPRÉPARER ET LANCER DES SORTS\nPour lancer un sort, vous devez dépenser un emplacement d'un niveau équivalent ou supérieur à ce sort. Après un long repos, vous regagnez accès aux emplacements dépensés. Choisissez dans la liste des sorts de clerc des sorts que vous pouvez lancer afin de les préparer. Vous pouvez en choisir un nombre égal à votre Mod. de SAG + votre niveau de clerc (minimum 1 sort). Vous devez choisir des sorts pour lesquels vous possédez au moins un emplacement de niveau équivalent. Par exemple, clerc de niveau 3, vous avez 4 emplacements de sorts de niveau 1 et 2 emplacements de niveau 2. Avec une Sagesse de 16, votre liste de sorts préparés peut compter 6 sorts de niveau 1 ou 2 que vous pouvez combiner comme vous le souhaitez. Si vous préparez le sort de niveau 1 soin des blessures, vous pouvez le lancer en dépensant un emplacement"
+    },
+    {
+     "nom": "Domaine Divin",
+     "description": "Choisissez un domaine lié à votre déité : guerre, lumière, nature, ruse, savoir, tempête, vie...  Dès le niveau 1, le choix de votre domaine vous permet d'accéder à des sorts de domaine et d'autres aptitudes. Il vous permet aussi d'utiliser la canalisation d'énergie divine de diverses manières supplémentaires quand vous gagnez cette aptitude au niveau 2 et lui apporte des améliorations aux niveaux 6, 8 et 17.\nSORTS DE DOMAINES\nÀ chaque domaine correspond une liste de sorts qui lui est propre, des sorts de domaines auxquels vous avez accès quand vous atteignez les niveaux de clercs indiqués dans la section consacrée au domaine que vous avez choisi. Une fois que vous\navez appris un sort de domaine, vous pouvez considérer qu'il est toujours préparé et il n'est pas comptabilisé dans le nombre de sorts que vous pouvez préparer chaquejour. Si vous avez appris un sort de domaine qui n'apparaît pas dans la liste des sorts de clercs, vous pouvez quand même le considérer comme un sort de clerc en ce qui vous concerne."
+    }
+   ]
+  },
+  {
+   "niveau": 2,
+   "nouveau": [
+    {
+     "nom": "Canalisation D'Énergie Divine",
+     "description": "Au niveau 2, vous apprenez à canaliser directement l'énergie divine qui émane de votre déité et vous pouvez utiliser cette énergie pour alimenter vos effets magiques. Vous débutez\navec deux effets de ce type : renvoi des morts vivants et un effet déterminé par votre domaine. Certains domaines vous permettent d'acquérir des effets supplémentaires à certains niveaux. Cela est alors indiqué dans lasection les détaillant.\nQuand vous utilisez canalisation d'énergie divine, vous choisissez l'effet que vous souhaitez produire. Après avoir utilisé une fois cette aptitude, vous devez finir un court repos ou un long repos pour pouvoir l'utiliser de nouveau. Certains effets de la canalisation d'énergie divine entraînent desjets de sauvegarde. Quand vous utilisez un tel effet avec un personnage de cette classe, vous devez utiliser un DD égal au DD desjets de sauvegarde de vos sorts de clerc.\nÀ partir du niveau 6, vous pouvez utiliser l'aptitude\ncanalisation d'énergie divine deux fois entre des périodes de repos puis trois fois à partir du niveau 18. Quand vous finissez un court repos ou un long repos, vous récupérez toutes les utilisations préalablement dépensées."
+    },
+    {
+     "nom": "Canalisation D'Énergie Divine : Renvoi\nDes Morts-Vivants",
+     "description": "Vous pouvez utiliser une action pour brandir votre symbole sacré et prononcer une prière contre les morts-vivants. Dans un rayon de 9 mètres, chaque mort-vivant qui peut vous voir ou vous entendre doit faire unjet de sauvegarde de Sagesse. Si une créature rate son jet de sauvegarde, elle est sous l'effet du renvoi pendant 1 minute oujusqu'à ce qu'elle subisse des dégâts.\nUne créature sous l'effet d'un renvoi doit passer ses tours à s'éloigner aussi loin de vous que possible et elle ne peut pas s'approcher volontairement à moins de 9 mètres de vous. Elle est aussi dans l'impossibilité d'utiliser des réactions. Elle peut seulement utiliser l'action se précipiter ou tenter d'échapper à un effet qui l'empêche de se déplacer. Si la créature n'a nulle\npart où aller, elle peut utiliser l'action esquiver."
+    },
+    {
+     "nom": "RÉAPPROVISIONNEMENT DIVIN\n(Aptitude optionnelle TASHA)",
+     "description": "Vous pouvez dépenser une utilisation de votre Conduit divin pour alimenter vos sorts. Par une action bonus, vous touchez votre symbole sacré en adressant une prière pour récupérer un emplacement de sort dépensé, dont le niveau ne peut être supérieur à la moitié de votre bonus de maîtrise (arrondi au supérieur). Le nombre de fois que vous pouvez recourir à cette aptitude dépend du niveau que vous avez atteint dans cette classe : une fois au niveau 2, deux fois au niveau 6, trois fois au niveau 18. Vous récupérez ce quota en terminant un repos long."
+    }
+   ]
+  },
+  {
+   "niveau": 3,
+   "nouveau": []
+  },
+  {
+   "niveau": 4,
+   "nouveau": [
+    {
+     "nom": "Amélioration De Caractéristiques",
+     "description": "Quand vous atteignez les niveaux 4, 8, 12, 16 et 19, vous gagnez un bonus de+2 ou deux bonus de +1 aux valeurs de caractéristiques de votre choix. Cette aptitude ne vous permet pas de dépasser 20 dans une valeur de caractéristique."
+    },
+    {
+     "nom": "SORTS MINEURS SOUPLES\n(Aptitude optionnelle TASHA)",
+     "description": "Chaque fois que vous atteignez dans cette classe un niveau qui vous octroie l'aptitude Amélioration de caractéristique, vous pouvez remplacer un sort mineur appris par l'aptitude Sorts de cette classe par un autre sort mineur de la liste de sorts du clerc."
+    }
+   ]
+  },
+  {
+   "niveau": 5,
+   "nouveau": [
+    {
+     "nom": "Destruction Des Morts-Vivants",
+     "description": "À partir du niveau 5, quand un mort-vivant échoue à son jet de sauvegarde contre votre aptitude renvoi des morts-vivants, il est immédiatement détruit si son indice de dangerosité est inférieur ou égal à un certain seuil (voir le tableau Destruction des morts-vivants).\nNiveau de clerc         Détruit les mort-vivants avec un ID de...\n5                                      1/2 ou moins\n8                                      1 ou moins\n11                                    2 ou moins\n14                                    3 ou moins\n17                                    4 ou moins\n"
+    }
+   ]
+  },
+  {
+   "niveau": 6,
+   "nouveau": []
+  },
+  {
+   "niveau": 7,
+   "nouveau": []
+  },
+  {
+   "niveau": 8,
+   "nouveau": [
+    {
+     "nom": "IMPACTS BÉNIS\n(Aptitude optionnelle TASHA)",
+     "description": "Aptitude de clerc de niveau 8, qui remplace l'aptitude Impact divin ou Incantation puissante\nVous êtes béni de puissance divine lors des batailles. Lorsqu'une créature subit des dégâts par l'un de vos sorts mineurs ou l'une de vos attaques d'arme, vous pouvez aussi lui infliger ld8 dégâts radiants. Une fois ces dégâts infligés, vous ne pouvez plus utiliser cette aptitude jusqu'au début de votre tour suivant."
+    }
+   ]
+  },
+  {
+   "niveau": 9,
+   "nouveau": []
+  },
+  {
+   "niveau": 10,
+   "nouveau": [
+    {
+     "nom": "Intervention Divine",
+     "description": "À partir du niveau 10 vous pouvez faire appel à votre déité pour intervenir en votre faveur en cas de besoin impérieux. Implorer l'aide de votre divinité vous coûte une action.\nDécrivez le type d'assistance que vous demandez et lancer un dl00. Si votre résultat est inférieur ou égal à votre niveau de clerc, votre déité intervient en votre faveur. Le MD choisit la nature de l'intervention. Un effet de sort de clerc ou de sort de domaine de clerc, par exemple, fonctionne bien. Si votre déité est intervenue, vous ne pouvez plus utiliser cette aptitude pendant 7 jours. Sinon, vous pourrez l'utiliser de nouveau dès que vous aurez terminé un long repos. Au niveau 20, votre déité répond automatiquement à votre appel, vousn'avez donc plus besoin dejeter de dé."
+    }
+   ]
+  },
+  {
+   "niveau": 11,
+   "nouveau": []
+  },
+  {
+   "niveau": 12,
+   "nouveau": []
+  },
+  {
+   "niveau": 13,
+   "nouveau": []
+  },
+  {
+   "niveau": 14,
+   "nouveau": []
+  },
+  {
+   "niveau": 15,
+   "nouveau": []
+  },
+  {
+   "niveau": 16,
+   "nouveau": []
+  },
+  {
+   "niveau": 17,
+   "nouveau": []
+  },
+  {
+   "niveau": 18,
+   "nouveau": []
+  },
+  {
+   "niveau": 19,
+   "nouveau": []
+  },
+  {
+   "niveau": 20,
+   "nouveau": []
+  }
+ ],
+ "druide": [
+  {
+   "niveau": 1,
+   "nouveau": [
+    {
+     "nom": "Base",
+     "description": "Dés de vie : 1d8 par niveau de druide\nPoints de vie au niveau 1: 8 + votre Mod. de CON\nArmures : armures légères, armures intermédiaires, bouclier\n(les druides n'utilisent pas d'armures ni de boucliers\nfaits en métal) / Armes: gourdin, dague, fléchette, javeline, massue, bâton, cimeterre, serpe, fronde, lance\nOutils: matériel d'herboriste\nJets de sauvegarde : Intelligence, Sagesse\nCompétences : choisissez deux compétences parmi les suivantes: Arcanes, Dressage, Médecine, Nature, Perception, Perspicacité, Religion et Survie.\nÉQUIPEMENT\n(a) un bouclier de bois ou (b) n'importe quelle arme courante; (a) un cimeterre ou (b) n'importe quelle arme de corps à corps courante; une armure de cuir, un paquetage d'explorateur et un focaliseur druidique"
+    },
+    {
+     "nom": "Druidique",
+     "description": "Vous connaissez le druidique, la langue secrète des druides. Vous pouvez parler cette langue et l'utiliser pour laisser des messages cachés. Vous, ainsi que toutes les autres personnes qui parlent le druidique, repérez immédiatement de tels messages. D'autres créatures peuvent aussi repérer la présence d'un message en réussissant un test de Sagesse (Perception) DD 15, mais elles doivent faire appel à la magie si elles veulent le déchiffrer."
+    },
+    {
+     "nom": "Incantation",
+     "description": "Vos pouvoirs découlant de l'essence divine de la nature elle­-même, vous êtes en mesure de lancer des sorts qui vous permettent de transformer cette essence selon votre volonté.\nTOURS DE MAGIE: Au niveau 1, vous connaissez deux tours de magie que vous choisissez dans la liste de sorts de druide. Vous apprendrez d'autres tours de magie de druide aux niveaux 4 et 10.\nPRÉPARER ET LANCER DES SORTS: Pour lancer un sort de druide, vous devez dépenser un emplacement d'un niveau équivalent ou supérieur. Après un long repos, vous regagnez accès à tous les emplacements dépensés. Choisissez dans la liste des sorts de druide des sorts que vous pouvez lancer afin de les préparer. Choisissez un nombre de sorts de druide égal à votre MOD de SAG + votre Nv de druide (minimum 1 sort). Vous devez choisir des sorts que vous pouvez lancer pour lesquels vous disposez d'un emplacement de sort. Par exemple, druide de niveau 3, vous avez 4 emplacements de sorts de niveau 1 et 2 emplacements de niveau 2. Avec 16 en Sagesse, votre liste de sorts compte 6 sorts de niveau 1 ou 2 que vous combinez. Si vous préparez le sort de niveau 1 soin des blessures, vous pouvez le lancer en dépensant un emplacement de niveau 1 ou 2. Vous pouvez changer votre liste de sorts préparés à la fin d'un long repos."
+    }
+   ]
+  },
+  {
+   "niveau": 2,
+   "nouveau": [
+    {
+     "nom": "Forme Sauvage",
+     "description": "À partir du niveau 2, vous pouvez dépenser une action pour vous métamorphoser en un animal que vous avez déjà vu. Vous pouvez utiliser cette aptitude 2 fois. Vous devez ensuite finir un court repos ou un long repos pour récupérer les utilisations. Votre niveau de druide détermine en quel animal vous pouvez vous transformer. Au niveau 2, par exemple, vous pouvez vous transformer en n'importe quel animal doté d'une dangerosité égal ou inférieur à 1/4 et qui n'a pas de vol ni de nage.\nNiveau  ID       Limitations                                        Exemple\n2              1/4     Pasde vitesse de vol ni de nage  Loup\n4              1/2     Pas de vitesse de vol                      Crocodile\n8               -         -                                                             Aigle géant\nVous conservez votre forme sauvage pendant un nombre d'heures équivalant à la moitié de votre niveau de druide (arrondi à l'inférieur). Vous reprenez alors votre forme normale, sauf si vous utilisez une nouvelle fois cette aptitude. Vous pouvez reprendre votre forme originelle par anticipation en utilisant une action bonus. Vous retrouvez votre forme normale si vous perdez conscience, si vous êtes réduit à 0 point de vie ou si vous mourez."
+    },
+    {
+     "nom": "Cercle Druidique",
+     "description": "Quand vous atteignez le niveau 2, vous décidez d'adopter les valeurs d'un cercle druidique. En fonction de votre choix vous avez accès à différentes aptitudes aux niveaux 2, 6, 10 et 14."
+    },
+    {
+     "nom": "COMPAGNON SAUVAGE\n(Aptitude optionnelle TASHA)",
+     "description": "Vous recevez la capacité de convoquer un esprit prenant une forme animale : au prix d'une action, vous pouvez dépenser une utilisation de votre aptitude Forme sauvage pour lancer le sort appel de familier, sans composantes matérielles.\nLorsque vous lancez le sort par ce biais, le familier est une fée et non une bête, et il disparaît au bout d'un nombre d'heures égal à la moitié de votre niveau de druide."
+    }
+   ]
+  },
+  {
+   "niveau": 3,
+   "nouveau": []
+  },
+  {
+   "niveau": 4,
+   "nouveau": [
+    {
+     "nom": "Amélioration De Caractéristiques",
+     "description": "Quand vous atteignez les niveaux 4, 8, 12, 16 et 19, vous gagnez un bonus de+2 ou deux bonus de +1 aux valeurs de caractéristiques de votre choix. Cette aptitude ne vous permet pas dedépasser 20 dans une valeur de caractéristique."
+    },
+    {
+     "nom": "SORTS MINEURS SOUPLES\n(Aptitude optionnelle TASHA)",
+     "description": "Chaque fois que vous atteignez dans cette classe un niveau qui vous octroie l'aptitude Amélioration de caractéristique, vous pouvez remplacer un sort mineur appris par l'aptitude Sorts de cette classe par un autre sort mineur de la liste de sorts du druide."
+    }
+   ]
+  },
+  {
+   "niveau": 5,
+   "nouveau": []
+  },
+  {
+   "niveau": 6,
+   "nouveau": []
+  },
+  {
+   "niveau": 7,
+   "nouveau": []
+  },
+  {
+   "niveau": 8,
+   "nouveau": []
+  },
+  {
+   "niveau": 9,
+   "nouveau": []
+  },
+  {
+   "niveau": 10,
+   "nouveau": []
+  },
+  {
+   "niveau": 11,
+   "nouveau": []
+  },
+  {
+   "niveau": 12,
+   "nouveau": []
+  },
+  {
+   "niveau": 13,
+   "nouveau": []
+  },
+  {
+   "niveau": 14,
+   "nouveau": []
+  },
+  {
+   "niveau": 15,
+   "nouveau": []
+  },
+  {
+   "niveau": 16,
+   "nouveau": []
+  },
+  {
+   "niveau": 17,
+   "nouveau": []
+  },
+  {
+   "niveau": 18,
+   "nouveau": [
+    {
+     "nom": "Jeunesse Éternelle",
+     "description": "À partir du niveau 18, la magie primitive que vous maniez ralentit votre vieillissement. Pour chaque décennie qui passe, votre corps ne vieillit que d'un an."
+    },
+    {
+     "nom": "Incantation Animale",
+     "description": "Àpartir du niveau 18, vous pouvez lancer la plupart de vos sorts de druide quelle que soit la forme que vous prenez grâce à l'aptitude forme sauvage. Vous pouvez exécuter les composantes verbales et somatiques d'un sort de druide sous votre forme sauvage, mais vous ne pouvez pas utiliser de composantes matérielles."
+    }
+   ]
+  },
+  {
+   "niveau": 19,
+   "nouveau": []
+  },
+  {
+   "niveau": 20,
+   "nouveau": [
+    {
+     "nom": "Archidruide",
+     "description": "Au niveau 20, vous pouvez utiliser votre forme sauvage aussi souvent que vous le voulez.\nDe plus, vous pouvez ignorer les composantes verbales et somatiques de vos sorts de druide ainsi que les composantes matérielles qui n'ont pas de coût et ne sont pas consommées par le sort. Cet avantage est valable à la fois sous votre forme normale et sous votre forme sauvage."
+    }
+   ]
+  }
+ ],
+ "ensorceleur": [
+  {
+   "niveau": 1,
+   "nouveau": [
+    {
+     "nom": "Base",
+     "description": "Dés de vie : 1d6 par niveau d'ensorceleur\nPoints de vie au niveau 1: 6 + Mod. de CON\nArmures: aucune / Armes: dague, fléchette, fronde, bâton, arbalète légère\nOutils : aucun\nJets de sauvegarde: Constitution, Charisme\nCompétences : choisissez deux compétences parmi les suivantes : Arcanes, Intimidation, Persuasion, Religion et Supercherie\nÉQUIPEMENT\n(a) une arbalète légère et 20 carreaux ou (b) n'importe quelle\narme courante / (a) une sacoche à composantes ou (b) un focaliseur arcanique / (a) un paquetage d'exploration souterraine ou (b) un paquetage d'explorateur / deux dagues"
+    },
+    {
+     "nom": "Incantation",
+     "description": "Il est arrivé quelque chose, à vous, l'un de vos parents ou de vos ancêtres, qui vous a profondément marqué et vous permet d'utiliser la magie. Cette réserve de magie, quelle que soit son origine, alimente vos sorts. \nTOURS DE MAGIE: Au niveau 1, vous connaissez 4 tours de magie de votre choix issus de la liste de sorts d'ensorceleur. Vous apprenez d'autres tours de magie d'ensorceleur aux niveaux 4 et 10.\nEMPLACEMENTS DE SORTS: Pour lancer un de ces sorts, vous devez dépenser un emplacement de sort d'un niveau équivalent ou supérieur. Vous regagnez tous les emplacements de sort que vous avez dépensés après un long repos. Par exemple, si vous connaissez le sort de niveau 1 mains brûlantes et que vous avez un emplacement de sort de niveau 1 et un autre de niveau 2 encore disponibles, vous pouvez lancer mains brûlantes en utilisant l'un ou l'autre de ces emplacements\nSORTS CONNUS AU NIVEAU 1 ET AU-DESSUS\nVous connaissez 2 sorts de niveau 1 choisis dans la liste de sorts d'ensorceleur. Vous apprenez uniquement des sorts que vous êtes en mesure de lancer. Par exemple, quand vous atteignez le niveau 3 de cette classe, vous pouvez apprendre un nouveau sort de niveau 1 ou 2."
+    },
+    {
+     "nom": "Origine Magique",
+     "description": "Choisissez une origine qui explique la source de vos pouvoirs magiques innés.\nVotre choix vous permet d'accéder à certaines aptitudes ,particulières au niveau 1 puis aux niveaux 6, 14 et 18."
+    }
+   ]
+  },
+  {
+   "niveau": 2,
+   "nouveau": [
+    {
+     "nom": "Source De Magie",
+     "description": "Au niveau 2, vous pouvez puiser dans la profonde réserve de magie qui réside en vous. Cette source de magie est représentée par les points de sorcellerie qui vous permettent de créer de nombreux effets magiques.\nPOINTS DE SORCELLERIE\nVous commencez avec 2 points de sorcellerie et vous en gagnez d'autres en progressant dans cette classe, comme vous pouvez le constater dans la colonne Points de sorcellerie du tableau d'évolution de l'ensorceleur. Vous ne pouvezjamais dépasser le nombre de points de sorcellerie indiqué dans le tableau pour votre niveau. Vous regagnez les points de sorcellerie dépensés après un long repos.\nFLEXIBILITÉ INCANTATOIRE\nVous pouvez utiliser vos points de sorcellerie pour gagner des emplacements de sorts supplémentaires ou sacrifier des emplacements de sorts pour gagner des points de sorcellerie supplémentaires. Vousapprenez de nouvelles façons d'utiliser vos points de sorcellerie au fur et à mesure de votre évolution dans cette classe."
+    }
+   ]
+  },
+  {
+   "niveau": 3,
+   "nouveau": [
+    {
+     "nom": "Métamagie",
+     "description": "Au niveau 3 apprenez à modifier vos sorts pour les adapter à vos besoins. Vous gagnez deux options de métamagie de votre choix parmi les suivantes. Vous en gagnez une nouvelle au niveau 10 et une dernière au niveau 17. Vous ne pouvez appliquer qu'une seule option de métamagie à un sort quand vous le lancez, sauf mention contraire.\nINVOCATION PRUDENTE: Quand vous lancez un sort qui force d'autres créatures à faire unjet de sauvegarde, vous pouvez atténuer l'effet du sort pour certaines de ces créatures. Dépensez 1 point de sorcellerie et choisissez un nombre de créatures dont le maximum correspond à votre modificateur de Charisme (avec un minimum d'une créature). Les créatures désignées réussissent automatiquement leur jet de sauvegarde contre ce sort.\nSORT ACCÉLÉRÉ: Quand vous lancez un sort dont le temps d'incantation est de 1 action, vous pouvez dépenser 2 points de sorcellerie pour transformer ce temps d'incantation en 1 action bonus pour cette fois-ci.\nSORT DISTANT: Quand vous lancez un sort qui a une portée de 1,50 m ou plus,vous pouvez dépenser 1 point de sorcellerie pour doubler la portée du sort. Quand vous lancez un sort de contact, vous pouvez dépenser un point de sorcellerie pour faire passer sa portée à 9 mètres."
+    },
+    {
+     "nom": "OPTIONS DE MÉTAMAGIE\n(Aptitude optionnelle TASHA)",
+     "description": "Lorsque vous choisissez une option de métamagie, les options suivantes s'offrent à vous.\nSORT CHERCHEUR\nSi vous effectuez un jet d'attaque pour un sort et échouez, vous pouvez dépenser 2 points de sorcellerie pour relancer le d20, auquel cas c'est le nouveau jet qui s'applique. Vous pouvez recourir à Sort chercheur même si vous avez déjà utilisé une autre option de métamagie durant l'incantation du sort.\nSORT TRANSMUTÉ\nLorsque vous lancez un sort qui inflige des dégâts d'un type de la liste suivante, vous pouvez dépenser 1 point de sorcellerie pour changer ce type en un autre de la liste : acide, feu, foudre, froid, poison, tonnerre."
+    }
+   ]
+  },
+  {
+   "niveau": 4,
+   "nouveau": [
+    {
+     "nom": "Amélioration De Caractéristiques",
+     "description": "Quand vous atteignez les niveaux 4, 8, 12, 16 et 19, vous gagnez un bonus de +2 ou deux bonus de +1 aux valeurs de caractéristiques de votre choix. Cette aptitude ne vous permet pas de dépasser 20 dans une valeur decaractéristique."
+    },
+    {
+     "nom": "POLYVALENCE ENSORCELÉE\n(Aptitude optionnelle TASHA)",
+     "description": "Chaque fois que vous atteignez dans cette classe un niveau qui vous octroie l'aptitude Amélioration de caractéristique, vous pouvez opter pour l'un des bénéfices suivants, représentant l'évolution de la manière dont la magie vous anime :\n• Remplacez l'une des options que vous avez choisies pour l'aptitude Métamagie par une autre option de Métamagie qui vous est accessible.\n• Remplacez un sort mineur appris par l'aptitude Sorts de cette classe par un autre sort mineur de la liste de sorts de l'ensorceleur."
+    }
+   ]
+  },
+  {
+   "niveau": 5,
+   "nouveau": [
+    {
+     "nom": "COUP DE POUCE MAGIQUE\n(Aptitude optionnelle TASHA)",
+     "description": "Vous pouvez puiser dans votre source intérieure de magie pour convertir l'échec en réussite. Lorsque vous effectuez un test de caractéristique qui échoue, vous pouvez dépenser 1 point de sorcellerie pour relancer le d20, auquel cas le nouveau jet s'applique, ce qui peut transformer l'échec en réussite."
+    }
+   ]
+  },
+  {
+   "niveau": 6,
+   "nouveau": []
+  },
+  {
+   "niveau": 7,
+   "nouveau": []
+  },
+  {
+   "niveau": 8,
+   "nouveau": []
+  },
+  {
+   "niveau": 9,
+   "nouveau": []
+  },
+  {
+   "niveau": 10,
+   "nouveau": []
+  },
+  {
+   "niveau": 11,
+   "nouveau": []
+  },
+  {
+   "niveau": 12,
+   "nouveau": []
+  },
+  {
+   "niveau": 13,
+   "nouveau": []
+  },
+  {
+   "niveau": 14,
+   "nouveau": []
+  },
+  {
+   "niveau": 15,
+   "nouveau": []
+  },
+  {
+   "niveau": 16,
+   "nouveau": []
+  },
+  {
+   "niveau": 17,
+   "nouveau": []
+  },
+  {
+   "niveau": 18,
+   "nouveau": []
+  },
+  {
+   "niveau": 19,
+   "nouveau": []
+  },
+  {
+   "niveau": 20,
+   "nouveau": [
+    {
+     "nom": "Régénération De L'Ensorceleur",
+     "description": "Au niveau 20, un court repos vous permet de regagner 4 points de sorcellerie."
+    }
+   ]
+  }
+ ],
+ "guerrier": [
+  {
+   "niveau": 1,
+   "nouveau": [
+    {
+     "nom": "Base",
+     "description": "Dés devie: 1d10 par niveau de guerrier\nPoints de vie au niveau 1 : 10 + votre modificateur\nde Constitution\nArmures: toutes les armures, bouclier / Armes : armes courantes, armes de guerre\nOutils : aucun\nJets de sauvegarde : Force, Constitution\nCompétences : choisissez deux compétences parmi les suivantes : Acrobaties, Athlétisme, Dressage, Histoire, Intimidation, Perception, Perspicacité et Survie.\nÉQUIPEMENT\n(a) une cotte de mailles ou (b) une armure de cuir, un arc long\net 20 flèches. / (a) une arme de guerre et un bouclier ou (b) deux armes de guerre / (a) une arbalète légère avec 20 carreaux ou (b) deux hachettes / (a) un paquetage d'exploration souterraine ou (b) un paquetage d'explorateur"
+    },
+    {
+     "nom": "Style De Combat",
+     "description": "Vous vous spécialisez dans un style de combat particulier. Choisissez l'une des options suivantes. Vous ne pouvez pas prendre 2 fois un même style de combat, vous choisirez un autre style plus tard.\nARCHERIE: Vous gagnez un bonus de +2 aux jets d'attaque quand vous attaquez avec des armes à distance.\nARMES À DEUX MAINS: Quand vous faites 1 ou 2 avec un dé de dégâts pour une attaque avec une arme de corps à corpstenue à deux mains, vous pouvez lancer de nouveau le dé et vous devez conserver le second résultat, même s'il s'agit encore d'un 1 ou d'un 2. I'arme doit posséder la propriété à deux mains ou polyvalente pour que vous puissiez bénéficier de cet avantage.\nCOMBAT À DEUX ARMES: Quand vous combattez avec deux armes, vous pouvez ajouter votre modificateur de caractéristique aux dégâts de la deuxième attaque."
+    },
+    {
+     "nom": "Second Souffle",
+     "description": "Vous possédez une réserve limitée d'endurance dans laquelle vous pouvez puiser afin de vous protéger. Lors de votre tour, vous pouvez utiliser une action bonus pour regagner un nombre\nde points de vie égal à ldlO +votre niveau de guerrier. Une fois que vous avez utilisé cette aptitude, vous devezfinir un court repos ou un long repos avant de pouvoir l'utiliser de nouveau."
+    },
+    {
+     "nom": "OPTIONS DE STYLE DE COMBAT\n(Aptitude optionnelle TASHA)",
+     "description": "Lorsque vous choisissez un style de combat, les styles suivants s'ajoutent à la liste des options. ARMES DE LANCER: Vous pouvez dégainer une arme dotée de la propriété lancer dans le cadre de l'attaque effectuée avec l'arme. De plus, lorsque vous touchez avec une attaque à distance en utilisant une arme de lancer, vous recevez un bonus de +2 au jet de dégâts. COMBAT À MAINS NUES: Vos frappes à mains nues peuvent infliger des dégâts contondants égaux à ld6 + votre modificateur de Force lorsqu'elles touchent. Si vous ne tenez aucune arme ni bouclier lorsque vous effectuez le jet d'attaque, le d6 devient un d8. Au début de chacun de vos tours, vous pouvez infliger 1d4 dégâts contondants à une créature agrippée par vous. COMBAT EN AVEUGLE: Vous disposez de la vision aveugle sur 3 m. Dans ce rayon, vous « voyez » tout ce qui ne bénéficie pas d'un abri total, même si vous êtes aveuglé ou dans les ténèbres. Vous percevez aussi les créatures invisibles dans ce rayon, sauf celles qui parviennent à se cacher de vous."
+    }
+   ]
+  },
+  {
+   "niveau": 2,
+   "nouveau": []
+  },
+  {
+   "niveau": 3,
+   "nouveau": [
+    {
+     "nom": "Sursaut D'Activité",
+     "description": "Àpartir du niveau 2, vous pouvez repousser vos propres limites pendant quelques instants. Lors de votre tour, vous pouvez faire une action supplémentaire en plus de votre action normale et\nd'une éventuelle action bonus. Une fois que vous avez utilisé cette aptitude, vous devez finir un court repos ou un long repos avant de pouvoir l'utiliser de nouveau. À partir du niveau 17, vous pouvez l'utiliser deux fois avant d'avoir besoin de vous reposer, mais vous ne pouvez pas l'utiliser plus d'une fois par tour."
+    },
+    {
+     "nom": "POLYVALENCE MARTIALE\n(Aptitude optionnelle TASHA)",
+     "description": "Chaque fois que vous atteignez dans cette classe\nun niveau qui vous octroie l'aptitude Amélioration de caractéristique, vous pouvez opter pour l'un des bénéfices suivants, représentant l'évolution de votre\npratique martiale :\n• Remplacez un style de combat que vous connaissez par un autre style de combat accessible aux guerriers.\n• Si vous connaissez des manœuvres de l'archétype Maître de guerre, vous pouvez remplacer une manœuvre que vous connaissez par une autre."
+    }
+   ]
+  },
+  {
+   "niveau": 4,
+   "nouveau": [
+    {
+     "nom": "Archétype Martial",
+     "description": "Au niveau 3, vous choisissez un archétype qui reflètera votre style de combat et vos techniques. En fonction de votre archétype, vous aurez accès à différentes aptitudes aux niveaux 3, 7, 10, 15 et 18."
+    }
+   ]
+  },
+  {
+   "niveau": 5,
+   "nouveau": [
+    {
+     "nom": "Amélioration De Caractéristiques",
+     "description": "Quand vous atteignez les niveaux 4, 6, 8, 12, 14, 16 et 19, vous gagnez un bonus de +2 ou deux bonus de +1 aux valeurs de caractéristiques de votre choix. Cette aptitude ne vous permet pas de dépasser 20 dans une valeur de caractéristique."
+    }
+   ]
+  },
+  {
+   "niveau": 6,
+   "nouveau": [
+    {
+     "nom": "Attaque Supplémentaire",
+     "description": "À partir du niveau 5, vous pouvez attaquer deux fois au lieu d'une quand vous choisissez l'action attaquer lors de votre tour. Le nombre d'attaques que vous pouvez porter par tour passe à trois quand vous atteignez le niveau 11, puis à quatre quand vous atteignez le niveau 20 dans cette classe."
+    }
+   ]
+  },
+  {
+   "niveau": 7,
+   "nouveau": []
+  },
+  {
+   "niveau": 8,
+   "nouveau": []
+  },
+  {
+   "niveau": 9,
+   "nouveau": []
+  },
+  {
+   "niveau": 10,
+   "nouveau": [
+    {
+     "nom": "Indomptable",
+     "description": "À partir du niveau 9, vous pouvez relancer un jet de sauvegarde raté. Si vous choisissez d'utiliser cette aptitude, vous devez conserver le résultat du second jet de dé. Vous ne pourrez pas réutiliser cette aptitude avant d'avoir terminé un long repos.\nÀ partir du niveau 13, vous pouvez utiliser cette aptitude deux fois entre deux longs repos et trois fois à partir duniveau 17."
+    }
+   ]
+  },
+  {
+   "niveau": 11,
+   "nouveau": []
+  },
+  {
+   "niveau": 12,
+   "nouveau": []
+  },
+  {
+   "niveau": 13,
+   "nouveau": []
+  },
+  {
+   "niveau": 14,
+   "nouveau": []
+  },
+  {
+   "niveau": 15,
+   "nouveau": []
+  },
+  {
+   "niveau": 16,
+   "nouveau": []
+  },
+  {
+   "niveau": 17,
+   "nouveau": []
+  },
+  {
+   "niveau": 18,
+   "nouveau": []
+  },
+  {
+   "niveau": 19,
+   "nouveau": []
+  },
+  {
+   "niveau": 20,
+   "nouveau": []
+  }
+ ],
+ "magicien": [
+  {
+   "niveau": 1,
+   "nouveau": [
+    {
+     "nom": "Base",
+     "description": "Dés de vie: 1d6 par niveau de magicien\nPoints de vie au niveau 1 : 6 + Mod. de CON\nArmures: aucune / Armes : dague, fléchette, fronde, bâton, arbalète légère\nOutils: aucun\nJets de sauvegarde : Intelligence, Sagesse\nCompétences: choisissez deux compétences parmi les suivantes : Arcanes, Histoire, Investigation, Médecine, Perspicacité et Religion.\nÉQUIPEMENT: (a) un bâton ou (b) une dague; (a) une sacoche à composantes ou (b) un focaliseur arcanique; (a) un paquetage d'érudit ou (b) un paquetage d'explorateur; un grimoire"
+    },
+    {
+     "nom": "Incantation",
+     "description": "En tant qu'étudiant de la magie des arcanes, les sorts contenus dans votre grimoire vous offrent un aperçu de votre puissance. \nTOURS DE MAGIE: Au niveau 1, vous connaissez 3 tours de magie de magicien de votre choix. Vous apprenez d'autres tours de magie aux niveaux 4 et 10.\nGRIMOIRE: Au niveau 1, votre grimoire contient 6 sorts de niveau 1 de votre choix. C'est dans votre grimoire que se trouvent tous les sorts que vous connaissez. Par contre, vous avez mémorisé les tours de magie.\nPRÉPARER ET LANCER DES SORTS: Pour lancer un sort de magicien, vous dépensez un emplacement d'un niveau équivalent ou supérieur. Vous regagnez tous les emplacements dépensés après un long repos. Choisissez  des sorts que vous pouvez lancer afin de les préparer. Vous choisissez un nombre de sorts égal à votre Mod. d'INT + votre niveau (minimum 1 sort). Vous devez choisir des sorts que vous pouvez lancer. Par exemple, magicien de niveau 3, vous avez 4 emplacements de sorts de niveau 1 et 2 emplacements de niveau 2. Avec une intelligence de 16, votre liste de sorts compte 6 sorts de niveau 1 ou 2 que vous combinez. Si vous préparez le sort de niveau 1 projectile magique, vous pouvez le lancer en utilisant un emplacement de niveau 1 ou 2. Vous changez votre liste de sorts préparés à la fin d'un long repos."
+    },
+    {
+     "nom": "Votre Grimoire",
+     "description": "COPIER UN SORT. Quand vous trouvez un sort de magicien de niveau 1 ou supérieur, vous pouvez le copier dans votre grimoire si son niveau vous permet de le préparer et si vous avez assez de temps devant vous pour le copier. Vous devez reproduire la forme de ce sort, puis déchiffrer le code unique utilisé par le magicien qui l'a écrit. Vous vous entraînez ensuite à exécuter le sort, puis le retranscrire en utilisant votre propre code. Pour chaque niveau de sort, le processus de transcription vous prend 2 heures et 50 po, correspondant au prix des composantes matérielles que vous utilisez, ainsi que des encres raffinées.\nREMPLACER LE GRIMOIRE. Vous copiez un sort qui se trouve dans votre grimoire sur un autre. Le processus est le même que quand vous copiez un nouveau sort dans votre grimoire, mais plus rapide et plus simple dans la mesure où le sort est écrit dans votre propre code. Pour chaque niveau de sort, le processus de copie vous demande 1 heure et 10 po. Si vous perdez votre grimoire, vous pouvez utiliser le même processus pour transcrire les sorts que vous avez préparés dans un nouveau grimoire. Afin de compléter votre grimoire, vous devrez trouver de nouveaux sorts en suivant la voie normale. C'est pour cette raison que de nombreux magiciens conservent des copies de leur grimoire dans des endroits sûrs. "
+    },
+    {
+     "nom": "Restauration Magique",
+     "description": "Vous avez appris comment regagner une partie de votre énergie magique en étudiant votre grimoire. Une fois par jour, à la fin d'un court repos, vous pouvez récupérer des emplacements de sorts utilisés. Le niveau total de ces emplacements de sort doit être inférieur ou égal à la moitié de votre niveau de magicien (arrondi à l'entier supérieur) et vous ne pouvez pas récupérer d'emplacement de niveau 6 ou supérieur.\nPar exemple, si vous êtes un magicien de niveau 4, vous pouvez récupérer l'équivalent de deux niveaux d'emplacement de sort, soit un emplacement de sort de niveau 2 ou deux emplacements de sort de niveau 1."
+    }
+   ]
+  },
+  {
+   "niveau": 2,
+   "nouveau": [
+    {
+     "nom": "Tradition Arcanique",
+     "description": "Quand vous atteignez le niveau 2, vous choisissez une tradition arcanique qui définit votre manière de pratiquer la magie. Il existe huit écoles: abjuration, divination, enchantement,\névocation, illusion, invocation, nécromancie ou transmutation. Chacune de ces écoles est décrite à la fin de la section consacrée à cette classe.\nVotre choix vous permet d'accéder à certaines aptitudes particulières au niveau 2 puis aux niveaux 6, 10 et 14."
+    }
+   ]
+  },
+  {
+   "niveau": 3,
+   "nouveau": [
+    {
+     "nom": "FORMULES DE SORT MINEUR\n(Aptitude optionnelle TASHA)",
+     "description": "Vous avez retranscrit dans votre grimoire un ensemble de formules arcaniques qui vous permettent de fixer un sort mineur dans votre esprit. Chaque fois que vous terminez un repos long et que vous consultez ces formules dans votre grimoire, vous pouvez remplacer l'un des sorts mineurs que vous connaissez par un autre sort mineur issu de la liste de sorts du magicien."
+    }
+   ]
+  },
+  {
+   "niveau": 4,
+   "nouveau": [
+    {
+     "nom": "Amélioration De Caractéristiques",
+     "description": "Quand vous atteignez les niveaux 4, 8, 12, 16 et 19, vous gagnez un bonus de +2 ou deux bonus de +1 aux valeurs de caractéristiques de votre choix. Cette aptitude ne vous permet pas de dépasser 20 dans une valeur de caractéristique."
+    }
+   ]
+  },
+  {
+   "niveau": 5,
+   "nouveau": []
+  },
+  {
+   "niveau": 6,
+   "nouveau": []
+  },
+  {
+   "niveau": 7,
+   "nouveau": []
+  },
+  {
+   "niveau": 8,
+   "nouveau": []
+  },
+  {
+   "niveau": 9,
+   "nouveau": []
+  },
+  {
+   "niveau": 10,
+   "nouveau": []
+  },
+  {
+   "niveau": 11,
+   "nouveau": []
+  },
+  {
+   "niveau": 12,
+   "nouveau": []
+  },
+  {
+   "niveau": 13,
+   "nouveau": []
+  },
+  {
+   "niveau": 14,
+   "nouveau": []
+  },
+  {
+   "niveau": 15,
+   "nouveau": []
+  },
+  {
+   "niveau": 16,
+   "nouveau": []
+  },
+  {
+   "niveau": 17,
+   "nouveau": []
+  },
+  {
+   "niveau": 18,
+   "nouveau": [
+    {
+     "nom": "Maîtrise Des Sorts",
+     "description": "Au niveau 18, vous avezacquis une telle maîtrise de certains sorts que vous pouvez les lancer à volonté. Choisissez un sort de magicien de niveau 1 et unsort de magicien de niveau 2 dans votre grimoire. Quand ils sont préparés, vous pouvez lancer ces sorts à leur niveau le plus bas sans avoir\nà dépenser d'emplacement de sort. Si vous voulez les lancer à un niveau supérieur, vous devez par contre utiliser un emplacement de sort. Vous pouvez échanger l'un de ces sorts ou les deux contre des sorts de même niveau en passant 8 heures à étudier."
+    }
+   ]
+  },
+  {
+   "niveau": 19,
+   "nouveau": []
+  },
+  {
+   "niveau": 20,
+   "nouveau": [
+    {
+     "nom": "Sorts De Prédilection",
+     "description": "Quandvous atteignez le niveau 20, vous maîtrisez deux puissants sorts que vous pouvez lancer très facilement. Choisissez deux sorts de niveau 3 dans votre grimoire, qui deviendront vos sorts de prédilection. Ces sorts sont toujours considérés comme préparés mais ne sont pas comptabilisés\ndans votre nombre de sorts préparés. Vous pouvez lancer chacun d'eux une fois au niveau 3 sans utiliser d'emplacement de sort. Une fois que vous avez lancé un de ces sorts ou les deux, vous ne pouvez pas les relancer tant que vous n'avez pas\nterminé un court repos ou un long repos. Si vous voulez lancer un de ces sorts à un niveau supérieur, vous êtes soumis à la règle normale et devez utiliser un emplacement de sort."
+    }
+   ]
+  }
+ ],
+ "moine": [
+  {
+   "niveau": 1,
+   "nouveau": [
+    {
+     "nom": "Base",
+     "description": "Dés de vie: 1d8 par niveau de moine\nPoints de vie au niveau 1 : 8 + Mod. de CON\nArmures:aucune / Armes: armes courantes, épées courtes\nOutils : choisissez un type d'outils d'artisan ou un\ninstrument de musique\nJets de sauvegarde : Force, Dextérité\nCompétences : choisissez deux compétences parmi : Acrobaties, Athlétisme, Histoire, Perspicacité, Religion et Discrétion\nÉQUIPEMENT: (a) une épée courte ou (b) n'importe quelle arme courante; (a) un paquetage d'exploration souterraine ou (b) un paque­tage d'explorateur; 10 fléchettes"
+    },
+    {
+     "nom": "Défense Sans Armure",
+     "description": "Dès le niveau 1, si vous ne portez pas d'armure ni de bouclier, votre CA est égal à 10 + votre modificateur de Dextérité + votre modificateur de Sagesse."
+    },
+    {
+     "nom": "Arts Martiaux",
+     "description": "Dès le niveau 1, votre pratique des arts martiaux vous permet de maîtriser différents styles de combat, à mains nues ou avec des armes de moine, c'est-à-dire les épées courtes et toutes les armes courantes qui n'ont pas la propriété à deux\nmains ou lourde. Tant que vous ne portez ni armure ni bouclier et que vous combattez à mains nues ou avec des armes de moine, vous disposez des avantages suivants : Vous pouvez utiliser votre Dextérité au lieu de votre Force pour vos jets d'attaque et de dégâts. / Vous pouvez lancer un d4 au lieu du dé de dégâts normal de vos attaques à mains nues ou avec une arme de moine. Ce dé évolue en fonction de votre niveau / Quand vous utilisez l'action attaquer pour porter un coup à mains nues ou avec une arme de moine pendant votre tour, vous pouvez porter une attaque à mains nues par une action bonus. Par exemple, si vous optez pour l'action attaquer et dépensez votre action pour frapper avec un bâton, vous pouvez aussi faire une attaque à mains nues comme action bonus, si vous n'avez pas déjà utilisé d'action bonus lors de ce tour.\nCertains monastères utilisent des versions particulières d'armes. Par exemple, vous pouvez utiliser un gourdin qui se présente sous la forme de deux morceaux de bois reliés par une chaîne (appelé un nunchaku) ou une serpe avec une lame plus petite et plus droite (appelée un kama)."
+    }
+   ]
+  },
+  {
+   "niveau": 2,
+   "nouveau": [
+    {
+     "nom": "Le Ki",
+     "description": "À partirdu niveau 2,votre entraînement vous permet d'utiliser l'énergie mystique du ki. Votre capacité à puiser dans cette énergie se présente sous forme d'un nombre de points de ki, qui dépend de votre niveau de moine (voir la colonne Points de ki du tableau d'évolution du moine). Ces points vous permettent d'utiliser certaines aptitudes qui fonctionnent avec le ki. Vous ne pouvez plus dépenser les points de ki utilisés avant d'avoir terminé un court repos ou un long repos, ce repos vous permettant de régénérer toutes vos utilisations de ki. Pour regagner vos points de ki, vous devez méditer pendant au moins 30 minutes lors de votre période de repos. Certaines de vos aptitudes liées au ki permettent à votre cible de faire un jet de sauvegarde pour résister à leurs effets. Le DD du jet de sauvegarde est calculé ainsi: DD de sauvegarde contre le ki = 8 + BM + Mod. de SAG. DÉFENSE PATIENTE: Vous pouvez dépenser un point de ki pour utiliser l'action esquiver comme action bonus lors de votre tour. DÉLUGE DE COUPS: Immédiatement après avoir choisi l'action attaquer lors de votre tour,vous pouvez dépenser un point de ki pour porter deux attaques à mains nues comme action bonus. DÉPLACEMENT AÉRIEN: Vous pouvez dépenser un point de ki pour utiliser l'action se désengager ou se précipiter comme action bonus lors de votre tour et votre distance de saut est doublée pendant ce tour."
+    },
+    {
+     "nom": "DÉPLACEMENT SANS ARMURE\nET\nARME DÉDIÉE (Aptitude optionnelle TASHA)",
+     "description": "DÉPLACEMENT SANS ARMURE: À partir du niveau 2, votre vitesse augmente de 3 mètres tant que vous ne portez pas d'armure ni de bouclier. Ce bonus s'accroît en même temps que vos niveaux, comme indiqué dans le tableau d'évolution du moine. Au niveau 9, vous apprenez à parcourir dessurfaces verticales ou liquides pendant la durée d'un déplacement sans chuter.\nARME DÉDIÉE: Vous savez adapter vos techniques monastiques à de nombreuses armes et non seulement aux armes courantes de corps à corps et aux épées courtes. Chaque fois que vous terminez un repos court ou long, vous pouvez toucher une arme pour y concentrer votre ki et considérez l'arme comme une arme de moine jusqu'à ce que vous réutilisiez cette aptitude. L'arme choisie doit remplir les critères suivants : Il doit s 'agir d'une arme courante ou de guerre; Vous devez en avoir la maîtrise;  Elle ne doit pas avoir la propriété lourde ou spéciale."
+    }
+   ]
+  },
+  {
+   "niveau": 3,
+   "nouveau": [
+    {
+     "nom": "Tradition Monacale\nEt\nParade De Projectiles",
+     "description": "TRADITION MONACALE\nQuand vous atteignez le niveau 3, vous devez adhérer à une tradition monacale. La tradition que vous avez choisie vous donne accès à des aptitudes spécifiques aux niveaux 3, 6, 11 et 17.\nPARADE DE PROJECTILES\nÀ partir du niveau 3, vous pouvez utiliser votre réaction pour parer ou attraper un projectile quand vous êtes touché par une attaque venant d'une arme à distance. Quand vous utilisez cette aptitude, les dégâts que vous subissez sont réduits de 1d10 + votre modificateur de Dextérité + votre niveau de moine. Si cela vous permet de réduire les dégâts subis à 0, vous pouvez attraper le projectile si vous avez une main de libre et qu'il est assez petit pour tenir dans cette main. Si vous réussissez à attraper un projectile de cette manière, vous pouvez dépenser un point de ki pour faire, toujours lors de la même réaction, une attaque à distance avec l'arme ou la munition que vous venez d'attraper. Cette attaque est considérée comme maîtrisée, peu importe quelles armes vous maîtrisez ou non, et le projectile est considérécomme une arme de moine pour cette attaque, avec une portée normale de 6 mètres et une longue portée de 18 mètres."
+    }
+   ]
+  },
+  {
+   "niveau": 4,
+   "nouveau": [
+    {
+     "nom": "AMÉLIORATION DE CARACTÉRISTIQUES\nET\nCHUTE RALENTIE\nET\nGUÉRISON ACCÉLÉRÉE (Aptitude optionnelle TASHA)",
+     "description": "AMÉLIORATION DE CARACTÉRISTIQUES: Quand vous atteignez les niveaux 4, 8, 12, 16 et 19, vous gagnez un bonus de +2 ou deux bonus de +1 aux valeurs de caractéristiques de votre choix. Cette aptitude ne vous permet pas de dépasser 20 dans une valeur de caractéristique.\nCHUTE RALENTIE: À partir du niveau 4, quand vous êtes en train de chuter, vous pouvez utiliser votre réaction afin de réduire les dégâts de chute que vous subissez d'un montant égal à cinq fois votre niveau de moine.\nGUÉRISON ACCÉLÉRÉE: Au prix d'une action, vous pouvez dépenser 2 points ki pour lancer un dé d'Arts martiaux. Vous récupérez autant de points de vie que le nombre obtenu plus votre bonus de maîtrise."
+    }
+   ]
+  },
+  {
+   "niveau": 5,
+   "nouveau": [
+    {
+     "nom": "ATTAQUE SUPPLÉMENTAIRE\nET\nFRAPPE ETOURDISSANTE\nET\nVISÉE FOCALISÉE (Aptitude officielle TASHA)",
+     "description": "ATTAQUE SUPPLÉMENTAIRE: À partir du niveau 5, vous pouvez attaquer deux fois au lieu d'une à chaque fois que vous choisissez l'action attaquer lors de votre tour.\nFRAPPE ÉTOURDISSANTE: À partir du niveau 5 vous pouvez interférer avec le flux du ki d'un de vos adversaires. Quand vous frappez une autre créature avec une arme de corps à corps, vous pouvez dépenser 1 point de ki pour tenter une frappe étourdissante. La cible doit réussir un jet de sauvegarde de Constitution, sans quoi elle est étourdie jusqu'à la fin de votre prochain tour.\nVISÉE FOCALISÉE: Lorsque vous ratez un jet d'attaque, vous pouvez dépenser entre 1 et 3 points ki pour augmenter le résultat du jet de 2 par point dépensé, ce qui peut transformer l'échec en réussite."
+    }
+   ]
+  },
+  {
+   "niveau": 6,
+   "nouveau": [
+    {
+     "nom": "Frappe De Ki",
+     "description": "À partir du niveau 6, vos frappes à mains nues sont considérées comme des attaques magiques quand vous êtes confronté à des résistances ou des immunités aux attaques et aux dégâts non magiques."
+    }
+   ]
+  },
+  {
+   "niveau": 7,
+   "nouveau": [
+    {
+     "nom": "Derobade \nEt\nTranquilite De L'Esprit",
+     "description": "DÉROBADE\nAu niveau 7, votre agilité vous permet d'éviter instinctivement certaines zones d'effets, comme le souffle de foudre d'un dragon bleu ou un sort de boule de feu. Si vous subissez un effet qui vous permet de faire un jet de sauvegarde de Dextérité\npour ne subir que la moitié des dégâts en cas de succès, vous subissez à la place la moitié des dégâts sur un échec et aucun dégât sur un succès.\nTRANQUILLITÉ DE L'ESPRIT\nÀ partir du niveau 7, vous pouvez utiliser votre action pour mettre fin à un effet qui vous affecte et qui cause l'état charmé ou terrorisé."
+    }
+   ]
+  },
+  {
+   "niveau": 8,
+   "nouveau": []
+  },
+  {
+   "niveau": 9,
+   "nouveau": []
+  },
+  {
+   "niveau": 10,
+   "nouveau": [
+    {
+     "nom": "Pureté Du Corps",
+     "description": "Au niveau 10, la maîtrise du ki qui vous anime vous immunise contre les maladies et les poisons."
+    }
+   ]
+  },
+  {
+   "niveau": 11,
+   "nouveau": []
+  },
+  {
+   "niveau": 12,
+   "nouveau": []
+  },
+  {
+   "niveau": 13,
+   "nouveau": [
+    {
+     "nom": "Langage Du Soleil Et De La Lune",
+     "description": "À partir du niveau 13, vous apprenez à entrer en contact avec le ki d'autres esprits, ce qui vous permet de comprendre toutes les langues. De plus, n'importe quelle créature capable de comprendre une langue comprend ce que vous dites."
+    }
+   ]
+  },
+  {
+   "niveau": 14,
+   "nouveau": [
+    {
+     "nom": "Âme De Diamant",
+     "description": "À partir du niveau 14, votre maîtrise du ki vous permet de maîtriser tous les jets de sauvegarde.\nDe plus, quand vous faites un jet de sauvegarde et échouez, vous pouvez dépenser un point de ki pour le retenter et sélectionner le deuxième résultat."
+    }
+   ]
+  },
+  {
+   "niveau": 15,
+   "nouveau": [
+    {
+     "nom": "Jeunesse Éternelle",
+     "description": "Au niveau 15, votre ki empêche de souffrir des désagréments de la vieillesse et vous ne pouvez pas non plus vieillir suite à un effet magique. Vous pouvez toujours mourir de vieillesse, cela dit. De plus, vous n'avez plus besoin de boire ni de manger."
+    }
+   ]
+  },
+  {
+   "niveau": 16,
+   "nouveau": []
+  },
+  {
+   "niveau": 17,
+   "nouveau": []
+  },
+  {
+   "niveau": 18,
+   "nouveau": [
+    {
+     "nom": "Corps Vide",
+     "description": "À partir du niveau 18, vous pouvez utiliser une action et 4 points de ki pour devenir invisible pendant 1 minute. Pendant ce laps de temps, vous devenez résistant à tous les types de dégâts sauf\nles dégâts de force. De plus, vous pouvez utiliser 8 points de ki pour lancer le sort projection astrale sans avoir besoin de composantes matérielles. Néanmoins, vous ne pouvez pas emmener d'autres créatures avec vous."
+    }
+   ]
+  },
+  {
+   "niveau": 19,
+   "nouveau": []
+  },
+  {
+   "niveau": 20,
+   "nouveau": [
+    {
+     "nom": "Perfection",
+     "description": "Au niveau 20, si vous lancez votre dé d'initiative et que vous n'avez plus de points de ki en réserve, vous regagnez automatiquement 4 points de ki."
+    }
+   ]
+  }
+ ],
+ "occultiste": [
+  {
+   "niveau": 1,
+   "nouveau": [
+    {
+     "nom": "Base",
+     "description": "Dés de vie : 1d8 par niveau de sorcier\nPoints de vie au niveau 1 : 8 + Mod. de CON\nArmures : armures légères / Armes : armes courantes\nOutils : aucun\nJets de sauvegarde : Sagesse, Charisme\nCompétences : choisissez deux compétences parmi les suivantes : Arcanes, Histoire, Intimidation, Investigation, Nature, Religion et Supercherie\nÉQUIPEMENT : (a) une arbalète légère et 20 carreaux ou (b) n'importe quelle arme courante; (a) une sacoche à composantes ou (b) un focaliseur arcanique; (a) un paquetage d'érudit ou (b) un paquetage d'exploration souterraine; une armure de cuir, n'importe quelle arme courante et deux dagues"
+    },
+    {
+     "nom": "Protecteur D'Outre-Monde",
+     "description": "Au niveau 1, vous avez passé un pacte avec un être de l'outre­ monde de votre choix. Votre choix vous permet d'accéder à certaines aptitudes particulières au niveau 1 puis aux niveaux 6, 10 et 14."
+    },
+    {
+     "nom": "Magie De Pacte",
+     "description": "Vos recherches ésotériques ainsi que la magie dont vous a fait don votre protecteur vous permettent de lancer des sorts avec facilité. \nTOURS DE MAGIE: Au niveau 1, vous connaissez 2 tours de magie de votre choix issus de la liste de sorts d'Occultiste. Vous apprenez d'autres tours de magie d'Occultiste au niveau 4 et 10.\nEMPLACEMENTS DE SORTS: Tous vos emplacements de sort sont de même niveau. Pour lancer un de vos sorts de sorcier de niveau 1 ou supérieur, vous dépensez un emplacement de sort. Vous regagnez tous les emplacements de sort que vous avez utilisés après un court repos ou un long repos. Par exemple, Occultiste de niveau 5, vous avez 2 emplacements de sort de niveau 3. Pour lancer le sort de niveau 1 vague tonnante, vous utilisez un de ces emplacements de sort et vous le lancez comme un sort de niveau 3."
+    }
+   ]
+  },
+  {
+   "niveau": 2,
+   "nouveau": [
+    {
+     "nom": "Invocations Occultes",
+     "description": "Vos recherches ésotériques vous ont permis de découvrir des invocations occultes, fragments d'un savoir interdit, qui vous confèrent des capacités magiques permanentes.\nAu niveau 2, vous gagnez deux invocations occultes de\nvotre choix. Vos options d'invocations occultes sont détaillées à la fin de la section consacrée à cette classe. Une fois que vous atteignez certains niveaux d'Occultiste, vous apprenez deux nouvelles invocations occultes de votre choix.\nDe plus, quand vous gagnez un niveau dans cette classe, vous pouvez choisir une invocation que vous connaissez et la remplacer parune autre que vous pouvez apprendre à ce niveau."
+    }
+   ]
+  },
+  {
+   "niveau": 3,
+   "nouveau": [
+    {
+     "nom": "Pacte",
+     "description": "Au niveau 3, votre protecteur  l'outre-monde vous accorde un cadeau en récompense de vos loyaux services. Vous gagnez au choix l'une des trois aptitudes suivantes.\nPACTE DE LA CHAÎNE: Vous apprenez le sort appel de familier, que vous pouvez lancer comme un rituel. Ce sort n'est pas comptabilisé dans les sorts que vous connaissez. Quand vous lancez ce sort, vous pouvez choisir une forme classique pour votre familier ou l'une des formes spéciales suivantes : diablotin, pseudodragon, quasit ou esprit follet. De plus, quand vous choisissez l'action attaquer, vous pouvez renoncer à l'une de vos attaques pour permettre à votre familier d'utiliser sa réaction pour faire une attaque.\nPACTE DE LA LAME: Vous pouvez utiliser votre action pour créer une arme de pacte dans votre main libre.Vous pouvez choisir la forme que prend cette arme de corps à corps à chaque fois que vous la créez. Tant que vous la maniez, vous avez la maîtrise de cette arme et elle est considérée comme magique si vous êtes confronté à une créature ayant une résistance ou une immunité aux attaques et aux dégâts non magiques. Votre arme de pacte disparaît si elle se trouve à plus de 1,50 m de vous pendant 1 minute ou plus. "
+    },
+    {
+     "nom": "OPTIONS DE PACTE (Apttitude optionnelle TASHA)",
+     "description": "Lorsque vous choisissez votre aptitude de Pacte, l'option suivante s'offre à vous.\nPACTE DU TALISMAN\nVotre protecteur vous confie une amulette, un talisman utile dans les moments-clés. Lorsque le porteur rate un test de caractéristique, il peut ajouter un d4 au jet correspondant, ce qui peut transformer l'échec en réussite. Ce bénéfice peut servir autant de fois que votre bonus de maîtrise, et ce quota est restauré lorsque vous terminez un repos long. Si vous perdez le talisman, vous pouvez accomplir une cérémonie d'une heure pour recevoir un nouvel exemplaire de la part de votre protecteur. La cérémonie peut se mener durant un repos court ou long, et détruit l'amulette précédente. Le talisman est réduit en cendres si vous mourez."
+    }
+   ]
+  },
+  {
+   "niveau": 4,
+   "nouveau": [
+    {
+     "nom": "Amélioration De Caractéristiques",
+     "description": "Quand vous atteignez les niveaux 4, 8, 12, 16 et 19, vous gagnez un bonus de+2 ou deux bonus de+1 aux valeurs de caractéristiques de votre choix. Cette aptitude ne vous permet pas de dépasser 20 dans une valeur de caractéristique"
+    },
+    {
+     "nom": "POLYVALENCE OCCULTE\n(Aptitude optionnelle TASHA)",
+     "description": "Chaque fois que vous atteignez dans cette classe un niveau qui vous octroie l'aptitude Amélioration de caractéristique, vous pouvez opter pour l'un des bénéfices suivants, représentant l'évolution de votre étude des arts occultes :\n• Remplacez un sort mineur appris par l'aptitude Magie de pacte de cette classe par un autre sort mineur de la liste de sorts d'occultiste.\n• Remplacez l'option que vous aviez choisie pour l'aptitude Pacte par une autre option de cette même aptitude.\n• Si vous êtes au moins de niveau 12 d'occultiste, remplacez l'un des sorts de votre aptitude Arcanum mystique par une autre sort d'occultiste du même niveau. Si ce changement vous prive des prérequis de certaines de vos Manifestations occultes, vous devez également remplacer celles-ci par d'autres invocations auxquelles vous pouvez prétendre."
+    }
+   ]
+  },
+  {
+   "niveau": 5,
+   "nouveau": []
+  },
+  {
+   "niveau": 6,
+   "nouveau": []
+  },
+  {
+   "niveau": 7,
+   "nouveau": []
+  },
+  {
+   "niveau": 8,
+   "nouveau": []
+  },
+  {
+   "niveau": 9,
+   "nouveau": []
+  },
+  {
+   "niveau": 10,
+   "nouveau": []
+  },
+  {
+   "niveau": 11,
+   "nouveau": [
+    {
+     "nom": "Arcanum Mystique",
+     "description": "Au niveau 11, votre protecteur vous révèle un secret magique appelé un arcanum. Choisissez un sort de niveau 6 dans la liste des sorts de sorcier pour qu'il devienne cet arcanum. Vous pouvez lancer votre sort d'arcanum une fois sans utiliser\nd'emplacement de sort. Vous devez finir un long repos avant de recommencer. À plus hauts niveaux, vous gagnez de nouveaux sorts de sorcier de votre choix que vous pouvez lancer ainsi : un sort de niveau 7 au niveau 13, un sort de niveau 8 au niveau 15 et un sort deniveau 9 au niveau 17. IIvous suffit d'un long repos pour récupérer tous les arcanums mystiques dépensés."
+    }
+   ]
+  },
+  {
+   "niveau": 12,
+   "nouveau": []
+  },
+  {
+   "niveau": 13,
+   "nouveau": []
+  },
+  {
+   "niveau": 14,
+   "nouveau": []
+  },
+  {
+   "niveau": 15,
+   "nouveau": []
+  },
+  {
+   "niveau": 16,
+   "nouveau": []
+  },
+  {
+   "niveau": 17,
+   "nouveau": []
+  },
+  {
+   "niveau": 18,
+   "nouveau": []
+  },
+  {
+   "niveau": 19,
+   "nouveau": []
+  },
+  {
+   "niveau": 20,
+   "nouveau": [
+    {
+     "nom": "Maître De L'Occulte",
+     "description": "Au niveau 20, vous pouvez puiser dans vos réserves d'énergie mystique et demander à votre protecteur de régénérer vos emplacements de sorts utilisés. Vous passez une minute à demander l'aide de votre protecteur pour qu'il vous fasse\nregagner tous les emplacements de sorts liés à votre aptitude pacte magique. Une fois que vous avez utilisé cette aptitude une fois pour regagner vos emplacements de sorts, vous devez terminer un long repos avant de faire de nouveau appel à votre protecteur."
+    }
+   ]
+  }
+ ],
+ "paladin": [
+  {
+   "niveau": 1,
+   "nouveau": [
+    {
+     "nom": "Base",
+     "description": "Dés de vie: 1d10 par niveau de paladin\nPoints de vie au niveau 1 : 10 + votre modificateur\nde Constitution\nArmures: toutes les armures, bouclier / Armes: armes courantes, armes de guerre\nOutils: aucun\nJets de sauvegarde : Sagesse, Charisme\nCompétences : choisissez deux compétences parmi les suivantes : Athlétisme, Intimidation, Médecine, Perspicacité, Persuasion et Religion.\nÉQUIPEMENT: (a) une arme de guerre et un bouclier ou(b) deux armes de guerre; (a) cinq javelines ou (b) n'importe quelle arme de corps à corps courante; (a) un paquetage d'ecclésiastique ou (b) un paquetage d'explorateur; une cotte de mailles et un symbole sacré"
+    },
+    {
+     "nom": "Sens Divin",
+     "description": "Vous ressentez le mal comme une odeur nauséabonde, tandis que le bien résonne comme une musique céleste à vos oreilles. Vous pouvez utiliser une action pour mettre vos sens en éveil\nafin de détecter de telles forces. Jusqu'à la fin de votre prochain tour, vous savez où se trouve tout céleste, fiélon ou mort-vivant qui se trouve dans un rayon de 18 mètres autour de vous et n'est pas caché derrière un abri total. Vous connaissez le type (céleste, fiélon ou mort-vivant) de chaque être dont vous ressentez la présence, mais vous ignorez son identité (le comte Strahd von Zarovich, vampire de son état, par exemple). Dans le même rayon, vous détectez aussi la présence de tout lieu ou objet qui a été consacré ou profané, comme par exemple avec un sort comme sanctification. Vous pouvez utiliser cette aptitude un nombre de fois égal à 1 + votre modificateur de Charisme. Quand vous terminez un long repos, vous récupérez toutes les utilisations dépensées."
+    },
+    {
+     "nom": "Imposition Des Mains",
+     "description": "Votre contact béni peut guérir les blessures. Vous avez un réservoir de pouvoir de guérison qui se remplit quand vous terminez un long repos. Grâce à lui, vous pouvez redonner un nombre de points de vie égalà 5 foisvotre niveau de paladin. Vous pouvez utiliser une action pour toucher une créature et puiser dans votre réserve afin de guérir cette créature en lui rendant un certain nombre de points de vie, qui ne peut pas dépasser le maximum de points restant dans votre réserve.\nVous pouvez aussi puiser 5 points de vie dans cette réserve de guérison pour soigner lavictime d'une maladie ou d'un poison. Vous pouvez guérir plusieurs maladies ou neutraliser plusieurs poisons grâce à une seule imposition des mains, tant que vous payez séparément le prix de chaque acte de soin. Cette aptitude n'a aucun effet sur les morts-vivants ou les créatures artificielles."
+    }
+   ]
+  },
+  {
+   "niveau": 2,
+   "nouveau": [
+    {
+     "nom": "Style De Combat",
+     "description": "Au niveau 2, vous choisissez de vous spécialiser dans un style de combat particulier. Choisissez l'une des options suivantes. Vous ne pouvez pas sélectionner deux fois un même style de combat, maisvous pouvez choisir un autre style plus tard.\nARMES À DEUX MAINS: Quand vous faites 1 ou 2 sur un dé de dégâts pour une attaque avec une arme de corps à corps tenue à deux mains, vous pouvez lancer de nouveau le dé et vous devez conserver ce second résultat, même s'il s'agit encore d'un 1 ou d'un 2. L'arme doit posséder la propriété deux mains ou polyvalente pour que vous puissiez bénéficier de cet avantage.\nDÉFENSE: Quand vous portez une armure, vous gagnez un bonus de +1 à votre CA.\nDUEL: Quand vous maniez une arme de corps à corps d'une main et aucune autre arme, vous gagnez un bonus de +2 auxjets de dégâts infligés avec cette arme.\nPROTECTION: Quand une créature qui se trouvedans votre champ de vision attaque une cible autre que vous qui se trouve dans un rayon de 1,50 mètre, vous pouvez utiliser votre réaction pour imposer un désavantage au jet d'attaque de l'assaillant. Vous devez porter un bouclier pour utiliser cette aptitude."
+    },
+    {
+     "nom": "Incantation",
+     "description": "En arrivant au niveau 2, vous avez appris à puiser dans la magie divine grâce à vos méditations et vos prières et vous êtes capable de lancer des sorts comme un clerc. \nPRÉPARER ET LANCER DES SORTS\nPour lancer un sort de paladin de niveau 1 ou plus, vous devez dépenser 1 emplacement d'un niveau équivalent ou supérieur. Vous regagnez accès à tous les emplacements dépensés après un long repos. Choisissez dans la liste des sorts que vous pouvez lancer afin de les préparer. Vous choisissez un nombre de sorts de paladin égal à votre modificateur de Charisme + la moitié de votre niveau de paladin (avec un minimum d'un sort). Vous choisissez des sorts que vous pouvez lancer, c'est-à-dire pour lesquels vous possédez au moins un emplacement de niveau équivalent. Par exemple, paladin de niveau 5, vous avez 4 emplacements de sort de niveau 1 et 2 emplacements de niveau 2. Avec une valeur de Charisme de 14, votre liste de sorts peut compter 4 sorts de niveau 1 ou 2, selon la combinaison de votre choix. Si vous préparez le sort de niveau 1 soin des blessures, vous pouvez le lancer en utilisant un emplacement de sort de niveau 1 ou 2. Vous pouvez changer votre liste de sorts préparés à la fin d'un long repos."
+    },
+    {
+     "nom": "Châtiment Divin",
+     "description": "À partir duniveau 2, quand vous frappez une créature avec une arme de corps à corps, vous pouvez utiliser un emplacement de sort pour infliger des dégâts radiants à cette créature en plus des dégâts normaux de l'arme. Vous infligez 2d8 dégâts supplémentaires si vous utilisez un emplacement de sort de niveau 1, auquel vous ajoutez 1d8 par niveau de sorts supplémentaire jusqu'à un maximum de 5d8. Les dégâts subis sont augmentés d'1d8 supplémentaire si la cible est un mort­ vivant ou un fiélon."
+    },
+    {
+     "nom": "OPTIONS DE STYLE DE COMBAT (Aptitude optionnelle TASHA)",
+     "description": "COMBAT EN AVEUGLE: Vous disposez de la vision aveugle sur 3 m. Dans ce rayon, vous « voyez » tout ce qui ne bénéficie pas d'un abri total, même si vous êtes aveuglé ou dans les ténèbres. Vous percevez aussi les créatures invisibles dans ce rayon, sauf celles qui parviennent à se cacher de vous. COMBATTANT BÉNI: Vous apprenez deux sorts mineurs de votre choix issus de la liste du clerc. Ils sont considérés pour vous comme des sorts de paladin et le Charisme est la caractéristique d'incantation associée. Chaque fois vous gagnez un niveau dans cette classe, vous pouvez remplacer l'un de ces sorts mineurs par un autre sort mineur de la liste de sorts de clerc. INTERCEPTION: Lorsqu'une créature que vous voyez touche avec une attaque une cible autre que vous située dans un rayon de 1,50 m de vous, vous pouvez jouer votre réaction pour réduire les dégâts subis par la cible de 1d10 + votre bonus de maîtrise (en les réduisant au maximum à 0). Vous devez porter un bouclier ou une arme (courante ou de guerre) pour pouvoir jouer cette réaction."
+    }
+   ]
+  },
+  {
+   "niveau": 3,
+   "nouveau": [
+    {
+     "nom": "Santé Divine\nEt\nSerment Sacre",
+     "description": "SANTÉ DIVINE: Au niveau 3, la magie divine qui vous anime vous immunise contre les maladies.\nSERMENT SACRÉ: Quand vous atteignez le niveau 3, vous prêtez un serment qui vous engage à tout jamais. Votre choix vous permet d'accéder à des aptitudes particulières aux niveaux 3, 7, 15 et 20, dont les sorts de serment et la canalisation d'énergie divine. SORTS DE SERMENT: À chaque serment est associée une liste de sorts. Vous accédez à ces sorts aux niveaux indiqués dans la description du serment que vous avez choisi. Une fois que vous avez accès à ces sorts, vous les considérez comme préparés en permanence. Les sorts de serments ne sont pas comptabilisés dans le total des sorts que vous préparez . CANALISATION D'ÉNERGIE DIVINE: Votre serment permet de canaliser l'énergie divine pour alimenter vos effets magiques. Quand vous l'utilisez, vous choisissez quel effet vous souhaitez produire. Après avoir utilisé une fois cette aptitude, vous devez finir un court repos ou un long repos pour l'utiliser de nouveau. Certains effets impliquent des jets de sauvegarde. Quand vous utilisez un tel effet avec un paladin, utilisez le DD des jets de sauvegarde de vos sorts de paladin."
+    },
+    {
+     "nom": "RÉAPPROVISIONNEMENT DIVIN (Aptitude optionnelle TASHA)",
+     "description": "Vous pouvez dépenser une utilisation de votre Conduit divin pour alimenter vos sorts. Par une action bonus, vous touchez votre symbole sacré en adressant une prière pour récupérer un emplacement de sort dépensé, dont le niveau ne peut être supérieur à la moitié de votre bonus de maîtrise (arrondi au supérieur). Le nombre de fois que vous pouvez recourir à cette aptitude dépend du niveau que vous avez atteint dans cette classe : une fois au niveau 3, deux fois au niveau 7, trois fois au niveau 15. Vous récupérez ce quota en terminant un repos long."
+    }
+   ]
+  },
+  {
+   "niveau": 4,
+   "nouveau": [
+    {
+     "nom": "AMÉLIORATION DE CARACTÉRISTIQUES\nET\nPOLYVALENCE MARTIALE (Aptitude optionnelle TASHA)",
+     "description": "AMÉLIORATION DE CARACTÉRISTIQUES: Quand vous atteignez les niveaux 4, 8, 12, 16 et 19, vous gagnez un bonus de +2 ou deux bonus de +1 aux valeurs de caractéristiques de votre choix. Cette aptitude ne vous permet pas de dépasser 20 dans une valeur de caractéristique.\nPOLYVALENCE MARTIALE: Chaque fois que vous atteignez dans cette classe un niveau qui vous octroie l'aptitude Amélioration de caractéristique, vous pouvez remplacer un style de combat que vous connaissez par un autre style de combat accessible aux paladins. Ce remplacement reflète l'évolution de votre pratique martiale."
+    }
+   ]
+  },
+  {
+   "niveau": 5,
+   "nouveau": [
+    {
+     "nom": "Amélioration De Caractéristiques",
+     "description": "Quand vous atteignez les niveaux 4, 8, 12, 16 et 19, vous gagnez un bonus de +2 ou deux bonus de +1 aux valeurs de caractéristiques de votre choix. Cette aptitude ne vous permet pas de dépasser 20 dans une valeur de caractéristique."
+    },
+    {
+     "nom": "Attaque Supplémentaire",
+     "description": "À partir du niveau 5 vous pouvezattaquer deux fois au lieu d'une à chaque fois que vous choisissez l'action attaquer pendant votre tour."
+    }
+   ]
+  },
+  {
+   "niveau": 6,
+   "nouveau": [
+    {
+     "nom": "Aura De Protection",
+     "description": "À partir du niveau 6, quand vous ouune créature amicale qui se trouve dans un rayon de 3 mètres doit faire un jet de sauvegarde, cette créature gagne un bonus à son jet de sauvegarde égal à votre modificateur de Charisme (avec un bonus minimum de +l). Vous devez être conscient pour que ce bonus soit pris en compte. Au niveau 18, le rayon de cette aura atteint 9 mètres."
+    }
+   ]
+  },
+  {
+   "niveau": 7,
+   "nouveau": []
+  },
+  {
+   "niveau": 8,
+   "nouveau": []
+  },
+  {
+   "niveau": 9,
+   "nouveau": []
+  },
+  {
+   "niveau": 10,
+   "nouveau": [
+    {
+     "nom": "Aura De Courage",
+     "description": "À partir du niveau 10, vous, ainsi que toute créature amicale qui se trouve à 3 mètres de vous, ne pouvez être terrorisé tant que vous êtes conscient. Au niveau 18, le rayon de cette aura atteint 9 mètres."
+    }
+   ]
+  },
+  {
+   "niveau": 11,
+   "nouveau": [
+    {
+     "nom": "Châtiment Divin Amélioré",
+     "description": "Au niveau 11, vous débordez d'une telle puissance vertueuse que tous les coups que vous portez avec vos armes de corps à corps sont imprégnés d'énergie divine. Quand vous touchez une créature avec une arme de corps à corps, elle subit 1d8 dégâts radiants supplémentaires. Si vous utilisez aussi votre aptitude châtiment divin lors de l'attaque, vous additionnez ces dégâts aux dégâts supplémentaires de votre châtiment divin."
+    }
+   ]
+  },
+  {
+   "niveau": 12,
+   "nouveau": []
+  },
+  {
+   "niveau": 13,
+   "nouveau": []
+  },
+  {
+   "niveau": 14,
+   "nouveau": [
+    {
+     "nom": "Contact Purifiant",
+     "description": "À partir du niveau 14, vous pouvez utiliser votre action pour mettre fin à un sort qui vous affecte ou qui affecte une créature consentante que vous touchez. Vous pouvez utiliser cette aptitude un nombre de fois égal à votre modificateur de Charisme (avecun minimum d'une fois). Vous récupérez les utilisations dépensées dès que vous terminez un long repos"
+    }
+   ]
+  },
+  {
+   "niveau": 15,
+   "nouveau": []
+  },
+  {
+   "niveau": 16,
+   "nouveau": []
+  },
+  {
+   "niveau": 17,
+   "nouveau": []
+  },
+  {
+   "niveau": 18,
+   "nouveau": []
+  },
+  {
+   "niveau": 19,
+   "nouveau": []
+  },
+  {
+   "niveau": 20,
+   "nouveau": []
+  }
+ ],
+ "rodeur": [
+  {
+   "niveau": 1,
+   "nouveau": [
+    {
+     "nom": "Base",
+     "description": "Dés de vie: 1d10 par niveau de rôdeur\nPoints de vie au niveau 1 : 10 + Mod. de CON\nArmures: armures légères, armures intermédiaires, bouclier / Armes: armes courantes, armes de guerre\nOutils: aucun\nJets de sauvegarde : Force, Dextérité\nCompétences : choisissez trois compétences parmi Athlétisme, Discrétion, Dressage, Investigation, Nature, Perception, Perspicacité et Survie.\nÉQUIPEMENT : (a) une armure d'écailles ou (b) une armure de cuir; (a) deux épées courtes ou (b) deuxarmes courantes de corps à corps; (a) un paquetage d'explorationsouterraine ou (p) un paque­tage d'explorateur; un arc long et un carquois contenant 20 flèches"
+    },
+    {
+     "nom": "Ennemi Jure",
+     "description": "Dès le niveau 1, vous avez une expérience significative quand il s'agit d'étudier, de traquer, de chasser et même de parler à un certain type d'ennemi. Choisissez un type d'ennemi juré ; aberrations, bêtes, célestes, créatures artificielles, créatures monstrueuses, dragons, élémentaires, fées, fiélons, géants, morts-vivants, plantes ou vases. Alternativement, vous pouvez choisir deux races d'humanoïdes (comme les gnolls et les ores) comme ennemis jurés. Vous êtes avantagé sur les tests de Sagesse (Survie) pour traquer vos ennemis jurés, ainsi que sur les tests d'intelligence permettant de se remémorer des informations les concernant. Quand vous gagnez cette aptitude, vous apprenez aussi une langue de votre choix qui est parlée par l'un de vos ennemis jurés, dans la mesure où ils savent parler. Vous choisissez un nouvel ennemi juré ainsi qu'une langue qui lui est associée au niveau 6 puis au niveau 14. Ces choix\ndevraient être faits en fonction du type de monstres que vous avez rencontrés pendant vos aventures."
+    },
+    {
+     "nom": "Explorateur-Né",
+     "description": "Vous connaissez bien un certain type d'environnement naturel et vous avez des facilités à voyager et survivre dans ce type de  région. Choisissez un terrain de prédilection parmi : arctique, désert, forêt, littoral, marais, montagne, Outreterre ou plaine. Quand vous faites un test d'intelligence ou de Sagesse lié à votre terrain de prédilection, votre bonus de maîtrise est doublé si vous utilisez une compétence que vous maîtrisez. Lorsque vous voyagez une heure ou plus sur votre terrain de prédilection, vous gagnez les avantages suivants: Les terrains difficiles ne ralentissent pas le déplacement de votre groupe; Votre groupe ne peut pas se perdre, sauf s'il est soumis à un effet magique; Même si vous avez commencé une autre activité pendant votre voyage (comme chercher de la nourriture, naviguer ou pister), vous restez vigilant; Si vous voyagez seul, vous pouvez vous déplacer discrètement tout en conservant une allure normale; Quand vous cherchez de la nourriture, vous trouvez deux fois plus de nourriture que normalement; Si vous pistez d'autres créatures, vous pouvez déterminer leur nombre exact, leur taille et le moment où elles ont traversé la zone que vous examinez.\nAu niveau 6 et au niveau 10 vous pouvez choisir un terrain de prédilection supplémentaire."
+    },
+    {
+     "nom": "FIN EXPLORATEUR (Aptitude optionnelle TASHA)",
+     "description": "Aptitude de rôdeur de niveau 1, qui remplace l'aptitude Explorateur-né. Comme indiqué ci-après, vous recevez le bénéfice Futé et un bénéfice supplémentaire au niveau 6, puis encore un autre au niveau 10. FUTÉ (NIVEAU 1): Choisissez l'une de vos maîtrises de compétence. Votre bonus de maîtrise est doublé pour tous vos tests de caractéristique associés à cette compétence. En outre, vous parlez, lisez et écrivez deux langues supplémentaires de votre choix. ARPENTEUR (NIVEAU 6): Votre vitesse au sol augmente de 1,50 met vous gagnez une vitesse d'escalade et une vitesse de nage égales à votre vitesse au sol. INFATIGABLE (NIVEAU 10): Au prix d'une action, vous pouvez vous octroyer autant de points de vie temporaires que ld8 + votre modificateur de Sagesse (minimum de 1 point de vie temporaire). Vous pouvez jouer cette action autant de fois que votre bonus de maîtrise et récupérez ce quota en terminant un repos long. Par ailleurs, lorsque vous terminez un repos court, votre éventuel niveau d'épuisement diminue de 1."
+    },
+    {
+     "nom": "ENNEMI DÉSIGNÉ (Aptitude optionnelle TASHA)",
+     "description": "Aptitude de rôdeur de niveau 1, qui remplace l'aptitude Ennemi juré et fonctionne avec l'aptitude Tueur implacable. Lorsque vous touchez une créature avec un jet d'attaque, vous pouvez faire appel à votre lien mystique avec la\nnature pour désigner la cible comme votre ennemi de prédilection pendant 1 minute (cet effet prend fin prématurément si vous perdez votre concentration comme pour un sort). À chacun de vos tours, la première fois que vous\ntouchez l'ennemi de prédilection et lui infligez des dégâts, y compris à l'instant où vous le désignez comme tel, vous pouvez augmenter ces dégâts de 1d4. Vous pouvez recourir à cette aptitude pour désigner un ennemi autant de fois que votre bonus de maîtrise et vous récupérez ce quota en terminant un repos long. Les dégâts supplémentaires de l'aptitude augmentent à l'acquisition de certains niveaux dans cette classe : 1d6 au niveau 6 et 1d8 au niveau 14."
+    }
+   ]
+  },
+  {
+   "niveau": 2,
+   "nouveau": [
+    {
+     "nom": "STYLE DE COMBAT\nET\nOPTIONS DE STYLE DE COMBAT (Aptitude optionnelle TASHA)",
+     "description": "ARCHERIE: Vous gagnez un bonus de +2 aux jets d'attaque quand vous attaquez avec des armes à distance. COMBAT À DEUX ARMES: Quand vous combattez avec deux armes, vous ajoutez votre modificateur de caractéristique aux dégâts de la deuxième attaque. DÉFENSE: Quand vous portez une armure, vous gagnez un bonus de +1 à votre CA. DUEL: Quand vous maniez une arme de corps à corps d'une main et aucune autre arme, vous gagnez un bonus de +2 aux jets de dégâts infligés avec cette arme. ARMES DE LANCER (T) : Vous dégainez une arme dotée de la propriétélancer dans le cadre de l'attaque effectuée avec l'arme. Lorsque vous touchez avec une attaque à distance en utilisant une arme de lancer, vous recevez un bonus de +2 au jet de dégâts. COMBAT EN AVEUGLE (T): Vous disposez de la vision aveugle sur 3 m. Dans ce rayon, vous « voyez » tout ce qui ne bénéficie pas d'un abri total, même si vous êtes aveuglé ou dans les ténèbres. Vous percevez aussi les créatures invisibles dans ce rayon, sauf celles qui parviennent à se cacher de vous. COMBATTANT DRUIDIQUE (T): Vous apprenez deux sorts mineurs de votre choix issus de la liste du druide. La Sagesse est la caractéristique d'incantation associée. Chaque fois vous gagnez un niveau dans cette classe, vous pouvez remplacer l'un de ces sorts mineurs par un autre sort mineur de la liste de sorts de druide."
+    },
+    {
+     "nom": "Incantation",
+     "description": "Quand vous arrivez au niveau 2, vous apprenez à utiliser l'essence magique qui se trouve dans la nature pour lancer des sorts. EMPLACEMENTS DE SORTS: Pour lancer un sort, vous dépensez un emplacement de sort d'un niveau équivalent ou supérieur. Vous regagnez tous les emplacements de sort que vous avez dépensés après un long repos. Par exemple, si vous connaissez le sort de niveau 1 amitié avec les animaux et que vous avez un emplacement de sort de niveau 1 et un autre de niveau 2, vous pouvez le lancer en utilisant l'un ou l'autre. SORTS CONNUS DE NIVEAU 1 ET SUPÉRIEUR: Vous connaissez 2 sorts de niveau 1. Vous ne pouvez apprendre que des sorts que vous êtes en mesure de lancer grâce à vos emplacements de sorts. Par exemple, rôdeur de niveau 5, vous apprenez un nouveau sort de niveau 1 ou 2. De plus, quand vous gagnez un niveau dans cette classe, vous pouvez choisir un sort de rôdeur que vous connaissez et le remplacer par un autre sort de la liste de sorts de rôdeur. Il doit aussi s'agir d'un sort que vous êtes enmesure de lancer. CARACTÉRISTIQUE D'INCANTATION: La caractéristique d'incantation que vous utilisez est la Sagesse. De plus, vous utilisez votre modificateur de Sagesse afin de définir le DD du jet de sauvegarde de sort et pour faire une attaque avec un sort.\nDD d'un jet de sauvegarde =  8 + BM + Mod. de SAG/ Modificateur d'attaque de sort = BM + Mod. de SAG"
+    }
+   ]
+  },
+  {
+   "niveau": 3,
+   "nouveau": [
+    {
+     "nom": "Archétype De Rôdeur",
+     "description": "Au niveau 3, vous choisissez un archétype auquel vous vous efforcer d'adhérer. Votre choix vous permet d'accéder à certaines aptitudes particulières aux niveaux 3, 7, 11 et 15."
+    },
+    {
+     "nom": "VIGILANCE PRIMITIVE\nET\nVIGILANCE PRIMALE (Aptitude optionnelle TASHA)",
+     "description": "À partir du niveau 3, vous pouvez utiliser une action et dépenser un emplacement de sort de rôdeur pour exacerber votre vigilance et ouvrir vos sens à la région qui vous entoure. Pendant un nombre de minutes équivalent au niveau de\nl'emplacement de sort que vous avez dépensé, vous pouvez déterminer si les créatures des types suivants se trouvent dans un rayon de 1,5 kilomètre autour de vous (si vous êtes sur votre terrain de prédilection, cerayon est de 9 kilomètres) : aberrations, célestes, dragons, élémentaires, fées, fiélons et morts-vivants. Cette aptitude ne vous permet pas de savoir où se trouvent ces créatures ni combien elles sont VIGILANCE PRIMALE: Aptitude de rôdeur de niveau 3, qui remplace l'aptitude Vigilance primitive Vous concentrez vos sens sur les liens de la nature : vous apprenez des sorts supplémentaires lorsque vous atteignez certains niveaux de cette classe, si vous ne les connaissez pas déjà, selon la progression de la table « Sorts de Vigilance primale ». Ces sorts ne sont pas décomptés de vos sorts connus de rôdeur. SORTS DE VIGILANCE PRIMALE: Nv3 communication avec les animaux; Nv5 sens animal; Nv9 communication avec les plantes; Nv13 localisation de créature; Nv17 communion avec la nature. Vous pouvez lancer chacun de ces sorts une fois sans dépenser d'emplacement de sort. Une fois un sort lancé par ce biais, vous devez terminer un repos long pour pouvoir le refaire."
+    }
+   ]
+  },
+  {
+   "niveau": 4,
+   "nouveau": [
+    {
+     "nom": "AMÉLIORATION DE CARACTÉRISTIQUES\nET\nPOLYVALENCE MARTIALE (Aptitude optionnelle TASHA)",
+     "description": "AMÉLIORATION DE CARACTÉRISTIQUES: Quand vous atteignez les niveaux 4, 8, 12, 16 et 19, vous gagnez un bonus de +2 ou deux bonus de+1 aux valeurs de caractéristiques de votre choix. Cette aptitude ne vous permet pas de dépasser 20 dans une valeur de caractéristique.\nPOLYVALENCE MARTIALE: Chaque fois que vous atteignez dans cette classe un niveau qui vous octroie l'aptitude Amélioration de caractéristique, vous pouvez remplacer un style\nde combat que vous connaissez par un autre style de combat accessible aux rôdeurs. Ce remplacement reflète l'évolution de votre pratique martiale."
+    }
+   ]
+  },
+  {
+   "niveau": 5,
+   "nouveau": [
+    {
+     "nom": "Attaque Supplémentaire",
+     "description": "À partir du niveau 5, vous pouvez attaquer deux fois au lieu d'une quand vous choisissez l'action attaquer lors de votre tour."
+    }
+   ]
+  },
+  {
+   "niveau": 6,
+   "nouveau": []
+  },
+  {
+   "niveau": 7,
+   "nouveau": []
+  },
+  {
+   "niveau": 8,
+   "nouveau": [
+    {
+     "nom": "Traversée Des Terrains",
+     "description": "À partir du niveau 8, traverser des terrains difficiles ne vous coûte plus de mouvement supplémentaire. Vous pouvez aussi traverser la végétation non magique sans qu'elle vous ralentisse ou vous inflige des dégâts si elle a des épines ou présente un quelconque risque de ce type. En plus de cela, vous êtes avantagé sur lesjets de sauvegarde contre les plantes manipulées ou créées par magie afin de gêner les déplacements, comme par exemple celles créées par le sort enchevêtrement."
+    }
+   ]
+  },
+  {
+   "niveau": 9,
+   "nouveau": []
+  },
+  {
+   "niveau": 10,
+   "nouveau": [
+    {
+     "nom": "CAMOUFLAGE NATUREL\nET\nVOILE DE LA NATURE (Aptitude optionnelle TASHA)",
+     "description": "À partir du niveau 10, vous pouvez passer une minute à créer de quoi vous camoufler. Vous devez pour cela avoir accès à de la boue, de la terre, des plantes, de la suie et d'autres matériaux naturels avec lesquels créer votre camouflage. Une fois grimé, vous pouvez tenter de vous cacher en vous plaquant contre une surface solide, comme un arbre ou un mur, qui est au moins aussi grande et large que vous.Vous gagnez un bonus de +10 aux tests de Dextérité (Discrétion) tant que vous restez immobile et ne faites pas d'action. Dès que vous bougez ou choisissez de faire une action ou une réaction, vous devez vous camoufler de nouveau pour regagner ce bonus.\nVOILE DE LA NATURE: Aptitude de rôdeur de niveau 10, qui remplace l'aptitude Camouflage naturel.Vous puisez dans les pouvoirs de la nature pour vous dissimuler brièvement. Par une action bonus, vous pouvez magiquement devenir invisible, ainsi que tout l'équipement que vous portez, jusqu'au début de votre tour suivant. Vous pouvez recourir à cette aptitude autant de fois que votre bonus de maîtrise et vous récupérez ce quota en terminant un repos long."
+    }
+   ]
+  },
+  {
+   "niveau": 11,
+   "nouveau": []
+  },
+  {
+   "niveau": 12,
+   "nouveau": []
+  },
+  {
+   "niveau": 13,
+   "nouveau": []
+  },
+  {
+   "niveau": 14,
+   "nouveau": [
+    {
+     "nom": "Disparition",
+     "description": "À partir du niveau 14, vous pouvez utiliser l'action se cacher comme action bonus lors de votre tour. Vous arrivez aussi à échapper aux tentatives de pistage par tout moyen non magique, sauf si vous laissez sciemment des traces de votre passage."
+    }
+   ]
+  },
+  {
+   "niveau": 15,
+   "nouveau": []
+  },
+  {
+   "niveau": 16,
+   "nouveau": []
+  },
+  {
+   "niveau": 17,
+   "nouveau": []
+  },
+  {
+   "niveau": 18,
+   "nouveau": [
+    {
+     "nom": "Sens Sauvages",
+     "description": "Au niveau 18 vous gagnez des sens surnaturels qui vous aident à combattre les créatures que vous ne pouvez pas voir. Quand vous attaquez une créature que vous ne voyez pas, le fait de ne pas la voir ne vous désavantage pas sur vos jets d'attaque contre elle. Vous arrivez aussi à percevoir l'endroit où se trouve toute créature invisible dans un rayon de 9 mètres, dans la mesure où elle n'est pas cachée et que vous n'êtes ni aveuglé ni assourdi."
+    }
+   ]
+  },
+  {
+   "niveau": 19,
+   "nouveau": []
+  },
+  {
+   "niveau": 20,
+   "nouveau": [
+    {
+     "nom": "Tueur D'Ennemis",
+     "description": "Au niveau 20, vous avez développé un talent exceptionnel pour chasser vos ennemis. Une fois par tour, vous pouvez utiliser cette aptitude pour ajouter votre modificateur de Sagesse au jet d'attaque ou de dégâts d'une attaque portée contre l'un de vos ennemis jurés. Vous pouvez choisir d'utiliser cette aptitude avant ou après avoir jeté les dés, mais vous devez vous être décidé avant que les effets de ce jet aient été appliqués."
+    }
+   ]
+  }
+ ],
+ "roublard": [
+  {
+   "niveau": 1,
+   "nouveau": [
+    {
+     "nom": "Base",
+     "description": "Dés de vie: 1d8 par niveau de roublard\nPoints de vie au niveau 1 : 8 + Mod. de CON\nArmures:armures légères / Armes :armes courantes, arbalète de poing, épée longue, rapière, épées courte\nOutils :outils de voleur\nJets de sauvegarde : Dextérité, Intelligence\nCompétences: choisissez quatre compétences parmi les suivantes : Acrobaties, Athlétisme, Discrétion, Escamotage, Intimidation, Investigation, Perception, Perspicacité, Persuasion, Représentation et Supercherie.\nÉQUIPEMENT : (a) une rapière ou (b) une épée courte; (a) un arc court et un carquois avec 20 flèches ou (b) une épée\ncourte; (a) un paquetage de cambrioleur, (b) un paquetage d'exploration souterraine, ou (c) un paquetage d'explorateur; (a) une armure de cuir, deux dagues et des outils de voleur"
+    },
+    {
+     "nom": "Expertise",
+     "description": "Au niveau 1, choisissez deux compétences que vous maîtrisez ou une compétence que vous maîtrisez et votre maîtrise des outils de voleurs. Votre bonus de maîtrise pour les deux capacités choisies est doublé pour tous les tests de compétences. Au niveau 6, vous pouvez choisir deux autres maîtrises (parmi vos compétences ou les outils de voleur) et leur appliquer cet avantage."
+    },
+    {
+     "nom": "Attaque Sournoise",
+     "description": "Dès le niveau 1 vous savez comment frapper subtilement et exploiter les moments d'inattention d'un adversaire. Une fois par tour, vous pouvez infliger ld6 dégâts supplémentaires à une créature que vous avez touchée avec une attaque si vous êtes avantagé sur le jet d'attaque. Votre attaque doit être portée avec une arme de finesse ou une arme à distance. Vous n'avez pas besoin d'être avantagé sur le jet d'attaque si un autre ennemi de votre cible se trouve dans un rayon de 1,50 mètre autour d'elle, à condition que cet ennemi ne soit pas neutralisé et que vous ne soyez pas désavantagé sur votre jet d'attaque.\nLa quantité de dégâts supplémentaires que vous infligez évolue au fur et à mesure que vous progressez dans les niveaux, comme indiqué dans la colonne attaque sournoise du tableau d'évolution du roublard."
+    },
+    {
+     "nom": "Argot Des Voleurs",
+     "description": "Pendant votre entraînement de roublard, vous avez appris l'argot des voleurs, un mélange secret de dialecte, de jargon et de codes qui vous permet de cacher des messages dans des conversations en apparence innocentes. Seule une autre créature qui connaît l'argot des voleurs peut comprendre de tels messages. Il faut quatre fois plus de temps pour transmettre un message de cette manière que pour l'exprimer clairement. De plus, vous comprenez un ensemble de signes et de symboles qui permettent de transmettre des messages courts et simples, qui indiquent par exemple si une zone est dangereuse, si vous entrez sur le territoire d'une guilde des voleurs, si un trésor se trouve à proximité, si des personnes qui habitent dans le coin sont des proies faciles ou s'ils accepteront de cacher des voleurs en fuite..."
+    }
+   ]
+  },
+  {
+   "niveau": 2,
+   "nouveau": [
+    {
+     "nom": "Ruse",
+     "description": "À partir du niveau 2, votre vivacité d'esprit et votre agilité vous permettent de vous déplacer et d'agir rapidement. Vous pouvez faire une action bonus à chacun de vos tours de combat. Par contre, cette action sert uniquement à accomplir les actions se précipiter, se désengager ou se cacher."
+    }
+   ]
+  },
+  {
+   "niveau": 3,
+   "nouveau": [
+    {
+     "nom": "Archétype De Roublard",
+     "description": "Au niveau 3, vous choisissez un archétype auquel vous vous efforcez d'adhérer. Votre choix vous permet d'accéder à certaines aptitudes particulières aux niveaux 3, 9, 13 et 17."
+    },
+    {
+     "nom": "VISÉE APPLIQUÉE (Aptitude optionnelle TASHA)",
+     "description": "Par une action bonus, vous vous donnez l'avantage à votre prochain jet d'attaque du tour. Vous ne pouvez recourir à cette action bonus que si vous ne vous êtes pas déplacé à ce tour et votre vitesse est réduite à 0 aussitôt après l'action bonus, jusqu'à la fin du tour."
+    }
+   ]
+  },
+  {
+   "niveau": 4,
+   "nouveau": [
+    {
+     "nom": "Amélioration De Caractéristiques",
+     "description": "Quand vous atteignez les niveaux 4, 8, 10, 12, 16 et 19, vous gagnez un bonus de +2 ou deux bonus de +1 aux valeurs de caractéristiques de votre choix. Cette aptitude ne vous permet pas de dépasser 20 dans une valeur de caractéristique."
+    }
+   ]
+  },
+  {
+   "niveau": 5,
+   "nouveau": [
+    {
+     "nom": "Esquive Instinctive",
+     "description": "À partir du niveau 5, quand un attaquant que vous pouvez voir réussit une attaque contre vous, vous pouvez utiliser votre réaction pour réduire les dégâts causés par cette attaque de moitié"
+    }
+   ]
+  },
+  {
+   "niveau": 6,
+   "nouveau": []
+  },
+  {
+   "niveau": 7,
+   "nouveau": [
+    {
+     "nom": "Dérobade",
+     "description": "À partir du niveau 7, votre agilité vous permet d'éviter instinctivement certaines zones d'effets, comme le souffle enflammé d'un dragon rouge ou un sort de tempête de grêle. Si vous subissez un effet qui vous permet de faire un jet de sauvegarde de Dextérité pour ne subir que la moitié des dégâts en cas de succès, vous subissez à la place la moitié des dégâts sur un échec et aucun sur un succès."
+    }
+   ]
+  },
+  {
+   "niveau": 8,
+   "nouveau": []
+  },
+  {
+   "niveau": 9,
+   "nouveau": []
+  },
+  {
+   "niveau": 10,
+   "nouveau": []
+  },
+  {
+   "niveau": 11,
+   "nouveau": [
+    {
+     "nom": "Talent",
+     "description": "Au niveau 11, vous avez affiné vos compétences de prédilection à un point proche de la perfection. À chaque fois que vous faites un test de caractéristiques qui vous permet d'ajouter votre bonus de maîtrise au jet, si vous obtenez 9 ou moins sur le d20, vous pouvez considérer que vous avez fait 10."
+    }
+   ]
+  },
+  {
+   "niveau": 12,
+   "nouveau": []
+  },
+  {
+   "niveau": 13,
+   "nouveau": []
+  },
+  {
+   "niveau": 14,
+   "nouveau": [
+    {
+     "nom": "Ouïe Fine",
+     "description": "À partir du niveau 14, tant que vous entendez ce qui passe autour de vous, VOUS êtes en mesure de déterminer la position de toute créature invisible ou cachée qui se trouve dans un rayon de 3 mètres."
+    }
+   ]
+  },
+  {
+   "niveau": 15,
+   "nouveau": [
+    {
+     "nom": "Esprit Impénétrable",
+     "description": "Au niveau 15, votre force mentale s'est notablement renforcée. Vous maîtrisez maintenant les jets de sauvegarde de Sagesse."
+    }
+   ]
+  },
+  {
+   "niveau": 16,
+   "nouveau": []
+  },
+  {
+   "niveau": 17,
+   "nouveau": []
+  },
+  {
+   "niveau": 18,
+   "nouveau": [
+    {
+     "nom": "lNSAISISSABLE",
+     "description": "Au niveau 18, vous êtes tellement agile que vos ennemis ont rarement le dessus quand ils vous affrontent. Tant que vous n'êtes pas neutralisé, aucun jet d'attaque qui vous cible ne peut être avantagé."
+    }
+   ]
+  },
+  {
+   "niveau": 19,
+   "nouveau": []
+  },
+  {
+   "niveau": 20,
+   "nouveau": [
+    {
+     "nom": "Coup De Chance",
+     "description": "Au niveau 20, vous avez acquis la mystérieuse faculté d'obtenir un franc-succès quand vous en avez le plus besoin. Si vous attaquez une cible qui se trouve à votre portée et que vous ratez votre jet d'attaque, vous pouvez transformer cet échec en une réussite. Alternativement, si vous échouez à un test de caractéristique, vous pouvez transformer le résultat du d20en 20.\nUne fois que vous avez utilisé cette aptitude, vous devez terminer un long repos avant de pouvoir l'utiliser de nouveau ."
+    }
+   ]
+  }
+ ],
+ "chasseur_de_sang": [
+  {
+   "niveau": 1,
+   "nouveau": [
+    {
+     "nom": "Base",
+     "description": "Dés de Vie : 1d10 par niveau de Chasseur de Sang\nPoints de Vie au Niveau 1 : 10 + votre modificateur de Constitution\nArmures : Armure légère, armure intermédiaire, boucliers\nArmes : Armes simples, armes martiales\nOutils : Matériel d'alchimiste\nJets de Sauvegarde : Dextérité, Intelligence\nCompétences : Choisissez trois parmi Acrobaties, Arcanes, Athlétisme, Histoire, Perspicacité, Investigation, Religion, et Survie\nÉquipement: Une arme martiale ou deux armes simples, Une arbalète légère et 20 carreaux, Une armure en cuir clouté ou une armure en écailles, Un sac d'explorateur et du matériel d'alchimiste"
+    },
+    {
+     "nom": "Les Capacités\nMalédiction de Sang",
+     "description": "Au Niveau 1, vous avez survécu à la Malédiction du Chasseur — un rituel dangereux et jalousement gardé qui altère votre sang , vous liant à jamais aux ténèbres et aiguisant vos sens contre elles. Vous avez l'avantage sur les tests de Sagesse (Survie) pour traquer les fées, les fiélons ou les morts-vivants, ainsi que sur les tests d'Intelligence pour vous rappeler des informations sur ces créatures. La Malédiction du Chasseur renforce également votre corps, vous permettant de contrôler et de modeler la magie de l'hémocraft, en utilisant votre propre sang et votre essence vitale pour alimenter vos capacités. Certaines de vos caractéristiques nécessitent que votre cible réussisse un jet de sauvegarde pour résister aux effets de la caractéristique. Le DD de sauvegarde de l'hémocraft est calculé comme suit :\nDD de sauvegarde de l'hémocraft = 8 + votre bonus de maîtrise + votre modificateur d'hémocraft (votre choix entre Intelligence ou Sagesse)\nVous gagnez la capacité de canaliser et de sacrifier une partie de votre essence vitale pour maudire et manipuler les créatures à travers la magie de l'hémocraft. Vous connaissez 1 malédiction de sang de votre choix. Vous apprenez 1 malédiction de sang supplémentaire aux niveaux 6, 10, 14 et 18. "
+    },
+    {
+     "nom": "Malédiction de Sang",
+     "description": "Malédiction de l'Esprit Embrouillé: Action bonus, maudissez une cible visible à 9m se concentrant sur un sort ou une capacité. Elle a un désavantage sur le prochain JDS de CON sur sa concentration avant la fin de votre prochain tour; Ampli: Elle a un désavantage sur tous les JDS de CON sur la concentration avant la fin de votre prochain tour./Malédiction du Dévoreur d'Âmes (prérequis: Nv 18, Ordre de l'âmes profane): Réaction, quand une créature (ni artificiel, ni mort-vivant) est à 0 PV à 9m, vous offrez son énergie vitale. En échange, jusqu'à la fin de votre prochain tour, vos attaques sont avantagés et avez une résistance à tous les dégâts; Ampli: Vous regagnez un emplacement de sort de warlock utilisé. Une fois amplifié, vous devez finir un long repos avant de l'utiliser à nouveau."
+    },
+    {
+     "nom": "Malédiction de Sang",
+     "description": "Malédiction de l'Esprit Embrouillé: Action bonus, maudissez une cible visible à 9m se concentrant sur un sort ou une capacité. Elle a un désavantage sur le prochain JDS de CON sur sa concentration avant la fin de votre prochain tour; Ampli: Elle a un désavantage sur tous les JDS de CON sur la concentration avant la fin de votre prochain tour./Malédiction du Dévoreur d'Âmes (prérequis: Nv 18, Ordre de l'âmes profane): Réaction, quand une créature (ni artificiel, ni mort-vivant) est à 0 PV à 9m, vous offrez son énergie vitale. En échange, jusqu'à la fin de votre prochain tour, vos attaques sont avantagés et avez une résistance à tous les dégâts; Ampli: Vous regagnez un emplacement de sort de warlock utilisé. Une fois amplifié, vous devez finir un long repos avant de l'utiliser à nouveau."
+    },
+    {
+     "nom": "Malédiction de Sang",
+     "description": "Malédiction de l'Esprit Embrouillé: Action bonus, maudissez une cible visible à 9m se concentrant sur un sort ou une capacité. Elle a un désavantage sur le prochain JDS de CON sur sa concentration avant la fin de votre prochain tour; Ampli: Elle a un désavantage sur tous les JDS de CON sur la concentration avant la fin de votre prochain tour./Malédiction du Dévoreur d'Âmes (prérequis: Nv 18, Ordre de l'âmes profane): Réaction, quand une créature (ni artificiel, ni mort-vivant) est à 0 PV à 9m, vous offrez son énergie vitale. En échange, jusqu'à la fin de votre prochain tour, vos attaques sont avantagés et avez une résistance à tous les dégâts; Ampli: Vous regagnez un emplacement de sort de warlock utilisé. Une fois amplifié, vous devez finir un long repos avant de l'utiliser à nouveau."
+    },
+    {
+     "nom": "Malédiction de Sang",
+     "description": "Malédiction de l'Esprit Embrouillé: Action bonus, maudissez une cible visible à 9m se concentrant sur un sort ou une capacité. Elle a un désavantage sur le prochain JDS de CON sur sa concentration avant la fin de votre prochain tour; Ampli: Elle a un désavantage sur tous les JDS de CON sur la concentration avant la fin de votre prochain tour./Malédiction du Dévoreur d'Âmes (prérequis: Nv 18, Ordre de l'âmes profane): Réaction, quand une créature (ni artificiel, ni mort-vivant) est à 0 PV à 9m, vous offrez son énergie vitale. En échange, jusqu'à la fin de votre prochain tour, vos attaques sont avantagés et avez une résistance à tous les dégâts; Ampli: Vous regagnez un emplacement de sort de warlock utilisé. Une fois amplifié, vous devez finir un long repos avant de l'utiliser à nouveau."
+    }
+   ]
+  },
+  {
+   "niveau": 2,
+   "nouveau": [
+    {
+     "nom": "Malédiction de Sang\nStyle de Combat",
+     "description": "Malédiction de l'Esprit Embrouillé: Action bonus, maudissez une cible visible à 9m se concentrant sur un sort ou une capacité. Elle a un désavantage sur le prochain JDS de CON sur sa concentration avant la fin de votre prochain tour; Ampli: Elle a un désavantage sur tous les JDS de CON sur la concentration avant la fin de votre prochain tour./Malédiction du Dévoreur d'Âmes (prérequis: Nv 18, Ordre de l'âmes profane): Réaction, quand une créature (ni artificiel, ni mort-vivant) est à 0 PV à 9m, vous offrez son énergie vitale. En échange, jusqu'à la fin de votre prochain tour, vos attaques sont avantagés et avez une résistance à tous les dégâts; Ampli: Vous regagnez un emplacement de sort de warlock utilisé. Une fois amplifié, vous devez finir un long repos avant de l'utiliser à nouveau. | Adoptez un style de combat. Vous ne pouvez pas prendre une option + d'1 fois, même si vous en choisissez 1 autre par la suite: Tir à l'Arc: Bonus de +2 aux jets d'attaque avec une arme à distance. / Duel: Avec une arme de mêlée à une main et aucune autre arme, bonus de +2 aux jets de dégâts. / Combat avec une Arme Lourde: Sur un 1 ou un 2 sur un dé de dégâts sur une attaque avec une arme de mêlée à 2 mains, relancez le dé et utilisez le nouveau résultat. L'arme doit être à 2 mains ou polyvalente pour bénéficier de cet avantage. / Combat à 2 Armes: Avec 2 armes, ajoutez votre mod. de caractéristique aux dégâts de la 2de attaque."
+    },
+    {
+     "nom": "Rite Pourpre",
+     "description": "Vous apprenez à invoquer un rite d'hémocraft qui infuse vos frappes d'armes avec de l'énergie élémentaire. En tant qu'action bonus, vous pouvez activer n'importe quel rite que vous connaissez sur une arme que vous tenez. L'effet du rite dure jusqu'à ce que vous terminiez un repos court ou long. Lorsque vous activez un rite, vous subissez des dégâts nécrotiques égaux à un jet de votre dé d'hémocraft. Ces dégâts ne peuvent être réduits. Tant que le rite est actif, les attaques que vous effectuez avec cette arme sont magiques et infligent des dégâts supplémentaires égaux à votre dé d'hémocraft, du type du rite choisi. Une arme ne peut contenir qu'un seul rite actif à la fois. Vous choisissez un rite lorsque vous gagnez cette capacité pour la 1re fois. Vous apprenez un rite supplémentaire au nv 7, puis à nouveau au nv 14: Rite des Flammes : Les dégâts supplémentaires sont des dégâts de feu. / Rite des Glaces : Les dégâts supplémentaires sont des dégâts de froid. / Rite de la Tempête : Les dégâts supplémentaires sont des dégâts de foudre. / Rite des Morts : Les dégâts supplémentaires sont des dégâts nécrotiques. (Prérequis : Nv 14) / Rite de l'Oracle : Les dégâts supplémentaires sont des dégâts psychiques. (Prérequis : Nv 14) / Rite du Rugissement : Les dégâts supplémentaires sont des dégâts de tonnerre. (Prérequis : Nv 14)"
+    }
+   ]
+  },
+  {
+   "niveau": 3,
+   "nouveau": [
+    {
+     "nom": "Ordre des Chasseurs de Sang",
+     "description": "Au Niveau 3, vous vous engagez dans un ordre de chasseurs de sang dont la philosophie vous guidera tout au long de votre vie : l'Ordre des Chasseurs de Spectres, l'Ordre des Lycans, l'Ordre des Mutants ou l'Ordre de l'Âme Profane, chacun étant détaillé à la fin de la description de la classe. Votre choix vous accorde des caractéristiques supplémentaires au niveau 7, puis à nouveau aux niveaux 11, 15 et 18."
+    }
+   ]
+  },
+  {
+   "niveau": 4,
+   "nouveau": [
+    {
+     "nom": "Amélioration de Caractéristique",
+     "description": "Lorsque vous atteignez le niveau 4, puis à nouveau aux niveaux 8, 12, 16 et 19, vous pouvez augmenter une caractéristique de votre choix de 2, ou bien augmenter deux caractéristiques de votre choix de 1. Comme d'habitude, vous ne pouvez pas augmenter une caractéristique au-delà de 20 grâce à cette caractéristique.\nEn utilisant la règle des dons, vous pouvez renoncer à prendre cette caractéristique pour prendre à la place un don de votre choix."
+    }
+   ]
+  },
+  {
+   "niveau": 5,
+   "nouveau": [
+    {
+     "nom": "Attaque Supplémentaire",
+     "description": "À partir du Niveau 5 , vous pouvez attaquer deux fois, au lieu d'une, lorsque vous effectuez l'action Attaque lors de votre tour."
+    }
+   ]
+  },
+  {
+   "niveau": 6,
+   "nouveau": [
+    {
+     "nom": "Marque de Châtiment",
+     "description": "Au Niveau 6, lorsque vous infligez des dégâts à une créature avec une arme pour laquelle vous avez un rite pourpre actif, vous pouvez canaliser la magie de l'hémocraft pour marquer cette créature d'une marque arcanique (aucune action requise). Vous savez toujours dans quelle direction se trouve la créature marquée tant qu'elle est sur le même plan d'existence que vous. De plus, chaque fois que la créature marquée vous inflige des dégâts ou inflige des dégâts à une créature que vous pouvez voir à moins de 1,5 mètre de vous, la créature marquée subit des dégâts psychiques égaux à votre modificateur d'Hémocraft (minimum de 1). Votre marque dure jusqu'à ce que vous la dissipiez ou que vous utilisiez cette caractéristique pour appliquer une marque à une autre créature. Votre marque peut être dissipée avec \"dissipation de la magie\", et est traitée comme un sort avec un niveau égal à la moitié de votre niveau de chasseur de sang (maximum niveau 9).\nUne fois que vous avez utilisé cette caractéristique, vous ne pouvez pas l'utiliser à nouveau avant d'avoir terminé un repos court ou long."
+    }
+   ]
+  },
+  {
+   "niveau": 7,
+   "nouveau": []
+  },
+  {
+   "niveau": 8,
+   "nouveau": []
+  },
+  {
+   "niveau": 9,
+   "nouveau": [
+    {
+     "nom": "Psychométrie Sinistre",
+     "description": "Lorsque vous atteignez le Niveau 9, vous acquérez un talent surnaturel pour discerner les secrets entourant les artefacts mystérieux ou les lieux touchés par le mal. Chaque fois que vous effectuez un test d'Intelligence (Histoire) pour vous souvenir d'informations sur l'histoire sinistre ou tragique d'un objet que vous touchez ou du lieu où vous vous trouvez, vous avez l'avantage sur le test. À la discrétion du MJ, un jet suffisamment élevé peut amener votre personnage à vivre de brèves visions du passé liées à l'objet ou au lieu."
+    }
+   ]
+  },
+  {
+   "niveau": 10,
+   "nouveau": [
+    {
+     "nom": "Augmentation Sombre",
+     "description": "À partir du Niveau 10, la magie de l'hémocraft imprègne votre corps pour renforcer de manière permanente votre résilience. Votre vitesse augmente de 1,5 mètre, et vous bénéficiez d'un bonus aux jets de sauvegarde en Force, Dextérité et Constitution égal à votre modificateur d'Hémocraft (minimum de +1)."
+    }
+   ]
+  },
+  {
+   "niveau": 11,
+   "nouveau": []
+  },
+  {
+   "niveau": 12,
+   "nouveau": []
+  },
+  {
+   "niveau": 13,
+   "nouveau": [
+    {
+     "nom": "Marque de Liaison",
+     "description": "À partir du Niveau 13, les dégâts psychiques infligés par votre Marque de Châtiment augmentent pour atteindre deux fois votre modificateur d'Hémocraft (minimum de 2). De plus, une créature marquée ne peut pas effectuer l'action Foncer, et si elle tente de se téléporter ou de quitter son plan actuel par n'importe quel moyen, elle subit 4d6 dégâts psychiques et doit réussir un jet de sauvegarde de Sagesse. En cas d'échec, la tentative de téléportation ou de quitter le plan échoue."
+    }
+   ]
+  },
+  {
+   "niveau": 14,
+   "nouveau": [
+    {
+     "nom": "Âme Endurcie",
+     "description": "Lorsque vous atteignez le Niveau 14, vous bénéficiez de l'avantage sur les jets de sauvegarde contre les effets de charme et de peur."
+    }
+   ]
+  },
+  {
+   "niveau": 15,
+   "nouveau": []
+  },
+  {
+   "niveau": 16,
+   "nouveau": []
+  },
+  {
+   "niveau": 17,
+   "nouveau": []
+  },
+  {
+   "niveau": 18,
+   "nouveau": []
+  },
+  {
+   "niveau": 19,
+   "nouveau": []
+  },
+  {
+   "niveau": 20,
+   "nouveau": [
+    {
+     "nom": "Maîtrise Sanguine",
+     "description": "En atteignant le Niveau 20, votre maîtrise de la magie du sang atteint son apogée, réduisant votre sacrifice et renforçant votre expertise. Une fois par tour, chaque fois qu'une caractéristique de chasseur de sang nécessite que vous lanciez un dé d'hémocraft, vous pouvez relancer le dé et utiliser l'un ou l'autre des résultats. De plus, chaque fois que vous obtenez un coup critique avec une arme pour laquelle vous avez un rite pourpre actif, vous regagnez une utilisation de votre capacité Malédiction de Sang que vous aviez utilisée."
+    }
+   ]
+  }
+ ]
+}

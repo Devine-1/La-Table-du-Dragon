@@ -1,0 +1,1615 @@
+[
+ {
+  "categorie": "Armes courantes de corps à corps",
+  "colonnes": [
+   "Arme",
+   "Dégât",
+   "Poids",
+   "Prix",
+   "Propriétés"
+  ],
+  "objets": [
+   {
+    "Arme": "Bâton",
+    "Dégât": "1d6 contondant",
+    "Poids": "2 kg",
+    "Prix": "2 pa",
+    "Propriétés": "Polyvalente (1d8)"
+   },
+   {
+    "Arme": "Dague",
+    "Dégât": "1d4 perforant",
+    "Poids": "500 g",
+    "Prix": "2 po",
+    "Propriétés": "Finesse, légère, lancer (6m/18m)"
+   },
+   {
+    "Arme": "Gourdin",
+    "Dégât": "1d4 contondant",
+    "Poids": "1 kg",
+    "Prix": "1 pa",
+    "Propriétés": "Légère"
+   },
+   {
+    "Arme": "Hachette",
+    "Dégât": "1d6 tranchant",
+    "Poids": "1 kg",
+    "Prix": "5 po",
+    "Propriétés": "Légère, lancer (6m/18m)"
+   },
+   {
+    "Arme": "Javeline",
+    "Dégât": "1d6 perforant",
+    "Poids": "1 kg",
+    "Prix": "5 pa",
+    "Propriétés": "Lancer (9m/36m)"
+   },
+   {
+    "Arme": "Lance",
+    "Dégât": "1d6 perforant",
+    "Poids": "1,5 kg",
+    "Prix": "1 po",
+    "Propriétés": "Lancer (6m/18m), polyvalente (1d8)"
+   },
+   {
+    "Arme": "Marteau léger",
+    "Dégât": "1d4 contondant",
+    "Poids": "1 kg",
+    "Prix": "2 po",
+    "Propriétés": "Légère, lancer (6m/18m)"
+   },
+   {
+    "Arme": "Masse d'armes",
+    "Dégât": "1d6 contondant",
+    "Poids": "2 kg",
+    "Prix": "5 po",
+    "Propriétés": ""
+   },
+   {
+    "Arme": "Massue",
+    "Dégât": "1d8 contondant",
+    "Poids": "5 kg",
+    "Prix": "2 pa",
+    "Propriétés": "À deux mains"
+   },
+   {
+    "Arme": "Serpe",
+    "Dégât": "1d4 tranchant",
+    "Poids": "1 kg",
+    "Prix": "1 po",
+    "Propriétés": "Légère"
+   }
+  ]
+ },
+ {
+  "categorie": "Armes courantes à distance",
+  "colonnes": [
+   "Arme",
+   "Dégât",
+   "Poids",
+   "Prix",
+   "Propriétés"
+  ],
+  "objets": [
+   {
+    "Arme": "Arbalète légère",
+    "Dégât": "1d8 perforant",
+    "Poids": "2,5 kg",
+    "Prix": "25 po",
+    "Propriétés": "Munitions (24m/96m), chargement, à deux mains"
+   },
+   {
+    "Arme": "Arc court",
+    "Dégât": "1d6 perforant",
+    "Poids": "1 kg",
+    "Prix": "25 po",
+    "Propriétés": "Munitions (24m/96m), à deux mains"
+   },
+   {
+    "Arme": "Fléchette",
+    "Dégât": "1d4 perforant",
+    "Poids": "100 g",
+    "Prix": "5 pc",
+    "Propriétés": "Finesse, lancer (6m/18m)"
+   },
+   {
+    "Arme": "Fronde",
+    "Dégât": "1d4 contondant",
+    "Poids": "",
+    "Prix": "1 pa",
+    "Propriétés": "Munitions (9m/36m)"
+   }
+  ]
+ },
+ {
+  "categorie": "Armes de guerre de corps à corps",
+  "colonnes": [
+   "Arme",
+   "Dégât",
+   "Poids",
+   "Prix",
+   "Propriétés"
+  ],
+  "objets": [
+   {
+    "Arme": "Cimeterre",
+    "Dégât": "1d6 tranchant",
+    "Poids": "1,5 kg",
+    "Prix": "25 po",
+    "Propriétés": "Finesse, légère"
+   },
+   {
+    "Arme": "Coutille",
+    "Dégât": "1d10 tranchant",
+    "Poids": "3 kg",
+    "Prix": "20 po",
+    "Propriétés": "Lourde, allonge, à deux mains"
+   },
+   {
+    "Arme": "Épée à deux mains",
+    "Dégât": "2d6 tranchant",
+    "Poids": "3 kg",
+    "Prix": "50 po",
+    "Propriétés": "Lourde, à deux mains"
+   },
+   {
+    "Arme": "Épée courte",
+    "Dégât": "1d6 perforant",
+    "Poids": "1 kg",
+    "Prix": "10 po",
+    "Propriétés": "Finesse, légère"
+   },
+   {
+    "Arme": "Épée longue",
+    "Dégât": "1d8 tranchant",
+    "Poids": "1,5 kg",
+    "Prix": "15 po",
+    "Propriétés": "Polyvalente (1d10)"
+   },
+   {
+    "Arme": "Fléau d'armes",
+    "Dégât": "1d8 contondant",
+    "Poids": "1 kg",
+    "Prix": "10 po",
+    "Propriétés": ""
+   },
+   {
+    "Arme": "Fouet",
+    "Dégât": "1d4 tranchant",
+    "Poids": "1,5 kg",
+    "Prix": "2 po",
+    "Propriétés": "Finesse, allonge"
+   },
+   {
+    "Arme": "Hache à deux mains",
+    "Dégât": "1d12 tranchant",
+    "Poids": "3,5 kg",
+    "Prix": "30 po",
+    "Propriétés": "Lourde, à deux mains"
+   },
+   {
+    "Arme": "Hache d'armes",
+    "Dégât": "1d8 tranchant",
+    "Poids": "2 kg",
+    "Prix": "10 po",
+    "Propriétés": "Polyvalente (1d10)"
+   },
+   {
+    "Arme": "Hallebarde",
+    "Dégât": "1d10 tranchant",
+    "Poids": "3 kg",
+    "Prix": "20 po",
+    "Propriétés": "Lourde, allonge, à deux mains"
+   },
+   {
+    "Arme": "Lance d'arçon",
+    "Dégât": "1d12 perforant",
+    "Poids": "3 kg",
+    "Prix": "10 po",
+    "Propriétés": "Allonge, spécial"
+   },
+   {
+    "Arme": "Maillet",
+    "Dégât": "2d6 contondant",
+    "Poids": "5 kg",
+    "Prix": "10 po",
+    "Propriétés": "Lourde, à deux mains"
+   },
+   {
+    "Arme": "Marteau de guerre",
+    "Dégât": "1d8 contondant",
+    "Poids": "1 kg",
+    "Prix": "15 po",
+    "Propriétés": "Polyvalente (1d10)"
+   },
+   {
+    "Arme": "Morgenstern",
+    "Dégât": "1d8 perforant",
+    "Poids": "2 kg",
+    "Prix": "15 po",
+    "Propriétés": ""
+   },
+   {
+    "Arme": "Pic de guerre",
+    "Dégât": "1d8 perforant",
+    "Poids": "1 kg",
+    "Prix": "5 po",
+    "Propriétés": ""
+   },
+   {
+    "Arme": "Pique",
+    "Dégât": "1d10 perforant",
+    "Poids": "9 kg",
+    "Prix": "5 po",
+    "Propriétés": "Lourde, allonge, à deux mains"
+   },
+   {
+    "Arme": "Rapière",
+    "Dégât": "1d8 perforant",
+    "Poids": "1 kg",
+    "Prix": "25 po",
+    "Propriétés": "Finesse"
+   },
+   {
+    "Arme": "Trident",
+    "Dégât": "1d6 perforant",
+    "Poids": "2 kg",
+    "Prix": "5 po",
+    "Propriétés": "Lancer (6m/18m), polyvalente (1d8)"
+   }
+  ]
+ },
+ {
+  "categorie": "Armes de guerre à distance",
+  "colonnes": [
+   "Arme",
+   "Dégât",
+   "Poids",
+   "Prix",
+   "Propriétés"
+  ],
+  "objets": [
+   {
+    "Arme": "Arbalète de poing",
+    "Dégât": "1d6 perforant",
+    "Poids": "1,5 kg",
+    "Prix": "75 po",
+    "Propriétés": "Munitions (9m/36m), légère, chargement"
+   },
+   {
+    "Arme": "Arbalète lourde",
+    "Dégât": "1d10 perforant",
+    "Poids": "9 kg",
+    "Prix": "50 po",
+    "Propriétés": "Munitions (30m/120m), lourde, chargement, à deux mains"
+   },
+   {
+    "Arme": "Arc long",
+    "Dégât": "1d8 perforant",
+    "Poids": "1 kg",
+    "Prix": "50 po",
+    "Propriétés": "Munitions (45m/180m), lourde, à deux mains"
+   },
+   {
+    "Arme": "Filet",
+    "Dégât": "",
+    "Poids": "1,5 kg",
+    "Prix": "1 po",
+    "Propriétés": "Spécial, lancer (1,5m/4,5m)"
+   },
+   {
+    "Arme": "Sarbacane",
+    "Dégât": "1 perforant",
+    "Poids": "500 g",
+    "Prix": "10 po",
+    "Propriétés": "Munitions (7,5m/30m), chargement"
+   }
+  ]
+ },
+ {
+  "categorie": "Instruments de musique",
+  "colonnes": [
+   "Instrument",
+   "Prix",
+   "Poids"
+  ],
+  "objets": [
+   {
+    "Instrument": "Chalemie",
+    "Prix": "2 po",
+    "Poids": "500 g"
+   },
+   {
+    "Instrument": "Cor",
+    "Prix": "3 po",
+    "Poids": "1 kg"
+   },
+   {
+    "Instrument": "Cornemuse",
+    "Prix": "30 po",
+    "Poids": "3 kg"
+   },
+   {
+    "Instrument": "Flûte",
+    "Prix": "2 po",
+    "Poids": "500 g"
+   },
+   {
+    "Instrument": "Flûte de pan",
+    "Prix": "12 po",
+    "Poids": "1 kg"
+   },
+   {
+    "Instrument": "Luth",
+    "Prix": "35 po",
+    "Poids": "1 kg"
+   },
+   {
+    "Instrument": "Lyre",
+    "Prix": "30 po",
+    "Poids": "1 kg"
+   },
+   {
+    "Instrument": "Tambour",
+    "Prix": "6 po",
+    "Poids": "1,5 kg"
+   },
+   {
+    "Instrument": "Tympanon",
+    "Prix": "25 po",
+    "Poids": "5 kg"
+   },
+   {
+    "Instrument": "Viole",
+    "Prix": "30 po",
+    "Poids": "500 g"
+   }
+  ]
+ },
+ {
+  "categorie": "Jeux",
+  "colonnes": [
+   "Jeu",
+   "Prix",
+   "Poids"
+  ],
+  "objets": [
+   {
+    "Jeu": "Dés",
+    "Prix": "1 pa",
+    "Poids": ""
+   },
+   {
+    "Jeu": "Jeu d'échecs draconiques",
+    "Prix": "1 po",
+    "Poids": "250 g"
+   },
+   {
+    "Jeu": "Jeu de cartes",
+    "Prix": "5 pa",
+    "Poids": ""
+   },
+   {
+    "Jeu": "Jeu des Dragons",
+    "Prix": "1 po",
+    "Poids": ""
+   }
+  ]
+ },
+ {
+  "categorie": "Kits & Outils",
+  "colonnes": [
+   "Outil / Kit",
+   "Prix",
+   "Poids"
+  ],
+  "objets": [
+   {
+    "Outil / Kit": "Kit d'empoisonneur",
+    "Prix": "50 po",
+    "Poids": "1 kg"
+   },
+   {
+    "Outil / Kit": "Kit d'herboriste",
+    "Prix": "5 po",
+    "Poids": "1,5 kg"
+   },
+   {
+    "Outil / Kit": "Kit de contrefaçon",
+    "Prix": "15 po",
+    "Poids": "2,5 kg"
+   },
+   {
+    "Outil / Kit": "Kit de déguisement",
+    "Prix": "25 po",
+    "Poids": "1,5 kg"
+   },
+   {
+    "Outil / Kit": "Kit d'escalade",
+    "Prix": "25 po",
+    "Poids": "6 kg"
+   },
+   {
+    "Outil / Kit": "Outils de navigateur",
+    "Prix": "25 po",
+    "Poids": "1 kg"
+   },
+   {
+    "Outil / Kit": "Outils de voleur",
+    "Prix": "25 po",
+    "Poids": "500 g"
+   }
+  ]
+ },
+ {
+  "categorie": "Outils d'artisan",
+  "colonnes": [
+   "Outil",
+   "Prix",
+   "Poids"
+  ],
+  "objets": [
+   {
+    "Outil": "Matériel d'alchimiste",
+    "Prix": "50 po",
+    "Poids": "4 kg"
+   },
+   {
+    "Outil": "Matériel de brasseur",
+    "Prix": "20 po",
+    "Poids": "4,5 kg"
+   },
+   {
+    "Outil": "Matériel de calligraphe",
+    "Prix": "10 po",
+    "Poids": "2,5 kg"
+   },
+   {
+    "Outil": "Matériel de peintre",
+    "Prix": "10 po",
+    "Poids": "2,5 kg"
+   },
+   {
+    "Outil": "Outils de bijoutier",
+    "Prix": "25 po",
+    "Poids": "1 kg"
+   },
+   {
+    "Outil": "Outils de bricoleur",
+    "Prix": "50 po",
+    "Poids": "5 kg"
+   },
+   {
+    "Outil": "Outils de cartographe",
+    "Prix": "15 po",
+    "Poids": "3 kg"
+   },
+   {
+    "Outil": "Outils de charpentier",
+    "Prix": "8 po",
+    "Poids": "3 kg"
+   },
+   {
+    "Outil": "Outils de cordonnier",
+    "Prix": "5 po",
+    "Poids": "2,5 kg"
+   },
+   {
+    "Outil": "Outils de forgeron",
+    "Prix": "20 po",
+    "Poids": "4 kg"
+   },
+   {
+    "Outil": "Outils de maçon",
+    "Prix": "10 po",
+    "Poids": "4 kg"
+   },
+   {
+    "Outil": "Outils de menuisier",
+    "Prix": "1 po",
+    "Poids": "2,5 kg"
+   },
+   {
+    "Outil": "Outils de potier",
+    "Prix": "10 po",
+    "Poids": "1 kg"
+   },
+   {
+    "Outil": "Outils de souffleur de verre",
+    "Prix": "30 po",
+    "Poids": "2,5 kg"
+   },
+   {
+    "Outil": "Outils de tanneur",
+    "Prix": "5 po",
+    "Poids": "2,5 kg"
+   },
+   {
+    "Outil": "Outils de tisserand",
+    "Prix": "1 po",
+    "Poids": "2,5 kg"
+   },
+   {
+    "Outil": "Ustensiles de cuisinier",
+    "Prix": "1 po",
+    "Poids": "4 kg"
+   }
+  ]
+ },
+ {
+  "categorie": "Armures légères",
+  "colonnes": [
+   "Armure",
+   "CA",
+   "Force",
+   "Discrétion",
+   "Poids",
+   "Prix"
+  ],
+  "objets": [
+   {
+    "Armure": "Matelassée",
+    "CA": "11 + Mod.Dex",
+    "Force": "",
+    "Discrétion": "Désavantage",
+    "Poids": "4 kg",
+    "Prix": "5 po"
+   },
+   {
+    "Armure": "Cuir",
+    "CA": "11 + Mod.Dex",
+    "Force": "",
+    "Discrétion": "",
+    "Poids": "5 kg",
+    "Prix": "10 po"
+   },
+   {
+    "Armure": "Cuir clouté",
+    "CA": "12 + Mod.Dex",
+    "Force": "",
+    "Discrétion": "",
+    "Poids": "6,5 kg",
+    "Prix": "45 po"
+   }
+  ]
+ },
+ {
+  "categorie": "Armures intermédiaires",
+  "colonnes": [
+   "Armure",
+   "CA",
+   "Force",
+   "Discrétion",
+   "Poids",
+   "Prix"
+  ],
+  "objets": [
+   {
+    "Armure": "Peaux",
+    "CA": "12 + Mod.Dex (max +2)",
+    "Force": "",
+    "Discrétion": "",
+    "Poids": "6 kg",
+    "Prix": "10 po"
+   },
+   {
+    "Armure": "Chemise de mailles",
+    "CA": "13 + Mod.Dex (max +2)",
+    "Force": "",
+    "Discrétion": "",
+    "Poids": "10 kg",
+    "Prix": "50 po"
+   },
+   {
+    "Armure": "Écailles",
+    "CA": "14 + Mod.Dex (max +2)",
+    "Force": "",
+    "Discrétion": "Désavantage",
+    "Poids": "22,5 kg",
+    "Prix": "50 po"
+   },
+   {
+    "Armure": "Cuirasse",
+    "CA": "14 + Mod.Dex (max +2)",
+    "Force": "",
+    "Discrétion": "",
+    "Poids": "10 kg",
+    "Prix": "400 po"
+   },
+   {
+    "Armure": "Demi-plate",
+    "CA": "15 + Mod.Dex (max +2)",
+    "Force": "",
+    "Discrétion": "Désavantage",
+    "Poids": "20 kg",
+    "Prix": "750 po"
+   }
+  ]
+ },
+ {
+  "categorie": "Armures lourdes",
+  "colonnes": [
+   "Armure",
+   "CA",
+   "Force",
+   "Discrétion",
+   "Poids",
+   "Prix"
+  ],
+  "objets": [
+   {
+    "Armure": "Broigne",
+    "CA": "14",
+    "Force": "",
+    "Discrétion": "Désavantage",
+    "Poids": "20 kg",
+    "Prix": "30 po"
+   },
+   {
+    "Armure": "Cotte de mailles",
+    "CA": "16",
+    "Force": "For 13",
+    "Discrétion": "Désavantage",
+    "Poids": "27,5 kg",
+    "Prix": "75 po"
+   },
+   {
+    "Armure": "Clibanion",
+    "CA": "17",
+    "Force": "For 15",
+    "Discrétion": "Désavantage",
+    "Poids": "30 kg",
+    "Prix": "200 po"
+   },
+   {
+    "Armure": "Harnois",
+    "CA": "18",
+    "Force": "For 15",
+    "Discrétion": "Désavantage",
+    "Poids": "32,5 kg",
+    "Prix": "1 500 po"
+   }
+  ]
+ },
+ {
+  "categorie": "Bouclier",
+  "colonnes": [
+   "Bouclier",
+   "CA",
+   "Force",
+   "Discrétion",
+   "Poids",
+   "Prix"
+  ],
+  "objets": [
+   {
+    "Bouclier": "Bouclier",
+    "CA": "+2",
+    "Force": "",
+    "Discrétion": "",
+    "Poids": "3 kg",
+    "Prix": "10 po"
+   }
+  ]
+ },
+ {
+  "categorie": "Montures",
+  "colonnes": [
+   "Monture",
+   "Coût",
+   "Vitesse",
+   "Capacité de charge"
+  ],
+  "objets": [
+   {
+    "Monture": "Âne ou mule",
+    "Coût": "8 po",
+    "Vitesse": "12 m",
+    "Capacité de charge": "210 kg"
+   },
+   {
+    "Monture": "Chameau",
+    "Coût": "50 po",
+    "Vitesse": "15 m",
+    "Capacité de charge": "240 kg"
+   },
+   {
+    "Monture": "Cheval de guerre",
+    "Coût": "400 po",
+    "Vitesse": "18 m",
+    "Capacité de charge": "270 kg"
+   },
+   {
+    "Monture": "Cheval de selle",
+    "Coût": "75 po",
+    "Vitesse": "18 m",
+    "Capacité de charge": "240 kg"
+   },
+   {
+    "Monture": "Cheval de trait",
+    "Coût": "50 po",
+    "Vitesse": "12 m",
+    "Capacité de charge": "270 kg"
+   },
+   {
+    "Monture": "Éléphant",
+    "Coût": "200 po",
+    "Vitesse": "12 m",
+    "Capacité de charge": "660 kg"
+   },
+   {
+    "Monture": "Molosse",
+    "Coût": "25 po",
+    "Vitesse": "12 m",
+    "Capacité de charge": "95 kg"
+   },
+   {
+    "Monture": "Poney",
+    "Coût": "30 po",
+    "Vitesse": "12 m",
+    "Capacité de charge": "115 kg"
+   }
+  ]
+ },
+ {
+  "categorie": "Objets divers",
+  "colonnes": [
+   "Objet",
+   "Prix",
+   "Poids"
+  ],
+  "objets": [
+   {
+    "Objet": "Acide (fiole)",
+    "Prix": "25 po",
+    "Poids": "500 g"
+   },
+   {
+    "Objet": "Antidote (fiole)",
+    "Prix": "50 po",
+    "Poids": ""
+   },
+   {
+    "Objet": "Balance de marchand",
+    "Prix": "5 po",
+    "Poids": "1,5 kg"
+   },
+   {
+    "Objet": "Bélier portable",
+    "Prix": "4 po",
+    "Poids": "17,5 kg"
+   },
+   {
+    "Objet": "Billes (sac de 1000)",
+    "Prix": "1 po",
+    "Poids": "1 kg"
+   },
+   {
+    "Objet": "Boîte d'allume-feu",
+    "Prix": "5 pa",
+    "Poids": "500 g"
+   },
+   {
+    "Objet": "Bougie",
+    "Prix": "1 pc",
+    "Poids": ""
+   },
+   {
+    "Objet": "Boulier",
+    "Prix": "2 po",
+    "Poids": "1 kg"
+   },
+   {
+    "Objet": "Bouteille en verre",
+    "Prix": "2 po",
+    "Poids": "1 kg"
+   },
+   {
+    "Objet": "Cadenas",
+    "Prix": "10 po",
+    "Poids": "500 g"
+   },
+   {
+    "Objet": "Carquois",
+    "Prix": "1 po",
+    "Poids": "500 g"
+   },
+   {
+    "Objet": "Chaîne (3 m)",
+    "Prix": "5 po",
+    "Poids": "5 kg"
+   },
+   {
+    "Objet": "Chausse-trappes (sac de 20)",
+    "Prix": "1 po",
+    "Poids": "1 kg"
+   },
+   {
+    "Objet": "Chevalière",
+    "Prix": "5 po",
+    "Poids": ""
+   },
+   {
+    "Objet": "Cire à cacheter",
+    "Prix": "5 pa",
+    "Poids": ""
+   },
+   {
+    "Objet": "Cloche",
+    "Prix": "1 po",
+    "Poids": ""
+   },
+   {
+    "Objet": "Coffre",
+    "Prix": "5 po",
+    "Poids": "12,5 kg"
+   },
+   {
+    "Objet": "Corde en chanvre (15 m)",
+    "Prix": "1 po",
+    "Poids": "5 kg"
+   },
+   {
+    "Objet": "Corde en soie (15 m)",
+    "Prix": "10 po",
+    "Poids": "2,5 kg"
+   },
+   {
+    "Objet": "Couverture",
+    "Prix": "5 pa",
+    "Poids": "1,5 kg"
+   },
+   {
+    "Objet": "Craie (un morceau)",
+    "Prix": "1 pc",
+    "Poids": ""
+   },
+   {
+    "Objet": "Cruche ou pichet",
+    "Prix": "2 pc",
+    "Poids": "2 kg"
+   },
+   {
+    "Objet": "Eau bénite (flasque)",
+    "Prix": "25 po",
+    "Poids": "500 g"
+   },
+   {
+    "Objet": "Échelle (3 m)",
+    "Prix": "1 pa",
+    "Poids": "12,5 kg"
+   },
+   {
+    "Objet": "Encre (bouteille 30 ml)",
+    "Prix": "10 po",
+    "Poids": ""
+   },
+   {
+    "Objet": "Étui à carreaux",
+    "Prix": "1 po",
+    "Poids": "500 g"
+   },
+   {
+    "Objet": "Étui à cartes ou parchemins",
+    "Prix": "1 po",
+    "Poids": "500 g"
+   },
+   {
+    "Objet": "Feu grégeois (flasque)",
+    "Prix": "50 po",
+    "Poids": "500 g"
+   },
+   {
+    "Objet": "Fiole (10 cl)",
+    "Prix": "1 po",
+    "Poids": ""
+   },
+   {
+    "Objet": "Flasque ou chope (50 cl)",
+    "Prix": "2 pc",
+    "Poids": "500 g"
+   },
+   {
+    "Objet": "Gamelle",
+    "Prix": "2 pa",
+    "Poids": "500 g"
+   },
+   {
+    "Objet": "Gourde (pleine)",
+    "Prix": "2 pa",
+    "Poids": "2,5 kg"
+   },
+   {
+    "Objet": "Grappin",
+    "Prix": "2 po",
+    "Poids": "2 kg"
+   },
+   {
+    "Objet": "Grimoire",
+    "Prix": "50 po",
+    "Poids": "1,5 kg"
+   },
+   {
+    "Objet": "Huile (flasque)",
+    "Prix": "1 pa",
+    "Poids": "500 g"
+   },
+   {
+    "Objet": "Lampe",
+    "Prix": "5 pa",
+    "Poids": "500 g"
+   },
+   {
+    "Objet": "Lanterne à capote",
+    "Prix": "5 po",
+    "Poids": "1 kg"
+   },
+   {
+    "Objet": "Lanterne sourde",
+    "Prix": "10 po",
+    "Poids": "1 kg"
+   },
+   {
+    "Objet": "Livre",
+    "Prix": "25 po",
+    "Poids": "2,5 kg"
+   },
+   {
+    "Objet": "Longue-vue",
+    "Prix": "1 000 po",
+    "Poids": "500 g"
+   },
+   {
+    "Objet": "Loupe",
+    "Prix": "100 po",
+    "Poids": ""
+   },
+   {
+    "Objet": "Marteau",
+    "Prix": "1 po",
+    "Poids": "1,5 kg"
+   },
+   {
+    "Objet": "Marteau de forgeron",
+    "Prix": "2 po",
+    "Poids": "5 kg"
+   },
+   {
+    "Objet": "Matériel de pêche",
+    "Prix": "1 po",
+    "Poids": "2 kg"
+   },
+   {
+    "Objet": "Menottes",
+    "Prix": "2 po",
+    "Poids": "3 kg"
+   },
+   {
+    "Objet": "Miroir en acier",
+    "Prix": "5 po",
+    "Poids": "250 g"
+   },
+   {
+    "Objet": "Palan",
+    "Prix": "1 po",
+    "Poids": "2,5 kg"
+   },
+   {
+    "Objet": "Panier",
+    "Prix": "4 pa",
+    "Poids": "1 kg"
+   },
+   {
+    "Objet": "Papier (une feuille)",
+    "Prix": "2 pa",
+    "Poids": ""
+   },
+   {
+    "Objet": "Parchemin (une feuille)",
+    "Prix": "1 pa",
+    "Poids": ""
+   },
+   {
+    "Objet": "Parfum (fiole)",
+    "Prix": "5 po",
+    "Poids": ""
+   },
+   {
+    "Objet": "Pelle",
+    "Prix": "2 po",
+    "Poids": "2,5 kg"
+   },
+   {
+    "Objet": "Perche (3 m)",
+    "Prix": "5 pc",
+    "Poids": "3,5 kg"
+   },
+   {
+    "Objet": "Pied-de-biche",
+    "Prix": "2 po",
+    "Poids": "2,5 kg"
+   },
+   {
+    "Objet": "Piège à mâchoires",
+    "Prix": "5 po",
+    "Poids": "12,5 kg"
+   },
+   {
+    "Objet": "Pierre à aiguiser",
+    "Prix": "1 pc",
+    "Poids": "500 g"
+   },
+   {
+    "Objet": "Pioche de mineur",
+    "Prix": "2 po",
+    "Poids": "5 kg"
+   },
+   {
+    "Objet": "Piton",
+    "Prix": "5 pc",
+    "Poids": "125 g"
+   },
+   {
+    "Objet": "Plume d'écriture",
+    "Prix": "2 pc",
+    "Poids": ""
+   },
+   {
+    "Objet": "Pointes en fer (10)",
+    "Prix": "1 po",
+    "Poids": "2,5 kg"
+   },
+   {
+    "Objet": "Poison (fiole)",
+    "Prix": "100 po",
+    "Poids": ""
+   },
+   {
+    "Objet": "Pot en fer",
+    "Prix": "2 po",
+    "Poids": "5 kg"
+   },
+   {
+    "Objet": "Potion de guérison",
+    "Prix": "50 po",
+    "Poids": "250 g"
+   },
+   {
+    "Objet": "Rations (1 jour)",
+    "Prix": "5 pa",
+    "Poids": "1 kg"
+   },
+   {
+    "Objet": "Robes",
+    "Prix": "1 po",
+    "Poids": "2 kg"
+   },
+   {
+    "Objet": "Sablier",
+    "Prix": "25 po",
+    "Poids": "500 g"
+   },
+   {
+    "Objet": "Sac",
+    "Prix": "1 pc",
+    "Poids": "250 g"
+   },
+   {
+    "Objet": "Sac à dos",
+    "Prix": "2 po",
+    "Poids": "2,5 kg"
+   },
+   {
+    "Objet": "Sac de couchage",
+    "Prix": "1 po",
+    "Poids": "3,5 kg"
+   },
+   {
+    "Objet": "Sacoche",
+    "Prix": "5 pa",
+    "Poids": "500 g"
+   },
+   {
+    "Objet": "Sacoche à composantes",
+    "Prix": "25 po",
+    "Poids": "1 kg"
+   },
+   {
+    "Objet": "Savon",
+    "Prix": "2 pc",
+    "Poids": ""
+   },
+   {
+    "Objet": "Seau",
+    "Prix": "5 pc",
+    "Poids": "1 kg"
+   },
+   {
+    "Objet": "Sifflet",
+    "Prix": "5 pc",
+    "Poids": ""
+   },
+   {
+    "Objet": "Tente",
+    "Prix": "2 po",
+    "Poids": "10 kg"
+   },
+   {
+    "Objet": "Tonneau",
+    "Prix": "2 po",
+    "Poids": "35 kg"
+   },
+   {
+    "Objet": "Torche",
+    "Prix": "1 pc",
+    "Poids": "500 g"
+   },
+   {
+    "Objet": "Trousse de soins",
+    "Prix": "5 po",
+    "Poids": "1,5 kg"
+   },
+   {
+    "Objet": "Vêtements, communs",
+    "Prix": "5 pa",
+    "Poids": "1,5 kg"
+   },
+   {
+    "Objet": "Vêtements, costume",
+    "Prix": "5 po",
+    "Poids": "2 kg"
+   },
+   {
+    "Objet": "Vêtements, fins",
+    "Prix": "15 po",
+    "Poids": "3 kg"
+   },
+   {
+    "Objet": "Vêtements, voyage",
+    "Prix": "2 po",
+    "Poids": "2 kg"
+   }
+  ]
+ },
+ {
+  "categorie": "Focaliseurs arcaniques",
+  "colonnes": [
+   "Focaliseur",
+   "Prix",
+   "Poids"
+  ],
+  "objets": [
+   {
+    "Focaliseur": "Baguette",
+    "Prix": "10 po",
+    "Poids": "500 g"
+   },
+   {
+    "Focaliseur": "Bâton",
+    "Prix": "5 po",
+    "Poids": "2 kg"
+   },
+   {
+    "Focaliseur": "Boule de cristal",
+    "Prix": "10 po",
+    "Poids": "500 g"
+   },
+   {
+    "Focaliseur": "Orbe",
+    "Prix": "20 po",
+    "Poids": "1,5 kg"
+   },
+   {
+    "Focaliseur": "Sceptre",
+    "Prix": "10 po",
+    "Poids": "1 kg"
+   }
+  ]
+ },
+ {
+  "categorie": "Focaliseurs druidiques",
+  "colonnes": [
+   "Focaliseur",
+   "Prix",
+   "Poids"
+  ],
+  "objets": [
+   {
+    "Focaliseur": "Baguette d'if",
+    "Prix": "10 po",
+    "Poids": "500 g"
+   },
+   {
+    "Focaliseur": "Bâton",
+    "Prix": "5 po",
+    "Poids": "2 kg"
+   },
+   {
+    "Focaliseur": "Branche de gui",
+    "Prix": "1 po",
+    "Poids": ""
+   },
+   {
+    "Focaliseur": "Totem",
+    "Prix": "1 po",
+    "Poids": ""
+   }
+  ]
+ },
+ {
+  "categorie": "Munitions",
+  "colonnes": [
+   "Munitions",
+   "Prix",
+   "Poids"
+  ],
+  "objets": [
+   {
+    "Munitions": "Aiguilles de sarbacane (50)",
+    "Prix": "1 po",
+    "Poids": "500 g",
+    "Quantité": 50,
+    "Nom_unité": "Aiguilles de sarbacane"
+   },
+   {
+    "Munitions": "Billes de fronde (20)",
+    "Prix": "4 pc",
+    "Poids": "750 g",
+    "Quantité": 20,
+    "Nom_unité": "Billes de fronde"
+   },
+   {
+    "Munitions": "Carreaux d'arbalète (20)",
+    "Prix": "1 po",
+    "Poids": "750 g",
+    "Quantité": 20,
+    "Nom_unité": "Carreaux d'arbalète"
+   },
+   {
+    "Munitions": "Flèches (20)",
+    "Prix": "1 po",
+    "Poids": "500 g",
+    "Quantité": 20,
+    "Nom_unité": "Flèches"
+   }
+  ]
+ },
+ {
+  "categorie": "Symboles sacrés",
+  "colonnes": [
+   "Symbole",
+   "Prix",
+   "Poids"
+  ],
+  "objets": [
+   {
+    "Symbole": "Amulette",
+    "Prix": "5 po",
+    "Poids": "500 g"
+   },
+   {
+    "Symbole": "Emblème",
+    "Prix": "5 po",
+    "Poids": ""
+   },
+   {
+    "Symbole": "Reliquaire",
+    "Prix": "5 po",
+    "Poids": "1 kg"
+   }
+  ]
+ },
+ {
+  "categorie": "Armes de moine",
+  "colonnes": [
+   "Arme",
+   "Dégât",
+   "Poids",
+   "Prix",
+   "Propriétés"
+  ],
+  "objets": [
+   {
+    "Arme": "Gants de griffes",
+    "Dégât": "Dégâts à mains nues + 1d4 perforant",
+    "Poids": "1 kg",
+    "Prix": "15 po",
+    "Propriétés": "Légère, finesse"
+   },
+   {
+    "Arme": "Kama",
+    "Dégât": "1d6 perforant",
+    "Poids": "2 kg",
+    "Prix": "20 po",
+    "Propriétés": "Finesse, portée 3 m, spécial : JDS DEX (DD 8 + DEX + BM) où la cible est agrippée"
+   },
+   {
+    "Arme": "Chakram",
+    "Dégât": "1d4 tranchant au corps à corps ; lancer : 1d8 tranchant",
+    "Poids": "500 g",
+    "Prix": "5 po",
+    "Propriétés": "Légère, lancer (portée 9/18 m)"
+   },
+   {
+    "Arme": "Tanto",
+    "Dégât": "1d4 perforant",
+    "Poids": "500 g",
+    "Prix": "5 po",
+    "Propriétés": "Légère, lancer (portée 6/18 m), saignement"
+   },
+   {
+    "Arme": "Tonfa",
+    "Dégât": "1d6 contondant",
+    "Poids": "1 kg",
+    "Prix": "2 po",
+    "Propriétés": "Spécial : +1 à la CA ; spécial : avantage aux jets pour agripper"
+   },
+   {
+    "Arme": "Nunchaku",
+    "Dégât": "1d6 contondant",
+    "Poids": "1,5 kg",
+    "Prix": "10 po",
+    "Propriétés": "Spécial : attaque supplémentaire en action"
+   },
+   {
+    "Arme": "Saï",
+    "Dégât": "1d4 perforant",
+    "Poids": "500 g",
+    "Prix": "5 po",
+    "Propriétés": "Légère ; spécial : désavantage sur une attaque subie au corps à corps par tour"
+   },
+   {
+    "Arme": "Bolas",
+    "Dégât": "Lancer : 1d6 contondant",
+    "Poids": "2 kg",
+    "Prix": "5 po",
+    "Propriétés": "Lancer (portée 6/12 m), spécial : JDS DEX (DD 8 + DEX + BM) ; la cible voit son déplacement réduit à 0"
+   },
+   {
+    "Arme": "Shuriken",
+    "Dégât": "Lancer : 1d4 perforant",
+    "Poids": "250 g",
+    "Prix": "1 po",
+    "Propriétés": "Légère, lancer (portée 9/18 m), saignement"
+   },
+   {
+    "Arme": "Wakizashi",
+    "Dégât": "1d6 perforant",
+    "Poids": "1 kg",
+    "Prix": "10 po",
+    "Propriétés": "Finesse, légère, saignement"
+   },
+   {
+    "Arme": "Katana",
+    "Dégât": "1d8 tranchant",
+    "Poids": "1,5 kg",
+    "Prix": "15 po",
+    "Propriétés": "Finesse, polyvalente (1d10), saignement"
+   },
+   {
+    "Arme": "Sanstesukon",
+    "Dégât": "Bâton à 3 branches : 1d8 contondant",
+    "Poids": "2 kg",
+    "Prix": "25 po",
+    "Propriétés": "Finesse, arme à 2 mains ; spécial : +1 à la CA"
+   },
+   {
+    "Arme": "Naginata",
+    "Dégât": "1d10 tranchant",
+    "Poids": "3 kg",
+    "Prix": "30 po",
+    "Propriétés": "Finesse, allonge, arme à deux mains, saignement"
+   },
+   {
+    "Arme": "Yumi",
+    "Dégât": "Arc : 1d8 perforant",
+    "Poids": "1 kg",
+    "Prix": "70 po",
+    "Propriétés": "Munitions (portée 45/180 m), arme à deux mains ; spécial : flèches sifflantes, JDS SAG (DD 8 + SAG + BM) de la cible ou effrayé"
+   },
+   {
+    "Arme": "Tessen",
+    "Dégât": "Éventail à lames : 1d6 perforant",
+    "Poids": "250 g",
+    "Prix": "70 po",
+    "Propriétés": "Légère, finesse ; spécial : dissimulable, passe pour un éventail classique"
+   }
+  ]
+ },
+ {
+  "categorie": "Armes à feu à distance  Renaissance",
+  "colonnes": [
+   "Arme",
+   "Dégât",
+   "Poids",
+   "Prix",
+   "Propriétés"
+  ],
+  "objets": [
+   {
+    "Arme": "Mousquet",
+    "Dégât": "1d12 perforants",
+    "Poids": "5 kg",
+    "Prix": "500 po",
+    "Propriétés": "Munitions (portée 12/36 m), rechargement, deux mains"
+   },
+   {
+    "Arme": "Pistolet",
+    "Dégât": "1d10 perforants",
+    "Poids": "1,5 kg",
+    "Prix": "250 po",
+    "Propriétés": "Munition (portée 9/21 m), rechargement"
+   }
+  ]
+ },
+ {
+  "categorie": "Armes à feu à distance  Moderne",
+  "colonnes": [
+   "Arme",
+   "Dégât",
+   "Poids",
+   "Prix",
+   "Propriétés"
+  ],
+  "objets": [
+   {
+    "Arme": "Fusil à canon scié",
+    "Dégât": "2d8 perforants",
+    "Poids": "3,5 kg",
+    "Prix": "",
+    "Propriétés": "Munition (portée 9/21 m), rechargement (2 tirs), deux mains"
+   },
+   {
+    "Arme": "Fusil automatique",
+    "Dégât": "2d8 perforants",
+    "Poids": "4 kg",
+    "Prix": "",
+    "Propriétés": "Munition (portée 24/72 m), feu nourri, rechargement (30 tirs), deux mains"
+   },
+   {
+    "Arme": "Fusil de chasse",
+    "Dégât": "2d10 perforants",
+    "Poids": "4 kg",
+    "Prix": "",
+    "Propriétés": "Munition (portée 24/72 m), rechargement (5 tirs), deux mains"
+   },
+   {
+    "Arme": "Pistolet automatique",
+    "Dégât": "2d6 perforants",
+    "Poids": "1,5 kg",
+    "Prix": "",
+    "Propriétés": "Munition (portée 15/45 m), rechargement (15 tirs)"
+   },
+   {
+    "Arme": "Revolver",
+    "Dégât": "2d8 perforants",
+    "Poids": "1,5 kg",
+    "Prix": "",
+    "Propriétés": "Munition (portée 12/36 m), rechargement (6 tirs)"
+   }
+  ]
+ },
+ {
+  "categorie": "Armes à feu à distance  Futuriste",
+  "colonnes": [
+   "Arme",
+   "Dégât",
+   "Poids",
+   "Prix",
+   "Propriétés"
+  ],
+  "objets": [
+   {
+    "Arme": "Pistolet laser",
+    "Dégât": "3d6 radiants",
+    "Poids": "1 kg",
+    "Prix": "",
+    "Propriétés": "Munition (portée 12/36 m), rechargement (50 tirs)"
+   },
+   {
+    "Arme": "Fusil antimatière",
+    "Dégât": "6d8 nécrotiques",
+    "Poids": "5 kg",
+    "Prix": "",
+    "Propriétés": "Munition (portée 36/108 m), rechargement (2 tirs), deux mains"
+   },
+   {
+    "Arme": "Fusil laser",
+    "Dégât": "3d8 radiants",
+    "Poids": "3,5 kg",
+    "Prix": "",
+    "Propriétés": "Munition (portée 30/90 m), rechargement (30 tirs), deux mains"
+   }
+  ]
+ },
+ {
+  "categorie": "Munitions d'armes à feu",
+  "colonnes": [
+   "Munition",
+   "Poids",
+   "Prix"
+  ],
+  "objets": [
+   {
+    "Munition": "Balles (10)  Renaissance",
+    "Poids": "1 kg",
+    "Prix": "3 po",
+    "Quantité": 10,
+    "Nom_unité": "Balles (Renaissance)"
+   },
+   {
+    "Munition": "Balles (10)  Moderne",
+    "Poids": "0,5 kg",
+    "Prix": "",
+    "Quantité": 10,
+    "Nom_unité": "Balles (Moderne)"
+   },
+   {
+    "Munition": "Cellule d’énergie",
+    "Poids": "150 g",
+    "Prix": ""
+   }
+  ]
+ },
+ {
+  "categorie": "Explosifs",
+  "colonnes": [
+   "Objet",
+   "Poids",
+   "Prix",
+   "Remarque",
+   "Époque"
+  ],
+  "objets": [
+   {
+    "Objet": "Bombe",
+    "Poids": "0,5 kg",
+    "Prix": "150 po",
+    "Remarque": "",
+    "Époque": "Renaissance"
+   },
+   {
+    "Objet": "Corne à poudre (30)",
+    "Poids": "1 kg",
+    "Prix": "35 po",
+    "Remarque": "Note : La corne à poudre contient 200 g. 800 g = 30 utilisations.",
+    "Époque": "Renaissance"
+   },
+   {
+    "Objet": "Tonnelet de poudre noire",
+    "Poids": "10 kg",
+    "Prix": "250 po",
+    "Remarque": "",
+    "Époque": "Renaissance"
+   },
+   {
+    "Objet": "Dynamite (bâton)",
+    "Poids": "0,5 kg",
+    "Prix": "",
+    "Remarque": "",
+    "Époque": "Moderne"
+   },
+   {
+    "Objet": "Grenade à fragmentation",
+    "Poids": "0,5 kg",
+    "Prix": "",
+    "Remarque": "",
+    "Époque": "Moderne"
+   },
+   {
+    "Objet": "Grenade fumigène",
+    "Poids": "1 kg",
+    "Prix": "",
+    "Remarque": "",
+    "Époque": "Moderne"
+   },
+   {
+    "Objet": "Lance-grenade",
+    "Poids": "3,5 kg",
+    "Prix": "",
+    "Remarque": "",
+    "Époque": "Moderne"
+   }
+  ]
+ }
+]

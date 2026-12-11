@@ -1,0 +1,75 @@
+{
+  "id": "voie_de_l_ame_solaire",
+  "nom": "Voie de l'âme solaire",
+  "classe": null,
+  "niveaux": [
+    3,
+    6,
+    11,
+    17
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les moines de la voie de l'âme solaire apprennent à canaliser leur énergie vitale pour créer des éclairs de lumière ardente."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Selon eux, la méditation permet de trouver le chemin menant à la lumière irrésistible qui se dégage de l'âme de toutes les créatures vivantes et de la manipuler."
+    }
+  ],
+  "traits": [
+    {
+      "id": "rayon-de-soleil-radiant",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "RAYON DE SOLEIL RADIANT",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du moment où vous choisissez cette tradition au niveau 3, vous pouvez lancer des éclairs ardents de radiance magique. Vous gagnez une nouvelle option d'attaque que vous pouvez utiliser avec l'action attaquer. Cette attaque spéciale est une attaque à distance qui a une portée de 9 mètres. Vous la maîtrisez et, quand vous l'utilisez, vous ajoutez donc votre modificateur de Dextérité auxjets d'attaque et de dégâts. Elle inflige des dégâts radiants, qui sont déterminés avec un d4. Ce dé évolue au fur et à mesure que vous gagnez des niveaux de moine, comme indiqué dans la colonne Arts martiaux de la table du Moine (Player's Handbook p. 91). Quand vous utilisez cette attaque spéciale lors de l'action attaquer à votre tour, vous pouvez dépenser un point de ki afin de pouvoir la porter de nouveau deux fois par une action bonus. Lorsque vous gagnez l'aptitude attaque supplémentaire, cette attaque spéciale peut être utilisée pour toutes les attaques que vous effectuez dans le cadre de l'action attaquer."
+        }
+      ]
+    },
+    {
+      "id": "vague-brulante",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 6,
+      "titre": "VAGUE BRÛLANTE",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 6, vous gagnez la capacité de canaliser votre ki et de le transformer en vagues d'énergie brûlantes. Immédiatement après avoir choisi l'action attaquer lors de votre tour, vous pouvez dépenser 2 points de ki pour lancer le sort mains brûlantes par une action bonus. Vous pouvez dépenser des points de ki supplémentaires pour lancer mains brûlantes à un niveau de sort supérieur. Chaque point de ki supplémentaire que vous dépensez augmente le niveau du sort de 1. Le nombre maximum de points de ki (2 plus tous les points supplémentaires) que vous pouvez dépenser pour ce sort est égal à la moitié de votre niveau de moine."
+        }
+      ]
+    },
+    {
+      "id": "eruption-solaire-ardente",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 11,
+      "titre": "ÉRUPTION SOLAIRE ARDENTE",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 11, vous gagnez la capacité de créer un orbe de lumière qui vole en éclats dans une explosion dévastatrice. Par une action, vous créez magiquement un orbe et le lancez jusqu'à un endroit que vous avez choisi dans un rayon de 45 mètres, où il explose brusquement en une sphère de lumière radiante pendant un bref mais mortel instant. Chaque créature qui se trouve dans cette sphère de 6 mètres de rayon doit réussir un jet de sauvegarde de Constitution ou subir 2d6 points de dégâts radiants. Si une créature se trouve derrière un abri total opaque, elle n'a pas besoin de faire de jet de sauvegarde. Vous pouvez augmenter la quantité de points de dégâts qu'inflige la sphère en dépensant des points de ki. Chaque point dépensé, jusqu'à unmaximum de 3, augmente cette quantité de points de dégâts de 2d6."
+        }
+      ]
+    },
+    {
+      "id": "bouclier-solaire",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 17,
+      "titre": "BOUCLIER SOLAIRE",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 17, vous êtes enveloppé d'une aura lumineuse et magique. Vous projetez une lumière vive dans un rayon de 9 mètres et une lumière faible sur 9 mètres supplémentaires. Vous pouvez éteindre ou restaurer cette lumière par une action bonus. Si une créature vous frappe avec une attaque de corps à corps pendant que cette lumière brille, vous pouvez utiliser votre réaction pour infliger des dégâts radiants à cette créature. La quantité de points de dégâts radiants ainsi infligés est égale à 5 + votre modificateur de Sagesse."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "fadette",
+  "nom": "Fadette",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "La Féerie abrite de nombreux peuples fantastiques, dont les fadettes. Il s'agit d'un petit peuple, mais pas autant que leurs amis lutins et farfadets. Imprégnées de la magie de la Féerie, les fadettes ont quelques points communs entre elles, mais peuvent être très différents en termes d'apparence, de comportement et d'attitude."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "De nombreux êtres féeriques ont une particularité physique qui les distingue de leurs semblables. Pour choisir cette particularité, lancez un dé sur la table suivante ou bien choisissez directement. La Féerie est un endroit sauvage, alors inventez votre propre particularité physique si aucune ne correspond à votre personnage."
+    }
+  ],
+  "augmentation_caracteristiques": null,
+  "age": null,
+  "alignement": null,
+  "taille": "Votre taille est Petite (P).",
+  "vitesse": "Votre vitesse de base est de 9 mètres.",
+  "langues": null,
+  "type_creature": "Vous êtes une fée.",
+  "traits": [
+    {
+      "id": "vol-feerique",
+      "ordre": 1,
+      "titre": "Vol féerique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez une vitesse de vol égale à votre vitesse de base et vous pouvez faire du vol stationnaire. Ce vol est magique et ne nécessite pas l'utilisation de vos ailes (si vous en avez bien sûr)."
+        }
+      ]
+    },
+    {
+      "id": "magie-des-fees",
+      "ordre": 2,
+      "titre": "Magie des fées",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous connaissez les sorts druidisme et lueurs féeriques. Vous pouvez lancer lueurs féeriques sans dépenser un emplacement de sort, et vous devez terminer un repos long avant de pouvoir le lancer à nouveau de cette façon. Vous pouvez également lancer ce sort en utilisant n'importe quel emplacements de sort dont vous disposez. Votre caractéristique d'incantation pour ces sorts est au choix l'Intelligence, la Sagesse ou le Charisme."
+        }
+      ]
+    },
+    {
+      "id": "passage-feerique",
+      "ordre": 3,
+      "titre": "Passage féerique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez vous faufiler dans un trou de seulement 3 cm de large."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,458 @@
+{
+ "_aide": "Multiclassage (page index.html). 'prerequis' : valeurs minimales de caractéristique (tous = toutes requises, un_de = au moins une). 'maitrises' : maitrises gagnées en prenant le premier niveau dans une classe qui n'est pas la première (armures/armes/outils = noms de Reference/maitrises.json ; competences = nombre au choix dans 'liste_competences' ; instruments = nombre au choix). 'lanceur' : contribution au niveau de lanceur de sorts. 'emplacements' : table des emplacements de sorts du multiclassage (niveau de lanceur -> emplacements de niveau 1 à 9). L'occultiste (Magie de pacte) garde ses propres emplacements, ajoutés à la table.",
+ "minimum": 13,
+ "prerequis": {
+  "barbare": {
+   "tous": [
+    "for"
+   ]
+  },
+  "barde": {
+   "tous": [
+    "cha"
+   ]
+  },
+  "clerc": {
+   "tous": [
+    "sag"
+   ]
+  },
+  "druide": {
+   "tous": [
+    "sag"
+   ]
+  },
+  "ensorceleur": {
+   "tous": [
+    "cha"
+   ]
+  },
+  "guerrier": {
+   "un_de": [
+    "for",
+    "dex"
+   ]
+  },
+  "magicien": {
+   "tous": [
+    "int"
+   ]
+  },
+  "moine": {
+   "tous": [
+    "dex",
+    "sag"
+   ]
+  },
+  "occultiste": {
+   "tous": [
+    "cha"
+   ]
+  },
+  "paladin": {
+   "tous": [
+    "for",
+    "cha"
+   ]
+  },
+  "rodeur": {
+   "tous": [
+    "dex",
+    "sag"
+   ]
+  },
+  "roublard": {
+   "tous": [
+    "dex"
+   ]
+  },
+  "artificier": {
+   "tous": [
+    "int"
+   ]
+  }
+ },
+ "maitrises": {
+  "barbare": {
+   "armures": [
+    "Bouclier"
+   ],
+   "armes": [
+    "Armes courantes",
+    "Armes de guerre"
+   ]
+  },
+  "barde": {
+   "armures": [
+    "Légère"
+   ],
+   "competences": 1,
+   "liste_competences": "toutes",
+   "instruments": 1
+  },
+  "clerc": {
+   "armures": [
+    "Légère",
+    "Intermédiaire",
+    "Bouclier"
+   ]
+  },
+  "druide": {
+   "armures": [
+    "Légère sans métal",
+    "Intermédiaire sans métal",
+    "Bouclier"
+   ]
+  },
+  "ensorceleur": {},
+  "guerrier": {
+   "armures": [
+    "Légère",
+    "Intermédiaire",
+    "Bouclier"
+   ],
+   "armes": [
+    "Armes courantes",
+    "Armes de guerre"
+   ]
+  },
+  "magicien": {},
+  "moine": {
+   "armes": [
+    "Armes courantes",
+    "Epée courte"
+   ]
+  },
+  "occultiste": {
+   "armures": [
+    "Légère"
+   ],
+   "armes": [
+    "Armes courantes"
+   ]
+  },
+  "paladin": {
+   "armures": [
+    "Légère",
+    "Intermédiaire",
+    "Bouclier"
+   ],
+   "armes": [
+    "Armes courantes",
+    "Armes de guerre"
+   ]
+  },
+  "rodeur": {
+   "armures": [
+    "Légère",
+    "Intermédiaire",
+    "Bouclier"
+   ],
+   "armes": [
+    "Armes courantes",
+    "Armes de guerre"
+   ],
+   "competences": 1,
+   "liste_competences": [
+    "Athlétisme",
+    "Discrétion",
+    "Dressage",
+    "Intuition",
+    "Investigation",
+    "Nature",
+    "Perception",
+    "Survie"
+   ]
+  },
+  "roublard": {
+   "armures": [
+    "Légère"
+   ],
+   "outils": [
+    "Outils de voleur"
+   ],
+   "competences": 1,
+   "liste_competences": [
+    "Acrobaties",
+    "Athlétisme",
+    "Discrétion",
+    "Escamotage",
+    "Intimidation",
+    "Intuition",
+    "Investigation",
+    "Perception",
+    "Persuasion",
+    "Représentation",
+    "Supercherie"
+   ]
+  },
+  "artificier": {
+   "armures": [
+    "Légère",
+    "Intermédiaire",
+    "Bouclier"
+   ],
+   "outils": [
+    "Outils de voleur",
+    "Outils de bricoleur"
+   ]
+  }
+ },
+ "instruments": [
+  "Chalemie",
+  "Cor",
+  "Cornemuse",
+  "Flûte",
+  "Flûte de pan",
+  "Luth",
+  "Lyre",
+  "Tambour",
+  "Tympanon",
+  "Viole"
+ ],
+ "lanceur": {
+  "plein": [
+   "barde",
+   "clerc",
+   "druide",
+   "ensorceleur",
+   "magicien"
+  ],
+  "demi_inf": [
+   "paladin",
+   "rodeur"
+  ],
+  "demi_sup": [
+   "artificier"
+  ],
+  "tiers_sous_classes": [
+   "chevalier_occulte",
+   "escroc_arcanique"
+  ],
+  "pacte": [
+   "occultiste"
+  ]
+ },
+ "emplacements": {
+  "1": [
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "2": [
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "3": [
+   4,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "4": [
+   4,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "5": [
+   4,
+   3,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "6": [
+   4,
+   3,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "7": [
+   4,
+   3,
+   3,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "8": [
+   4,
+   3,
+   3,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "9": [
+   4,
+   3,
+   3,
+   3,
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  "10": [
+   4,
+   3,
+   3,
+   3,
+   2,
+   0,
+   0,
+   0,
+   0
+  ],
+  "11": [
+   4,
+   3,
+   3,
+   3,
+   2,
+   1,
+   0,
+   0,
+   0
+  ],
+  "12": [
+   4,
+   3,
+   3,
+   3,
+   2,
+   1,
+   0,
+   0,
+   0
+  ],
+  "13": [
+   4,
+   3,
+   3,
+   3,
+   2,
+   1,
+   1,
+   0,
+   0
+  ],
+  "14": [
+   4,
+   3,
+   3,
+   3,
+   2,
+   1,
+   1,
+   0,
+   0
+  ],
+  "15": [
+   4,
+   3,
+   3,
+   3,
+   2,
+   1,
+   1,
+   1,
+   0
+  ],
+  "16": [
+   4,
+   3,
+   3,
+   3,
+   2,
+   1,
+   1,
+   1,
+   0
+  ],
+  "17": [
+   4,
+   3,
+   3,
+   3,
+   2,
+   1,
+   1,
+   1,
+   1
+  ],
+  "18": [
+   4,
+   3,
+   3,
+   3,
+   3,
+   1,
+   1,
+   1,
+   1
+  ],
+  "19": [
+   4,
+   3,
+   3,
+   3,
+   3,
+   2,
+   1,
+   1,
+   1
+  ],
+  "20": [
+   4,
+   3,
+   3,
+   3,
+   3,
+   2,
+   2,
+   1,
+   1
+  ]
+ }
+}

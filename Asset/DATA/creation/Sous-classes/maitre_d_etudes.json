@@ -1,0 +1,142 @@
+{
+  "id": "maitre_d_etudes",
+  "nom": "Maître d'études",
+  "classe": null,
+  "niveaux": [
+    2,
+    6,
+    10,
+    14
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Tous les magiciens ne sont pas des aventuriers. Certains se sentent plus à l'aise au sein de leurs laboratoires dans des institutions spécialisées, travaillant sans relâche à la recherche de connaissances nouvelles et de savoirs perdus.On les nomme les maîtres d'études. Ces derniers montrent également l'étrange particularité de s'intéresser à de nombreux artisanats. Pour les assister dans leurs créations, certains donnent vie à un simulacre : une sorte de familier amélioré fait d'argile, de bois ou de métal. Les simulacres les plus réussis sont des chefs-d'oeuvre d'artisanat et de magie."
+    }
+  ],
+  "traits": [
+    {
+      "id": "simulacre",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 2,
+      "titre": "Simulacre",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous apprenez à créer un simulacre, une créature ressemblant à un animal ou à un humanoïde miniature. La créature est faite d'argile et/ou de métal et/ou de bois, à l'intérieur duquel vous placez une fiole contenant votre sang faisant office de coeur : le réceptacle d'âme. Sa création vous coûte des composantes matérielles et du temps. Pour créer un simulacre d'un niveau donné, il est nécessaire de posséder au moins le BM minimum, ainsi que d'être capable de lancer des sorts correspondant au niveau de sort minimum. Le temps, correspond au nombre de jours nécessaires afin de créer un simulacre. Vous devez être capable d'y consacrer au moins la moitié de sa journée. Vous pouvez lui conférer des capacités d'un coût maximum correspondant à celui exposé. Vous ne pouvez créer qu'un seul simulacre à la fois. La création d'un nouveau simulacre signifie la destruction de l'autre. Il peut aussi améliorer son simulacre en l'augmentant d'un niveau. Le temps nécessaire est le même que pour la création d'un simulacre du niveau visé, mais le coût est égal au coût du niveau donné moins celui du niveau inférieur. Un simulacre ne peut être amélioré que d'un niveau à la fois. Tant que le réceptacle d'âme d'un simulacre est intact, vous pouvez le retirer de ce dernier et le placer dans un nouveau simulacre, et il garde sa personnalité et sa mémoire. Le corps du simulacre précédent doit être détruit dans le processus : il est impossible de créer plusieurs corps avec réceptacle interchangeable."
+        }
+      ]
+    },
+    {
+      "id": "creation-d-un-simulacre",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 2,
+      "titre": "Création d'un simulacre",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "**Niveau de simulacre 1**, Niveau de sort minimum 1, Bonus de maîtrise minimum +2, Coût 50PO, Temps 1 jour, Pts de capacités 4, Coût max. d'une capacité 1pt"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Niveau de simulacre 2**, Niveau de sort minimum 3, Bonus de maîtrise minimum +3, Coût 100PO, Temps 2 jours, Pts de capacités 7, Coût max. d'une capacité 2pt"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Niveau de simulacre 3**, Niveau de sort minimum 5, Bonus de maîtrise minimum +4, Coût 200PO, Temps 4 jours, Pts de capacités 10, Coût max. d'une capacité 2pt"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Niveau de simulacre 4**, Niveau de sort minimum 7, Bonus de maîtrise minimum +5, Coût 400PO, Temps 8 jours, Pts de capacités 13, Coût max. d'une capacité 3pt"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Niveau de simulacre 5**, Niveau de sort minimum 9, Bonus de maîtrise minimum +6, Coût 1000PO, Temps 15 jours, Pts de capacités 16, Coût max. d'une capacité 3pt"
+        }
+      ]
+    },
+    {
+      "id": "capacites-de-simulacre",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 2,
+      "titre": "Capacités de simulacre",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "**Attaque:** En utilisant votre action bonus, vous ordonnez à votre simulacre d'utiliser son action afin de porter une attaque au corps à corps. Cette dernière inflige 1d4 points de dégâts contondants, tranchants ou perforants (à choisir au moment de la création du simulacre). Son score d'attaque correspond à votre modificateur d'attaque magique. (1pt)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Attaque modérée:** L'attaque de votre familier inflige désormais 1d6 points de dégâts (nécessite Attaque) (2pt) / Attaque réflexe: Lorsque votre simulacre se trouve dans une situation où il devrait pouvoir porter une attaque d'opportunité, vous pouvez dépenser votre réaction afin qu'il en porte une. (nécessite Attaque) (2pt)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Attaque supérieure:** L'attaque de votre familier inflige désormais 1d8 points de dégâts (nécessite Attaque modérée) (3pt) / Attaques magiques: L'attaque de votre familier est considérée comme magique (2pt) /"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Canal arcanique:** Quand vous lancez un sort avec une portée de « contact », votre simulacre peut livrer le sort comme si c'était lui qui le lançait. Il doit se trouver à 30 mètres ou moins de vous et utiliser votre réaction pour transmettre le sort au moment où vous le lancez. (1pt)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Caractéristiques renforcées:** Choisissez deux caractéristiques de votre simulacre. Elles augmentent chacune de 2. Vous pouvez alternativement n'en choisir qu'une seule qui augmentera de 4. Peut être sélectionné plusieurs fois. Aucune de ses caractéristiques ne peut augmenter de plus de 4, même en prenant plusieurs fois cette capacité. (1pt)"
+        }
+      ]
+    },
+    {
+      "id": "connaissances-variees",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 2,
+      "titre": "Connaissances variées",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "De même, au niveau 2, votre érudition vous permet de toucher à un nombre de sujets variés. Vous obtenez la maîtrise de deux compétences à choisir entre Arcanes, Histoire, Médecine, Nature, Religion, outils d'herboriste. Vous obtenez aussi la maîtrise de deux outils entre les outils de forgeron, de menuisier, de joailler, de potier. Ces derniers sont ceux que vous utilisez afin de créer votre simulacre."
+        }
+      ]
+    },
+    {
+      "id": "expertise-des-sorts",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 6,
+      "titre": "Expertise des sorts",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 6, vous êtes si habitué à copier et recopier les sorts dans le cadre de vos recherches que vous êtes devenu expert en la matière. Quand vous effectuez un test afin de lancer un sort d'un niveau supérieur à votre niveau de sort maximum depuis un parchemin, ou afin de recopier le sort d'un parchemin dans votre grimoire, vous obtenez l'avantage."
+        }
+      ]
+    },
+    {
+      "id": "erudition-superieure",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 10,
+      "titre": "Érudition supérieure",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 10, choisissez deux compétences entre Arcanes, Histoire, Médecine, Nature, Religion, outils d'herboriste. Quand vous lancez un d20 lors d'un test d'une des deux compétences choisies, si le dé indique un score inférieur à 10, considérez que vous avez obtenu le score de 10."
+        }
+      ]
+    },
+    {
+      "id": "memoire-parfaite",
+      "ordre": 7,
+      "code": 7,
+      "niveau": 14,
+      "titre": "Mémoire parfaite",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 14, vous connaissez si bien vos sorts et votre grimoire que vous pourriez presque vous en passer. Si vous perdez votre grimoire, ou si ce dernier a été détruit, vous êtes toujours capable de préparer vos sorts après un repos long, et ce pendant un nombre de jours égal à deux fois votre bonus de maîtrise. Pendant ce temps, vous pouvez, si vous en avez le temps, recopier vos sorts dans un nouveau grimoire. Faite un test d'Arcanes pour chaque sort que vous recopiez, d'une difficulté de 8 + le niveau du sort. Si le test est réussi, le sort est recopié de mémoire dans votre nouveau grimoire. Si le test échoue, vous perdez le sort à jamais, ou jusqu'à ce que vous le retrouviez dans un autre grimoire ou sur un parchemin magique."
+        }
+      ]
+    }
+  ]
+}

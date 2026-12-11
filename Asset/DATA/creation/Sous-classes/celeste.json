@@ -1,0 +1,97 @@
+{
+  "id": "celeste",
+  "nom": "Céleste",
+  "classe": null,
+  "niveaux": [
+    1,
+    6,
+    10,
+    14
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Votre patron est un puissant être des plans Supérieurs. Vous vous êtes lié à un vénérable empyréen, solar, kirin, une licorne ou une autre entité résidant dans les plans de la béatitude éternelle. Le pacte que vous avez passé avec cet être vous permet de ressentir le moindre contact avec la lumière sacrée qui illumine le multivers. Votre lien avec une telle puissance peut avoir une influence sur votre comportement et vos croyances. Vous pouvez par exemple vous sentir obligé d'anéantir des morts-vivants, de vaincre des fiélons ou de protéger des innocents. Il est également possible que vous ressentiez parfois le désir ardent de voir le royaume céleste de votre protecteur et d'errer dans ce paradis jusqu'à votre dernier jour. Vous savez cependant que votre mission est pour l'instant d'aider les mortels et que, dans le cadre de votre pacte, vous devez apporter la lumière dans les endroits les plus obscurs du monde."
+    }
+  ],
+  "traits": [
+    {
+      "id": "liste-de-sorts-supplementaires",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 1,
+      "titre": "Liste de sorts supplémentaires",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Le céleste permet de choisir parmi une liste de sorts supplémentaires quand vous apprenez un sort d'occultiste. Les sorts suivants sont ajoutés à la liste de sorts d'occultiste dans votre cas.Sorts1 éclair traçant, soins2 sphère de feu, restauration partielle3 lumière du jour, retour à la vie4 gardien de la foi, mur de feu5 colonne de flamme, restauration supérieure"
+        }
+      ]
+    },
+    {
+      "id": "sorts-mineurs-supplementaires",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 1,
+      "titre": "Sorts mineurs supplémentaires",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 1, vous apprenez les sorts mineurs flamme sacrée et lumière. Vous les considérez comme des sorts mineurs d'occultiste, mais ils ne comptent pas dans votre nombre de sorts mineurs connus."
+        }
+      ]
+    },
+    {
+      "id": "lumiere-de-guerison",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 1,
+      "titre": "Lumière de guérison",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 1, vous gagnez la capacité de canaliser l'énergie céleste pour guérir des blessures. Vous possédez une réserve de d6 que vous dépensez pour alimenter ces soins. Le nombre de dés dans la réserve est égal à 1 + votre niveau d'occultiste. Par une action bonus, vous pouvez guérir une créature que vous pouvez voir dans un rayon de 18 mètres autour de vous en dépensant des dés de la réserve. Vous pouvez dépenser un nombre maximum de dés égal à votre modificateur de Charisme (minimum 1). Vous restaurez un nombre de points de vie égal à la somme des dés lancés. Vous retrouvez tous les dés dépensés de votre réserve lorsque vous terminez un repos long."
+        }
+      ]
+    },
+    {
+      "id": "ame-radiante",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 6,
+      "titre": "Âme radiante",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 6, votre lien avec le céleste vous permet de servir de conduit pour l'énergie radiante. Vous obtenez la résistance aux dégâts radiants, et lorsque vous lancez un sort qui inflige des dégâts radiants ou de feu, vous pouvez ajouter votre modificateur de Charisme à un dé de dégâts radiant ou de feu contre une de ses cibles."
+        }
+      ]
+    },
+    {
+      "id": "resilience-celeste",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 10,
+      "titre": "Résilience céleste",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 10, vous gagnez des points de vie temporaires chaque fois que vous terminez un repos court ou long. Ces points de vie temporaires sont égaux à votre niveau d'occultiste + votre modificateur de Charisme. De plus, choisissez jusqu'à cinq créatures que vous pouvez voir à la fin de votre repos. Ces créatures gagnent des points de vie temporaires égaux à la moitié de votre niveau d'occultiste + votre modificateur de Charisme."
+        }
+      ]
+    },
+    {
+      "id": "vengeance-brulante",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 14,
+      "titre": "Vengeance brûlante",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 14, l'énergie radiante que vous canalisez vous permet de surmonter des blessures mortelles. Lorsque que vous devez faire un jet de sauvegarde contre la mort au début de votre tour, vous pouvez à la place vous remettre sur pieds par une explosion d'énergie radiante. Vous regagnez un nombre de points de vie égal à la moitié de votre maximum de points de vie, et vous vous relevez immédiatement si vous le voulez. Toutes les créatures de votre choix dans un rayon de 9 mètres autour de vous subissent 2d8 + votre modificateur de Charisme points de dégâts radiants et sont aveuglées jusqu'à la fin du tour. Une fois que vous avez utilisé cette capacité, vous ne pouvez plus l'utiliser avant d'avoir terminé un repos long."
+        }
+      ]
+    }
+  ]
+}

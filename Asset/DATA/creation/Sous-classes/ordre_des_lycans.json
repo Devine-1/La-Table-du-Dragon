@@ -1,0 +1,151 @@
+{
+  "id": "ordre_des_lycans",
+  "nom": "Ordre des lycans",
+  "classe": null,
+  "niveaux": [
+    3,
+    7,
+    11,
+    15,
+    18
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "L'ancienne malédiction de la lycanthropie est redoutée par presque tous les peuples et toutes les cultures, transmise par le sang et ensemençant un hôte avec la force sauvage et la soif de violence d'une bête méchante. L'Ordre du Lycan est un fier groupe de chasseurs de sang qui subissent \"l'apprivoisement\" - l'infliction cérémonielle de lycanthropie par un membre senior de l'ordre, pour ceux qui ne portent pas déjà la malédiction avant de chercher cette voie. Ces chasseurs utilisent alors la magie de leur sang pour exploiter la puissance du monstre qu'ils abritent, sans s'y perdre. Utilisant une volonté intense et des rituels secrets de magie du sang, les membres de l'Ordre du Lycan apprennent à contrôler et à libérer leurs formes hybrides pendant de courtes périodes. Des prouesses physiques améliorées, une résilience surnaturelle et des griffes acérées comme des rasoirs font de ces guerriers un ennemi redoutable de tout mal qui croise leur chemin."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Le fardeau de la lycanthropie"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Ceux qui sont intronisés dans l'Ordre du Lycan choisissent cette voie avec conviction, comprenant le poids terrible qu'elle leur impose et les défis qu'elle apporte. Là où les plus affligés par la malédiction de la lycanthropie deviennent méchants, dérangés et même meurtriers, les chasseurs de sang Lycans acceptent les dons de la bête tout en gardant le contrôle grâce à un entraînement intense et au pouvoir de leur magie du sang. Un membre de l'Ordre du Lycan ne peut pas propager sa malédiction par le sang à moins qu'il ne le souhaite, et l'un des serments les plus sacrés de cet ordre est de ne jamais infecter une autre créature sans l'approbation de l'ordre."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Si un membre de l'Ordre du Lycan est un jour guéri de sa malédiction lycanthropique, cela apportera une terrible honte à son nom et à l'ordre. Les membres qui ont été purifiéscontre leur gré retournent volontiers dans l'ordre pour subir une nouvelle initiation à l'Apprivoisement, réintroduisant la malédiction dans leur corps et restaurant leur honneur."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "La lycanthropie se présente sous de nombreuses formes liées à des bêtes spécifiques, le loup, l'ours, le tigre, le sanglier et le rat étant les variantes les plus connues. La souche particulière de la malédiction lycanthropique définit les traits physiques qui se manifestent dans la transformation hybride d'un chasseur de sang Lycan, même si les avantages que la malédiction confère restent relativement uniformes"
+    }
+  ],
+  "traits": [
+    {
+      "id": "sens-accrus",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Sens Accrus",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous choisissez cet archétype au Niveau 3, vous acquérez les sens améliorés d'un prédateur naturel. Vous avez un avantage sur les jets de Sagesse (Perception) qui dépendent de l'ouïe ou de l'odorat."
+        }
+      ]
+    },
+    {
+      "id": "transformation-hybride",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Transformation Hybride",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Également au Niveau 3, vous apprenez à contrôler la malédiction lycanthropique qui coule dans vos veines. En tant qu'action bonus, vous vous transformez en une forme hybride spéciale pour une durée allant jusqu'à 1 heure. Vous pouvez parler, utiliser des équipements et porter une armure tout en étant sous cette forme, et pouvez revenir à votre forme normale en tant qu'action bonus. Vous revenez automatiquement à votre forme normale si vous tombez inconscient ou mourrez. Cette caractéristique remplace les règles de la lycanthropie dans le Manuel des Monstres. Une fois que vous utilisez cette caractéristique, vous devez terminer un repos court ou long avant de pouvoir l'utiliser à nouveau."
+        }
+      ]
+    },
+    {
+      "id": "capacites-de-la-transformation-hybride",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 3,
+      "titre": "Capacités de la Transformation Hybride",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Tant que vous êtes transformé, vous bénéficiez des avantages et inconvénients suivants :"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Force Sauvage :** Vous avez un avantage sur les tests de FOR et les jds de FOR, et vous avez un bonus de +1 aux jets de dégâts au CàC. Ce bonus passe à +2 au niveau 11 et à +3 au niveau 18."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Peau Résistante :** Vous avez une résistance aux dégâts contondants, perforants et tranchants provenant d'attaques non magiques non réalisées avec des armes argentées. Tant que vous ne portez pas d'armure lourde, vous bénéficiez d'un bonus de +1 à votre CA."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Coups Prédatoires :** Vous pouvez appliquer votre Rite pourpre à vos coups non armés, que vous considérez comme une arme. Vous pouvez utiliser votre DEX au lieu de votre FOR pour les jets d'attaque et de dégâts de vos coups non armés, qui infligent 1d6 dégâts contondants ou tranchants (votre choix). Ces dégâts augmentent à 1d8 au niveau 11."
+        }
+      ]
+    },
+    {
+      "id": "habilete-de-traqueur",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 7,
+      "titre": "Habileté de Traqueur",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 7, votre vitesse augmente de 3 mètres, et vous ajoutez 3 mètres à la distance de votre saut en longueur et 1 mètre à votre saut en hauteur. Votre forme hybride bénéficie également du bonus supplémentaire suivant :"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Coups Prédatoires Améliorés : Vous avez un bonus de +1 aux jets d'attaque réalisés avec votre coup non armé. Ce bonus passe à +2 au niveau 11 et à +3 au niveau 18. De plus, lorsque vous avez un rite pourpre actif sur votre coup non armé tout en étant en forme hybride, vos coups non armés sont considérés comme magiques pour surmonter la résistance et l'immunité aux attaques et dégâts non magiques."
+        }
+      ]
+    },
+    {
+      "id": "transformation-avancee",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 11,
+      "titre": "Transformation Avancée",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 11, vous apprenez à libérer et contrôler davantage votre bête intérieure. Vous pouvez utiliser votre capacité de Transformation Hybride deux fois, récupérant tous les usages dépensés lorsque vous terminez un repos court ou long. Votre forme hybride bénéficie également du bonus supplémentaire suivant :"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Régénération Lycanthropique : Au début de chacun de vos tours lorsque vous avez au moins 1 point de vie mais moins de la moitié de votre maximum de points de vie, vous regagnez des points de vie égaux à 1 + votre modificateur de Constitution (minimum de 1). Si vous êtes en forme hybride, vous regagnez ces points de vie avant de devoir faire le jet de sauvegarde pour votre soif de sang."
+        }
+      ]
+    },
+    {
+      "id": "marque-de-la-voracite",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 15,
+      "titre": "Marque de la Voracité",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 15, vous avez un avantage sur le jet de sauvegarde pour votre soif de sang en forme hybride. De plus, votre Marque de Châtiment peut maintenant lier un ennemi à votre férocité de chasseur. Pendant que vous êtes en forme hybride, vous avez un avantage sur les jets d'attaque contre une créature marquée par vous."
+        }
+      ]
+    },
+    {
+      "id": "maitrise-de-la-transformation-hybride",
+      "ordre": 7,
+      "code": 7,
+      "niveau": 18,
+      "titre": "Maîtrise de la Transformation Hybride",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 18, vous avez maîtrisé votre prédateur intérieur. Vous pouvez utiliser votre caractéristique de Transformation Hybride un nombre illimité de fois, et votre forme hybride dure jusqu'à ce que vous repreniez votre forme normale, tombiez inconscient ou mouriez."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous obtenez également le Sort de la Hurlement pour votre caractéristique de Malédiction de Sang. Cela ne compte pas contre votre nombre de malédictions de sang connues."
+        }
+      ]
+    }
+  ]
+}

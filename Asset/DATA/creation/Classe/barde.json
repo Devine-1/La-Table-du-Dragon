@@ -1,0 +1,596 @@
+{
+  "id": "barde",
+  "nom": "Barde",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Fredonnant alors qu’elle passe ses doigts sur un ancien monument au cœur de ruines depuis longtemps oubliées, une demi-elfe vêtue de cuir robuste sent le savoir, invoqué par la magie de son chant, bondir dans son esprit. Le savoir de ceux qui ont érigé ce monument. Le savoir relatant la saga mythique qui y est illustrée. Un solide guerrier humain frappe son épée avec rythme sur son armure d’écailles, instaurant un tempo pour accompagner son chant de guerre et exhortant ses compagnons à la bravoure et à l’héroïsme. La magie de son chant les fortifie et les enhardit. Accordant son cistre tout en rigolant, une gnome tisse sa subtile magie sur l’assemblée des nobles, s'assurant ainsi que les paroles de ses compagnons seront bien reçues."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Qu'il soit érudit, scalde ou scélérat, un barde façonne la magie à travers ses mots et sa musique pour inspirer ses alliés, démoraliser ses ennemis, manipuler les esprits, créer des illusions, et même pour soigner les blessures."
+    }
+  ],
+  "traits": [
+    {
+      "id": "creer-un-barde",
+      "ordre": 1,
+      "code": 99,
+      "titre": "Créer un barde",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Les bardes se nourrissent d’histoires, qu’elles soient véridiques ou pas. Le background et les motivations de votre personnage ne sont pas aussi importants que les histoires qu'il ou elle raconte à leurs propos. Peut-être avez-vous eu une enfance sécuritaire et mondaine. Il n'y a rien là pour composer une bonne histoire alors vous pourriez vous présenter comme un orphelin élevé par une vieille femme dans un marais lugubre ou de telle façon que votre enfance mérite sa propre histoire. Certains bardes acquièrent leur magie musicale par l’intermédiaire de moyens extraordinaires, comme par l’inspiration d’une fée ou d’une autre créature surnaturelle."
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Étiez-vous l’apprenti d’un maître, d'un barde expérimenté que vous avez suivi jusqu'à ce que vous tentiez seul votre chance ?",
+            "Avez-vous fréquenté un collège où vous avez étudié les connaissances bardiques et exercé votre magie musicale ?",
+            "Ou bien étiez-vous un jeune fugueur ou un orphelin qu’un barde, devenu votre mentor, a pris sous son aile. Ou vous pourriez être un enfant chéri de la noblesse qui a reçu une instruction prodigué par un tuteur.",
+            "Peut-être avez-vous été piégé par les griffes d’une vieille sorcière avec qui vous avez pu négocier votre vie, votre liberté et un don musical, mais à quel prix ?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "incantations",
+      "ordre": 2,
+      "code": 1,
+      "titre": "Incantations",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez appris à défaire la trame de la réalité et à la remodeler en harmonie avec vos souhaits et votre musique. Vos sorts sont une partie intégrante de votre vaste répertoire, une magie que vous pouvez adapter en fonction des différentes situations."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**TOURS DE MAGIE**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous connaissez deux tours de magie de votre choix parmi les sorts de barde. Vous apprendrez d'autres tours de magie de barde aux niveaux 4 et 10."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**EMPLACEMENTS DE SORTS**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour lancer un sort, vous devez dépenser un emplacement de sort d'un niveau équivalent ou supérieur. Après une long repos, vous récupérez tous les emplacements de sort dépensés. Par exemple, si vous connaissez le sort de niveau 1 soin des blessures et avez un emplacement de sort de niveau 1 et un emplacement de sort de niveau 2 disponibles, vous pouvez utiliser au choix l'un de ces deux emplacements pour lancer soin des blessures."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**SORTS CONNUS DE NIVEAU 1 ET SUPÉRIEUR:** Vous connaissez 4 sorts de niveau 1 choisis dans la liste des sorts de barde. Vous pouvez seulement apprendre des sorts que vous êtes en mesure de lancer grâce à vos emplacements de sorts. Par exemple, quand vous atteignez le niveau 3 de la classe de barde,vous pouvez apprendre un nouveau sort de niveau 1 ou 2. Quand vous gagnez un niveau dans cette classe, vous pouvez choisir un sort de barde que vous connaissez et le remplacer par un autre sort."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**CARACTÉRISTIQUE D'INCANTATION:** Vous utilisez le Charisme comme caractéristique d'incantation pour les sorts de barde."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**DD d'un jet de sauvegarde =** 8 + BM + Mod. de CHA"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Modificateur d'attaque de sort =** BM + Mod. de CHA"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**INCANTATION RITUELLE:** Vous pouvez lancer tous les sorts de barde que vous connaissez sous la forme d'un rituel."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**FOCALISEUR D'INCANTATION:** Vous pouvez utiliser un instrument de musique comme focaliseur d'incantation"
+        }
+      ]
+    },
+    {
+      "id": "evolution-du-barde",
+      "ordre": 3,
+      "code": 8,
+      "titre": "Évolution du barde",
+      "contenu": [
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "BM",
+            "Aptitudes",
+            "Sorts connus",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "lignes": [
+            [
+              "1",
+              "2",
+              "Incantation, Inspiration bardique (d6)",
+              "4",
+              "2",
+              "—",
+              "—",
+              "—",
+              "—",
+              "—",
+              "—",
+              "—",
+              "—"
+            ],
+            [
+              "2",
+              "2",
+              "Touche-à-tout, Chant reposant (d6)",
+              "5",
+              "3",
+              "—",
+              "—",
+              "—",
+              "—",
+              "—",
+              "—",
+              "—",
+              "—"
+            ],
+            [
+              "3",
+              "2",
+              "Collège bardique, Expertise",
+              "6",
+              "4",
+              "2",
+              "—",
+              "—",
+              "—",
+              "—",
+              "—",
+              "—",
+              "—"
+            ],
+            [
+              "4",
+              "2",
+              "Amélioration de caractéristiques",
+              "7",
+              "4",
+              "3",
+              "—",
+              "—",
+              "—",
+              "—",
+              "—",
+              "—",
+              "—"
+            ],
+            [
+              "5",
+              "3",
+              "Inspiration bardique (d8), Source d'inspiration",
+              "8",
+              "4",
+              "3",
+              "2",
+              "—",
+              "—",
+              "—",
+              "—",
+              "—",
+              "—"
+            ],
+            [
+              "6",
+              "3",
+              "Contre-charme, Capacité de collège bardique",
+              "9",
+              "4",
+              "3",
+              "3",
+              "—",
+              "—",
+              "—",
+              "—",
+              "—",
+              "—"
+            ],
+            [
+              "7",
+              "3",
+              "-",
+              "10",
+              "4",
+              "3",
+              "3",
+              "1",
+              "—",
+              "—",
+              "—",
+              "—",
+              "—"
+            ],
+            [
+              "8",
+              "3",
+              "Amélioration de caractéristiques",
+              "11",
+              "4",
+              "3",
+              "3",
+              "2",
+              "—",
+              "—",
+              "—",
+              "—",
+              "—"
+            ],
+            [
+              "9",
+              "4",
+              "Chant reposant (d8)",
+              "12",
+              "4",
+              "3",
+              "3",
+              "3",
+              "1",
+              "—",
+              "—",
+              "—",
+              "—"
+            ],
+            [
+              "10",
+              "4",
+              "Inspiration bardique (d10), Expertise, Secrets magiques",
+              "14",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2",
+              "—",
+              "—",
+              "—",
+              "—"
+            ],
+            [
+              "11",
+              "4",
+              "-",
+              "15",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2",
+              "1",
+              "—",
+              "—",
+              "—"
+            ],
+            [
+              "12",
+              "4",
+              "Amélioration de caractéristiques",
+              "15",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2",
+              "1",
+              "—",
+              "—",
+              "—"
+            ],
+            [
+              "13",
+              "5",
+              "Chant reposant (d10)",
+              "16",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2",
+              "1",
+              "1",
+              "—",
+              "—"
+            ],
+            [
+              "14",
+              "5",
+              "Secrets magiques, Capacité de collège bardique",
+              "18",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2",
+              "1",
+              "1",
+              "—",
+              "—"
+            ],
+            [
+              "15",
+              "5",
+              "Inspiration bardique (d12)",
+              "19",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2",
+              "1",
+              "1",
+              "1",
+              "—"
+            ],
+            [
+              "16",
+              "5",
+              "Amélioration de caractéristiques",
+              "19",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2",
+              "1",
+              "1",
+              "1",
+              "—"
+            ],
+            [
+              "17",
+              "6",
+              "Chant reposant (d12)",
+              "20",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2",
+              "1",
+              "1",
+              "1",
+              "1"
+            ],
+            [
+              "18",
+              "6",
+              "Secrets magiques",
+              "22",
+              "4",
+              "3",
+              "3",
+              "3",
+              "3",
+              "1",
+              "1",
+              "1",
+              "1"
+            ],
+            [
+              "19",
+              "6",
+              "Amélioration de caractéristiques",
+              "22",
+              "4",
+              "3",
+              "3",
+              "3",
+              "3",
+              "2",
+              "1",
+              "1",
+              "1"
+            ],
+            [
+              "20",
+              "6",
+              "Inspiration supérieure",
+              "22",
+              "4",
+              "3",
+              "3",
+              "3",
+              "3",
+              "2",
+              "2",
+              "1",
+              "1"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inspiration-bardique",
+      "ordre": 4,
+      "code": 2,
+      "titre": "Inspiration bardique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "La simple force de vos mots ou de votre musique vous permet d'inspirer les autres. Pour accomplir cela, vous devez utiliser une action bonus lors de votre tour et choisir une créature autre que vous qui se trouve dans un rayon de 18 mètres et qui vous entende. Cette créature gagne un dé d'inspiration bardique, c'est-à-dire un d6."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Dans les 10 minutes qui suivent, cette créature pourra lancer une fois ce dé et ajouter son résultat à un test de caractéristique, à un jet d'attaque ou à un jet de sauvegarde. La créature peut attendre d'avoir lancé son d20 avant de choisir d'utiliser son dé d'inspiration bardique, mais elle doit se décider avant que le MD annonce si son jet de dé se solde par une réussite ou un échec."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Une fois que le dé d'inspiration bardique a été utilisé, il est perdu. Une créature nepeut avoir qu'un seul dé d'inspiration bardique à la fois."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez utiliser cette aptitude un nombre de fois égal à votre modificateur de Charisme (avec un minimum de 1)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Ce compteur se remet à zéro à la fin d'un long repos. Votre dé d'inspiration bardique évolue avec vous et devient un d8 au niveau 5, un d10 au niveau 10 et un d12 au niveau 15."
+        }
+      ]
+    },
+    {
+      "id": "touche-a-tout",
+      "ordre": 5,
+      "code": 3,
+      "titre": "Touche à tout",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 2, vous pouvez ajouter la moitié de votre bonus de maîtrise (arrondi à l'entier inférieur) à tous vos tests de caractéristiques qui ne prennent pas déjà en compte votre bonus de maîtrise."
+        }
+      ]
+    },
+    {
+      "id": "chant-reposant",
+      "ordre": 6,
+      "code": 3,
+      "titre": "Chant reposant",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 2, vous pouvez utiliser une musique ou des mots apaisants pour aider vos alliés blessés à profiter pleinement d'un court repos."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Si vous ou des créatures amicales à même d'entendre votre prestation regagnez des points de vie à la fin du court repos en dépensant un ou plusieurs dés de vie, chacune des créatures concernées gagne ld6 points de vie supplémentaires."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Plus vous augmentez de niveau dans cette classe, plus vous offrez de points de vie supplémentaires: 1d8 au niveau 9, 1d10 au niveau 13 et 1d12 au niveau 17."
+        }
+      ]
+    },
+    {
+      "id": "expertise",
+      "ordre": 7,
+      "code": 4,
+      "titre": "Expertise",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 3, sélectionnez deux compétences que vous maîtrisez. À chaque fois que vous utiliserez l'une ou l'autre lors d'un test, votre bonus de maîtrise est doublé."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 10, vous pouvez choisir deux compétences maîtrisées supplémentaires et les utiliser de la même manière."
+        }
+      ]
+    },
+    {
+      "id": "source-d-inspiration",
+      "ordre": 8,
+      "code": 5,
+      "titre": "Source d'inspiration",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Dès le niveau 5, dès que vous terminez un court ou un long repos, vous récupérez toutes les utilisations bardiques préalablement dépensées."
+        }
+      ]
+    },
+    {
+      "id": "contre-charme",
+      "ordre": 9,
+      "code": 6,
+      "titre": "Contre-charme",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 6, vous apprenez à utiliser des notes de musique ou des mots de pouvoir pour interrompre des effets qui affectent la pensée d'une créature."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez utiliser une action pour vous lancer dans une représentation qui durera jusqu'à la fin de votre prochain tour. Pendant le temps que dure cette représentation, vous et toute créature amicale dans un rayon de 9 mètres êtes avantagés sur les jets de sauvegarde contre les effets terrorisé et charmé. Une créature qui veut bénéficier de cet avantage doit être en mesure de vous entendre."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La représentation est interrompue si vous êtes neutralisé, réduit au silence ou si vous décidez d'y mettre fin volontairement (cela ne vous coûte pas d'action)."
+        }
+      ]
+    },
+    {
+      "id": "secrets-magique",
+      "ordre": 10,
+      "code": 7,
+      "titre": "Secrets magique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 10, vous avez exploré de nombreuses disciplines magiques et en avez tiré des connaissances. Choisissez deux sorts de n'importe quelle classe, y compris celle-ci. Vous devez choisir uniquement des sorts ou des tours de magie que vous êtes en mesure de lancer, comme indiqué dans le tableau d'évolution du barde."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les sorts que vous choisissez fonctionnent pour vous comme des sorts de barde et sont comptabilisés dans le nombre de sorts connus indiqué dans la colonne du même nom dans le tableau d'évolution du barde."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez apprendre deux sorts supplémentaires de la classe de votre choix au niveau 14 et deux autres au niveau 18."
+        }
+      ]
+    },
+    {
+      "id": "inspiration-superieure",
+      "ordre": 11,
+      "code": 8,
+      "titre": "Inspiration supérieure",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 20, quand vous faites un jet d'initiative alors qu'il ne vous reste plus d'inspiration bardique, vous en regagnez une."
+        }
+      ]
+    },
+    {
+      "id": "inspiration-magique",
+      "ordre": 12,
+      "code": 9,
+      "titre": "Inspiration magique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "***(Aptitude optionnelle TASHA)***"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Si une créature qui dispose d'un dé d'inspiration bardique conféré par vous lance un sort qui fait récupérer des points de vie ou inflige des dégâts, elle peut lancer ce dé en sélectionnant une cible affectée par son sort. Ajoutez le nombre obtenu comme bonus aux points de vie rendus ou aux dégâts infligés. L'inspiration bardique est alors perdue."
+        }
+      ]
+    },
+    {
+      "id": "polyvalence-bardique",
+      "ordre": 13,
+      "code": 10,
+      "titre": "Polyvalence Bardique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "***(Aptitude optionnelle TASHA)***"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Chaque fois que vous atteignez dans cette classe un niveau qui vous octroie l'aptitude Amélioration de caractéristique, vous pouvez opter pour l'un des bénéfices suivants, représentant l'évolution de votre savoir-faire et de votre utilisation de la magie :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Remplacez l'une des compétences associées à l'aptitude Expertise par une autre de vos compétences maîtrisées qui n'est pas associée à Expertise.",
+            "Remplacez un sort mineur appris par l'aptitude Sorts de cette classe par un autre sort mineur de la liste de sorts du barde."
+          ]
+        }
+      ]
+    }
+  ]
+}

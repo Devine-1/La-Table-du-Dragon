@@ -1,0 +1,70 @@
+{
+  "id": "college_de_la_seduction",
+  "nom": "Collège de la séduction",
+  "classe": null,
+  "niveaux": [
+    3,
+    6,
+    14
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Le collège de la séduction accueille les bardes qui ont développé leur art dans le flamboyant royaume de Feywild ou sous la tutelle de quelqu'un qui y a résidé. Avec comme professeurs des satyres, des éladrins ou d'autres fées, ces bardes ont appris à utiliser leur magie pour ravir et captiver leur public. Les bardes de ce collège inspirent un mélange d'admiration et de crainte. Leurs représentations sont dignes de légendes. Ils sont capables d'une telle éloquence qu'ils peuvent, par un simple discours ou une chanson, convaincre des ravisseurs de les libérer sains et sauf ou calmer un dragon furieux. La même magie qui leur permet de calmer les bêtes leur permet également d'influer sur les esprits. Ainsi, les bardes mal intentionnés de ce collège peuvent vivre aux crochets d'une communauté pendant des semaines en utilisant leur magie pour faire de leurs hôtes des esclaves. Les bardes héroïques de ce collège utilisent quant à eux leurs pouvoirs pour inspirer un peu de joie chez les opprimés et pour saper l'autorité des oppresseurs."
+    }
+  ],
+  "traits": [
+    {
+      "id": "apparence-inspirante",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Apparence inspirante",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous rejoignez le collège de la séduction au niveau 3, vous gagnez la possibilité de tisser une chanson grâce à la magie des fées qui remplit vos alliés de vigueur et de rapidité. En tant qu'action bonus, vous pouvez dépenser une utilisation d'Inspiration bardique pour vous donner une apparence merveilleuse. Lorsque vous le faites, vous choisissez un nombre d'alliés que vous pouvez voir et situés dans un rayon de 18 mètres autour de vous, jusqu'à un nombre égal à votre modificateur de Charisme (minimum 1). Chaque cible gagne 2d6 points de vie temporaires et la possibilité d'utiliser une réaction pour se déplacer à sa vitesse dans votre direction sans provoquer d'attaque d'opportunité. Elle doit prendre le chemin le plus court et le moins dangereux jusqu'à vous. Le nombre de points de vie temporaires augmente lorsque vous progressez dans cette classe. 2d8 au niveau 5, 2d10 au niveau 10, et 2d12 au niveau 15."
+        }
+      ]
+    },
+    {
+      "id": "representation-envoutante",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Représentation envoûtante",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 3, vous pouvez imprégner vos prestations de magie féerique séductrice. Si vous effectuez une représentation pendant au moins 10 minutes, vous pouvez provoquer un sentiment d'émerveillement au sein de votre audience, si vous chantez, récitez un poème ou dansez. À la fin de votre prestation, vous choisissez un nombre de spectateurs humanoïdes qui ont pu voir tout votre spectacle et qui sont situés dans un rayon de 18 mètres autour de vous, jusqu'à un maximum ne dépassant pas votre modificateur de Charisme (minimum 1). Chaque cible doit réussir un jet de sauvegarde de Sagesse contre le DD de sauvegarde de vos sorts ou être charmée. Tant qu'elles sont sous votre charme, les cibles vous idéalisent, dressent un chaleureux portrait de vous à tous ceux qui leur parlent, et s'interposent entre vous et d'éventuels opposants, en évitant la violence, à moins qu'elles ne fussent déjà enclines à se battre pour vous. Pour chaque cible, l'effet cesse après 1 heure, si elle prend des dégâts, si vous l'attaquez, ou si elle vous surprend en train d'attaquer un de ses alliés. Si la cible a réussi son jet de sauvegarde, elle ne se rend toutefois pas compte que vous avez essayé de la charmer. Une fois que vous avez utilisé cette capacité, vous devez terminer un repos court ou long avant de pouvoir l'utiliser à nouveau."
+        }
+      ]
+    },
+    {
+      "id": "apparence-majestueuse",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 6,
+      "titre": "Apparence majestueuse",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 6, vous gagnez la possibilité de vous draper de magie féerique, ce qui pousse les autres à vous servir. Pour une action bonus, vous pouvez prendre l'apparence d'une beauté surnaturelle pendant 1 minute. Pendant cette durée vous pouvez lancer le sort injonction en tant qu'action bonus à chacun de vos tours, sans utiliser d'emplacement de sort. Cet effet dure 1 minute et toute créature que vous charmez rate automatiquement son jet de sauvegarde contre le sort. Une fois que vous avez utilisé cette capacité, vous devez terminer un repos long avant de pouvoir l'utiliser à nouveau"
+        }
+      ]
+    },
+    {
+      "id": "majeste-inebranlable",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 14,
+      "titre": "Majesté inébranlable",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 14, vous obtenez un aspect d'un autre monde qui vous rend plus fier et plus charmant. De plus, grâce à cette capacité, vous pouvez lancer le sort sanctuaire sur vous-même. Si une créature échoue à un jet de sauvegarde contre le sort, vous gagnez également un avantage à tous les jets de Charisme contre cette créature pendant 1 minute, et celle-ci a un désavantage à tous ses jets de sauvegarde contre vos sorts lors de votre prochain tour. Une fois que vous avez lancé sanctuaire grâce à cette capacité, vous devez terminer un repos court ou long avant de pouvoir le faire à nouveau."
+        }
+      ]
+    }
+  ]
+}

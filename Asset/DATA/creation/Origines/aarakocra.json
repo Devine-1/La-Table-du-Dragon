@@ -1,0 +1,49 @@
+{
+  "id": "aarakocra",
+  "nom": "Aarakocra",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vus du sol, les aarakocras ressemblent beaucoup à de grands oiseaux. C'est seulement quand ils descendent pour se percher sur une branche ou pour marcher sur le sol que leur apparence humanoïde se révèle."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Lorsqu'ils se tiennent debout, les aarakocras peuvent atteindre 1,50 mètre de haut. Ils possèdent de longues jambes étroites qui se finissant en serres acérées et des plumes couvrent leurs corps. Leur plumage désigne généralement l'appartenance à une tribu."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Celui des mâles est de couleurs vives, avec des plumes rouges, orange ou jaunes. Celui des femelles est de couleurs plus sobres, généralement brun ou gris. Leur tête complète l'apparence aviaire, se rapprochant du perroquet ou de l'aigle avec des variations tribales distinctes."
+    }
+  ],
+  "augmentation_caracteristiques": "Votre dextérité augmente de 2 et votre sagesse augmente de 1.",
+  "age": "Les Aarakocras atteignent leur maturité à 3 ans. Comparé aux humains, un Aarakocra ne vit pas plus de 30 ans.",
+  "alignement": "La plupart des Aarakocras sont bons et ne choisissent que rarement entre la loi et le chaos. Les chefs et les combattants penchent du côté loyal, alors que les explorateurs et les aventuriers sont plutôt chaotiques.",
+  "taille": "Les Aarakocras font environ 1,50 mètre de haut. Ils sont minces et dotés d'un corps léger qui pèse entre 40 et 50Kg. Votre taille est moyenne.",
+  "vitesse": "Votre vitesse de base est de 7,5 mètres.",
+  "langues": "Vous pouvez parler, lire et écrire le commun, l'Aarakocra et l'aérien.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "vol",
+      "ordre": 1,
+      "titre": "Vol",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez une vitesse de vol de 15 mètres par round. Pour utiliser cette vitesse, vous ne devez pas porter d'armure moyenne ou lourde."
+        }
+      ]
+    },
+    {
+      "id": "serre",
+      "ordre": 2,
+      "titre": "Serre",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous maitrisez vos armes naturelle, lesquelles infligent 1d4 de dégâts tranchants."
+        }
+      ]
+    }
+  ]
+}

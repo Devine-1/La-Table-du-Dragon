@@ -1,0 +1,94 @@
+{
+  "id": "torte",
+  "nom": "Torte",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les tortles étaient une race d'humanoïdes intelligents ressemblant à des tortues, originaires du sud de Chult."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les tortles avaient une apparence reptilienne et possédaient une grande carapace sur le dos, capable d'abriter l'intégralité de leur corps. Leur peau, épaisse et coriace, variait du vert olive au vert bleuté. La partie dorsale de leur carapace était généralement plus sombre que leur peau, tandis que la partie ventrale était plus claire, souvent teintée de jaune."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les tortles portaient rarement des vêtements, préférant des ceintures et des harnais pour transporter leurs affaires. Ils supportaient mal le froid et migraient généralement loin des régions tempérées à l'approche de l'hiver."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Bien qu'ils ne soient pas d'excellents nageurs, les tortles pouvaient flotter à la surface de l'eau et retenir leur souffle pendant plus d'une heure. Leur grande flottabilité leur permettait de traverser marécages, boue et sables mouvants avec une relative facilité."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Personnalité"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "La plupart des tortles considéraient qu'ils portaient leur maison sur leur dos, ce qui les rendait rarement nostalgiques ou attachés à un lieu précis. Ils étaient curieux d'apprendre de nouvelles coutumes et trouvaient de la beauté dans les choses les plus ordinaires. Malgré une vie souvent solitaire, les tortles appréciaient les amitiés fortes et durables."
+    }
+  ],
+  "augmentation_caracteristiques": null,
+  "age": null,
+  "alignement": null,
+  "taille": "Votre taille est Moyenne (M) ou Petite (P). Vous choisissez la taille lorsque vous sélectionnez cette race.",
+  "vitesse": "Votre vitesse de base est de 9 mètres",
+  "langues": null,
+  "type_creature": "Vous êtes un humanoïde.",
+  "traits": [
+    {
+      "id": "apnee",
+      "ordre": 1,
+      "titre": "Apnée",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez retenir votre respiration pendant une heure"
+        }
+      ]
+    },
+    {
+      "id": "armure-naturelle",
+      "ordre": 2,
+      "titre": "Armure naturelle",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre carapace vous confère une CA de base de 17 (votre modificateur de dextérité ne s'applique pas). Vous ne pouvez pas porter d'armure, mais si vous utilisez un bouclier, son bonus s'applique selon la règle normale"
+        }
+      ]
+    },
+    {
+      "id": "carapace-defensive",
+      "ordre": 3,
+      "titre": "Carapace défensive",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez vous réfugier dans votre carapace au prix d'une action. Tant que vous êtes n'en émergez pas, vous bénéficiez d'un +4 à votre CA et de l'avantage aux JDS de force et de constitution. Tant que vous êtes dans votre carapace, vous êtes considéré comme à terre, avec une vitesse de 0 que vous ne pouvez pas augmenter et vous êtes désavantagé aux JDS de dextérité, ne pouvez pas jouer de réaction et la seule action réalisable est une action bonus pour sortir de votre carapace."
+        }
+      ]
+    },
+    {
+      "id": "griffes",
+      "ordre": 4,
+      "titre": "Griffes",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vos griffes vous permettent d'effectuer des attaques à mains nues. Si vous touchezavec une telle attaque, vous infligez des dégâts tranchants égaux à 1d6 + votre modificateur de Force, au lieu des dégâts contondants normalement associés aux attaques à mains nues."
+        }
+      ]
+    },
+    {
+      "id": "intuition-de-la-nature",
+      "ordre": 5,
+      "titre": "Intuition de la nature",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre lien mystique avec la nature vous confère la maîtrise d'une compétence parmi les suivantes: discrétion, dressage, médecine, nature, perception ou survie"
+        }
+      ]
+    }
+  ]
+}

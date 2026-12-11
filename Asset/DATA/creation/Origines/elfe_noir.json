@@ -1,0 +1,111 @@
+{
+  "id": "elfe_noir",
+  "nom": "Elfe noir",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "En tant que drow, vous êtes imprégné par la magie de l'Outreterre, un royaume souterrain fait de merveilles et d'horreurs que l'on voit rarement à la surface. Vous êtes chez vous dans les ombres et, grâce à votre magie innée, vous pouvez invoquer à la fois la lumière et les ténèbres. Les vôtres ont tendance à avoir les cheveux blancs et la peau grisâtre."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Le culte de la déesse Lolth, la Reine des araignées, a corrompu certaines des plus anciennes cités drows, en particulier dans l'univers de Greyhawk et sur Toril. Eberron, Krynn et d'autres mondes échappent à l'influence du culte... pour l'instant. Mais partout où le culte est une menace, des héros drows se dressent contre lui, cherchant à briser la toile tentaculaire de Lolth."
+    }
+  ],
+  "augmentation_caracteristiques": "Votre valeur de Dextérité augmente de 2. Votre valeur de charisme augmente de 1.",
+  "age": "Bien que les elfes atteignent leur maturité physique environ au même âge que les humains, ils considèrent qu'être un adulte dépasse ce simple aspect et prend en compte l'expérience de la vie. Un elfe se déclare généralement adulte vers 100 ans et choisit à ce moment-là son nom d'adulte. Les elfes peuvent vivre jusqu'à 750 ans.",
+  "alignement": "Les elfes sont épris de liberté, de diversité et d'expression individuelle. C'est pourquoi ils tendent fortement vers les aspects les plus modérés du chaos. La liberté des autres a autant de valeur à leurs yeux que la leur et ils sont plutôt enclins à faire le bien. Les elfes de sang sont une exception. Leur exil les a rendus vicieux et dangereux et, en ce qui les concerne, ils sont plutôt enclins à faire le mal.",
+  "taille": "Les elfes mesurent généralement entre 1,50 et 1,80 mètre, et sont minces. Ils sont de taille moyenne.",
+  "vitesse": null,
+  "langues": "Vous pouvez parler, lire et écrire en commun et en elfe. Le langage des elfes est fluide, avec des intonations subtiles et une grammaire élaborée. La littérature elfique est riche et variée, et leurs chansons et poèmes sont populaires parmi les autres races. De nombreux bardes apprennent à parler elfe afin de pouvoir ajouter des ballades elfiques à leur répertoire.\nVous pouvez parler, lire et écrire une langue supplémentaire de votre choix.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "foulee-legere",
+      "ordre": 1,
+      "titre": "Foulée légère",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre vitesse au sol de base est de 10,5 mètres."
+        }
+      ]
+    },
+    {
+      "id": "vision-dans-le-noir-superieure",
+      "ordre": 2,
+      "titre": "Vision dans le noir supérieure",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre vision dans le noir est étendue à 36 mètres"
+        }
+      ]
+    },
+    {
+      "id": "sens-aiguises",
+      "ordre": 3,
+      "titre": "Sens aiguisés",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous maîtrisez la compétence Perception."
+        }
+      ]
+    },
+    {
+      "id": "ascendance-feerique",
+      "ordre": 4,
+      "titre": "Ascendance féerique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous obtenez un avantage sur les jets de sauvegarde contre l'effet charmé et un effet magique ne peut pas vous plonger dans le sommeil."
+        }
+      ]
+    },
+    {
+      "id": "transe",
+      "ordre": 5,
+      "titre": "Transe",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Les elfes n'ont pas besoin de dormir. À la place, ils passent 4 heures par jour dans un état de méditation profonde, tout en restant semi-conscients. Le mot qui décrit cette méditation en langage commun est « transe ». Pendant cette méditation, vous pouvez avoir un équivalent de rêves. De tels rêves sont en réalité des exercices mentaux qui sont devenus des réflexes au bout de plusieurs années de pratique. En vous reposant ainsi, vous obtenez les mêmes bénéfices que ceux d'un sommeil de 8 heures pour un humain. Toutefois, il faut toujours 8 heures à un elfe pour obtenir les effets d'un repos long."
+        }
+      ]
+    },
+    {
+      "id": "entrainement-aux-armes-drow",
+      "ordre": 6,
+      "titre": "Entraînement aux armes Drow",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous obtenez la maîtrise des rapières, des épées courtes et des arbalètes de poing."
+        }
+      ]
+    },
+    {
+      "id": "sensibilite-au-soleil",
+      "ordre": 7,
+      "titre": "Sensibilité au soleil",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez un désavantage aux jets d'attaque et aux jets de Sagesse (Perception) basés sur ??la vue quand vous, la cible de l'attaque ou ce que vous essayez de détecter est exposé à la lumière du soleil."
+        }
+      ]
+    },
+    {
+      "id": "magie-drow",
+      "ordre": 8,
+      "titre": "Magie drow",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous connaissez le sort mineur lumières dansantes. Lorsque vous atteignez le niveau 3, vous pouvez lancer le sort lueurs féeriques une fois avec ce trait et regagnez cette capacité lorsque vous terminez un repos long. Lorsque vous atteignez le niveau 5, vous pouvez lancer le sort ténèbres une fois avec ce trait et regagnez cette capacité lorsque vous terminez un repos long. Le Charisme est votre caractéristique d'incantation pour ces sorts."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "genasi_de_l_air",
+  "nom": "Génasi de l'air",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "En tant que génasi de l'air, vous êtes le descendant d'un djinn. Aussi changeantes que la météo, vos humeurs passent du calme à la sauvagerie et à la violence sans avertissement, mais ces tempêtes ne durent jamais bien longtemps."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les génasis de l'air ont généralement la peau, les yeux et les cheveux de couleur bleue claire. Une faible mais constante brise les accompagne, ébouriffant leurs cheveux et agitant leurs vêtements. Certains génasis de l'air parlent avec une voix soufflée et marquée par un léger écho. Quelques-uns affichent d'étranges motifs sur leur peau ou produisent des cristaux sur leur crane."
+    }
+  ],
+  "augmentation_caracteristiques": "Votre Constitution augmente de 2. Votre Dextérité augmente de 1.",
+  "age": "Les génasis vieillissent au même rythme que les humains et atteignent l'âge adulte peu avant 20 ans. En revanche, ils vivent un peu plus vieux que les humains, jusqu'à 120 ans.",
+  "alignement": "Indépendants et autonomes, les génasis tendent vers un alignement neutre.",
+  "taille": "Les génasis sont aussi diversifiés que leurs parents mortels mais mesurent généralement une taille similaire à celle des humains, entre 1,50 et 1,80 m. Votre taille est Moyenne.",
+  "vitesse": "Votre vitesse de base est de 9 mètres.",
+  "langues": "Vous pouvez parler, lire et écrire le commun et le primordial. Le primordial est une langue gutturale avec des syllabes rudes et des consonnes dures.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "souffle-sans-fin",
+      "ordre": 1,
+      "titre": "Souffle sans fin",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez retenir votre respiration indéfiniment tant que vous n'êtes pas incapable d'agir."
+        }
+      ]
+    },
+    {
+      "id": "se-meler-au-vent",
+      "ordre": 2,
+      "titre": "Se mêler au vent",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez lancer le sort lévitation une fois, sans composante matérielle, et vous regagnez la capacité de le relancer ainsi après un repos long. La Constitution est votre caractéristique d'incantation pour ce sort."
+        }
+      ]
+    },
+    {
+      "id": "vision-dans-le-noir",
+      "ordre": 3,
+      "titre": "Vision dans le noir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Dans un rayon de 18 mètres, vous pouvez voir dans une zone de lumière faible comme s'il s'agissait d'une lumière vive et dans l'obscurité comme s'il s'agissait d'une lumière faible. Par contre, vous ne distinguez pas les couleurs dans l'obscurité, seulement des nuances de gris."
+        }
+      ]
+    },
+    {
+      "id": "resistance-a-la-foudre",
+      "ordre": 4,
+      "titre": "Résistance à la foudre",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous bénéficiez de la résistance aux dégâts de foudre"
+        }
+      ]
+    }
+  ]
+}

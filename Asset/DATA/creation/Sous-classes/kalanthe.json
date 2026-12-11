@@ -1,0 +1,101 @@
+{
+  "id": "kalanthe",
+  "nom": "Kalanthe",
+  "classe": null,
+  "niveaux": [
+    3,
+    9,
+    13,
+    17
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Kalanthe : ce nom fait trembler même les plus puissants."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Personne ne sait réellement qui ils sont. Certains pensent qu'il s'agit d'une société secrète, d'autres d'individus aux compétences exceptionnelles. La seule certitude est que devenir un kalanthe se fait par cooptation : un maître recrute un disciple et le met sur la voie du kalanthe, lui apprenant peu à peu à maîtriser ses talents. Les kalanthes tuent pour des raisons aussi diverses qu'il y a de membres de leur ordre informel. Cela peut être l'argent, la gloire, la soif de justice ou autre. Leur seule constante : une fois un contrat accepté, ils vont jusqu'au bout, car ainsi va la voie."
+    }
+  ],
+  "traits": [
+    {
+      "id": "competences-supplementaires",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Compétences supplémentaires",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 3, choisissez deux maîtrises parmi Dextérité (Discrétion), Charisme (Intimidation), Charisme (Supercherie), le matériel d'empoisonneur ou les accessoires de déguisement."
+        }
+      ]
+    },
+    {
+      "id": "attaque-par-surprise",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Attaque par surprise",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Également au niveau 3, lorsque vous attaquez un adversaire surpris, vous obtenez un avantage à votre attaque. En cas de réussite, vous infligez +2d6 dégâts qui peuvent se cumuler aux dés acquis par une attaque sournoise."
+        }
+      ]
+    },
+    {
+      "id": "faire-taire",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 9,
+      "titre": "Faire taire",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 9, lorsque vous utilisez l'action attaquer afin de porter une attaque au corps à corps, vous pouvez viser la gorge de votre victime et tenter de faire taire une cible humanoïde. Si l'attaque est réussie, la victime doit réussir un jet de sauvegarde de Constitution difficulté (8 + votre bonus de maîtrise + votre Mod. de Dextérité). En cas de succès, la cible ne peut plus émettre que des chuchottements malhabiles jusqu'à la fin de votre prochain tour. La cible subit un désavantage aux jets d'attaque magique destinés à lancer des sorts. De plus, vous pouvez infliger les dégâts normaux de votre attaque si vous le désirez."
+        }
+      ]
+    },
+    {
+      "id": "impitoyable",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 9,
+      "titre": "Impitoyable",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Également au niveau 9, vous pouvez utiliser votre action bonus pour porter une attaque de corps à corps contre une cible surprise."
+        }
+      ]
+    },
+    {
+      "id": "guerrier-du-silence",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 13,
+      "titre": "Guerrier du silence",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 13, lorsque vous utilisez votre aptitude faire taire, votre cible subit un désavantage à son jet de sauvegarde. De plus, soit vous obtenez la maîtrise du matériel d'empoisonneur ou des accessoires de déguisement, soit (si vous les maîtrisez déjà) vous doublez votre bonus de maîtrise."
+        }
+      ]
+    },
+    {
+      "id": "assassinat",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 17,
+      "titre": "Assassinat",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 17, lorsque vous utilisez votre aptitude impitoyable pour porter une attaque au corps à corps, vous bénéficiez une seconde fois des effets d'une attaque sournoise dans le même tour (si vous remplissez les critères de l'attaque sournoise)."
+        }
+      ]
+    }
+  ]
+}

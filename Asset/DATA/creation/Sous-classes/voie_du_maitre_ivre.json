@@ -1,0 +1,96 @@
+{
+  "id": "voie_du_maitre_ivre",
+  "nom": "Voie du maître ivre",
+  "classe": null,
+  "niveaux": [
+    3,
+    6,
+    11,
+    17
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Ceux qui s'engagent dans la voie du maître ivre apprennent à se déplacer avec les mouvements saccadés et imprévisibles d'un ivrogne. Un maître ivre se balance, chancelle sur ses pieds instables, et donne l'impression d'être un combattant incompétent qui sera plus irritant qu'autre chose pour son adversaire. Cependant, derrière ses faux pas erratiques, le maître ivre mène une danse exécutée avec soin au cours de laquelle il bloque, pare, avance, attaque et se retire."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Un maître ivre n'hésite généralement pas à faire l'idiot pour faire sourire les individus abattus, ou pour montrer aux arrogants ce qu'est l'humilité. Cependant, une fois qu'il se trouve au combat, le maître ivre se révèle être un adversaire aussi extraordinaire qu'il est exaspérant."
+    }
+  ],
+  "traits": [
+    {
+      "id": "maitrise-supplementaire",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Maîtrise supplémentaire",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous choisissez cette tradition au niveau 3, vous gagnez la maîtrise de la compétence Représentation si vous ne l'avez pas déjà. Votre technique d'arts martiaux est un mélange d'entraînement martial et de singeries de bouffon avec la précision d'un danseur. Vous gagnez également la maîtrises du matériel de brasseur si vous ne l'avez pas déjà."
+        }
+      ]
+    },
+    {
+      "id": "technique-de-l-ivrogne",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Technique de l'ivrogne",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 3, vous apprenez à vous retourner rapidement dans le cadre de votre Déluge de coups. Chaque fois que vous utilisez Déluge de coups, vous bénéficiez des effets de l'action Se désengager et votre vitesse de marche augmente de 3 mètres jusqu'à la fin du tour actuel."
+        }
+      ]
+    },
+    {
+      "id": "balancement-ivre",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 6,
+      "titre": "Balancement ivre",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 6, vos balancements en combat deviennent complètement imprévisibles. Vous obtenez les avantages suivants :"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Se remettre sur pied. Lorsque vous tombez à terre, vous pouvez vous relever en dépensant 1,50 mètre de mouvement au lieu de la moitié de votre vitesse."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Rediriger une attaque. Quand une créature vous manque lors d'une attaque au corps à corps, vous pouvez dépenser 1 point de ki en réaction pour que cette attaque touche une créature de votre choix, autre que l'attaquant, que vous pouvez voir à 1,50 mètre ou moins de vous."
+        }
+      ]
+    },
+    {
+      "id": "chance-de-l-ivrogne",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 11,
+      "titre": "Chance de l'ivrogne",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 11, vous semblez toujours avoir de la chance au bon moment pour vous sauver. Lorsque vous faites un jet de caractéristique, d'attaque ou de sauvegarde avec un désavantage, vous pouvez dépenser 2 points de ki pour annuler un désavantage lors de ce jet."
+        }
+      ]
+    },
+    {
+      "id": "frenesie-ivre",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 17,
+      "titre": "Frénésie ivre",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 17, vous gagnez la capacité de réaliser un grand nombre d'attaques contre un groupe d'ennemis. Lorsque vous utilisez Déluge de coups, vous pouvez faire jusqu'à trois attaques supplémentaires (jusqu'à un total de cinq attaques de Déluge de coups), à condition que chaque attaque du Déluge de coups frappe une créature différente durant ce tour."
+        }
+      ]
+    }
+  ]
+}

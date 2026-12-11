@@ -1,0 +1,110 @@
+{
+  "id": "ordre_des_chasseurs_de_spectres",
+  "nom": "Ordre des chasseurs de spectres",
+  "classe": null,
+  "niveaux": [
+    3,
+    7,
+    11,
+    15,
+    18
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "L'Ordre des Chasseurs de Fantômes est le plus ancien des ordres de chasseurs de sang. Ses membres ont redécouvert les secrets de l'hémocraft et les ont perfectionnés pour le combat contre le fléau des morts-vivants. Les Chasseurs de Fantômes recherchent et étudient le moment de la mort, obsédés par le mystère de la transition de la vie, et le pouvoir impur qui peut faire revivre les morts."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Ces chasseurs de sang zélés font de leur mission de vie la destruction du fléau des morts-vivants où qu'il se trouve, ajustant leurs capacités pour affronter les créatures mortes-vivantes et ceux qui manipulent la nécromancie qui les crée."
+    }
+  ],
+  "traits": [
+    {
+      "id": "rite-de-l-aube",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Rite de l'Aube",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous rejoignez cet ordre au Niveau 3, vous apprenez le Rite de l'Aube dans le cadre de votre capacité Rite Pourpre. Lorsque vous activez le Rite de l'Aube, les dégâts supplémentaires infligés par votre rite sont des dégâts radiants. De plus, pendant que ce rite est actif sur votre arme, vous bénéficiez des avantages suivants :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Votre arme émet une lumière vive sur une portée de 6 mètres.",
+            "Vous bénéficiez d'une résistance aux dégâts nécrotiques.",
+            "Lorsque vous frappez une créature morte-vivante avec une arme pour laquelle le Rite de l'Aube est actif, vous lancez un dé d'hémocraft supplémentaire pour déterminer les dégâts supplémentaires du rite."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "specialiste-des-maledictions",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Spécialiste des Malédictions",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du Niveau 3, vous apprenez à maîtriser les malédictions de sang. Vous obtenez une utilisation supplémentaire de votre capacité Malédiction de Sang. De plus, vos malédictions de sang peuvent cibler n'importe quelle créature, qu'elle possède du sang ou non."
+        }
+      ]
+    },
+    {
+      "id": "marche-aetherique",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 7,
+      "titre": "Marche Aethérique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous atteignez le Niveau 7, au début de votre tour, vous pouvez magiquement pénétrer dans le voile entre les plans tant que vous n'êtes pas incapacité. Vous pouvez traverser les créatures et objets comme s'ils étaient des terrains difficiles, ainsi que voir et affecter les créatures et objets sur le Plan Éthéré. Vous subissez 1d10 points de dégâts de force si vous terminez votre tour à l'intérieur d'un objet. Cette capacité dure un nombre de tours égal à votre modificateur d'Hémocraft (minimum de 1 tour). Si vous êtes à l'intérieur d'un objet lorsque la capacité se termine, vous êtes immédiatement projeté vers l'espace inoccupé le plus proche et vous subissez des dégâts de force égaux au double du nombre de pieds que vous avez déplacés. Une fois que vous utilisez cette capacité, vous devez terminer un repos court ou long avant de pouvoir l'utiliser à nouveau. Vous pouvez utiliser Marche Aethérique deux fois entre les repos à partir du niveau 15."
+        }
+      ]
+    },
+    {
+      "id": "marque-de-dechirement",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 11,
+      "titre": "Marque de Déchirement",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du Niveau 11, votre Marque de Châtiment expose un fragment de l'essence de votre ennemi, le rendant vulnérable à votre Rite Pourpre. Chaque fois que vous touchez une créature avec une arme pour laquelle vous avez un rite pourpre actif, vous lancez un dé d'hémocraft supplémentaire pour déterminer les dégâts supplémentaires du rite. De plus, si une créature marquée possède le trait Mouvement Incorporel ou une caractéristique similaire, elle ne peut pas se déplacer à travers les créatures ou les objets tant qu'elle est marquée."
+        }
+      ]
+    },
+    {
+      "id": "malediction-de-l-exorciste",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 15,
+      "titre": "Malédiction de l'Exorciste",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au Niveau 15, vous affinez votre hémocraft pour arracher la corruption des esprits et des corps de vos alliés et punir ceux qui en sont responsables. Vous obtenez la Malédiction de l'Exorciste pour votre capacité Malédiction de Sang. Cela ne compte pas parmi vos malédictions de sang connues."
+        }
+      ]
+    },
+    {
+      "id": "rite-de-resurrection",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 18,
+      "titre": "Rite de Résurrection",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous atteignez le Niveau 18, vous apprenez à protéger votre vie déclinante en réabsorbant l'énergie que vous nourrissez à vos armes. Si vous avez un ou plusieurs rites pourpres actifs et que vous êtes réduit à 0 points de vie mais ne mourrez pas immédiatement, vous pouvez choisir de faire cesser tous vos rites pourpres actifs et de tomber à 1 point de vie à la place."
+        }
+      ]
+    }
+  ]
+}

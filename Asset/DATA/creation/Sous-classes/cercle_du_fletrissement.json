@@ -1,0 +1,194 @@
+{
+  "id": "cercle_du_fletrissement",
+  "nom": "Cercle du flétrissement",
+  "classe": null,
+  "niveaux": [
+    2,
+    6,
+    10,
+    14
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Ceux qui canalisent la magie de la vie et de la nature se retrouvent souvent attirés vers un sanctuaire ou un espace naturel particulier, afin de lier leur corps et leur esprit à cet endroit imprégné de pouvoir. De tels individus tirent leur vitalité de ce lieu de prédilection et le protègent de leur vie, mais tous ne parviennent pas à défendre ces royaumes sacrés. Que ce soit par la corruption subtile de magies obscures, par la présence néfaste d'une horreur ancestrale, ou par une terrible maladresse des druides eux-mêmes, la malédiction peut s'abattre sur une terre, et sa puissance corrompt alors tout druide qui s'était lié à cet endroit."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Pervertis par leur lien à ce territoire impie, ces gardiens en viennent à incarner la nature souillée qu'ils servent à présent, accélérant le processus naturel de décomposition et l'utilisant pour atteindre leurs buts, ou cher chant parfois un moyen de mettre f in à la malédiction qui les frappe."
+    }
+  ],
+  "traits": [
+    {
+      "id": "terrain-en-defile",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 2,
+      "titre": "Terrain en défilé",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 2, lorsque vous choisissez ce cercle, vous pouvez utiliser une action bonus pour corrompre une parcelle de terre ou une zone d'eau dans un rayon de 3 mètres autour d'un point situé à moins de 18 mètres de vous. Cette corruption dure 1 minute. La zone corrompue constitue un terrain difficile pour les créatures hostiles. De plus, lorsqu'une créature dans la zone subit des dégâts d'une attaque ou d'un sort pour la première fois de son tour, elle subit 1d4 dégâts nécrotiques supplémentaires. Vous pouvez déplacer cette zone de corruption jusqu'à 9 mètres par une action bonus. Les créatures volantes ne sont pas affectées par la corruption. À partir du niveau 10, le rayon de votre zone de corruption passe à 6 mètres. De plus, les dégâts supplémentaires infligés par votre zone de corruption passent à 1d6 au niveau 10 de cette classe, et à 1d8 au niveau 14. Une fois cette capacité utilisée, vous ne pouvez plus l'utiliser avant d'avoir terminé un repos court ou long."
+        }
+      ]
+    },
+    {
+      "id": "forme-delabree",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 2,
+      "titre": "Forme délabrée",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 2, votre forme physique commence à porter les stigmates de la corruption que vous manipulez : des veines noircies sillonnent votre peau, des excroissances osseuses noueuses apparaissent, ou d'autres phénomènes étranges se produisent. Vous gagnez la maîtrise de la compétence Charisme (Intimidation). De plus, tant que vous êtes transformé par votre capacité Forme Sauvage, vous bénéficiez d'un bonus de +2 à votre CA, tandis que des épines noueuses jaillissent de votre corps. Votre forme bestiale acquiert également la vision nocturne d'un rayon de 18 mètres, ou 18 mètres supplémentaires si elle possède déjà ce sens."
+        }
+      ]
+    },
+    {
+      "id": "l-appel-des-semences-d-ombre",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 6,
+      "titre": "L'appel des semences d'ombre",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 6, vous apprenez à invoquer les enfants sauvages de la forêt à partir de la force vitale de vos ennemis. Lorsqu'une créature autre qu'un mort-vivant ou un artifice subit des dégâts dans la zone d'effet de votre capacité « Souillure du sol », vous pouvez utiliser votre réaction pour invoquer un jeune arbre corrompu dans un espace inoccupé à moins de 1,5 mètre de la créature. Vous pouvez ordonner au jeune arbre d'attaquer toute créature à moins de 1,5 mètre de lui dans le cadre de cette réaction. Le jeune arbre agit ensuite à votre initiative, obéissant à vos ordres verbaux. Le jeune arbre corrompu reste à votre service jusqu'à ce que ses points de vie tombent à 0, jusqu'à la fin de votre prochain repos long, ou jusqu'à ce que vous invoquiez un autre jeune arbre, auquel cas il se décompose en un paillis nauséabond. Vous pouvez utiliser cette capacité un nombre de fois égal à votre bonus de maîtrise, récupérant toutes les utilisations dépensées après un repos long. Le jeune arbre possède les statistiques ci-dessous. Ses caractéristiques évoluent en fonction de votre niveau et de votre bonus de maîtrise (BM)."
+        }
+      ]
+    },
+    {
+      "id": "jeune-pousse-maudite",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 6,
+      "titre": "Jeune pousse maudite",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "*Plante moyenne*"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Classe d'armure :** 10 + PB (armure naturelle)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Point de vie :** deux fois votre niveau de druide"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Vitesse :** 9 m"
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "FOR",
+            "DEX",
+            "CON",
+            "INT",
+            "SAG",
+            "CHA"
+          ],
+          "lignes": [
+            [
+              "8 (-1)",
+              "13 (+1)",
+              "12 (+1)",
+              "4 (-3)",
+              "8 (-1)",
+              "3 (-4)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Vulnérabilités aux dégâts :** feu"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Résistances aux dégâts :** nécrotique, poison"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Immunité aux états :** aveuglé, assourdi, empoisonné"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Sens** de vision aveugle 18 m (aveugle au-delà), **Perception passive** 9 ;"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Langues :** comprend les langues que vous parlez ;"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Bonus de maîtrise :** égal à votre bonus |"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Action**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Attaques multiples.** Lorsque vous atteignez le niveau 14 dans cette classe, la jeune pousse maudite effectue deux attaques de griffes. / Griffes. Attaque au corps à corps : votre modificateur d'attaque de sort pour toucher, portée 1,5 m, une cible. Coup : 2d4 + PB dégâts perforants."
+        }
+      ]
+    },
+    {
+      "id": "invocation-malefique",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 10,
+      "titre": "Invocation maléfique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 10, les créatures que vous invoquez sont difformes et gorgées de toxines. Toute bête, fée ou plante (y compris votre jeune arbre corrompu) invoquée ou créée par vos sorts ou capacités de classe acquiert les traits suivants :"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Résilience corrompue.** La créature est immunisée contre les dégâts nécrotiques et de poison, ainsi que contre l'état empoisonné."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Mort toxique.** Lorsque la créature atteint 0 point de vie, elle explose dans une gerbe de boue toxique ou de viscères fétides. Chaque créature située à moins de 1,5 mètre de la créature qui explose doit réussir un jet de sauvegarde de Constitution contre votre DD de sauvegarde de sort, sous peine de subir des dégâts nécrotiques dépendant du niveau de défi de la créature (voir le tableau ci-dessous)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Par une action, vous pouvez également faire exploser une créature invoquée, la tuant instantanément."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "1/4 ou moins : 1d4 dégâts nécrotiques"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "1/2 : 1d6 dégâts nécrotiques"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "1 ou plus : Un nombre de d8 dégâts nécrotiques égal au FP de la créature"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Aucun FP : Un nombre de d6 dégâts nécrotiques égal à votre bonus de maîtrise"
+        }
+      ]
+    },
+    {
+      "id": "l-incarnation-de-la-corruption",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 14,
+      "titre": "L'incarnation de la corruption",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 14, votre corps commence à se corrompre au contact de la terre à laquelle vous êtes lié. Votre peau devient cendrée, vos yeux s'assombrissent ou blanchissent. Des épines et des éperons acérés jaillissent de votre corps, vous conférant une résistance aux dégâts nécrotiques et un bonus de +2 à votre CA. De plus, chaque fois que vous commencez votre tour dans le rayon de la corruption créée par votre capacité « Souillure du sol », vous pouvez utiliser une action bonus pour gagner des points de vie temporaires égaux à votre bonus de maîtrise."
+        }
+      ]
+    }
+  ]
+}

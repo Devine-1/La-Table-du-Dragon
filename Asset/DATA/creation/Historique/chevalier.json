@@ -1,0 +1,28 @@
+{
+  "id": "chevalier",
+  "nom": "Chevalier",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Issu de la petite noblesse, vous êtes un homme d'honneur avec des domestiques à votre service. Votre chevalière et votre lettre de noblesse attestent de votre lignage. Vous avez été élevé dans les codes de la chevalerie et du devoir. Votre parole est votre engagement et votre sang votre garantie."
+    }
+  ],
+  "competences": "Histoire, Persuasion",
+  "outils": "un type de jeu",
+  "langues": "Une langue au choix",
+  "equipement": "Des vêtements fins, une chevalière, une lettre de noblesse et une bourse contenant 25 po.",
+  "traits": [
+    {
+      "id": "domestiques",
+      "ordre": 1,
+      "code": 5,
+      "titre": "Domestiques",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez à votre service trois domestiques fidèles à votre famille. Ces domestiques peuvent être des serviteurs ou des messagers, et l'un d'eux peut être un majordome. Vos domestiques sont des roturiers qui peuvent effectuer des tâches banales, mais ils ne se battront pas pour vous, ne vous suivront pas dans des zones de toute évidence dangereuses (comme les souterrains), et partiront s'ils sont fréquemment menacés ou maltraités."
+        }
+      ]
+    }
+  ]
+}

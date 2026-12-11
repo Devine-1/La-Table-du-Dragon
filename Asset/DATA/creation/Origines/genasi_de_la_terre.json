@@ -1,0 +1,60 @@
+{
+  "id": "genasi_de_la_terre",
+  "nom": "Génasi de la terre",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "En tant que génasi de la terre, vous êtes le descendant du cruel et avide Dao, bien que vous ne soyez pas nécessairement mauvais. Vous avez hérité d'un certain contrôle sur la terre, d'une force supérieure et d'un pouvoir solide."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Vous avez tendance à éviter les décisions irréfléchies, prenant le temps nécessaire pour considérer toutes les options avant de passer à l'action. L'élément de la terre se manifeste différemment d'un individu à l'autre. Certains génasis de la terre ont de la poussière qui émane constamment de leur corps et de la boue s'accroche à leur vêtement, n'arrivant jamais à être propre quelle que soit la fréquence de leurs bains."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "D'autres sont aussi brillants et polis que des gemmes, leur couleur de peau est brune foncée ou noire et leurs yeux ont l'éclat des agates. Les génasis de la terre peuvent aussi avoir une peau lisse comme le métal, de la couleur du fer terne avec des points de rouilles, de l'aspect de la pierre grossière ou recouverte de minuscules cristaux enchâssés. Les plus impressionnants ont des fissures sur le corps d'où luit une faible lueur."
+    }
+  ],
+  "augmentation_caracteristiques": "Votre Constitution augmente de 2. Votre Force augmente de 1.",
+  "age": "Les génasis vieillissent au même rythme que les humains et atteignent l'âge adulte peu avant 20 ans. En revanche, ils vivent un peu plus vieux que les humains, jusqu'à 120 ans.",
+  "alignement": "Indépendants et autonomes, les génasis tendent vers un alignement neutre.",
+  "taille": "Les génasis sont aussi diversifiés que leurs parents mortels mais mesurent généralement une taille similaire à celle des humains, entre 1,50 et 1,80 m. Votre taille est Moyenne.",
+  "vitesse": "Votre vitesse de base est de 9 mètres.",
+  "langues": "Vous pouvez parler, lire et écrire le commun et le primordial. Le primordial est une langue gutturale avec des syllabes rudes et des consonnes dures.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "marche-de-la-terre",
+      "ordre": 1,
+      "titre": "Marche de la terre",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez vous déplacer sur des terrains difficiles faits de pierre ou de terre sans dépenser de mouvement supplémentaire."
+        }
+      ]
+    },
+    {
+      "id": "fusionner-avec-la-pierre",
+      "ordre": 2,
+      "titre": "Fusionner avec la pierre",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez lancer le sort passage sans trace une fois, sans composante matérielle, et vous regagnez la capacité de le relancer ainsi après un repos long. La Constitution est votre caractéristique d'incantation pour ce sort."
+        }
+      ]
+    },
+    {
+      "id": "vision-dans-le-noir",
+      "ordre": 3,
+      "titre": "Vision dans le noir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Dans un rayon de 18 mètres, vous pouvez voir dans une zone de lumière faible comme s'il s'agissait d'une lumière vive et dans l'obscurité comme s'il s'agissait d'une lumière faible. Par contre, vous ne distinguez pas les couleurs dans l'obscurité, seulement des nuances de gris."
+        }
+      ]
+    }
+  ]
+}

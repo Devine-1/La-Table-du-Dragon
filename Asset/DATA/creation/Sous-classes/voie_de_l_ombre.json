@@ -1,0 +1,75 @@
+{
+  "id": "voie_de_l_ombre",
+  "nom": "Voie de l'ombre",
+  "classe": null,
+  "niveaux": [
+    3,
+    6,
+    11,
+    17
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les moines de la voie de l'ombre suivent une tradition qui valorise la discrétion et les subterfuges. Ces moines peuvent être appelés des ninjas ou des danseurs fantômes, et ils servent en tant qu'espions ou assassins. Parfois, les membres d'un monastère ninja sont les membres d'une même famille, formant un clan soudé par la promesse de cacher et protéger les secrets de leur art et leurs missions."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "D'autres monastères ressemblent d'avantage à des guildes de voleurs, qui louent leurs services aux nobles, aux riches marchands, ou à n'importe qui capable de payer leurs honoraires. Peu regardant sur la méthode, les responsables de ces monastères comptent sur une obéissance aveugle de leurs élèves."
+    }
+  ],
+  "traits": [
+    {
+      "id": "arts-des-ombres",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Arts des ombres",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Dès que vous choisissez cette voie au niveau 3, vous pouvez utiliser votre ki pour reproduire les effets de certains sorts. Par une action, vous pouvez dépenser 2 points ki pour lancer ténèbres, vision dans le noir, passage sans trace ou silence, sans avoir besoin de fournir les composantes matérielles. De plus, vous gagnez le sort mineur illusion mineure si vous ne le connaissez pas déjà."
+        }
+      ]
+    },
+    {
+      "id": "foulee-d-ombre",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 6,
+      "titre": "Foulée d'ombre",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 6, vous gagnez la capacité de vous déplacer d'ombres en ombres. Lorsque vous êtes dans une zone de lumière faible ou de ténèbres, par une action bonus vous pouvez vous téléporter jusqu'à 18 mètres dans un espace inoccupé que vous pouvez voir et qui se trouve également dans une lumière faible ou dans les ténèbres. Vous avez ensuite un avantage à la première attaque au corps à corps que vous effectuez avant la fin de votre tour."
+        }
+      ]
+    },
+    {
+      "id": "linceul-d-ombre",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 11,
+      "titre": "Linceul d'ombre",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 11, vous avez appris à ne faire qu'un avec les ombres. Lorsque vous vous trouvez dans une zone de lumière faible ou de ténèbres, vous pouvez utiliser votre action pour devenir invisible. Vous restez invisible jusqu'à ce que vous effectuiez une attaque, lanciez un sort, ou soyez dans une zone de lumière vive."
+        }
+      ]
+    },
+    {
+      "id": "opportuniste",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 17,
+      "titre": "Opportuniste",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 17, vous pouvez exploiter l'inattention que vous porte une créature au moment où elle est frappée par une attaque. Lorsqu'une créature située dans un rayon de 1,50 mètre autour de vous est touchée par une attaque effectuée par une autre créature que vous, vous pouvez utiliser votre réaction pour effectuer une attaque de corps à corps contre cette créature."
+        }
+      ]
+    }
+  ]
+}

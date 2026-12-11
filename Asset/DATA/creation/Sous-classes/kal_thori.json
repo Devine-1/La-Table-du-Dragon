@@ -1,0 +1,89 @@
+{
+  "id": "kal_thori",
+  "nom": "Kal'Thori",
+  "classe": null,
+  "niveaux": [
+    3,
+    7,
+    10,
+    15,
+    18
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les Kal'Thori, parfois appelés « les boucliers de sang », sont des combattants craints. À raison : leur maîtrise sans faille du bouclier en font des adversaires redoutables, difficiles à toucher et prompts à riposter, mobiles, prudents, mais mortels quand les coups pleuvent."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les Kal'Thori étaient des humains à l'origine, entraînés par des soldats d'élites de la cité-État de Kar'Berial. Ce terme s'applique désormais à ceux qui maîtrisent cette technique de combat particulière, même si elle est plus courante chez les humains et les nains de l'Empire minéen qu'ailleurs. Les Kal'Thori ne forment pas d'unités. Ce sont des combattants solitaires, se jetant au coeur de la bataille sans respecter les formations en phalanges chères aux soldats impériaux."
+    }
+  ],
+  "traits": [
+    {
+      "id": "un-bouclier-est-une-arme",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Un bouclier est une arme",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 3, lorsque vous combattez avec un bouclier, vous pouvez effectuer une attaque de corps-à-corps ou à distance avec ce dernier en utilisant une action bonus. Le bouclier est considéré comme une arme contondante avec les propriétés \"légère\" et \"lancer\", ayant une allonge de 1,5 mètre, une portée de 9/18 et occasionnant 1d4 points de dégâts. Les dégâts passent à 1d6 au niveau 7 et 1d8 au niveau 15. Cette attaque en action bonus suit les règles du combat à deux armes. Ainsi, seul le style de combat combat à deux armes permet d'adjoindre à ses dégâts le modificateur de Force. De plus, lorsque vous avez jeté votre bouclier, si vous vous déplacez et passez dans les 1,5 mètre de son allonge, vous pouvez utiliser votre réaction afin de le récupérer et de l'équiper immédiatement."
+        }
+      ]
+    },
+    {
+      "id": "defense-impenetrable",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 7,
+      "titre": "Défense Impénétrable",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 7, vous avez optimisé votre défense au bouclier de telle manière qu'il devient très difficile de vous toucher. Lorsque vous tenez votre bouclier et que vous portez une armure légère, intermédiaire ou aucune armure, votre CA est augmentée de la moitié de votre bonus de maîtrise, arrondi à l'inférieur. De plus, lorsque vous êtes au corps à corps avec une créature, tant que vous portez votre bouclier et que vous portez une armure légère, intermédiaire ou aucune armure, vous pouvez utiliser votre action bonus afin d'effectuer l'action se désengager en vous protégeant des attaques adverses."
+        }
+      ]
+    },
+    {
+      "id": "attaque-tourbillonnante",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 10,
+      "titre": "Attaque tourbillonnante",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 10, votre technique de combat est virevoltante. En utilisant votre action, vous tentez de renverser toutes les créatures de taille G ou moins se trouvant à 1,5 mètre de vous. De plus, ces dernières doivent effectuer un jet de sauvegarde de Force contre une difficulté de 8 + votre modificateur de Force + votre bonus de maîtrise. Une créature de taille G a l'avantage sur ce jet de sauvegarde. En cas d'échec, les cibles sont à terre et subissent les dégâts de votre bouclier, sans y ajouter votre modificateur de Force, même si vous maîtrisez le style de combat combat à deux armes. Vous devez effectuer un repos court avant de pouvoir réutiliser cette capacité."
+        }
+      ]
+    },
+    {
+      "id": "defense-parfaite",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 15,
+      "titre": "Défense parfaite",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 15, vous avez appris à optimiser votre défense et à utiliser toute la surface de votre bouclier pour vous protéger. Vous obtenez l'avantage sur les jet de sauvegarde de dextérité contre tout sort ou effet qui devrait vous prendre pour cible. De plus, si vous deviez subir la moitié des dégâts en cas de réussite, vous pouvez utiliser votre réaction afin de n'en subir aucun."
+        }
+      ]
+    },
+    {
+      "id": "riposte-inattendue",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 18,
+      "titre": "Riposte inattendue",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 18, lorsqu'une attaque devrait vous toucher, vous pouvez utiliser votre réaction afin d'obtenir la résistance contre les dégâts de l'attaque. De plus, s'il s'agit d'une attaque de corps à corps, vous parvenez à dévier la puissance du coup pour la retourner contre votre adversaire en déportant son coup afin qu'il heurte le décor. Il subit la moitié des points de dégâts que vous avez subis."
+        }
+      ]
+    }
+  ]
+}

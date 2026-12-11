@@ -1,0 +1,195 @@
+{
+  "id": "conclave_des_betes",
+  "nom": "Conclave des bêtes",
+  "classe": null,
+  "niveaux": [
+    3,
+    7,
+    11,
+    15
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "De nombreux rôdeurs sont plus à l'aise dans la nature que dans la civilisation, au point que des animaux les considèrent comme leurs pairs. Les rôdeurs du conclave des bêtes développent un lien étroit avec une bête, puis renforce encore plus de lien grâce à la magie."
+    }
+  ],
+  "traits": [
+    {
+      "id": "compagnon-animal",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Compagnon animal",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 3, vous apprenez à utiliser votre magie pour créer un puissant lien avec une créature du monde naturel. Après 8 heures de travail et une dépense de 50 po en herbes rares et nourriture raffinée, vous attirez un animal des étendues sauvages qui se convertira en votre fidèle compagnon. Vous choisissez normalement votre compagnon parmi les animaux suivants : un singe, un ours noir, un sanglier, un blaireau géant, une belette géante, une mule, une panthère ou un loup. Cependant, votre MD peut choisir l'animal à votre place, en fonction du terrain environnant et des créatures qui devraient logiquement être présentes dans la zone. À la fin des 8 heures, votre compagnon animal apparaît et obtient tous les avantages de la capacité Lien du compagnon. Vous ne pouvez avoir qu'un seul compagnon animal à la fois. Si celui-ci est tué, le lien magique vous partagez avec lui vous permet de le faire revenir à la vie. Après 8 heures de travail et une dépense de 25 po en herbes rares et nourriture raffinée, vous rappelez l'esprit de votre compagnon et utilisez votre magie pour lui créer un nouveau corps. Vous pouvez faire revenir à la vie un compagnon animal de cette manière même si vous ne possédez aucune partie de son corps. Si vous utilisez cette capacité pour faire revenir à la vie un ancien compagnon animal alors que vous avez à ce moment un autre compagnon animal, votre compagnon actuel vous délaisse et est remplacé par le compagnon ressuscité."
+        }
+      ]
+    },
+    {
+      "id": "lien-du-compagnon",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Lien du compagnon",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre compagnon animal gagne divers avantages lorsqu'il est lié à vous, mais perd son action Attaques multiples, s'il en a une. Il obéit à vos ordres du mieux qu'il peut et jette l'initiative comme toute autre créature, mais vous déterminez ses actions, ses décisions, son attitude, etc."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Si vous êtes incapable d'agir ou absent, votre compagnon agit de son propre chef. Lorsque vous utilisez votre capacité Explorateur-né, vous et votre compagnon animal pouvez tous les deux vous déplacer discrètement à un rythme normal."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Votre compagnon animal possède des capacités et des statistiques déterminées en partie par votre niveau."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Votre compagnon utilise votre bonus de maîtrise au lieu du sien."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "En plus des cas où il utilise normalement son bonus de maîtrise, un compagnon animal ajoute également son bonus de maîtrise à sa CA et à ses jets de dégâts. Votre animal de compagnie gagne la maîtrise de deux compétences de votre choix."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Il maîtrise également tous les jets de sauvegarde. Pour chaque niveau que vous gagnez après le niveau 3, votre compagnon animal gagne un dé de vie supplémentaire et augmente ses points de vie en conséquence."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Chaque fois que vous gagnez la capacité Amélioration de caractéristiques, les caractéristiques de votre compagnon s'améliorent également.Votre compagnon peut augmenter une caractéristique de votre choix de +2, ou augmenter deux caractéristiques de votre choix de +1."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Votre compagnon ne peut toutefois pas augmenter une caractéristique à plus de 20 de cette manière, sauf si sa description le précise autrement. Votre compagnon partage votre alignement, et possède un trait de personnalité et un défaut que vous pouvez déterminer ou choisir au hasard. Votre compagnon partage votre idéal, et son lien est toujours « Le rôdeur qui voyage avec moi est un compagnon que j'aime et pour qui je donnerais volontiers ma vie »."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Votre compagnon animal gagne les avantages de votre Ennemi juré, ainsi que de votre Grand ennemi juré lorsque vous gagnez cette capacité au nv 6. Il utilise les mêmes ennemis favoris que ceux que vous avez sélectionnés pour ces capacités."
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "1D6",
+            "Trait"
+          ],
+          "lignes": [
+            [
+              "1",
+              "Je suis indomptable face à l'adversité."
+            ],
+            [
+              "2",
+              "Menacer mes amis c'est me menacer."
+            ],
+            [
+              "3",
+              "Je reste en alerte pour que les autres puissent se reposer."
+            ],
+            [
+              "4",
+              "Les gens voient en moi un animal et me sous-estiment. J'utilise cela à mon avantage."
+            ],
+            [
+              "5",
+              "Je suis doué pour apparaître juste à temps."
+            ],
+            [
+              "6",
+              "Je fais toujours passer les besoins de mes amis avant les miens."
+            ]
+          ]
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "1D6",
+            "Défau"
+          ],
+          "lignes": [
+            [
+              "1",
+              "Si on laisse de la nourriture sans surveillance, je la mange"
+            ],
+            [
+              "2",
+              "Je grogne face aux étrangers, et tout le monde hormis mon rôdeur sont des étrangers pour moi."
+            ],
+            [
+              "3",
+              "N'importe quel moment est toujours un bon moment pour un massage du ventre."
+            ],
+            [
+              "4",
+              "J'ai une peur panique de l'eau."
+            ],
+            [
+              "5",
+              "Ma façon de dire bonjour est une rafale de coups de langue sur le visage."
+            ],
+            [
+              "6",
+              "Je saute sur les créatures pour leur dire combien je les aime."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "attaque-coordonnee",
+      "ordre": 3,
+      "code": 4,
+      "niveau": 7,
+      "titre": "Attaque coordonnée",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 5, vous et votre compagnon animal formez une puissante équipe de combat. Lorsque vous utilisez l'action Attaquer à votre tour, si votre compagnon animal peut vous voir, il peut utiliser sa réaction pour faire une attaque au corps à corps."
+        }
+      ]
+    },
+    {
+      "id": "defense-de-la-bete",
+      "ordre": 4,
+      "code": 5,
+      "niveau": 7,
+      "titre": "Défense de la bête",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 7, votre compagnon a un avantage à tous ses jets de sauvegarde, tant qu'il peut vous voir."
+        }
+      ]
+    },
+    {
+      "id": "furie-de-griffes-et-de-crocs",
+      "ordre": 5,
+      "code": 6,
+      "niveau": 11,
+      "titre": "Furie de griffes et de crocs",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 11, votre compagnon peut utiliser son action pour réaliser une attaque au corps à corps contre chaque créature de son choix dans un rayon de 1,50 mètre autour de lui, avec un jet d'attaque séparé pour chaque cible."
+        }
+      ]
+    },
+    {
+      "id": "defense-de-la-bete-superieure",
+      "ordre": 6,
+      "code": 7,
+      "niveau": 15,
+      "titre": "Défense de la bête supérieure",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 15, chaque fois qu'un attaquant que votre compagnon animal peut voir le touche lors d'une attaque, votre compagnon peut utiliser sa réaction pour réduire de moitié les dégâts de l'attaque contre lui."
+        }
+      ]
+    }
+  ]
+}

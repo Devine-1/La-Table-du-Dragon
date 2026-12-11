@@ -1,0 +1,92 @@
+{
+  "id": "ame_divine",
+  "nom": "Âme divine",
+  "classe": null,
+  "niveaux": [
+    1,
+    6,
+    14,
+    18
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Parfois, l'étincelle de magie à l'origine des pouvoirs d'un ensorceleur a une origine divine qui scintille dans son âme. Posséder une âme bénie est un signe qui peut signifier que votre magie innée trouve son origine dans une parenté, lointaine mais puissante, avec un être divin. Il est ainsi possible qu'un de vos ancêtres ait été un ange transformé en mortel et envoyé combattre au nom d'un dieu. Votre naissance peut également correspondre à une ancienne prophétie, et vous êtes alors destiné à servir les dieux ou à être le réceptacle d'une magie divine."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "D'une âme divine se dégage un magnétisme naturel que certaines hiérarchies religieuses perçoivent comme une menace. En tant qu'hérétique capable de brandir un pouvoir sacré, une âme divine peut, si elle expose son lien avec le divin, saper un ordre religieux établi."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "C'est pourquoi, dans certaines cultures, seuls ceux qui peuvent prétendre au titre d'âme divine peuvent prétendre au pouvoir religieux et, dans certaines régions, le pouvoir ecclésiastique est ainsi dominé par une poignée de lignées qui se le transmettent d'une génération à l'autre."
+    }
+  ],
+  "traits": [
+    {
+      "id": "magie-divine",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 1,
+      "titre": "Magie divine",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre lien avec le divin vous permet d'apprendre des sorts normalement associés à la classe de clerc. Lorsque votre aptitude de lanceur de sorts vous permet d'apprendre un sort mineur ou un sort d'ensorceleur de niveau 1 et plus, vous pouvez choisir ce nouveau sort dans la liste de sorts de clerc, en plus de celle d'ensorceleur. Par ailleurs, vous devez vous conformer à toutes les restrictions associées au sort, qui devient un sort d'ensorceleur pour vous. Vous apprenez également le sort soins, qui ne compte pas dans votre nombre de sorts s'ensorceleur connus."
+        }
+      ]
+    },
+    {
+      "id": "favori-des-dieux",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 1,
+      "titre": "Favori des dieux",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 1, la puissance divine protège votre destinée. Si vous ratez un jet de sauvegarde ou un jet d'attaque, vous pouvez lancer 2d4 et ajouter le résultat au total, pouvant ainsi causer un dénouement différent. Une fois utilisée, vous ne pouvez plus utiliser cette capacité de nouveau avant d'avoir terminé un repos court ou long."
+        }
+      ]
+    },
+    {
+      "id": "soins-ameliores",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 6,
+      "titre": "Soins améliorés",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 6, l'énergie céleste qui parcoure vos veines peut renforcer votre magie de guérison. Chaque fois que vous lancez des dés pour déterminer le nombre de points de vie qu'un de vos sorts d'ensorceleur rétablit, vous pouvez dépenser 1 point de sorcellerie pour relancer une fois tous les dés que vous souhaitez."
+        }
+      ]
+    },
+    {
+      "id": "apparence-angelique",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 14,
+      "titre": "Apparence angélique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 14, votre essence divine provoque chez vous une transformation physique mineure. Vous présentez une apparence qui est une version surréelle d'une des qualités suivantes de votre choix : la beauté, la jeunesse, la gentillesse ou une présence imposante. De plus, par une action bonus, vous pouvez faire pousser dans votre dos une paire d'ailes spectrales. Les ailes persistent jusqu'à ce que vous soyez incapable d'agir ou que vous décidiez de les faire disparaître par action bonus. Lorsque les ailes sont présentes, vous avez une vitesse de vol de 9 mètres."
+        }
+      ]
+    },
+    {
+      "id": "recuperation-surnaturelle",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 18,
+      "titre": "Récupération surnaturelle",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 18, vous obtenez la capacité de surmonter les blessures les plus graves. Au prix d'une action bonus lorsqu'il vous reste moins de la moitié de vos points de vie, vous pouvez récupérer un nombre de points de vie équivalent à la moitié de votre maximum de points de vie. Une fois utilisée, vous ne pouvez plus utiliser cette capacité de nouveau avant d'avoir terminé un repos long."
+        }
+      ]
+    }
+  ]
+}

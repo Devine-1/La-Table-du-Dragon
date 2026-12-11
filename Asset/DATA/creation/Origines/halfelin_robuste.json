@@ -1,0 +1,67 @@
+{
+  "id": "halfelin_robuste",
+  "nom": "Halfelin robuste",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "En tant que halfelin robuste, vous êtes plus costaud que la moyenne et possédez une certaine résistance au poison."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Certains disent que les robustes ont du sang nain. Aussi appelés halfelins vaillants, ce sont les plus communs au sud des Royaumes Oubliés."
+    }
+  ],
+  "augmentation_caracteristiques": "Votre Dextérité augmente de 2. Votre Constitution augmente de 1.",
+  "age": "Un halfelin atteint l'âge adulte à 20 ans et a une longévité de 150 ans environ.",
+  "alignement": null,
+  "taille": "Les halfelins mesurent environ 90 cm de haut pour un poids aux alentours de 18 kg. Votre taille est Petite (P).",
+  "vitesse": "Votre vitesse de base est de 7,50 mètres.",
+  "langues": "Vous pouvez parler, lire et écrire le commun et le halfelin. La langue halfeline n'est pas secrète, mais les halfelins sont réticents à la partager avec d'autres. Ils écrivent très peu, et par conséquent ne possèdent pas un riche corpus de littérature. Leur tradition orale, cependant, est très forte. Presque tous les halfelins parlent le commun pour converser avec les gens qui partagent les terres qu'ils habitent ou sur lesquelles ils voyagent.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "chanceux",
+      "ordre": 1,
+      "titre": "Chanceux",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous obtenez un 1 au dé d'un jet d'attaque, de caractéristique ou de sauvegarde, vous pouvez relancer le dé et devez alors utiliser ce nouveau résultat."
+        }
+      ]
+    },
+    {
+      "id": "brave",
+      "ordre": 2,
+      "titre": "Brave",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez un avantage aux jets de sauvegarde pour ne pas être effrayé."
+        }
+      ]
+    },
+    {
+      "id": "agilite-halfeline",
+      "ordre": 3,
+      "titre": "Agilité halfeline",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez passer dans l'espace de toute créature d'une taille supérieure à la vôtre."
+        }
+      ]
+    },
+    {
+      "id": "resistance-des-robustes",
+      "ordre": 4,
+      "titre": "Résistance des robustes",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous obtenez un avantage aux jets de sauvegarde contre le poison et la résistance contre les dégâts de poison."
+        }
+      ]
+    }
+  ]
+}

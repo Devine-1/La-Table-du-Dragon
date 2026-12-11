@@ -1,0 +1,28 @@
+{
+  "id": "batard",
+  "nom": "Bâtard",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Né d'une union illégitime avec un noble, vous naviguez entre deux mondes. Vous savez vous fondre parmi le peuple comme parmi l'aristocratie. Votre double culture vous donne des accès uniques aux deux castes. Vous portez en vous le poids d'un héritage qui n'est pas tout à fait vôtre."
+    }
+  ],
+  "competences": "Histoire, Supercherie.",
+  "outils": "Véhicules (terrestres), un ensemble d'outils d'artisan au choix.",
+  "langues": null,
+  "equipement": "Habits de bonne qualité, outils d'artisan, objet ou symbole appartenant à la famille de votre parent noble, bourse contenant 20 po.",
+  "traits": [
+    {
+      "id": "ni-noble-ni-homme-du-peuple",
+      "ordre": 1,
+      "code": 4,
+      "titre": "Ni noble, ni homme du peuple",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous êtes à l'aise auprès des gens du peuple, et savez comment vous faire passer pour l'un d'entre eux. Mais vous pouvez aussi vous faire passer pour un homme de noble lignage si nécessaire. Les gardes, soldats, miliciens et sous-fifres vous considèrent toujours comme un noble si vous le désirez. Mais vous savez aussi toujours où trouver une personne à qui parler parmi les serviteurs afin de découvrir l'information de votre choix (avec l'aval du MJ)."
+        }
+      ]
+    }
+  ]
+}

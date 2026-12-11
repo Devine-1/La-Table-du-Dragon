@@ -1,0 +1,67 @@
+{
+  "id": "changelin",
+  "nom": "Changelin",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Un changelin peut transformer son visage et son apparence par la pensée."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Nombre d'entre-eux utilisent ce don comme une forme d'expression artistique et émotionnelle, mais c'est aussi un outil précieux pour les arnaqueurs, les espions et tous ceux qui veulent tromper. C'est ce qui conduit beaucoup de gens à traiter les changelins avec crainte et suspicion."
+    }
+  ],
+  "augmentation_caracteristiques": "Votre Charisme augmente de 2, et votre Dextérité ou votre Intelligence de 1 (au choix).",
+  "age": "Les changelins deviennent matures légèrement plus vite que les humains avec lesquels ils partagent une espérance de vie similaire, typiquement un siècle ou moins. Même si un changelin peut se métamorphoser pour cacher son âge, les effets du vieillissement le rattrapent encore.",
+  "alignement": "Les changelins détestent être liés de quelque manière que ce soit, et ceux qui suivent la voie du Voyageur pensent profondément que le chaos et les changements sont des aspects importants de la vie. La plupart tendent vers une neutralité pragmatique au lieu d'être préoccupés par de nobles idéaux. Peu de changelins sont mauvais.",
+  "taille": "Sous leur forme naturelle, les changelins mesurent entre 1,50 et 1,80 mètre. Ils sont de constitution mince. Votre taille est Moyenne.",
+  "vitesse": "Votre vitesse de base est de 9 mètres.",
+  "langues": "Vous pouvez parler, lire et écrire le commun et deux autres langues de votre choix.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "changement-d-apparence",
+      "ordre": 1,
+      "titre": "Changement d'apparence",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Par une action, vous pouvez transformer votre apparence ou revenir à votre forme naturelle. Vous ne pouvez pas reproduire l'apparence d'une créature que vous n'avez jamais vue, et vous revenez à votre forme naturelle si vous mourez. Vous décidez de l'apparence que vous voulez prendre(taille, poids, voix, etc). Vous pouvez apparaître comme un étant membre d'une autre race, même si aucune de vos statistiques de jeu ne change(catégorie de taille comprise). Vos vêtements et autres équipements ne changent pas d'apparence. Si une créature soupçonne quelque chose, vous avez un avantage à vos jets de Charisme (Tromperie) pour éviter d'être détecté."
+        }
+      ]
+    },
+    {
+      "id": "instincts-de-changelin",
+      "ordre": 2,
+      "titre": "Instincts de changelin",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous gagnez la maîtrise de deux des compétences suivantes de votre choix : Intimidation, Intuition, Persuasion ou Tromperie."
+        }
+      ]
+    },
+    {
+      "id": "visage-derangeant",
+      "ordre": 3,
+      "titre": "Visage dérangeant",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Quand une créature que vous pouvez voir effectue un jet d'attaque contre vous, vous pouvez utiliser votre réaction pour infliger un désavantage à ce jet. Vous devez utiliser cette capacité avant de savoir si l'attaque touche ou non. L'utilisation de ce trait révèle votre nature métamorphe à toute créature dans un rayon de 9 mètres qui peut vous voir. Une fois que vous avez utilisé ce trait, vous ne pouvez plus l'utiliser avant d'avoir terminé un repos court ou long."
+        }
+      ]
+    },
+    {
+      "id": "personnage-divergent",
+      "ordre": 4,
+      "titre": "Personnage divergent",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous gagnez la maîtrise d'un outil de votre choix. Définissez un personnage associé à cette maîtrise (nom, race, sexe, âge et autres détails). Lorsque vous êtes sous la forme de cette personne, vous doublez votre bonus de maîtrise pour tout jet de caractéristique qui utilise cette compétence."
+        }
+      ]
+    }
+  ]
+}

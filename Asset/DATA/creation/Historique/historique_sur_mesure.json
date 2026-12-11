@@ -1,0 +1,15 @@
+{
+  "id": "historique_sur_mesure",
+  "nom": "Historique sur mesure",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Votre passé ne correspond à aucun modèle établi, il est unique et personnel. Travaillez avec votre MD pour créer un historique qui reflète parfaitement votre vision. Vous avez carte blanche pour définir vos compétences, votre équipement et vos traits. Votre histoire est un livre vierge que vous écrivez vous-même."
+    }
+  ],
+  "competences": "",
+  "outils": null,
+  "langues": null,
+  "equipement": null,
+  "traits": []
+}

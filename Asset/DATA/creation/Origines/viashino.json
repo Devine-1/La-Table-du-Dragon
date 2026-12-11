@@ -1,0 +1,68 @@
+{
+  "id": "viashino",
+  "nom": "Viashino",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "De nombreux reptiles tirent leur chaleur corporelle et leur énergie du soleil, mais les viashinos humanoïdes sont alimentés par un feu intérieur de zèle. Livrés à leurs émotions, les viashinos peuvent être colériques, mais ils sont tout aussi prompts à leurs éclats de rire sifflant. Et ils tissent facilement des liens serrés d'amitié. Ce sont des guerriers féroces et les défenseurs passionnés de leur guilde et de leur cause."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Peau écaillée et queue tranchante"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les viashinos ressemblent à des lézards humanoïdes couverts d'une peau verte, écailleuse, et parsemées de saillies pointues. Leur tête s'avance juste en prolongation de leur mince cou et supporte une énorme bouche pleine de dents acérées. Longue, cinglante comme un fouet, leur queue nerveuse s'agite derrière eux, s'enroulant et claquant l'air de plus en plus vite à mesure qu'ils gagnent en agitation. Extension de leur colonne vertébrale, elle est terminée d'os tranchants comme des lames qu'ils utilisent comme des armes."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Fervent et ardent"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les viashino sont très émotifs et souvent violents, et leurs ensorceleurs et mages préfèrent les sorts de feu qui reflètent leur fougue intérieure. Ils sont plus communs parmi les clans Gruul, en particulier le clan Slizt. De temps en temps ils mettent leur zèle brûlant au service d'idéaux supérieurs, rejoignant la légion de Boros. D'autre viashino poursuivre plutôt leur carrière dans la ligue Izzet, où ils trouvent un rôle spécial à manier le Cracheur de Roussi, un vomisseur de flammes conçu par ses membres. Comme le feu lui-même, les viashino passent rapidement d'une situation à une autre, et ils sont fréquemment destructifs dans le processus. Ils aiment se bagarrer et infligent souvent plus de blessures que prévu, à cause de leurs dents et de leurs queues à lames. Ils sont également facilement distraits, sautant d'une idée à une autre en un instant. Ils s'ennuient facilement, et si rien ne capte leur attention, ils partent faire quelque chose d'intéressant sans avertir qui que ce soit."
+    }
+  ],
+  "augmentation_caracteristiques": "Votre Dextérité augmente de 2 et votre Force augmente de 1.",
+  "age": "Les viashinos mûrissent rapidement, et sont considérés adultes par les leurs au début de leur adolescence. Ils vivent des vies violentes et meurent rarement de vieillesse, mais ils le feraient qu'ils ne dépasseraient que rarement les 60 ans.",
+  "alignement": "Les viashino tendent fortement vers les alignements chaotiques. Ils n'ont pas d'inclinaison particulière pour le bien ou le mal.",
+  "taille": "Les Viashino sont à peu près aussi grands que les humains, mais ont des corps bien plus souples et bien plus nerveux. Votre taille est Moyenne (M).",
+  "vitesse": "Votre vitesse de base est de 9 mètres.",
+  "langues": "Vous parlez, lisez et écrivez le commun et le draconique.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "morsure",
+      "ordre": 1,
+      "titre": "Morsure",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre gueule garnie de crocs est une arme naturelle, que vous pouvez utiliser pour faire des attaques sans arme. Si vous touchez, vous infligez 1d4 + votre modificateur de Force dégâts perforants, au lieu des dégâts contondants normaux pour une attaque à mains nues."
+        }
+      ]
+    },
+    {
+      "id": "queue-fouettante",
+      "ordre": 2,
+      "titre": "Queue fouettante",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre queue semi-préhensile est munie d'une lame osseuse. Immédiatement après qu'une créature à 1,50 mètre ou moins de vous vous inflige des dégâts avec une attaque de corps à corps, vous pouvez utiliser votre réaction pour faire la frapper à mains nues avec votre queue. Si vous touchez, vous infligez des dégâts tranchants égaux à 1d4 + votre modificateur de Force, au lieu des dégâts contondants normaux pour une attaque à mains nues."
+        }
+      ]
+    },
+    {
+      "id": "musculature-nerveuse",
+      "ordre": 3,
+      "titre": "Musculature nerveuse",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous gagnez la maîtrise de la compétence Acrobaties ou celle de la compétence Discrétion (vous choisissez)."
+        }
+      ]
+    }
+  ]
+}

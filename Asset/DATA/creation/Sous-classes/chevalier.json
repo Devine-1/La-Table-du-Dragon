@@ -1,0 +1,102 @@
+{
+  "id": "chevalier",
+  "nom": "Chevalier",
+  "classe": null,
+  "niveaux": [
+    3,
+    7,
+    10,
+    15,
+    18
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Le chevalier classique excelle au combat monté. Il est généralement issu de la noblesse et a été élevé à la cour, et il se trouve ainsi aussi à l'aise à la tête d'une charge de cavalerie qu'en échangeant des plaisanteries lors d'un repas officiel."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les chevaliers apprennent également à protéger ceux qui sont placés sous leur responsabilité, et ils se font ainsi régulièrement les protecteurs de leurs supérieurs comme des plus faibles qu'eux. De nombreux guerriers, qui se sentent une vocation de redresseur de torts ou qui veulent simplement gagner du prestige, quittent une vie confortable pour s'embarquer dans une glorieuse aventure."
+    }
+  ],
+  "traits": [
+    {
+      "id": "ne-en-selle",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Né en selle",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 3, monter ou descendre d'une créature ne vous coûte que 1,50 mètre de mouvement au lieu de la moitié de votre vitesse de déplacement. En outre, vous avez un avantage aux jets de sauvegarde effectués pour éviter d'être désarçonné. Si vous êtes néanmoins désarçonné, vous pouvez automatiquement atterrir sur vos pieds si vous n'êtes pas incapable d'agir et que vous tombez de moins de 3 mètres."
+        }
+      ]
+    },
+    {
+      "id": "marque-implacable",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Marque implacable",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 3, vous excellez à déjouer les attaques et à protéger vos alliés en menaçant vos adversaires. Lorsque vous touchez une créature lors d'une attaque au corps à corps avec une arme, vous marquez cette cible jusqu'à la fin de votre tour suivant. Toute créature ne pouvant être effrayée ignore cet effet. La cible ainsi marquée a un désavantage à tout jet d'attaque à l'encontre d'une créature autre que vous ou de quelqu'un d'autre l'ayant également marquée. Si une cible que vous avez marquée est à 1,50 mètre ou moins de vous à son tour, et qu'elle se déplace d'au moins 30 cm ou effectue une attaque avec un désavantage en raison de cette capacité, vous pouvez effectuer une attaque au corps à corps avec une arme contre elle en utilisant votre réaction. Ce jet d'attaque bénéficie d'un avantage et s'il touche, l'arme de l'attaque inflige des dégâts supplémentaires à la cible équivalents à votre niveau de guerrier. Vous pouvez faire cette attaque spéciale même si vous avez déjà utilisé votre réaction ce round-ci, mais pas si vous l'avez déjà utilisée ce tour-ci. Vous pouvez utiliser cette attaque trois fois, et vous en récupérez toutes les utilisations dépensées lorsque vous terminez un repos court ou long."
+        }
+      ]
+    },
+    {
+      "id": "equitation-noble",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 7,
+      "titre": "Équitation noble",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 7, vous maîtrisez deux compétences de votre choix parmi les compétences suivantes : Dressage, Histoire, Intuition, Persuasion ou Religion. Vous pouvez également opter pour une langue de votre choix à la place d'une compétence."
+        }
+      ]
+    },
+    {
+      "id": "rester-en-ligne",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 10,
+      "titre": "Rester en ligne",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 10, vous savez comment harceler et ralentir vos ennemis. En utilisant votre réaction, lorsqu'une créature se déplace d'au moins 30 cm dans un rayon de 1,50 mètre autour de vous, vous pouvez effectuer une attaque au corps à corps avec une arme contre cette créature. Si vous touchez, l'attaque inflige à la cible des dégâts supplémentaires équivalents à la moitié de votre niveau de guerrier, et la vitesse de la cible est réduite à 0 jusqu'à la fin de ce tour."
+        }
+      ]
+    },
+    {
+      "id": "frappe-eclair",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 15,
+      "titre": "Frappe éclair",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 15, vous attaquez en privilégiant la rapidité au détriment de la précision. À votre tour, si vous disposez d'un avantage contre une cible au moment d'effectuer une attaque avec une arme, vous pouvez renoncer à cet avantage afin d'effectuer immédiatement une attaque supplémentaire contre la même cible en tant qu'action bonus."
+        }
+      ]
+    },
+    {
+      "id": "lame-du-defenseur",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 18,
+      "titre": "Lame du défenseur",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 18, vous répondez au danger avec une vigilance extraordinaire. Vous pouvez utiliser votre réaction pour réaliser une attaque d'opportunité même si vous avez déjà utilisé votre réaction ce round-ci, mais pas si vous avez déjà utilisé votre réaction ce tour-ci. En outre, vous gagnez un bonus de +1 à la CA lorsque vous portez une armure lourde."
+        }
+      ]
+    }
+  ]
+}

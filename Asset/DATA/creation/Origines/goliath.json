@@ -1,0 +1,71 @@
+{
+  "id": "goliath",
+  "nom": "Goliath",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Sur les plus hauts sommets, loin au-dessus des pentes où les arbres poussent et où l'air est raréfié et les vents glacials hurlent, habitent les goliaths solitaires. Peu de gens peuvent se vanter d'avoir vu un goliath, et encore moins peuvent prétendre avoir lié amitié avec eux. Les goliaths déambulent dans un royaume sombre de roche, de vent et de froid. Leurs corps sont comme sculptés dans la pierre de la montagne et leur donnent une grande puissance physique. Leurs esprits suivent les vents vagabonds, tels des nomades errant de sommets en sommets. Leurs coeurs sont imprégnés du regard froid de leur royaume glacial, laissant à chaque goliath la responsabilité de gagner sa place dans la tribu ou de mourir en essayant."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Esprit de compétition"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Chaque jour apporte un nouveau défi à un goliath. Nourriture, eau et abri sont rares dans les montagnes les plus élevées. Une seule erreur peut entraîner la perte de toute une tribu, tandis que l'effort héroïque d'un individu peut assurer la survie de l'ensemble du groupe. Les goliaths mettent en avant l'autosuffisance et la compétence individuelle. Ils ont une une compulsion à compter les points, notant leurs actions et pointant leurs réalisations pour les comparer à celles des autres. Les goliaths aiment gagner, mais ils voient la défaite comme un aiguillon pour améliorer leurs compétences. Cette passion pour la compétition a un côté sombre. Les goliaths sont des concurrents féroces, mais par-dessus tout, ils sont amenés à dépasser leurs efforts passés. Si un goliath tue un dragon, il ou elle devra ensuite en chercher un encore plus grand et plus puissant au combat. Quelques aventuriers goliaths atteignent un âge avancé, bien que la plupart trouve la mort en tentant de dépasser leurs accomplissements passés."
+    }
+  ],
+  "augmentation_caracteristiques": "Votre Force augmente de 2 et votre Constitution de 1.",
+  "age": "Les goliaths ont une espérance de vie comparable à celle des humains. Ils entrent dans l'âge adulte peu avant 20 ans et vivent habituellement moins d'un siècle.",
+  "alignement": "La société goliath, avec ses rôles et ses tâches claires, a un fort penchant loyal. Leur sens de l'équité, équilibré avec un accent sur l'autonomie et la responsabilité personnelle, les pousse vers la neutralité.",
+  "taille": "Les goliaths mesurent entre 2,10 et 2,40 m et pèsent entre 140 et 220 kg. Votre taille est Moyenne (M).",
+  "vitesse": "Votre vitesse de base est de 9 mètres.",
+  "langues": "Vous pouvez parler, lire et écrire le commun et le géant.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "athlete-naturel",
+      "ordre": 1,
+      "titre": "Athlète naturel",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous maîtrisez la compétence Athlétisme."
+        }
+      ]
+    },
+    {
+      "id": "endurance-de-la-pierre",
+      "ordre": 2,
+      "titre": "Endurance de la pierre",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez vous concentrer pour éviter occasionnellement une blessure. Lorsque vous subissez des dégâts, vous pouvez utiliser votre réaction pour lancer un d12. Ajoutez votre modificateur de Constitution au nombre obtenu, et réduisez les dommages de ce total. Après avoir utilisé ce trait, vous devez terminer un repos court ou long avant de pouvoir le réutiliser."
+        }
+      ]
+    },
+    {
+      "id": "puissamment-bati",
+      "ordre": 3,
+      "titre": "Puissamment bâti",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous comptez comme étant plus grand d'une taille pour déterminer votre capacité de charge et le poids que vous pouvez pousser, traîner ou soulever."
+        }
+      ]
+    },
+    {
+      "id": "montagnard",
+      "ordre": 4,
+      "titre": "Montagnard",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous obtenez la résistance au dégâts du froid. Vous êtes aussi habitué aux hautes altitudes, y compris des altitudes supérieures à 6000 mètres."
+        }
+      ]
+    }
+  ]
+}

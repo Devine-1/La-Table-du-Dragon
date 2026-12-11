@@ -1,0 +1,60 @@
+{
+  "id": "kobold",
+  "nom": "Kobold",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Parmi les plus petites créatures draconiques à arpenter les plans, les kobolds affichent leur héritage draconique dans la lueur de leurs écailles et leur rugissement. Certaines légendes parlent des premiers kobolds émergeant de l'Outreterre près des antres des premiers dragons. Dans certaines contrées, les kobolds servent des dragons chromatiques ou métalliques, les vénérant même parfois comme des êtres divins. Dans d'autres, les kobolds savent trop bien à quel point ces dragons peuvent être dangereux et aident les autres espèces à se protéger contre les destructions qu'ils engendrent."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Quelle que soit leur relation avec les dragons, les écailles des kobolds ont en général la couleur de la rouille, même si certains kobolds arborent parfois des écailles dont la couleur est plus proche de celles des dragons chromatiques ou métalliques. Le rugissement d'un kobold peut exprimer toute une variété d'émotion : colère, détermination, exaltation, peur et bien d'autres encore. Quelle que soit l'émotion exprimée, le rugissement d'un kobold vibre d'une puissance draconique."
+    }
+  ],
+  "augmentation_caracteristiques": null,
+  "age": null,
+  "alignement": null,
+  "taille": "Vous êtes de taille P.",
+  "vitesse": "Votre vitesse de base est de 9 mètres.",
+  "langues": null,
+  "type_creature": "Vous êtes un humanoïde.",
+  "traits": [
+    {
+      "id": "cri-draconique",
+      "ordre": 1,
+      "titre": "Cri draconique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Par une action bonus, vous poussez un hurlement à l'adresse de vos ennemis dans un rayon de 3m. Jusqu'au début de votre tour suivant, vous et vos alliés êtes avantagés aux jets d'attaque contre ceux de ces ennemis qui vous ont entendu. Vous pouvez recourir à ce trait autant de fois que votre bonus de maîtrise et vous récupérerez ce quota en terminant un repos long."
+        }
+      ]
+    },
+    {
+      "id": "vision-dans-le-noir",
+      "ordre": 2,
+      "titre": "Vision dans le noir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Dans un rayon de 18m, vous voyez en conditions lumière faible comme si la lumière était vive, et dans les ténèbres comme sous une lumière faible. Dans les ténèbres, vous discernez les couleurs comme des nuances de gris."
+        }
+      ]
+    },
+    {
+      "id": "heritage-kobold",
+      "ordre": 3,
+      "titre": "Héritage kobold",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Le lien qui unit les kobolds aux dragons peut se manifester de manière imprévisible selon l'individu. Choisissez l'un des héritages suivants pour votre kobold:"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Bravade. Vous êtes avantagé aux jets de sauvegarde visant à éviter l'état effrayé ou à y mettre un terme sur vous-même."
+        }
+      ]
+    }
+  ]
+}

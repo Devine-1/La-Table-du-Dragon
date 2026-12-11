@@ -1,0 +1,108 @@
+{
+  "id": "taivastotta",
+  "nom": "Taïvastotta",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Nain"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "« Ceux de la surface », ou « surfaciens », c'est ainsi que les autres nains appellent les taïvastotta. Ce kasti a ceci de paradoxal qu'il est à la fois celui qui a traditionnellement le moins d'influence dans la cité, mais également de nos jours celui détenant le plus de pouvoir."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les surfaciens font partie de la cité mais sont installés à ses portes, donc à l'extérieur, hors de la protection de la montagne. Ils occupent souvent des postes subalternes et ne peuvent entrer que temporairement au coeur de la montagne, et s'ils peuvent alors y mener leurs affaires, il leur est formellement interdit d'y passer la nuit. Cependant, avec le développement du commerce, les affaires des surfaciens sont florissantes. On trouve parmi eux des marchands, des artisans, des aubergistes et des taverniers, des éleveurs, des messagers et des coursiers et bien d'autres corps de métier. L'espace au-devant des portes des cités était autrefois une zone malfamée emplie de bicoques branlantes. C'est désormais comme une seconde cité, en prologement de la principale."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "C'est pour cela que les emstentotta ont décidé voilà maintenant quelques décennies de durcir certaines règles : ainsi, tout nain vivant dans la cité devant les portes est considéré comme un taïvastotta, et tout epstänstotta ou taïvastotta a le droit de sortir de la cité, de voyager puis de revenir reprendre sa place. Mais il ne doit jamais s'absenter plus d'une année entière, sans quoi il serait considéré comme un hölko, perdant à jamais son kasti."
+    }
+  ],
+  "augmentation_caracteristiques": "Votre Constitution augmente de 2. Votre Force augmente de 1.",
+  "age": "Les nains vieillissent au même rythme que les humains, mais sont considérés comme jeunes jusqu'à ce qu'ils atteignent l'âge de 50 ans. En moyenne, ils vivent environ 350 ans.",
+  "alignement": null,
+  "taille": "Les nains mesurent entre 1,20 m et 1,50 m pour un poids aux alentours de 70 kg. Votre taille est Moyenne (M).",
+  "vitesse": "Votre vitesse de base est de 7,50 mètres.",
+  "langues": "Vous parlez, lisez et écrivez le commun et le nain. La langue naine comporte de nombreuses consonnes dures et sons gutturaux, et ces caractéristiques se retrouvent lorsqu'un nain parle une autre langue.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "vision-dans-le-noir",
+      "ordre": 1,
+      "titre": "Vision dans le noir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Habitué à la vie souterraine, vous avez une vision supérieure dans l'obscurité et la lumière faible. Vous pouvez voir à 18 mètres dans une zone de lumière faible comme vous verriez avec une lumière vive, et dans le noir comme vous verriez avec une lumière faible. Dans le noir, vous ne discernez pas les couleurs, uniquement des nuances de gris."
+        }
+      ]
+    },
+    {
+      "id": "resistance-naine",
+      "ordre": 2,
+      "titre": "Résistance naine",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez un avantage aux jets de sauvegarde contre le poison et obtenez la résistance contre les dégâts de poison."
+        }
+      ]
+    },
+    {
+      "id": "entrainement-aux-armes-naines",
+      "ordre": 3,
+      "titre": "Entraînement aux armes naines",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous obtenez la maîtrise des hachettes, des haches d'armes, des marteaux légers et des marteaux de guerre."
+        }
+      ]
+    },
+    {
+      "id": "maitrise-des-outils",
+      "ordre": 4,
+      "titre": "Maîtrise des outils",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous obtenez la maîtrise d'un des outils d'artisan suivant au choix : outils de forgeron, outils de brasseur ou outils de maçon."
+        }
+      ]
+    },
+    {
+      "id": "connaissance-de-la-pierre",
+      "ordre": 5,
+      "titre": "Connaissance de la pierre",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Chaque fois que vous effectuez un jet d'Intelligence (Histoire) en relation avec l'origine d'un travail lié à la pierre, considérez que vous maîtrisez la compétence Histoire et ajoutez le double de votre bonus de maîtrise au jet, au lieu du bonus de maîtrise normal."
+        }
+      ]
+    },
+    {
+      "id": "maitre-marchand",
+      "ordre": 6,
+      "titre": "Maître marchand",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Quand vous faites un test afin d'évaluer la valeur d'un objet ou de négocier son prix, et que vous disposez de la maîtrise de la compétence que vous utilisez, vous ajoutez le double de votre bonus de maîtrise au résultat du test au lieu de votre bonus de maîtrise simple."
+        }
+      ]
+    },
+    {
+      "id": "insaisissable",
+      "ordre": 7,
+      "titre": "Insaisissable",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous obtenez l'avantage sur les tests d'Athlétisme ou d'Acrobaties afin d'éviter d'être empoigné ou entravé quand la créature tentant la manoeuvre est de taille G ou plus."
+        }
+      ]
+    }
+  ]
+}

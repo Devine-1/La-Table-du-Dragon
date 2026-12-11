@@ -1,0 +1,93 @@
+{
+  "id": "nain_des_tertres",
+  "nom": "Nain des tertres",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les nains des tertres vivent à proximité de la surface, dans des villages ou des petites cités construits sous des collines artificielles."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "De nombreux bâtiments sont bâtis à l'extérieur, les nains des tertres préférant se développer en surface que de creuser plus profondément. Le communautarisme et l'égalité sociale sont encouragés, et les villes sont tenues par un conseil d'anciens. Ces petites communautés entretiennent des relations cordiales et régulières avec les autres peuples, notamment avec les humains, avec qui ils troquent leur production minière contre des denrées alimentaires. Maîtres dans la forge et la taille de pierre, ils sont réputés et demandés pour leur artisanat. Ils privilégient la paix à l'amas de richesse et se montrent moins acariâtres que les autres nains. Bien que les traditions soient fortement ancrées chez eux, ils sont ouverts aux autres cultures, et les jeunes nains des tertres aiment s'établir dans les grandes villes humaines."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Cet exode rural est catastrophique pour certains villages. Votre personnage sera sûrement de ceux-là. Un peu plus grands que les nains des pierres, ils sont moins forts et plus à l'aise dans les espaces ouverts. Leur peau est tannée et présente des reflets cuivrés. Ils ont un style de combat plus exubérant et possèdent parfois une cavalerie montée sur des poneys de guerre ou des boucs de combat"
+    }
+  ],
+  "augmentation_caracteristiques": "Votre Constitution augmente de 2. Votre Sagesse augmente de 1.",
+  "age": "Les nains vieillissent au même rythme que les humains, mais sont considérés comme jeunes jusqu'à ce qu'ils atteignent l'âge de 50 ans. En moyenne, ils vivent environ 350 ans.",
+  "alignement": null,
+  "taille": "Les nains mesurent entre 1,20 m et 1,50 m pour un poids aux alentours de 70 kg. Votre taille est Moyenne (M).",
+  "vitesse": "Votre vitesse de base est de 7,50 mètres.",
+  "langues": "Vous parlez, lisez et écrivez le commun et le nain. La langue naine comporte de nombreuses consonnes dures et sons gutturaux, et ces caractéristiques se retrouvent lorsqu'un nain parle une autre langue.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "vision-dans-le-noir",
+      "ordre": 1,
+      "titre": "Vision dans le noir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Habitué à la vie souterraine, vous avez une vision supérieure dans l'obscurité et la lumière faible. Vous pouvez voir à 18 mètres dans une zone de lumière faible comme vous verriez avec une lumière vive, et dans le noir comme vous verriez avec une lumière faible. Dans le noir, vous ne discernez pas les couleurs, uniquement des nuances de gris."
+        }
+      ]
+    },
+    {
+      "id": "resistance-naine",
+      "ordre": 2,
+      "titre": "Résistance naine",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez un avantage aux jets de sauvegarde contre le poison et obtenez la résistance contre les dégâts de poison."
+        }
+      ]
+    },
+    {
+      "id": "entrainement-aux-armes-naines",
+      "ordre": 3,
+      "titre": "Entraînement aux armes naines",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous obtenez la maîtrise des hachettes, des haches d'armes, des marteaux légers et des marteaux de guerre."
+        }
+      ]
+    },
+    {
+      "id": "maitrise-des-outils",
+      "ordre": 4,
+      "titre": "Maîtrise des outils",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous obtenez la maîtrise d'un des outils d'artisan suivant au choix : outils de forgeron, outils de brasseur ou outils de maçon."
+        }
+      ]
+    },
+    {
+      "id": "connaissance-de-la-pierre",
+      "ordre": 5,
+      "titre": "Connaissance de la pierre",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Chaque fois que vous effectuez un jet d'Intelligence (Histoire) en relation avec l'origine d'un travail lié à la pierre, considérez que vous maîtrisez la compétence Histoire et ajoutez le double de votre bonus de maîtrise au jet, au lieu du bonus de maîtrise normal."
+        }
+      ]
+    },
+    {
+      "id": "tenacite-naine",
+      "ordre": 6,
+      "titre": "Ténacité naine",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre maximum de points de vie augmente de 1 à chaque niveau."
+        }
+      ]
+    }
+  ]
+}

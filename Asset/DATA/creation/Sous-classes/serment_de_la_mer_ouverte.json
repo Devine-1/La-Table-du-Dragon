@@ -1,0 +1,167 @@
+{
+  "id": "serment_de_la_mer_ouverte",
+  "nom": "Serment de la mer ouverte",
+  "classe": null,
+  "niveaux": [
+    3,
+    7,
+    15,
+    20
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Le serment de la mer Ouverte appelle les guerriers marins, les marins fanfarons et les gardiens itinérants qui recherchent le frisson d'un horizon illimité. Poussés à rechercher l'aventure et le mystère à travers et sous toutes les étendues océaniques sans fin, les paladins qui prêtent ce serment s'opposent à ceux qui refuseraient la liberté aux voyageurs partageant les mêmes idées, extirpant la tyrannie et la corruption partout où elles se trouvent."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Ces gardiens croient en la beauté naturelle de la mer, faisant souvent des offrandes et des prières à des entités ou des divinités telles que la mère sauvage ou le seigneur des tempêtes qui influencent le passage en toute sécurité. En même temps, ils répondent à l'appel à chasser les créatures monstrueuses qui ensanglantent trop souvent les eaux avec une violence gratuite et de mauvaises intentions, et qui terrorisent les gens de la mer et du rivage."
+    }
+  ],
+  "traits": [
+    {
+      "id": "principes-de-la-mer-ouverte",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "PRINCIPES DE LA MER OUVERTE",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "La liberté peut être une vertu altruiste ou un désir égoïste. Pour les paladins qui prêtent serment à la Mer Ouverte, la liberté est la plus haute vocation, un don à offrir à tous."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Il n'y a pas de plus belle vie qu'une vie vécue en liberté. Chacun devrait être libre de tracer son propre chemin sans oppression. Ceux qui abusent de leur pouvoir pour dominer autrui seront châtiés."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Fiez-vous au ciel. À la force du vent. Aux grondements annonciateurs d'une tempête. La nature est source de présages et de conseils qu'il convient d'écouter."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "S'adapter comme l'eau. Les eaux de l'océan peuvent contourner n'importe quel obstacle, ou devenir l'obstacle le plus infranchissable. Elles sculptent la terre pour révéler les secrets du passé, ou engloutissent la vérité et la dissimulent à jamais. Accepter cette fluidité, c'est être prêt à relever tous les défis."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Explorez l'inconnu. Le monde regorge de mystères. En poursuivant des fins énigmatiques, vous pourrez démasquer ceux qui dissimulent leurs méfaits et trouver le chemin de la grandeur."
+        }
+      ]
+    },
+    {
+      "id": "sorts-de-serment",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Sorts de serment",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous obtenez des sorts de serment aux niveaux de paladin indiqués dans le tableau des sorts du Serment des Mers Ouvertes. Les sorts marqués d'un astérisque sont nouveaux. Consultez la capacité de classe Serment Sacré pour comprendre le fonctionnement des sorts de serment."
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "Sort"
+          ],
+          "lignes": [
+            [
+              "3",
+              "créer ou détruire de l'eau , retraite rapide"
+            ],
+            [
+              "5",
+              "augure , pas brumeux"
+            ],
+            [
+              "9",
+              "invoquer la foudre , la liberté des vagues *"
+            ],
+            [
+              "13",
+              "contrôle de l'eau , liberté de mouvement"
+            ],
+            [
+              "17",
+              "communier avec la nature , liberté des vents *"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "canal-divin",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 3,
+      "titre": "Canal Divin",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous prêtez ce serment au niveau 3, vous obtenez les deux options de Canalisation divine suivantes:"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Couche marine.** Par une action, vous canalisez la mer pour créer un épais nuage de brouillard qui vous entoure sur un rayon de 6 mètres. Le brouillard se déplace avec vous, restant centré sur vous et obscurcissant fortement la zone . Vous et chaque créature située à moins de 1,5 mètre de vous percevez la zone comme légèrement obscurcie . Ce brouillard dure 10 minutes, se propage en contournant les obstacles et ne peut être dissipé que si vous décidez d'y mettre fin (aucune action requise)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Fureur des marées.** Par une action bonus, vous canalisez la puissance des vagues pour renforcer vos attaques pendant 1 minute. Une fois par tour durant cette durée, lorsque vous touchez une créature avec une attaque d'arme, vous pouvez choisir de la repousser de 3 mètres. Si elle est projetée contre un obstacle ou une autre créature, elle subit des dégâts contondants égaux à votre modificateur de Charisme."
+        }
+      ]
+    },
+    {
+      "id": "aura-de-liberation",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 7,
+      "titre": "Aura de libération",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 7, vous imprégnez les créatures proches de l'énergie du mouvement. Tant que vous n'êtes pas incapable d'agir , vous et les créatures de votre choix situées à moins de 3 mètres de vous ne pouvez être agrippés ni entravés , et ignorez les malus de mouvement et d'attaque sous l'eau. Les créatures déjà agrippées ou entravées lorsqu'elles pénètrent dans l'aura peuvent dépenser 1,5 mètre de mouvement pour s'en libérer automatiquement, à moins qu'elles ne soient liées par des entraves magiques. Lorsque vous atteignez le niveau 18 dans cette classe, l'aura affecte les créatures situées à moins de 9 mètres de vous."
+        }
+      ]
+    },
+    {
+      "id": "eaux-tumultueuses",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 15,
+      "titre": "Eaux tumultueuses",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 15, vous pouvez invoquer la force des eaux déchaînées en réaction lorsqu'une créature entre ou sort de votre portée. La créature subit 1d12 dégâts contondants et doit réussir un jet de sauvegarde de Force contre votre DD de sauvegarde de sort, sous peine d'être renversée ."
+        }
+      ]
+    },
+    {
+      "id": "bretteur-mythique",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 20,
+      "titre": "Bretteur mythique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 20, vous apprenez à canaliser les esprits de capitaines de marine historiques pour devenir brièvement un modèle d'aventure héroïque. Par une action, vous embrassez ces esprits de la mer pour obtenir les avantages suivants pendant 1 minute :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Vous bénéficiez d'un avantage aux jets de Force ( Athlétisme ) et votre vitesse d'escalade est égale à votre vitesse de marche. Si vous possédez déjà une vitesse d'escalade, celle-ci est doublée.",
+            "Si vous vous trouvez à moins de 1,5 mètre d'une créature et qu'aucune autre créature ne se trouve à moins de 1,5 mètre de vous, vous bénéficiez d'un avantage aux jets d'attaque contre cette créature.",
+            "Vous pouvez utiliser l' action Sprint ou Désengagement comme action bonus.",
+            "Vous avez l'avantage aux jets de Dextérité et aux jets de sauvegarde de Dextérité contre les effets que vous pouvez voir."
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Une fois cette fonctionnalité utilisée, vous ne pourrez plus l'utiliser avant d'avoir terminé un repos long."
+        }
+      ]
+    }
+  ]
+}

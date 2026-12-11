@@ -1,0 +1,115 @@
+{
+  "id": "nain_des_laves",
+  "nom": "Nain des laves",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les nains des laves vivent encore plus profondément, en général à proximité de chambres magmatiques ou dans le coeur de volcans actifs."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Ils habitent des cités construites grâce à la magie sur des dizaines de niveaux, à moitié troglodytes, à moitié maçonnées, d'où ils ne sortent jamais. Peu de choses sont connues sur eux, et la rencontre avec un nain des laves est exceptionnelle, annonciatrice d'un désastre à venir. De grands magiciens nains sont issus de ce peuple, en particulier des ensorceleurs maîtrisant le feu. Ils sont très mystiques et vénèrent des dieux chthoniens oubliés."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Leur teint est rougeâtre avec des yeux clairs et des cheveux variant du brun cuivré à l'orange intense. Leurs combats sont violents et sanglants, et les coups bas ne leur font pas peur."
+    }
+  ],
+  "augmentation_caracteristiques": "Votre Constitution augmente de 2. Votre Force augmente de 1.",
+  "age": "Les nains vieillissent au même rythme que les humains, mais sont considérés comme jeunes jusqu'à ce qu'ils atteignent l'âge de 50 ans. En moyenne, ils vivent environ 350 ans.",
+  "alignement": null,
+  "taille": "Les nains mesurent entre 1,20 m et 1,50 m pour un poids aux alentours de 70 kg. Votre taille est Moyenne (M).",
+  "vitesse": "Votre vitesse de base est de 7,50 mètres.",
+  "langues": "Vous parlez, lisez et écrivez le commun et le nain. La langue naine comporte de nombreuses consonnes dures et sons gutturaux, et ces caractéristiques se retrouvent lorsqu'un nain parle une autre langue.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "vision-dans-le-noir",
+      "ordre": 1,
+      "titre": "Vision dans le noir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Habitué à la vie souterraine, vous avez une vision supérieure dans l'obscurité et la lumière faible. Vous pouvez voir à 18 mètres dans une zone de lumière faible comme vous verriez avec une lumière vive, et dans le noir comme vous verriez avec une lumière faible. Dans le noir, vous ne discernez pas les couleurs, uniquement des nuances de gris."
+        }
+      ]
+    },
+    {
+      "id": "resistance-naine",
+      "ordre": 2,
+      "titre": "Résistance naine",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez un avantage aux jets de sauvegarde contre le poison et obtenez la résistance contre les dégâts de poison."
+        }
+      ]
+    },
+    {
+      "id": "entrainement-aux-armes-naines",
+      "ordre": 3,
+      "titre": "Entraînement aux armes naines",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous obtenez la maîtrise des hachettes, des haches d'armes, des marteaux légers et des marteaux de guerre."
+        }
+      ]
+    },
+    {
+      "id": "maitrise-des-outils",
+      "ordre": 4,
+      "titre": "Maîtrise des outils",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous obtenez la maîtrise d'un des outils d'artisan suivant au choix : outils de forgeron, outils de brasseur ou outils de maçon."
+        }
+      ]
+    },
+    {
+      "id": "connaissance-de-la-pierre",
+      "ordre": 5,
+      "titre": "Connaissance de la pierre",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Chaque fois que vous effectuez un jet d'Intelligence (Histoire) en relation avec l'origine d'un travail lié à la pierre, considérez que vous maîtrisez la compétence Histoire et ajoutez le double de votre bonus de maîtrise au jet, au lieu du bonus de maîtrise normal."
+        }
+      ]
+    },
+    {
+      "id": "vision-dans-le-noir-amelioree",
+      "ordre": 6,
+      "titre": "Vision dans le noir améliorée",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Quand vous vous trouvez dans le noir total, vous voyez comme en plein jour jusqu'à 18 mètres. Vous êtes cependant toujours incapable de distinguer les couleurs."
+        }
+      ]
+    },
+    {
+      "id": "sensibilite-a-la-lumiere",
+      "ordre": 7,
+      "titre": "Sensibilité à la lumière",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous supportez mal les changements de luminosité. Lorsque la lumière augmente soudainement d'intensité (de lumière faible à lumière vive, ou d'obscurité à lumière vive), vous subissez un désavantage à tous vos tests de caractéristique nécessitant votre vue (dont les tests physique pour se précipiter, grimper ou autres). Il en va de même pour tous vos jets d'attaque, et les ennemis bénéficient d'un avantage s'ils vous attaquent au corps à corps. L'effet dure 3 rounds."
+        }
+      ]
+    },
+    {
+      "id": "resistance-a-la-chaleur",
+      "ordre": 8,
+      "titre": "Résistance à la chaleur",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous bénéficiez d'une résistance aux dégâts de feu."
+        }
+      ]
+    }
+  ]
+}

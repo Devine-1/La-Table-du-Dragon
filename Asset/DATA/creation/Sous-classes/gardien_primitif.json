@@ -1,0 +1,134 @@
+{
+  "id": "gardien_primitif",
+  "nom": "Gardien primitif",
+  "classe": null,
+  "niveaux": [
+    3,
+    7,
+    11,
+    15
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les rôdeurs du conclave du gardien primitif suivent une ancienne tradition imprégnée de la puissante magie des druides. Ces rôdeurs apprennent à ne faire qu'un avec la nature, ce qui leur permet de tirer parti des aspects de différentes bêtes sauvages et plantes qui les entourent pour triompher de leurs ennemis."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Ces rôdeurs demeurent dans les forêts ancestrales du monde. Ils se hasardent rarement en dehors, et considèrent la protection des bosquets druidiques et des arbres très anciens qui ont vu les premiers jours du monde comme leur devoir sacré."
+    }
+  ],
+  "traits": [
+    {
+      "id": "magie-gardienne",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Magie gardienne",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 3, vous apprenez un sort supplémentaire quand vous atteignez certains niveaux dans cette classe, comme indiqué dans la table ci-dessous. Ces sorts sont considérés comme des sorts de rôdeur pour vous, et ne comptent pas dans la limite des sorts de rôdeur connus."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Sorts"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "3 enchevêtrement"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "5 amélioration de caractéristique"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "9 invocation d'animaux"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "13 insecte géant"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "17 fléau d'insectes"
+        }
+      ]
+    },
+    {
+      "id": "ame-du-gardien",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Âme du gardien",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 3, vous gagnez la capacité de grandir temporairement et de prendre l'apparence d'une personne-arbre, couverte de feuilles et d'écorce. Par une action bonus, vous pouvez revêtir cette forme de gardien, qui dure jusqu'à ce que vous y mettiez fin grâce à une action bonus ou jusqu'à ce que vous soyez incapable d'agir. Les changements suivants s'appliquent lorsque vous êtes sous votre apparence de gardien."
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Votre taille devient G, à moins que vous ne soyez déjà plus grand.",
+            "Votre vitesse passe à 1,50 mètre, à moins qu'elle ne soit déjà plus faible.",
+            "Votre allonge augmente de 1,50 mètre",
+            "Vous gagnez un nombre de points de vie temporaires au début de chacun de vos tours. Ce nombre est égal à la moitié de votre niveau de rodeur. Lorsque la forme prend fin vous perdez immédiatement ces points de vie temporaires."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "epines-pointues",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 3,
+      "titre": "Épines pointues",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 3, votre capacité à commander la magie primaire vous permet d'améliorer vos attaques avec des épines. Une fois à chacun de vos tours, vous pouvez infliger 1d6 dégâts perforants supplémentaires à une créature que vous touchez lors d'une attaque avec une arme."
+        }
+      ]
+    },
+    {
+      "id": "endurance-primale",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 7,
+      "titre": "Endurance primale",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 7, vous gagnez la résistance des anciennes forêts. Votre maximum de points de vie et vos points de vie actuels sont augmentés de 2 par niveau de rôdeur lorsque vous prenez votre forme de gardien. Cette augmentation dure jusqu'à ce que vous quittiez la forme de gardien. Lorsque vous quittez votre forme de gardien, votre maximum de points de vie revient à la normale, mais vos points de vie temporaires ne diminuent pas, sauf s'ils excèdent votre maximum de points de vie, auquel cas vous revenez à votre maximum de points de vies."
+        }
+      ]
+    },
+    {
+      "id": "defense-enracinee",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 11,
+      "titre": "Défense enracinée",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 11, vous gagnez la capacité de modifier le terrain qui vous entoure. Tant que vous êtes sous votre forme de gardien, le sol autour de vous dans un rayon de 6 mètres est considéré comme un terrain difficile pour vos ennemis."
+        }
+      ]
+    },
+    {
+      "id": "aura-du-gardien",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 15,
+      "titre": "Aura du gardien",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 15, de votre forme de gardien émane une aura magique qui renforce vos alliés blessés. Lorsqu'un allié commence son tour dans un rayon de 6 mètres autour de votre forme de gardien, il regagne un nombre de points de vie égal à la moitié de votre niveau de rôdeur. Cette aura n'agit pas sur les créatures qui ont la moitié ou plus de leurs points de vie, et elle est sans effet sur les morts-vivants et les artificiels."
+        }
+      ]
+    }
+  ]
+}

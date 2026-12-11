@@ -1,0 +1,75 @@
+{
+  "id": "exile",
+  "nom": "Exilé",
+  "classe": null,
+  "niveaux": [
+    3,
+    7,
+    11,
+    15
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les exilés sont arrivées sur le Continent Perdu en tombant littéralement du ciel dans des coquilles faites d'un matériau inconnu. Incapables de se souvenir de leur passé ou de leur origine, les exilés arborent un aspect humanoïde, des yeux et des cheveux clairs et une marque au visage similaire à un tatouage prenant souvent la forme d'un trait ou d'une spirale à proximité des yeux."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les habitants de Port-Lointain se sont organisés pour accueillir les exilés et on pu remarquer qu'ils ont des connaissances et des savoir-faire à mettre à contribution malgré leur amnésie partielle. Si leur passé est pour le moment une page blanche, certains exilés comptent bien mettre leur talent au service des autres, et pourquoi pas en rejoignant la guilde des aventuriers..."
+    }
+  ],
+  "traits": [
+    {
+      "id": "plantes-medicinales",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Plantes médicinales",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 3, lorsque vous êtes sur votre terrain de prédilection, vous pouvez appliquer des herbes médicinales sur un nombre de créatures égal à votre bonus de maîtrise, vous inclus, durant un repos court. A la fin du repos, chaque patient récupère un nombre de d6 Points de Vie égal à votre bonus de maîtrise. Vous pouvez utiliser cette aptitude une fois entre deux repos longs. A partir du niveau 11, vous pouvez l'utiliser deux fois entre deux repos longs. Vous obtenez un avantage à tous vos tests de Sagesse (Médecine), d'Intelligence (Nature), de Sagesse (Perception) ou de Sagesse (Survie) qui concernent les plantes."
+        }
+      ]
+    },
+    {
+      "id": "nemesis",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 7,
+      "titre": "Némésis",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous atteignez le niveau 7, une longue lutte ou une longue rancoeur vous rendent d'une efficacité redoutable contre vos ennemis ancestraux. Vous ajoutez 1d6 aux dégâts de chaque attaque au corps-à-corps ou à distance que vous infligez à vos ennemis jurés."
+        }
+      ]
+    },
+    {
+      "id": "plantes-miraculeuses",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 11,
+      "titre": "Plantes miraculeuses",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 11, si vous êtes sur un terrain de prédilection, vous pouvez utiliser des plantes pour neutraliser un poison sur vous-même ou un allié à votre contact en utilisant une action. Vous pouvez utiliser cette aptitude autant de fois que votre bonus de maîtrise avant de devoir prendre un repos long. De plus, vous obtenez la maîtrise des jets de sauvegarde de Constitution."
+        }
+      ]
+    },
+    {
+      "id": "eradication",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 15,
+      "titre": "Éradication",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 15, vous êtes d'une efficacité sans égale face à vos ennemis jurés. Vous ajoutez 2d6 aux dégâts de chaque attaque au corps-à-corps ou à distance que vous infligez à vos ennemis jurés. Cette aptitude remplace némésis"
+        }
+      ]
+    }
+  ]
+}

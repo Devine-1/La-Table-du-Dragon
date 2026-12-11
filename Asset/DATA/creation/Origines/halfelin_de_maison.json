@@ -1,0 +1,78 @@
+{
+  "id": "halfelin_de_maison",
+  "nom": "Halfelin de maison",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "En Syl'Gaedrim, certaines familles de halfelins se sont attachées depuis des générations aux familles nobles du peuple elfe, la plupart du temps issues des tribus Alsing'Traïbh, Creaïch'Traïbh et Almhad'Traïbh. Elles se souviennent d'un temps où les elfes ne reculèrent devant rien pour sauver leurs ancêtres d'une terrible menace (dont on a depuis tout oublié, mais cela importe peu à ces tribus). Désormais, elles servent les elfes, génération après génération, vivant à leurs côtés et leur témoignant une fidélité sans faille."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "On pourrait croire à une simple relation de subordination entre elfes et halfelins, mais il n'en est rien : les halfelins de maison sont respectés et traités avec déférence et bienveillance. On ne les regarde jamais de haut et leurs avis sont écoutés, d'autant qu'ils participent, non seulement à la vie de la maisonnée, mais aussi à l'éducation des enfants et à la gestion des affaires. Cette symbiose fondée sur le respect conforte les familles halfelines de maison à ne pas quitter le service et la protection des elfes"
+    }
+  ],
+  "augmentation_caracteristiques": "Votre Dextérité augmente de 2. Votre Intelligence augmente de 1.",
+  "age": "Un halfelin atteint l'âge adulte à 20 ans et a une longévité de 150 ans environ.",
+  "alignement": null,
+  "taille": "Les halfelins mesurent environ 90 cm de haut pour un poids aux alentours de 18 kg. Votre taille est Petite (P).",
+  "vitesse": "Votre vitesse de base est de 7,50 mètres.",
+  "langues": "Vous pouvez parler, lire et écrire le commun et le halfelin. La langue halfeline n'est pas secrète, mais les halfelins sont réticents à la partager avec d'autres. Ils écrivent très peu, et par conséquent ne possèdent pas un riche corpus de littérature. Leur tradition orale, cependant, est très forte. Presque tous les halfelins parlent le commun pour converser avec les gens qui partagent les terres qu'ils habitent ou sur lesquelles ils voyagent.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "chanceux",
+      "ordre": 1,
+      "titre": "Chanceux",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous obtenez un 1 au dé d'un jet d'attaque, de caractéristique ou de sauvegarde, vous pouvez relancer le dé et devez alors utiliser ce nouveau résultat."
+        }
+      ]
+    },
+    {
+      "id": "brave",
+      "ordre": 2,
+      "titre": "Brave",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez un avantage aux jets de sauvegarde pour ne pas être effrayé."
+        }
+      ]
+    },
+    {
+      "id": "agilite-halfeline",
+      "ordre": 3,
+      "titre": "Agilité halfeline",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez passer dans l'espace de toute créature d'une taille supérieure à la vôtre."
+        }
+      ]
+    },
+    {
+      "id": "esprit-pragmatique",
+      "ordre": 4,
+      "titre": "Esprit pragmatique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous obtenez un avantage sur les tests de Sagesse (Perspicacité) lorsque l'on tente de vous mentir ou de vous baratiner. De plus, vous obtenez un avantage aux jets de sauvegarde contre les sorts de charme."
+        }
+      ]
+    },
+    {
+      "id": "travailleur-acharne",
+      "ordre": 5,
+      "titre": "Travailleur acharné",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous obtenez la maîtrise d'un outil d'artisan au choix."
+        }
+      ]
+    }
+  ]
+}

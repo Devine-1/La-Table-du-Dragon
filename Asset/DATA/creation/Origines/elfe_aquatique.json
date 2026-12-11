@@ -1,0 +1,100 @@
+{
+  "id": "elfe_aquatique",
+  "nom": "Elfe aquatique",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les elfes aquatiques sont tombés sous le charme de la beauté sauvage de l'océan dès les premiers jours du multivers. Alors que les autres elfes ont voyagé de royaume en royaume, les elfes aquatiques ont vogué sur les plus profonds courants et exploré les eaux d'une centaine de mondes."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Aujourd'hui, ils forment une petite communauté cachée dans les haut-fonds des océans et du plan de l'Eau."
+    }
+  ],
+  "augmentation_caracteristiques": "Votre Dextérité augmente de 2. Votre constitution augmente de 1.",
+  "age": null,
+  "alignement": null,
+  "taille": "Les elfes mesurent entre 1,50 m et 1,80 m et sont élancés. Votre taille est Moyenne (M).",
+  "vitesse": "Votre vitesse de base au sol est de 9m",
+  "langues": "Vous pouvez parler, lire et écrire le commun et l'elfique. L'elfique est fluide, possède de subtiles intonations et une grammaire complexe. La littérature elfe est riche et variée, et leurs chansons et poèmes sont célèbres parmi les autres races. Beaucoup de bardes apprennent cette langue afin de pouvoir ajouter des ballades elfiques à leur répertoire.\nVous parlez, lisez et écrivez l'aquatique.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "vision-dans-le-noir",
+      "ordre": 1,
+      "titre": "Vision dans le noir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez voir à 18 mètres dans une lumière faible comme vous verriez avec une lumière vive, et dans le noir comme vous verriez avec une lumière faible. Dans le noir, vous ne discernez pas les couleurs, uniquement des nuances de gris."
+        }
+      ]
+    },
+    {
+      "id": "sens-aiguises",
+      "ordre": 2,
+      "titre": "Sens aiguisés",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous maîtrisez la compétence Perception."
+        }
+      ]
+    },
+    {
+      "id": "ascendance-feerique",
+      "ordre": 3,
+      "titre": "Ascendance féerique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez un avantage aux jets de sauvegarde contre les effets de charme et la magie ne peut pas vous endormir."
+        }
+      ]
+    },
+    {
+      "id": "transe",
+      "ordre": 4,
+      "titre": "Transe",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Les elfes n'ont pas besoin de dormir. Au lieu de cela, ils méditent profondément, restant à demi conscients, 4 heures par jour (le mot commun pour désigner cette méditation est « transe »). En méditant, vous pouvez rêver, tant bien que mal ; ces rêves sont en fait des exercices mentaux qui deviennent un réflexe après des années de pratique. Après un repos de ce type, vous obtenez les mêmes avantages qu'un humain après 8 heures de sommeil."
+        }
+      ]
+    },
+    {
+      "id": "entrainement-aux-armes-des-elfes-aquatiques",
+      "ordre": 5,
+      "titre": "Entraînement aux armes des elfes aquatiques",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous obtenez la maîtrise des lances, des tridents, des arbalètes légères et des filets."
+        }
+      ]
+    },
+    {
+      "id": "enfant-de-la-mer",
+      "ordre": 6,
+      "titre": "Enfant de la mer",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez une vitesse de nage de 9 mètres, et vous pouvez respirer sous l'eau comme dans l'air."
+        }
+      ]
+    },
+    {
+      "id": "ami-de-la-mer",
+      "ordre": 7,
+      "titre": "Ami de la mer",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À l'aide de gestes et de sons, vous pouvez communiquer des idées simples à des créatures de taille Petite ou inférieure qui ont une vitesse de nage innée."
+        }
+      ]
+    }
+  ]
+}

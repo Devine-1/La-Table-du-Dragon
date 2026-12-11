@@ -1,0 +1,572 @@
+{
+  "id": "forgeron_de_guerre",
+  "nom": "Forgeron de guerre",
+  "classe": null,
+  "niveaux": [
+    3,
+    5,
+    9,
+    15
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les armées ont besoin de protection, et si les défenses échouent quelqu'un doit bien se charger de recoller les morceaux. Combinaison de protecteur et de soigneur, le forgeron de guerre est un expert pour défendre les autres et pour réparer aussi bien le matériel que le personnel."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Pour les aider dans leur travail, les forgerons de guerre sont généralement accompagnés d'un défenseur d'acier, un compagnon protecteur de leur propre création. Nombre de soldats racontent comment, à l'article de la mort, ils ont été sauvés par un forgeron de guerre et son défenseur d'acier. Les forgerons de guerre ont joué un rôle crucial dans la conception par la maison Cannith des artificiels de combat et des forgeliers originaux, et après la Dernière guerre, ces artificiers se sont consacrés à aider les mutilés des horribles batailles de la guerre."
+    }
+  ],
+  "traits": [
+    {
+      "id": "maitrise-d-outils",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Maîtrise D'Outils",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous recevez la maîtrise des outils de forgeron. Si vous en êtes déjà doté, vous recevez la maîtrise d'un autre type d'outils d'artisan de votre choix."
+        }
+      ]
+    },
+    {
+      "id": "sorts-de-forgeron-de-guerre",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Sorts De Forgeron De Guerre",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous atteignez certains niveaux dans cette classe, certains sorts sont toujours préparés en ce qui vous concerne, comme le montre la table Sorts de Forgeron de guerre. Ces sorts sont considérés pour vous comme des sorts d'artificier, mais ne sont pas décomptés du nombre de sorts d'artificier que vous pouvez préparer."
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "Sorts"
+          ],
+          "lignes": [
+            [
+              "3",
+              "bouclier, héroïsme"
+            ],
+            [
+              "5",
+              "châtiment révélateur, lien de protection"
+            ],
+            [
+              "9",
+              "aura de vitalité, hérissement de projectiles"
+            ],
+            [
+              "13",
+              "aura de pureté, bouclier de feu"
+            ],
+            [
+              "17",
+              "châtiment du ban, soins de groupe"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apte-au-combat",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 3,
+      "titre": "Apte Au Combat",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre formation martiale et vos expériences magiques portent leurs fruits de deux manières :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Vous recevez la maîtrise des armes de guerre.",
+            "Lorsque vous attaquez avec une arme magique, vous pouvez ajouter votre modificateur d'Intelligence, au lieu de celui de Force ou de Dextérité, aux jets d'attaque et de dégâts."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defenseur-d-acier",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 3,
+      "titre": "Défenseur D 'Acier",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Cet être vous est amical, ainsi qu'à vos compagnons, et il obéit à vos ordres. Son profil qui apparaît ci-après se base à plusieurs reprises sur votre BM. C'est vous qui décidez de l'aspect de la créature et du nombre de ses pattes (deux ou quatre), ces choix n'ayant pas d'incidence sur son profil. Au combat, le défenseur partage votre rang d'initiative, mais il joue son tour juste après vous. Il peut se déplacer et jouer sa réaction de son propre chef, mais la seule action qu'il puisse entreprendre à son tour est Esquiver, sauf si vous consacrez une action bonus à votre tour pour lui ordonner d'entreprendre une autre action. Cette action peut alors être l'une de son profil ou une autre. Si vous êtes neutralisé, le défenseur peut entreprendre l'action de son choix et n'est plus limité à Esquiver. Si on lance le sort réparation sur le défenseur, il récupère 2d6 points de vie. S'il est mort depuis une heure ou moins, vous pouvez recourir à vos outils de forgeron au prix d'une action pour lui redonner vie, à condition de vous trouver dans un rayon de 1,50 m de lui et de dépenser un emplacement de sort du 1er niveau ou supérieur. Le défenseur reprend vie au bout de 1 minute, tous ses points de vie étant restaurés. À l'issue d'un repos long, vous pouvez créer un nouveau défenseur d'acier si vous portez vos outils de forgeron. Si vous disposez déjà d'un défenseur produit par cette aptitude, le premier est aussitôt détruit. Un défenseur est également détruit si vous mourez."
+        }
+      ]
+    },
+    {
+      "id": "defenseur-d-acier-2",
+      "ordre": 5,
+      "code": 8,
+      "niveau": 3,
+      "titre": "Défenseur D 'Acier",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Classe d'armure 17 (armure naturelle)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "PV 2+votre mod. d'INT+ 15 x votre niveau d'artificier *(le défenseur dispose d'autant de DV (d8) que votre niveau d'artificier)*"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vitesse 12 m"
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "FOR",
+            "DEX",
+            "CON",
+            "INT",
+            "SAG",
+            "CHA"
+          ],
+          "lignes": [
+            [
+              "14 (+2)",
+              "12 (+1)",
+              "14 (+2)",
+              "4 (-3)",
+              "10 (+0)",
+              "6 (-2)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Jets de sauvegarde.** Dex +1 plus BM , Con +2 plus BM"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Compétences.** Athlétisme +2 plus BM, Perception +0 plus BMx2"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Immunités** (dégâts) poison; Immunités (états) charmé, empoisonné, épuisement"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Sens vision** dans le noir 18 m, **Perception passive** 10+(BMx2)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Langues.** comprend les langues que vous parlez"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "*Facteur de puissance - Bonus de maîtrise (BM) égal au vôtre*"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Vigilance.** Le défenseur ne peut pas être surpris."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**ACTION**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Lacération énergétique.** Attaque d'arme au corps à corps: votre modificateur d'attaque des sorts pour toucher, allonge 1,50m, une cible que vous voyez. Touché: 1d8+BM dégâts de force."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Maintenance (3/jour).** Les rouages internes du défenseur restaurent 2d8+BM points de vie, à lui-même ou à un objet ou un autre artificiel situé dans un rayon de 1,50m de lui."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Décharge Arcanique.**Lorsque que votre défenseur d'acier touche une cible avec une attaque, vous pouvez canaliser la magie dans le coup correspondant pour produire l'un des effets suivants :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "La cible subit 4d6 dégâts de force supplémentaires.",
+            "Choisissez une créature ou un objet que vous voyez dans un rayon de 9 m de la cible. Des soins magiques affluent vers le bénéficiaire, qui récupère 4d6 points de vie."
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "*Vous pouvez recourir à ces énergies autant de fois que votre modificateur d'Intelligence (minimum d'une fois), mais pas plus d'une fois dans un même tour. Vous récupérez ce quota en terminant un repos long.*"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**RÉACTION**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Attaque déviée.** Le défenseur impose le désavantage au jet d'attaque d'une créature qu'il voit dans un rayon de 1,50 m de lui, à condition que le jet d'attaque soit contre une créature autre que lui -même."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "De plus, l'assaillant subit des dégâts de force égaux à 1d4 + votre modificateur d'Intelligence."
+        }
+      ],
+      "versions_par_niveau": [
+        {
+          "niveau": 3,
+          "contenu": [
+            {
+              "type": "paragraphe",
+              "texte": "Classe d'armure 15 (armure naturelle)"
+            },
+            {
+              "type": "paragraphe",
+              "texte": "PV 2+votre mod. d'INT+ 15 x votre niveau d'artificier *(le défenseur dispose d'autant de DV (d8) que votre niveau d'artificier)*"
+            },
+            {
+              "type": "paragraphe",
+              "texte": "Vitesse 12 m"
+            },
+            {
+              "type": "tableau",
+              "colonnes": [
+                "FOR",
+                "DEX",
+                "CON",
+                "INT",
+                "SAG",
+                "CHA"
+              ],
+              "lignes": [
+                [
+                  "14 (+2)",
+                  "12 (+1)",
+                  "14 (+2)",
+                  "4 (-3)",
+                  "10 (+0)",
+                  "6 (-2)"
+                ]
+              ]
+            },
+            {
+              "type": "paragraphe",
+              "texte": "**Jets de sauvegarde.** Dex +1 plus BM , Con +2 plus BM"
+            },
+            {
+              "type": "paragraphe",
+              "texte": "**Compétences.** Athlétisme +2 plus BM, Perception +0 plus BMx2"
+            },
+            {
+              "type": "paragraphe",
+              "texte": "**Immunités** (dégâts) poison; Immunités (états) charmé, empoisonné, épuisement"
+            },
+            {
+              "type": "paragraphe",
+              "texte": "**Sens vision** dans le noir 18 m, **Perception passive** 10+(BMx2)"
+            },
+            {
+              "type": "paragraphe",
+              "texte": "**Langues.** comprend les langues que vous parlez"
+            },
+            {
+              "type": "paragraphe",
+              "texte": "*Facteur de puissance - Bonus de maîtrise (BM) égal au vôtre*"
+            },
+            {
+              "type": "paragraphe",
+              "texte": "**Vigilance.** Le défenseur ne peut pas être surpris."
+            },
+            {
+              "type": "paragraphe",
+              "texte": "**ACTION**"
+            },
+            {
+              "type": "paragraphe",
+              "texte": "**Lacération énergétique.** Attaque d'arme au corps à corps: votre modificateur d'attaque des sorts pour toucher, allonge 1,50m, une cible que vous voyez. Touché: 1d8+BM dégâts de force."
+            },
+            {
+              "type": "paragraphe",
+              "texte": "**Maintenance (3/jour).** Les rouages internes du défenseur restaurent 2d8+BM points de vie, à lui-même ou à un objet ou un autre artificiel situé dans un rayon de 1,50m de lui."
+            },
+            {
+              "type": "paragraphe",
+              "texte": "**RÉACTION**"
+            },
+            {
+              "type": "paragraphe",
+              "texte": "**Attaque déviée.** Le défenseur impose le désavantage au jet d'attaque d'une créature qu'il voit dans un rayon de 1,50 m de lui, à condition que le jet d'attaque soit contre une créature autre que lui -même."
+            }
+          ]
+        },
+        {
+          "niveau": 9,
+          "contenu": [
+            {
+              "type": "paragraphe",
+              "texte": "Classe d'armure 15 (armure naturelle)"
+            },
+            {
+              "type": "paragraphe",
+              "texte": "PV 2+votre mod. d'INT+ 15 x votre niveau d'artificier *(le défenseur dispose d'autant de DV (d8) que votre niveau d'artificier)*"
+            },
+            {
+              "type": "paragraphe",
+              "texte": "Vitesse 12 m"
+            },
+            {
+              "type": "tableau",
+              "colonnes": [
+                "FOR",
+                "DEX",
+                "CON",
+                "INT",
+                "SAG",
+                "CHA"
+              ],
+              "lignes": [
+                [
+                  "14 (+2)",
+                  "12 (+1)",
+                  "14 (+2)",
+                  "4 (-3)",
+                  "10 (+0)",
+                  "6 (-2)"
+                ]
+              ]
+            },
+            {
+              "type": "paragraphe",
+              "texte": "**Jets de sauvegarde.** Dex +1 plus BM , Con +2 plus BM"
+            },
+            {
+              "type": "paragraphe",
+              "texte": "**Compétences.** Athlétisme +2 plus BM, Perception +0 plus BMx2"
+            },
+            {
+              "type": "paragraphe",
+              "texte": "**Immunités** (dégâts) poison; Immunités (états) charmé, empoisonné, épuisement"
+            },
+            {
+              "type": "paragraphe",
+              "texte": "**Sens vision** dans le noir 18 m, **Perception passive** 10+(BMx2)"
+            },
+            {
+              "type": "paragraphe",
+              "texte": "**Langues.** comprend les langues que vous parlez"
+            },
+            {
+              "type": "paragraphe",
+              "texte": "*Facteur de puissance - Bonus de maîtrise (BM) égal au vôtre*"
+            },
+            {
+              "type": "paragraphe",
+              "texte": "**Vigilance.** Le défenseur ne peut pas être surpris."
+            },
+            {
+              "type": "paragraphe",
+              "texte": "**ACTION**"
+            },
+            {
+              "type": "paragraphe",
+              "texte": "**Lacération énergétique.** Attaque d'arme au corps à corps: votre modificateur d'attaque des sorts pour toucher, allonge 1,50m, une cible que vous voyez. Touché: 1d8+BM dégâts de force."
+            },
+            {
+              "type": "paragraphe",
+              "texte": "**Maintenance (3/jour).** Les rouages internes du défenseur restaurent 2d8+BM points de vie, à lui-même ou à un objet ou un autre artificiel situé dans un rayon de 1,50m de lui."
+            },
+            {
+              "type": "paragraphe",
+              "texte": "**Décharge Arcanique.**Lorsque que votre défenseur d'acier touche une cible avec une attaque, vous pouvez canaliser la magie dans le coup correspondant pour produire l'un des effets suivants :"
+            },
+            {
+              "type": "liste",
+              "elements": [
+                "La cible subit 2d6 dégâts de force supplémentaires.",
+                "Choisissez une créature ou un objet que vous voyez dans un rayon de 9 m de la cible. Des soins magiques affluent vers le bénéficiaire, qui récupère 2d6 points de vie."
+              ]
+            },
+            {
+              "type": "paragraphe",
+              "texte": "*Vous pouvez recourir à ces énergies autant de fois que votre modificateur d'Intelligence (minimum d'une fois), mais pas plus d'une fois dans un même tour. Vous récupérez ce quota en terminant un repos long.*"
+            },
+            {
+              "type": "paragraphe",
+              "texte": "**RÉACTION**"
+            },
+            {
+              "type": "paragraphe",
+              "texte": "**Attaque déviée.** Le défenseur impose le désavantage au jet d'attaque d'une créature qu'il voit dans un rayon de 1,50 m de lui, à condition que le jet d'attaque soit contre une créature autre que lui -même."
+            }
+          ]
+        },
+        {
+          "niveau": 15,
+          "contenu": [
+            {
+              "type": "paragraphe",
+              "texte": "Classe d'armure 17 (armure naturelle)"
+            },
+            {
+              "type": "paragraphe",
+              "texte": "PV 2+votre mod. d'INT+ 15 x votre niveau d'artificier *(le défenseur dispose d'autant de DV (d8) que votre niveau d'artificier)*"
+            },
+            {
+              "type": "paragraphe",
+              "texte": "Vitesse 12 m"
+            },
+            {
+              "type": "tableau",
+              "colonnes": [
+                "FOR",
+                "DEX",
+                "CON",
+                "INT",
+                "SAG",
+                "CHA"
+              ],
+              "lignes": [
+                [
+                  "14 (+2)",
+                  "12 (+1)",
+                  "14 (+2)",
+                  "4 (-3)",
+                  "10 (+0)",
+                  "6 (-2)"
+                ]
+              ]
+            },
+            {
+              "type": "paragraphe",
+              "texte": "**Jets de sauvegarde.** Dex +1 plus BM , Con +2 plus BM"
+            },
+            {
+              "type": "paragraphe",
+              "texte": "**Compétences.** Athlétisme +2 plus BM, Perception +0 plus BMx2"
+            },
+            {
+              "type": "paragraphe",
+              "texte": "**Immunités** (dégâts) poison; Immunités (états) charmé, empoisonné, épuisement"
+            },
+            {
+              "type": "paragraphe",
+              "texte": "**Sens vision** dans le noir 18 m, **Perception passive** 10+(BMx2)"
+            },
+            {
+              "type": "paragraphe",
+              "texte": "**Langues.** comprend les langues que vous parlez"
+            },
+            {
+              "type": "paragraphe",
+              "texte": "*Facteur de puissance - Bonus de maîtrise (BM) égal au vôtre*"
+            },
+            {
+              "type": "paragraphe",
+              "texte": "**Vigilance.** Le défenseur ne peut pas être surpris."
+            },
+            {
+              "type": "paragraphe",
+              "texte": "**ACTION**"
+            },
+            {
+              "type": "paragraphe",
+              "texte": "**Lacération énergétique.** Attaque d'arme au corps à corps: votre modificateur d'attaque des sorts pour toucher, allonge 1,50m, une cible que vous voyez. Touché: 1d8+BM dégâts de force."
+            },
+            {
+              "type": "paragraphe",
+              "texte": "**Maintenance (3/jour).** Les rouages internes du défenseur restaurent 2d8+BM points de vie, à lui-même ou à un objet ou un autre artificiel situé dans un rayon de 1,50m de lui."
+            },
+            {
+              "type": "paragraphe",
+              "texte": "**Décharge Arcanique.**Lorsque que votre défenseur d'acier touche une cible avec une attaque, vous pouvez canaliser la magie dans le coup correspondant pour produire l'un des effets suivants :"
+            },
+            {
+              "type": "liste",
+              "elements": [
+                "La cible subit 4d6 dégâts de force supplémentaires.",
+                "Choisissez une créature ou un objet que vous voyez dans un rayon de 9 m de la cible. Des soins magiques affluent vers le bénéficiaire, qui récupère 4d6 points de vie."
+              ]
+            },
+            {
+              "type": "paragraphe",
+              "texte": "*Vous pouvez recourir à ces énergies autant de fois que votre modificateur d'Intelligence (minimum d'une fois), mais pas plus d'une fois dans un même tour. Vous récupérez ce quota en terminant un repos long.*"
+            },
+            {
+              "type": "paragraphe",
+              "texte": "**RÉACTION**"
+            },
+            {
+              "type": "paragraphe",
+              "texte": "**Attaque déviée.** Le défenseur impose le désavantage au jet d'attaque d'une créature qu'il voit dans un rayon de 1,50 m de lui, à condition que le jet d'attaque soit contre une créature autre que lui -même."
+            },
+            {
+              "type": "paragraphe",
+              "texte": "De plus, l'assaillant subit des dégâts de force égaux à 1d4 + votre modificateur d'Intelligence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "attaque-supplementaire",
+      "ordre": 6,
+      "code": 5,
+      "niveau": 5,
+      "titre": "Attaque Supplémentaire",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez attaquer deux fois au lieu d'une seule lorsque vous entreprenez l'action Attaquer à votre tour."
+        }
+      ]
+    },
+    {
+      "id": "decharge-arcanique",
+      "ordre": 7,
+      "code": 6,
+      "niveau": 9,
+      "titre": "Décharge Arcanique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez appris de nouvelles méthodes pour canaliser l'énergie arcanique dans le but de soigner ou de blesser. Lorsque vous touchez une cible avec une attaque d'arme magique ou que votre défenseur d'acier touche une cible avec une attaque, vous pouvez canaliser la magie dans le coup correspondant pour produire l'un des effets suivants :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "La cible subit 2d6 dégâts de force supplémentaires.",
+            "Choisissez une créature ou un objet que vous voyez dans un rayon de 9 m de la cible. Des soins magiques affluent vers le bénéficiaire, qui récupère 2d6 points de vie."
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez recourir à ces énergies autant de fois que votre modificateur d'Intelligence (minimum d'une fois), mais pas plus d'une fois dans un même tour. Vous récupérez ce quota en terminant un repos long."
+        }
+      ]
+    },
+    {
+      "id": "defenseur-ameliore",
+      "ordre": 8,
+      "code": 7,
+      "niveau": 15,
+      "titre": "Défenseur Amélioré",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre Décharge arcanique et votre défenseur d'acier sont désormais plus puissants :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Les dégâts supplémentaires et les soins produits par votre Décharge arcanique passent à 4d6.",
+            "Votre défenseur d'acier reçoit un bonus de +2 à la classe d'armure.",
+            "Chaque fois que votre défenseur d'acier recourt à son Attaque déviée, l'assaillant subit des dégâts de force égaux à 1d4 + votre modificateur d'Intelligence."
+          ]
+        }
+      ]
+    }
+  ]
+}

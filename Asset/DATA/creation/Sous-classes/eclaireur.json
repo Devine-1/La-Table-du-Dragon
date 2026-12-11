@@ -1,0 +1,88 @@
+{
+  "id": "eclaireur",
+  "nom": "Eclaireur",
+  "classe": null,
+  "niveaux": [
+    3,
+    9,
+    13,
+    17
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vous savez rester discret et survivre loin des villes et de leurs ruelles, ce qui vous permet de servir d'éclaireur lors d'expéditions en groupe."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les roublards qui choisissent cet archétype se sentent à l'aise dans la nature et au milieu des barbares et des rôdeurs, et on trouve ainsi de nombreux éclaireurs qui servent d'yeux et d'oreilles à des groupes de guerriers. Les éclaireurs qui parcourent le monde peuvent adopter de nombreuses professions, comme par exemple brigand, espion ou encore chasseur de primes."
+    }
+  ],
+  "traits": [
+    {
+      "id": "survivaliste",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Survivaliste",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous optez pour cet archétype au niveau 3, vous bénéficiez de la maîtrise des compétences Nature et Survie. Votre bonus de maîtrise est doublé lorsque vous tentez un jet de caractéristique qui implique l'une ou l'autre de ces maîtrises."
+        }
+      ]
+    },
+    {
+      "id": "escarmouche",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Escarmouche",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 3, il est difficile de vous coincer lors d'un combat. Lorsqu'un ennemi termine son tour à 1,50 mètre ou moins de vous, vous pouvez utiliser votre réaction pour vous déplacer de la moitié de votre vitesse. Ce mouvement ne provoque pas d'attaques d'opportunité."
+        }
+      ]
+    },
+    {
+      "id": "mobilite-superieure",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 9,
+      "titre": "Mobilité supérieure",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 9, votre vitesse de marche augmente de 3 mètres. Si vous possédez une vitesse d'escalade ou de nage, elles bénéficient également de cette augmentation."
+        }
+      ]
+    },
+    {
+      "id": "maitre-de-l-embuscade",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 13,
+      "titre": "Maître de l'embuscade",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 13, vous menez les embuscades avec brio. Si un de vos ennemis est surpris lors du premier round du combat, vous pouvez utiliser une action bonus à votre tour pour conférer à vos alliées qui vous voient un bonus de +5 à l'initiative. Ce bonus dure jusqu'à la fin du combat. Si le bonus à l'initiative augmente l'initiative d'un allié au-dessus de la vôtre, l'initiative de cet allié est alors égale à la vôtre. De plus, chacun de vos alliés voit sa vitesse augmentée de 3 mètres jusqu'à la fin de son prochain tour."
+        }
+      ]
+    },
+    {
+      "id": "frappe-soudaine",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 17,
+      "titre": "Frappe soudaine",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 17, vous frappez à une vitesse fulgurante. Si vous utilisez l'action Attaquer à votre tour, vous pouvez tenter une attaque supplémentaire au prix d'une action bonus. Cette attaque peut bénéficier de votre attaque sournoise même si vous l'avez déjà utilisée ce tour-ci, mais seulement si cette attaque est la seule que vous tentez contre cette cible lors de ce tour."
+        }
+      ]
+    }
+  ]
+}

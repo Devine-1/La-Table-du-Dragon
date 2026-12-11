@@ -1,0 +1,289 @@
+{
+  "id": "magie_sauvage",
+  "nom": "Magie sauvage",
+  "classe": null,
+  "niveaux": [
+    1,
+    6,
+    14,
+    18
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Votre magie innée provient des forces sauvages du chaos, à l'origine de l'ordre de la création. Vous pourriez avoir subit une exposition à une quelconque forme de magie brute, peut-être par le biais d'un portail vers Limbo, les Plans Élémentaires ou encore le mystérieux Royaume lointain."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Peut-être avez-vous été béni par une puissante fée ou marqué par un démon. Ou votre magie pourrait être un don à la naissance sans aucune raison apparente. Quelle qu'en soit l'origine, cette magie chaotique vit en vous et ne demande qu'à sortir."
+    }
+  ],
+  "traits": [
+    {
+      "id": "pic-de-magie-sauvage",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 1,
+      "titre": "Pic de magie sauvage",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 1, vos sorts peuvent déclencher des poussées de magie incontrôlables. 1 fois par tour, le MD peut vous demander de lancer un d20, immédiatement après que vous ayez lancé un sort d'ensorceleur du niveau 1 ou plus. Si vous obtenez un 1, vous déclenchez un effet magique aléatoire. Si l'effet de la magie sauvage est un sort, celui-ci est trop violent pour être affecté par votre métamagie. S'il demande normalement de la concentration, dans ce cas il n'en demande pas ; le sort persiste pour sa durée totale: 01-02 Au début de vos prochains tours, refaites un jet de Pic de magie sauvage (ignorez ce résultat sur des jets consécutifs). Cet effet dure 1 min."
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "D100",
+            "Pic de magie sauvage"
+          ],
+          "lignes": [
+            [
+              "03-04",
+              "Pendant 1 min, vous pouvez voir toutes les créatures invisibles tant qu'elles sont dans votre champs de vision."
+            ],
+            [
+              "05-06",
+              "Un modron (créature artificielle) choisi et contrôlé par le MD apparaît dans un espace inoccupé à 1,50m de vous. Il disparaît 1 min + tard."
+            ],
+            [
+              "07-08",
+              "Vous lancez le sort boule de feu de niveau 3 centré sur vous."
+            ],
+            [
+              "09-10",
+              "Vous lancez un sort projectile magique de niveau 5."
+            ],
+            [
+              "11-12",
+              "Lancez un d10. Votre taille varie de 2,50cm x le résultat du jet. Si le résultat est paire vous grandissez, s'il est impair, vous rapetissez."
+            ],
+            [
+              "13-14",
+              "Vous lancez le sort confusion centré sur vous-même."
+            ],
+            [
+              "15-16",
+              "Pendant 1 min, vous regagnez 5 PV au début de chacun de vos tours."
+            ],
+            [
+              "17-18",
+              "Une longue barbe faite de plumes vous pousse soudainement. Celle-ci s'évanouit dans un nuage de plumes lorsque vous éternuez."
+            ],
+            [
+              "19-20",
+              "Vous lancez le sort graisse centré sur vous-même."
+            ],
+            [
+              "21-22",
+              "Les créatures ont un désavantage à leur JDS contre le prochain sort que vous lancez dans la min qui suit."
+            ],
+            [
+              "23-24",
+              "Votre peau devient bleu. Un sort de délivrance des malédictions peut mettre fin à cet effet"
+            ],
+            [
+              "25-26",
+              "Un oeil apparaît sur votre front pendant 1 min. Pendant cette durée, vous avez un avantage à vos jets de SAG (Perception) qui se basent sur la vue."
+            ],
+            [
+              "27-28",
+              "Pendant 1 min, tout vos sorts dont le temps d'incantation est d'1 action ont un temps d'incantation d'1 action bonus"
+            ],
+            [
+              "29-30",
+              "Vous vous téléportez à 18m dans un espace inoccupé que vous pouvez voir"
+            ],
+            [
+              "31-32",
+              "Vous êtes transporté dans le Plan Astral jusqu'à la fin de votre prochain tour, après quoi vous retournez à votre position d'origine, dans l'espace inoccupé le plus proche."
+            ],
+            [
+              "33-34",
+              "Le prochain sort que vous lancez dans la minute qui suit fait le maximum de dégâts."
+            ],
+            [
+              "35-36",
+              "Lancez un d10. Votre âge varie d'un nombre d'années équivalent au résultat du jet. Si le résultat est pair, vous vieillissez, sinon vous rajeunissez (minimum 1 an)."
+            ],
+            [
+              "37-38",
+              "1d6 flumphs contrôlés par le MD apparaissent dans un périmètre de 18m et ont peur de vous. Ils disparaissent au bout d'1 min."
+            ],
+            [
+              "39-40",
+              "Vous regagnez 2d10 PV."
+            ],
+            [
+              "41-42",
+              "Vous vous transformez en plante en pot jusqu'au début de votre prochain tour. Sous cette forme, vous êtes incapable d'agir et avez la vulnérabilité à tous les types de dégâts. Si vous tombez à 0 PV, votre pot casse et vous retrouvez votre forme d'origine."
+            ],
+            [
+              "43-44",
+              "Pendant 1 min, vous pouvez utiliser à chaque tour votre action bonus pour vous téléporter dans un rayon de 6m."
+            ],
+            [
+              "45-46",
+              "Vous lancez le sort lévitation sur vous."
+            ],
+            [
+              "47-48",
+              "Une licorne contrôlée par le MD apparaît à 1,50m de vous puis disparaît 1 min + tard."
+            ],
+            [
+              "49-50",
+              "Vous ne pouvez plus parler pendant 1 min. Chaque fois que vous essayez, des bulles roses sortent de votre bouche."
+            ],
+            [
+              "51-52",
+              "Un bouclier spectral vous entoure pendant 1 min, vous faisant bénéficier d'un bonus de +2 à la CA et de l'immunité au sort projectile magique."
+            ],
+            [
+              "53-54",
+              "Vous êtes immunisé à l'intoxication par l'alcool pour les 5d6 prochains jours."
+            ],
+            [
+              "55-56",
+              "Vos cheveux tombent puis repoussent progressivement durant les prochaines 24h."
+            ],
+            [
+              "57-58",
+              "Pour la prochaine min, tout objet inflammable que vous touchez qui n'est ni porté ni équipé par une autre créature prend feu."
+            ],
+            [
+              "59-60",
+              "Vous regagnez votre emplacement de sort dépensé le plus faible."
+            ],
+            [
+              "61-62",
+              "Pendant 1 min, vous criez lorsque vous essayez de parler."
+            ],
+            [
+              "63-64",
+              "Vous lancez le sort nappe de brouillard centré sur vous-même./65-66 Jusqu'à 3 créatures, que vous choisissez, situées à 9m ou moins de vous, prennent 4d10 dégâts de foudre."
+            ],
+            [
+              "67-68",
+              "Vous êtes effrayé par la créature la plus proche de vous jusqu'à la fin de votre prochain tour."
+            ],
+            [
+              "69-70",
+              "Toutes les créatures dans un rayon de 9m deviennent invisibles pendant 1 min. L'invisibilité prend fin lorsque la créature attaque ou lance un sort."
+            ],
+            [
+              "71-72",
+              "Vous obtenez la résistance à tous les dégâts pendant 1 min."
+            ],
+            [
+              "73-74",
+              "Une créature aléatoire située dans un rayon de 18m est empoisonnée pendant 1d4 heures."
+            ],
+            [
+              "75-76",
+              "Vous vous mettez à briller dans un rayon de 9 mètres pendant une minute. Toute créature finissant son tour à 1,50m de vous est aveuglée jusqu'à la fin de son prochain tour."
+            ],
+            [
+              "77-78",
+              "Vous lancez le sort métamorphose sur vous-même. Si vous ratez votre JDS, vous vous transformez en mouton pour la durée du sort."
+            ],
+            [
+              "79-80",
+              "Des illusions de papillons et de pétales de fleur flottent autour de vous dans un rayon de 3m pendant 1 min."
+            ],
+            [
+              "81-82",
+              "Vous obtenez 1 action supplémentaire immédiatement."
+            ],
+            [
+              "83-84",
+              "Toutes les créatures à 9m ou moins prennent 1d10 de dégâts nécrotiques. Vous regagnez autant de PV que de dégâts infligés."
+            ],
+            [
+              "85-86",
+              "Vous lancez le sort image miroir."
+            ],
+            [
+              "87-88",
+              "Vous lancez le sort vol sur une créature aléatoire dans un rayon de 18m."
+            ],
+            [
+              "89-90",
+              "Vous devenez invisible pendant 1 min. Pendant ce temps, les autres créatures ne peuvent pas vous entendre. L'invisibilité prend fin lorsque vous attaquez ou lancez un sort."
+            ],
+            [
+              "91-92",
+              "Si vous mourrez dans la minute qui suit, vous revenez immédiatement à la vie comme si vous étiez touché par le sort résurrection."
+            ],
+            [
+              "93-94",
+              "Votre taille augmente d'une catégorie pendant 1 min."
+            ],
+            [
+              "95-96",
+              "Vous et toutes les créatures dans un rayon de 9m obtenez la vulnérabilité aux dégâts perforants pendant 1 min."
+            ],
+            [
+              "97-98",
+              "Vous êtes entouré d'une faible musique éthérée pendant 1 min."
+            ],
+            [
+              "99-100",
+              "Vous regagnez tous vos points de sorcellerie."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maree-du-chaos",
+      "ordre": 2,
+      "code": 5,
+      "niveau": 1,
+      "titre": "Marée du chaos",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 1, vous pouvez manipuler les forces du hasard et du chaos pour gagner un avantage à un jet d'attaque, un jet de caractéristique ou un jet de sauvegarde. Lorsque vous le faites, vous devez terminer un repos long avant de pouvoir l'utiliser à nouveau. Tant que vous n'avez pas récupéré l'usage de cette capacité, si vous lancez un sort d'ensorceleur de niveau 1 ou plus, le MD peut vous demander de faire un jet de Pic de magie sauvage (d100). Quel qu'en soit le résultat, vous récupérez ensuite cette capacité."
+        }
+      ]
+    },
+    {
+      "id": "chance-forcee",
+      "ordre": 3,
+      "code": 6,
+      "niveau": 6,
+      "titre": "Chance forcée",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 6, vous obtenez la capacité d'altérer le destin en utilisant votre magie sauvage. Lorsqu'une créature que vous voyez fait un jet d'attaque, de caractéristique ou de sauvegarde, vous pouvez utiliser votre réaction et dépenser 2 points de sorcellerie pour jeter 1d4 et appliquer le chiffre comme bonus ou malus (au choix) au résultat de la créature. Vous pouvez faire ceci après que la créature ait jeté les dés mais avant que l'effet du jet ne soit annoncé."
+        }
+      ]
+    },
+    {
+      "id": "chaos-controle",
+      "ordre": 4,
+      "code": 7,
+      "niveau": 14,
+      "titre": "Chaos contrôlé",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 14, vous commencez à contrôler vos pics de magie sauvage. Chaque fois que vous faites un jet de Pic de magie sauvage (d100), vous pouvez lancez 2 fois les dés et conserver le résultat que vous souhaitez."
+        }
+      ]
+    },
+    {
+      "id": "bombardement-de-sort",
+      "ordre": 5,
+      "code": 8,
+      "niveau": 18,
+      "titre": "Bombardement de sort",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 18, l'énergie néfaste de vos sorts s'intensifie. Lorsque vous faites un jet de dégâts pour un sort et que vous obtenez la plus haute valeur possible sur au moins un des dés, choisissez l'un de ces dés, relancez-le et ajoutez le résultat au total des dégâts. Vous ne pouvez utiliser cette capacité qu'une fois par tour."
+        }
+      ]
+    }
+  ]
+}

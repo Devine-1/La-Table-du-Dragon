@@ -1,0 +1,288 @@
+{
+  "id": "escroc_arcanique",
+  "nom": "Escroc arcanique",
+  "classe": null,
+  "niveaux": [
+    3,
+    9,
+    13,
+    17
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Quelques roublards améliorent leurs compétences aiguisées en furtivité et agilité avec la magie, apprenant des tours d'enchantement et d'illusion."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "On trouve parmi eux des voleurs à la tire et des cambrioleurs, mais aussi des farceurs, des fauteurs de troubles et un nombre important d'aventuriers."
+    }
+  ],
+  "traits": [
+    {
+      "id": "incantation",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Incantation",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous atteignez le niveau 3, vous gagnez la possibilité de lancer des sorts: Sorts mineurs. Vous apprenez trois sorts mineurs : main de mage et deux autres sorts mineurs de votre choix dans la liste de sorts de magicien. Vous apprenez un autre sort mineur de votre choix au niveau 10."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Emplacements de sorts.** La table ci-dessous montre de combien d'emplacements de sorts vous disposez pour lancer vos sorts de magicien de niveau 1 et supérieur. Pour lancer un de ces sorts, vous devez dépenser un emplacement du niveau du sort ou supérieur. Vous regagnez tous les emplacements de sorts dépensés lorsque vous terminez un repos long. Par exemple, si vous connaissez le sort de niveau 1 charme-personne et qu'il vous reste un emplacement de niveau 1 et un emplacement de niveau 2, vous pouvez jeter deux fois ce sort."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Sorts connus du niveau 1 et supérieur.** Vous connaissez trois sorts de magicien de niveau 1 de votre choix, dont deux que vous devez choisir dans les écoles d'enchantement ou d'illusion. La colonne Sorts connus indique à quel niveau vous apprenez plus de sorts de magicien de niveau 1 ou plus élevé. Chacun de ces sorts doit être de l'école d'enchantement ou d'illusion, au choix, et doit être d'un niveau pour lequel vous avez des emplacements de sorts."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Par exemple, lorsque vous atteignez le niveau 7 dans cette classe, vous pouvez apprendre un nouveau sort de niveau 1 ou 2. Les sorts que vous apprenez aux niveaux 8, 14 et 20 peuvent appartenir à n'importe école de magie. Chaque fois que vous gagnez un niveau dans cette classe, vous pouvez choisir un sort de magicien que vous connaissez et le remplacer par un autre sort choisi dans la liste de sorts de magicien. Le nouveau sort doit être également d'un niveau pour lequel vous possédez des emplacements de sorts, et appartenir à l'école d'enchantement ou d'illusion, à moins que vous ne remplaciez le sort que vous avez acquis au niveau 3, 8, 14 ou 20 de n'importe quelle école de magie."
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niv",
+            "Sorts mineurs",
+            "Sorts connus",
+            "Slots Niv1",
+            "Slots Niv2",
+            "Slots Niv3",
+            "Slots Niv4"
+          ],
+          "lignes": [
+            [
+              "3",
+              "2",
+              "3",
+              "2",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "4",
+              "2",
+              "4",
+              "3",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "5",
+              "2",
+              "4",
+              "3",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "6",
+              "2",
+              "4",
+              "3",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "7",
+              "2",
+              "5",
+              "4",
+              "2",
+              "-",
+              "-"
+            ],
+            [
+              "8",
+              "2",
+              "6",
+              "4",
+              "2",
+              "-",
+              "-"
+            ],
+            [
+              "9",
+              "2",
+              "6",
+              "4",
+              "2",
+              "-",
+              "-"
+            ],
+            [
+              "10",
+              "3",
+              "7",
+              "4",
+              "3",
+              "-",
+              "-"
+            ],
+            [
+              "11",
+              "3",
+              "8",
+              "4",
+              "3",
+              "-",
+              "-"
+            ],
+            [
+              "12",
+              "3",
+              "8",
+              "4",
+              "3",
+              "-",
+              "-"
+            ],
+            [
+              "13",
+              "3",
+              "9",
+              "4",
+              "3",
+              "2",
+              "-"
+            ],
+            [
+              "14",
+              "3",
+              "10",
+              "4",
+              "3",
+              "2",
+              "-"
+            ],
+            [
+              "15",
+              "3",
+              "10",
+              "4",
+              "3",
+              "2",
+              "-"
+            ],
+            [
+              "16",
+              "3",
+              "11",
+              "4",
+              "3",
+              "3",
+              "-"
+            ],
+            [
+              "17",
+              "3",
+              "11",
+              "4",
+              "3",
+              "3",
+              "-"
+            ],
+            [
+              "18",
+              "3",
+              "11",
+              "4",
+              "3",
+              "3",
+              "-"
+            ],
+            [
+              "19",
+              "3",
+              "12",
+              "4",
+              "3",
+              "3",
+              "1"
+            ],
+            [
+              "20",
+              "3",
+              "13",
+              "4",
+              "3",
+              "3",
+              "1"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "escamotage-et-main-de-mage",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Escamotage et main de mage",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 3, lorsque vous lancez main de mage, vous pouvez rendre la main spectrale invisible, et vous pouvez effectuer les tâches supplémentaires suivantes avec celle-ci :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Vous pouvez ranger un objet que la main tient dans un contenant, porté ou transporté par une autre créature.",
+            "Vous pouvez récupérer un objet dans un contenant, porté ou transporté par une autre créature.",
+            "Vous pouvez utiliser des outils de voleur pour crocheter les serrures et pour désarmer les pièges à distance."
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez effectuer une de ces tâches sans vous faire remarquer par une créature si vous réussissez un jet de Dextérité (Escamotage) opposé à un jet de Sagesse (Perception) de la créature. En outre, vous pouvez utiliser l'action bonus accordé par votre Ruse pour contrôler la main."
+        }
+      ]
+    },
+    {
+      "id": "embuscade-magique",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 9,
+      "titre": "Embuscade magique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 9, si vous êtes caché d'une créature quand vous lui lancez un sort, la créature a un désavantage à tous les jets de sauvegarde contre ce sort pendant ce tour."
+        }
+      ]
+    },
+    {
+      "id": "escroc-polyvalent",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 13,
+      "titre": "Escroc polyvalent",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 13, vous obtenez la possibilité de distraire les cibles avec la main de main de mage. Par une action bonus à votre tour, vous pouvez désigner une créature dans un rayon de 1,50 mètre autour de la main spectrale créé par le sort. Le faire vous donne un avantage aux jets d'attaque contre cette créature jusqu'à la fin du tour."
+        }
+      ]
+    },
+    {
+      "id": "voleur-de-sort",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 17,
+      "titre": "Voleur de sort",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 17, vous gagnez la capacité de voler magiquement à un lanceur de sorts sa connaissance pour lancer un sort. Immédiatement après qu'une créature jette un sort qui vous cible ou vous inclut dans sa zone d'effet, vous pouvez utiliser votre réaction pour forcer la créature à faire un jet de sauvegarde avec le modificateur de sa caractéristique d'incantation. Le DD est égal à votre sort DD de sauvegarde contre les sorts. En cas d'échec, vous niez l'effet du sort contre vous, et vous volez la connaissance du sort s'il est au moins de niveau 1 et d'un niveau que vous pouvez lancer (le sort ne doit pas forcément être un sort de magicien). Pour les prochaines 8 heures, vous connaissez le sort et pouvez le lancer à l'aide de vos emplacements de sorts. La créature ne peut plus lancer ce sort jusqu'à ce que les 8 heures soient passées. Une fois que vous utilisez cette capacité, vous ne pouvez pas l'utiliser de nouveau jusqu'à ce que vous finissiez un repos long."
+        }
+      ]
+    }
+  ]
+}

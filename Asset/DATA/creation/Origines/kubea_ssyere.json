@@ -1,0 +1,86 @@
+{
+  "id": "kubea_ssyere",
+  "nom": "Kubea ssyere",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "homme Serpent"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Plus massifs que leurs congénères kubea ghinduk, les kubea ssyere sont aussi plus agressifs et résistants. Ils occupent souvent des positions où force et endurance sont importantes et ont généralement rang de combattant, chasseur et éclaireur de la communauté."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Moins raisonnés que leurs cousins, ils ne sont pas non plus des brutes sans cervelle. Ils semblent simplement plus proches de leurs origines animales : plus froids, plus pragmatiques et encore moins enclins à écouter quand ils adoptent leur forme primale. Ils sont toutefois totalement investis dans la protection de leur communauté et composent la grande majorité des individus gardant Umwa."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Ils possèdent un tel sens de la communauté que quand l'un d'entre eux devient un inrezi, il finit inévitablement par s'attacher à un ou plusieurs individus dont il partage les valeurs. Ils deviennent alors sa nouvelle communauté vis-à-vis de laquelle il démontrera une indéfectible fidélité."
+    }
+  ],
+  "augmentation_caracteristiques": "Votre valeur de Sagesse augmente de 2. Votre valeur de Constitution augmente de 1.",
+  "age": "Les hommes serpents peuvent vivre bien plus longtemps qu'un être humain. Ils atteignent leur maturité à l'âge de 13 ans environ, mais peuvent vivre jusqu'à 150 ans. Cependant, ils peuvent prolonger leur durée de vie en se plongeant dans de longues hibernations qui leur permettent de survivre des dizaines, parfois des centaines, d'années avant de se réveiller de nouveau. Néanmoins, seuls les plus sages des hommes serpents sont capables d'un tel exploit.",
+  "alignement": null,
+  "taille": "Les hommes serpents sont légèrement plus grands que des humains et mesurent de 1,70 à 2 mètres. Bien que filiforme, leur corps est dense. Ils pèsent rarement moins de 75 kilos et peuvent aller jusqu'à 130 kilos.",
+  "vitesse": "Votre vitesse au sol de base est de 9 mètres.",
+  "langues": "Vous pouvez parler le commercial. Vous parlez l'uru-uraca, la langue des hommes serpents. Vous pouvez, au choix, parler une autre langue ou lire et écrire l'uru-uraca.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "langage-des-emotions",
+      "ordre": 1,
+      "titre": "Langage des émotions",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous maîtrisez l'imssugassma. Vous pouvez communiquer avec d'autres hommes serpents dans un rayon de 36 mètres. Il faut cependant pour cela que vous et votre interlocuteur vous regardiez droit dans les yeux. Vous ne pouvez échanger de mots, uniquement des émotions et des sensations."
+        }
+      ]
+    },
+    {
+      "id": "regard-derangeant",
+      "ordre": 2,
+      "titre": "Regard dérangeant",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre corps, votre visage et vos yeux ont quelque chose de clairement froid et étrange, effrayant pour les uns, fascinant pour les autres. Vous maîtrisez, au choix, la compétence Charisme (Intimidation) ou la compétence Charisme (Persuasion)."
+        }
+      ]
+    },
+    {
+      "id": "sang-froid",
+      "ordre": 3,
+      "titre": "Sang froid",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre sang froid ne vous apporte pas que des bénéfices. Vous êtes vulnérable aux dégâts de froid."
+        }
+      ]
+    },
+    {
+      "id": "hypnose",
+      "ordre": 4,
+      "titre": "Hypnose",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Comme tous les vôtres, vous avez appris à colorer votre regard d'une étrange lueur. Vous pouvez utiliser une action bonus afin de tenter d'hypnotiser une créature se trouvant à 1,50 mètre ou moins de vous et pouvant vous regarder dans les yeux. Vous lancez ainsi le sort charme-personne comme un sort de niveau 1. Vous devez terminer un repos long avant de pouvoir utiliser de nouveau cette capacité. Votre caractéristique d'incantation pour lancer ce sort est le Charisme."
+        }
+      ]
+    },
+    {
+      "id": "metamorphe",
+      "ordre": 5,
+      "titre": "Métamorphe",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous êtes capable de transformer votre corps afin de recouvrer momentanément votre forme primale. Vous pouvez utiliser une action afin de vous métamorphoser. Vos jambes deviennent un corps de serpent, mais vous conservez votre tronc, votre tête et vos bras. Sous cette forme, vous obtenez un avantage à vos tests de Charisme (Intimidation) et de Force (Athlétisme)."
+        }
+      ]
+    }
+  ]
+}

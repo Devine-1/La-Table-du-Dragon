@@ -1,0 +1,88 @@
+{
+  "id": "sorcellerie_du_phoenix",
+  "nom": "Sorcellerie du phoenix",
+  "classe": null,
+  "niveaux": [
+    1,
+    6,
+    14,
+    18
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Votre puissance se nourrit de la flamme immortelle à l'origine du légendaire phoenix. Vous ou vos ancêtres ont possiblement rendu un grand service à un phoenix ou bien vous êtes né en sa présence. Quelle que soit la cause, une parcelle de la puissance du phoenix réside en vous. Cette puissance est une bénédiction mitigée. Telle la créature mythique, vous pouvez invoquer une énergie flamboyante et obtenir la capacité de tromper la mort."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Mais cette puissance a un coût. Le feu crépite en vous et demande à être libéré. Vous vous surprenez parfois à alimenter des flammes et vous ne supportez pas de voir un feu s'éteindre. Vous êtes par contre à l'aise avec une torche allumée à la main ou assis devant un feu de camp, mais ce don ne vous offre aucune protection contre le feu. Et vous êtes aussi vulnérable à la magie flamboyante, même la vôtre, que toute autre créature. Les ensorceleurs du phoenix peuvent employer leurs pouvoirs pour s'extirper des doigts de la mort, et bien souvent c'est leur propre nature imprudente ou leur dépendance à une magie destructrice qui les a placés dans cette situation. De tels ensorceleurs sont itinérants par obligation, car la nature volatile de leur magie rend les autres nerveux. Si un feu se déclare dans une ville, l'ensorceleur du phoenix ferait mieux de filer, qu'il soit coupable ou non. Le feu est une force dangereuse et les ensorceleurs du phoenix ont la réputation (méritée ou non) d'agir sans considération, confiant que l'essence du phoenix les sauvera."
+    }
+  ],
+  "traits": [
+    {
+      "id": "enflammer",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 1,
+      "titre": "Enflammer",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 1, vous obtenez la capacité d'allumer une flamme d'un simple toucher. Au prix d'une action, vous pouvez enflammer magiquement un objet que vous touchez avec votre main, comme une torche, de l'amadou ou le bord d'une tapisserie."
+        }
+      ]
+    },
+    {
+      "id": "manteau-de-flammes",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 1,
+      "titre": "Manteau de flammes",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 1, vous pouvez libérer le feu du phoenix qui brûle en vous. Au prix d'une action bonus, vous vous enveloppez magiquement de flammes tourbillonnantes tandis que vos yeux brillent comme des charbons ardents. Pendant 1 minute, vous obtenez les avantages suivants : Vous émettez une lumière vive dans un rayon de 9 mètres et une lumière faible sur 9 mètres supplémentaires. Toute créature qui vous touche ou qui vous atteint avec une attaque de corps à corps en étant à 1,50 mètre ou moins de vous subit des dégâts de feu égaux à votre modificateur de Charisme. À chaque fois que vous lancez des dégâts de feu à votre tour, vous y ajoutez un bonus égal à votre modificateur de Charisme. Une fois utilisée, vous ne pouvez plus utiliser cette capacité de nouveau avant d'avoir terminé un repos long."
+        }
+      ]
+    },
+    {
+      "id": "etincelle-du-phoenix",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 6,
+      "titre": "Étincelle du phoenix",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 6, l'énergie flamboyante qui vous habite devient de plus en plus agitée et vindicative. Dans l'éventualité d'une défaite, un rugissement se fait entendre lorsqu'elle se propulse hors de vous afin de vous protéger. Si vous atteignez 0 point de vie, vous pouvez utiliser votre réaction pour vous en remettre à l'étincelle du phoenix. Vous disposez alors de 1 point de vie et chaque créature à 3 mètres ou moins de vous subit des dégâts de feu égaux à la moitié de votre niveau d'ensorceleur + votre modificateur de Charisme. Si vous utilisez cette capacité alors que vous êtes sous l'effet du Manteau de flammes, elle inflige plutôt des dégâts de feu égaux à votre niveau d'ensorceleur + le double de votre modificateur de Charisme, et votre Manteau de flammes prend fin immédiatement. Une fois utilisée, vous ne pouvez plus utiliser cette capacité de nouveau avant d'avoir terminé un repos long."
+        }
+      ]
+    },
+    {
+      "id": "feu-nourricier",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 14,
+      "titre": "Feu nourricier",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 14, vos sorts de feu vous confortent et vous restaurent. Lorsque vous dépensez un emplacement de sort pour lancer un sort qui inclut un lancer de dégâts de feu, vous récupérez des points de vie équivalents au niveau de l'emplacement du sort + votre modificateur de Charisme."
+        }
+      ]
+    },
+    {
+      "id": "aspect-du-phoenix",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 18,
+      "titre": "Aspect du phoenix",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 18, vous contrôlez finalement l'étincelle de feu qui danse en vous. Lorsque vous êtes sous les effets du Manteau de flammes, vous obtenez des avantages supplémentaires : Vous disposez d'une vitesse de vol de 12 mètres et vous pouvez faire du vol stationnaire. Vous résistez à tous les types de dégâts. Si vous utilisez l'Étincelle du phoenix, cette aptitude inflige 20 dégâts de feu supplémentaires à chaque créature."
+        }
+      ]
+    }
+  ]
+}

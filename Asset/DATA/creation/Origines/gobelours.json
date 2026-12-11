@@ -1,0 +1,93 @@
+{
+  "id": "gobelours",
+  "nom": "Gobelours",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les gobelours sont de grands humanoïdes appartenant au groupe des gobelinoïdes. Ils en sont les plus grands et les plus puissants représentants."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les gobelours sont imposants. Ils mesurent 2,10 mètres en moyenne pour un poids atteignant souvent 150 kg. Ils ont souvent la peau d'aspect jaunâtre, allant du brunâtre au jaune moutarde, couverte de poils rêches. Leur crinière raide va du brun au rouge brique. Les gobelours ont les yeux blanc vert avec des pupilles cramoisies. Leurs oreilles sont triangulaires et leur nez ressemble à celui d'un ours (ce qui leur vaut leur nom)."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les gobelours sont très agressifs. Ils n'ont que deux raisons de vivre : manger et amasser des trésors. Ils adorent tout ce qui brille et ne laissent jamais passer l'occasion de piller ou de voler. Si il leur arrive de parlementer avec d'autres créatures, les gobelours sont de piètres négociateurs et perdent rapidement patience."
+    }
+  ],
+  "augmentation_caracteristiques": null,
+  "age": null,
+  "alignement": null,
+  "taille": "Vous êtes de taille M.",
+  "vitesse": "Votre vitesse de base au sol est de 9m",
+  "langues": null,
+  "type_creature": "Vous êtes un humanoïde. Vous êtes considéré comme un gobelinoïde lorsqu'un prérequis ou un effet vous demande de l'être.",
+  "traits": [
+    {
+      "id": "ascendance-feerique",
+      "ordre": 1,
+      "titre": "Ascendance féérique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous êtes avantagé aux jets de sauvegarde visant à éviter l'état charmé ou à y mettre un terme"
+        }
+      ]
+    },
+    {
+      "id": "attaque-surprise",
+      "ordre": 2,
+      "titre": "Attaque surprise",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Si vous touchez une créature avec un jet d'attaque, elle subit 2d6 de dégâts supplémentairessi elle n'a pas encore jouéle moindre tour de combat en cours."
+        }
+      ]
+    },
+    {
+      "id": "forte-carrure",
+      "ordre": 3,
+      "titre": "Forte carrure",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous êtes considéré comme d'une catégorie de plus que la réalité lorsqu'il s'agit de déterminer votre capacité de charge et le poids que vous pouvez pousser, tirer ou soulever."
+        }
+      ]
+    },
+    {
+      "id": "furtif",
+      "ordre": 4,
+      "titre": "Furtif",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez la maîtrise de la compétence Discrétion. De plus, sans vous faufiler, vous pouvez vous déplacer et vous arrêter dans toutespace suffisant pour une créature de taille P"
+        }
+      ]
+    },
+    {
+      "id": "grands-bras",
+      "ordre": 5,
+      "titre": "Grands bras",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous effectuez une attaque de corps à corps à votre tour, l'allonge correspondante est de 1,5m supérieure à la normale."
+        }
+      ]
+    },
+    {
+      "id": "vision-dans-le-noir",
+      "ordre": 6,
+      "titre": "Vision dans le noir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Dans un rayon de 18m, vous voyez en conditions lumière faible comme si la lumière était vive, et dans les ténèbres comme sous une lumière faible. Dans les ténèbres, vous discernez les couleurs comme des nuances de gris."
+        }
+      ]
+    }
+  ]
+}

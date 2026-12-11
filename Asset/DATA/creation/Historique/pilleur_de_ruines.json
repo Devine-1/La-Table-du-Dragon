@@ -1,0 +1,28 @@
+{
+  "id": "pilleur_de_ruines",
+  "nom": "Pilleur de ruines",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vous explorez les vestiges du passé pour en extraire les trésors cachés. Votre œil expert distingue la valeur authentique du faux-semblant. Vous maîtrisez les techniques d'effraction et d'évaluation rapide. Chaque ruine est une opportunité et chaque artefact une fortune potentielle."
+    }
+  ],
+  "competences": "Histoire, Investigation.",
+  "outils": "Outils de voleur.",
+  "langues": "Une langue au choix",
+  "equipement": "Tenue de voyageur, outre d'eau, pelle, pied-de-biche, bourse contenant 15 po.",
+  "traits": [
+    {
+      "id": "estimation",
+      "ordre": 1,
+      "code": 5,
+      "titre": "Estimation",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous êtes capable d'évaluer en quelques secondes la valeur approximative d'un trésor, d'un artefact ancien ou de pierres précieuses. Vous ne disposez pas d'une évaluation précise, et il vous arrive exceptionnellement de vous tromper, mais vous avez assez l'habitude de ce genre de choses pour distinguer en très peu de temps les objets qui ont une réelle valeur, et séparer le bon grain de l'ivraie."
+        }
+      ]
+    }
+  ]
+}

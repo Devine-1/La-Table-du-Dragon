@@ -1,0 +1,130 @@
+{
+  "id": "aberrance",
+  "nom": "Aberrance",
+  "classe": null,
+  "niveaux": [
+    1,
+    6,
+    14,
+    18
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Une influence venue d'ailleurs enveloppe votre esprit dans ses tentacules et vous octroie des pouvoirs psioniques. Vous pouvez atteindre l'esprit d'autrui par ce pouvoir et altérer le monde qui vous entoure en contrôlant les énergies magiques du multivers. Ferez-vous briller ce pouvoir comme un flambeau d'espoir? Ou sèmera-t-il la terreur dans l'esprit de ceux que vous surinerez mentalement, témoins des étranges manifestations de vos facultés ?"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Ensorceleur de !'Aberrance, vous décidez comment vous avez acquis vos pouvoirs. Étaient-ils innés ? Ou un évènement plus tardif a-t-il éveillé votre conscience psionique ?"
+    }
+  ],
+  "traits": [
+    {
+      "id": "sorts-psioniques",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 1,
+      "titre": "SORTS PSIONIQUES",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous apprenez des sorts supplémentaires lorsque vous atteignez certains niveaux de cette classe, comme le montre la table « Sorts psioniques ». Chacun de ces sorts est considéré pour vous comme un sort d'ensorceleur et n'est pas décompté du nombre de sorts d'ensorceleur que vous connaissez. Chaque fois que vous acquérez un niveau d'ensorceleur, vous pouvez remplacer un sort acquis via cette aptitude par un autre sort du même niveau. Le nouveau sort doit être une divination ou un enchantement de la liste des sorts d'ensorceleur, de magicien ou d'occultiste."
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "Sort"
+          ],
+          "lignes": [
+            [
+              "1",
+              "murmures dissonants, piqûre mentale, tentacules de Hadar"
+            ],
+            [
+              "3",
+              "apaisement des émotions, détection des pensées"
+            ],
+            [
+              "5",
+              "communication à distance, voracité de Hadar"
+            ],
+            [
+              "7",
+              "convocation d'aberration, tentacules noirs d'Evard"
+            ],
+            [
+              "9",
+              "lien télépathique de Rary, télékinésie"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "discours-telepathique",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 1,
+      "titre": "DISCOURS TÉLÉPATHIQUE",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez créer un lien télépathique entre votre esprit et celui d'autrui. Par une action bonus, choisissez une créature que vous voyez dans un rayon de 9 m. Vous et la créature choisie pouvez communiquer mutuellement par télépathie tant que la distance qui vous sépare n'est pas supérieure à votre modificateur de Charisme multiplié par 1,5, en kilomètres (minimum de 1,5 km). Pour vous comprendre, vous devez chacun vous exprimer mentalement dans une langue comprise par l'autre. Le lien télépathique persiste pendant un nombre de minutes égal à votre niveau d'ensorceleur. Il prend prématurément fin si vous êtes neutralisé ou mourez, ou si vous recourez à cette aptitude pour créer un lien avec une autre créature."
+        }
+      ]
+    },
+    {
+      "id": "magie-psionique",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 6,
+      "titre": "MAGIE PSIONIQUE",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous lancez un sort du 1er niveau ou supérieur par le biais de l'aptitude Sorts psioniques, vous pouvez le faire en dépensant un emplacement, comme normalement, ou en dépensant autant de points de sorcellerie que le niveau du sort. Si vous lancez le sort par une dépense de points de sorcellerie, il ne demande aucune composante verbale ni somatique, et ne requiert de composantes matérielles que si elles sont détruites par le sort."
+        }
+      ]
+    },
+    {
+      "id": "defenses-psychiques",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 6,
+      "titre": "DÉFENSES PSYCHIQUES",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous recevez la résistance aux dégâts psychiques et êtes avantagé aux jets de sauvegarde contre les états charmé et effrayé."
+        }
+      ]
+    },
+    {
+      "id": "revelation-incarnee",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 14,
+      "titre": "RÉVÉLATION INCARNÉE",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez libérer la vérité aberrante qui se cache en vous. Par une action bonus, vous pouvez dépenser 1 ou plusieurs points de sorcellerie pour transformer magiquement votre corps pendant 10 minutes. Chaque point ainsi dépensé vous octroie le bénéfice que vous choisissez parmi les suivants, les effets persistant jusqu'à la fin de la transformation : Vous voyez les créatures invisibles dans un rayon de 18 m, sauf celles qui bénéficient d'un abri total. Vos yeux deviennent entièrement noirs ou se transforment en vrilles sensorielles. Vous recevez une vitesse de vol égale à votre vitesse au sol, avec le vol stationnaire. Lorsque vous volez, votre peau luit de mucus ou brille d'un éclat surnaturel. Vous recevez une vitesse de nage égale au double de votre vitesse au sol et pouvez respirer sous l'eau. De plus, des branchies se forment dans votre cou ou derrière vos oreilles, vos doigts se palment ou des ciliatures frémissantes apparaissent parmi vos vêtements. Votre corps et tout l'équipement que vous portez deviennent souples et visqueux. Vous pouvez vous déplacer dans des espaces d'une largeur minimale de 2,5 cm sans même devoir vous faufiler et pouvez vous extraire d'entraves non magiques et de l'état agrippé en y consacrant 1,50 m de déplacement."
+        }
+      ]
+    },
+    {
+      "id": "distorsion-implosive",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 18,
+      "titre": "DISTORSION IMPLOSIVE",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez libérer une décharge aberrante qui vrille l'espace. Au prix d'une action, vous pouvez vous téléporter dans un espace inoccupé que vous voyez dans un rayon de 36 m. Aussitôt après votre disparition, chaque créature située dans un rayon de 9 m de l'espace que vous avez quitté doit effectuer un jet de sauvegarde de Force. En cas d'échec, une créature subit 3dl0 dégâts de force et se retrouve tirée vers votre espace de départ, pour terminer dans un espace inoccupé aussi proche que possible de cet espace. En cas de réussite, la créature subit la moitié de ces dégâts et n'est pas tirée. Une fois cette aptitude utilisée, vous devez terminer un repos long, ou y consacrer 5 points de sorcellerie, pour pouvoir y recourir de nouveau."
+        }
+      ]
+    }
+  ]
+}

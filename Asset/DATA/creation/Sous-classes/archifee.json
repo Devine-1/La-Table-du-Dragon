@@ -1,0 +1,84 @@
+{
+  "id": "archifee",
+  "nom": "Archifée",
+  "classe": null,
+  "niveaux": [
+    1,
+    6,
+    10,
+    14
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Votre patron est un seigneur ou une dame fée, une créature de légende qui détient des secrets oubliés d'une époque où les races mortelles n'étaient pas encore nées. Les motivations de cet être sont souvent impénétrables, parfois fantasques, et peuvent impliquer une envie d'acquérir plus de puissance magique ou la décantation de rancunes séculaires. Des exemples d'êtres de ce genre sont le Prince du givre ; la Reine de l'air et des ténèbres, souverainne de la Cour du Crépuscule ; Titania, de la Cour d'été ; son époux Obéron, le Seigneur vert ; Hyrsam le Prince des fous ; et d'anciennes guenaudes."
+    }
+  ],
+  "traits": [
+    {
+      "id": "liste-de-sorts-etendue",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 1,
+      "titre": "Liste de sorts étendue",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "L'archifée vous permet de choisir parmi une liste étendue de sorts lorsque vous apprenez un sort d'occultiste. Vous ajoutez les sorts suivants à la liste de sorts d'occultiste.Sorts1 lueurs féeriques, sommeil2 apaisement des émotions, force fantasmagorique3 clignotement, croissance végétale4 domination de bête, invisibilité supérieure5 apparence trompeuse, domination de personne"
+        }
+      ]
+    },
+    {
+      "id": "presence-feerique",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 1,
+      "titre": "Présence féerique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 1, votre patron vous donne la capacité de projeter la séduisante et redoutable présence des fées. Par une action, vous pouvez obliger toute créature dans un cube de 3 mètres prenant origine à partir de vous-même à réaliser un jet de sauvegarde de Sagesse contre le DD de vos sorts d'occultiste. Vous charmez ou effrayez (selon votre choix) les créatures qui ratent leur jet de sauvegarde jusqu'à la fin de votre prochain tour. Une fois que vous avez utilisé cette capacité, vous devez terminer un repos court ou long avant de pouvoir l'utiliser à nouveau"
+        }
+      ]
+    },
+    {
+      "id": "echappatoire-brumeuse",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 6,
+      "titre": "Échappatoire brumeuse",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 6, vous pouvez disparaître dans un nuage de brume en réponse à un préjudice. Lorsque vous subissez des dégâts, vous pouvez utiliser votre réaction pour devenir invisible et vous téléporter jusqu'à 18 mètres dans un espace inoccupé que vous pouvez voir. Vous restez invisible jusqu'au début de votre prochain tour ou jusqu'à ce que vous attaquiez ou lanciez un sort. Une fois que vous avez utilisé cette capacité, vous devez terminer un repos court ou long avant de pouvoir l'utiliser à nouveau."
+        }
+      ]
+    },
+    {
+      "id": "defenses-captivantes",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 10,
+      "titre": "Défenses captivantes",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 10, votre patron vous enseigne à retourner contre eux la magie de vos ennemis qui affecte l'esprit. Vous êtes immunisé aux charmes, et lorsqu'une créature tente de vous charmer, vous pouvez utiliser votre réaction pour tenter de retourner son charme contre elle. La créature doit réussir un jet de sauvegarde de Sagesse contre le DD de vos sorts d'occultiste, ou vous la charmez pendant 1 minute ou jusqu'à ce que la créature subisse des dégâts."
+        }
+      ]
+    },
+    {
+      "id": "sombre-delire",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 14,
+      "titre": "Sombre délire",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 14, vous pouvez plonger une créature dans un univers illusoire. Par une action, choisissez une créature que vous pouvez voir dans un rayon de 18 mètres autour de vous. Celle-ci doit réaliser un jet de protection de Sagesse contre le DD de vos sorts d'occultiste. En cas d'échec, vous la charmez ou l'effrayez (selon votre choix) pendant 1 minute ou jusqu'à ce que votre concentration soit brisée (comme si vous vous concentriez sur un sort). Cet effet se termine plus tôt si la créature subit des dégâts. Jusqu'à ce que cette illusion se termine, la créature pense qu'elle est perdue dans un royaume brumeux dont vous choississez l'apparence. La créature ne peut voir et entendre qu'elle-même, vous, et l'illusion. Vous devez terminer un repos court ou long avant de pouvoir utiliser cette capacité de nouveau."
+        }
+      ]
+    }
+  ]
+}

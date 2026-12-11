@@ -1,0 +1,28 @@
+{
+  "id": "vagabond",
+  "nom": "Vagabond",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Sans domicile fixe, vous errez de ville en ville, survivant grâce à vos talents. Vous connaissez les refuges cachés et les moyens d'échapper aux intempéries. Vos connaissances en herboristerie vous permettent de soigner et de survivre. La route est votre seule maison et l'inconnu votre seule destination."
+    }
+  ],
+  "competences": "Escamotage, Survie.",
+  "outils": "Matériel d'herboriste.",
+  "langues": "Une langue au choix",
+  "equipement": "Couverture, habits courants, matériel d'herboriste, bourse contenant 5 po.",
+  "traits": [
+    {
+      "id": "refuge",
+      "ordre": 1,
+      "code": 5,
+      "titre": "Refuge",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez une connaissance intime des zones urbaines, qui vous permet de dénicher un refuge sûr pour vous et vos compagnons. Ce n'est pas un endroit particulièrement confortable ou accueillant, mais vous pouvez gratuitement y trouver un peu de repos sans être inquiété par les intempéries ou les autorités."
+        }
+      ]
+    }
+  ]
+}

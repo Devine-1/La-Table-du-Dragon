@@ -1,0 +1,28 @@
+{
+  "id": "solitaire",
+  "nom": "Solitaire",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vous avez choisi la vie seule, loin des villes et de leurs complications. Vous maîtrisez plusieurs artisanats et savez survivre par vos seules compétences. Vous trouvez toujours un abri et repérez les ressources naturelles. L'isolement est votre choix et l'autonomie votre fierté."
+    }
+  ],
+  "competences": "Nature, Survie",
+  "outils": "Deux ensembles d'outils d'artisan au choix entre ustensiles de cuisinier, outils de tanneur, de potier, de forgeron, de tisserand ou de menuisier.",
+  "langues": null,
+  "equipement": "Tenue de voyageur, couverture, boîte à amadou, bout de bois taillé ou pierre étrange portée comme un talisman, matériel de pêche, bourse contenant 10 po.",
+  "traits": [
+    {
+      "id": "besoin-de-personne",
+      "ordre": 1,
+      "code": 4,
+      "titre": "Besoin de personne",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez appris à vous débrouiller seul. Vous savez toujours où trouver un abri discret où se reposer et faire du feu la nuit tombée. De plus, vous repérez facilement les zones contenant des herbes médicinales ou des champignons comestibles."
+        }
+      ]
+    }
+  ]
+}

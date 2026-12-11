@@ -1,0 +1,28 @@
+{
+  "id": "chasseur_de_primes_urbain",
+  "nom": "Chasseur de primes urbain",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vous traquez les criminels dans les ruelles des grandes villes, récoltant les primes sur leur tête. Votre réseau d'informateurs dans la pègre vous donne un avantage décisif. Vous savez vous fondre dans tous les milieux pour approcher votre cible. La justice que vous servez est souvent celle du plus offrant."
+    }
+  ],
+  "competences": "choisissez deux compétences parmi Discrétion, Intuition, Persuasion et Tromperie",
+  "outils": "choisissez deux outils parmi un type de jeu, un instrument de musique et outils de voleur",
+  "langues": null,
+  "equipement": "des vêtements appropriés à votre fonction et une bourse contenant 20 po.",
+  "traits": [
+    {
+      "id": "connexion",
+      "ordre": 1,
+      "code": 4,
+      "titre": "Connexion",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous êtes en contact régulier avec des personnes du milieu social que fréquentent vos proies. Ces personnes peuvent être associées à la pègre, être de ceux qui provoquent le chahut dans les rues, ou bien même des membres de la haute société. Cette connexion se présente sous la forme d'un contact dans toute ville que vous visitez, une personne qui pourra vous fournir des informations sur les personnes et les lieux de la cité."
+        }
+      ]
+    }
+  ]
+}

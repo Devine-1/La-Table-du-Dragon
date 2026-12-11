@@ -1,0 +1,44 @@
+{
+  "id": "charlatan",
+  "nom": "Charlatan",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Escroc professionnel, vous gagnez votre vie en trompant les gens de bonne foi. Vous maîtrisez l'art du déguisement, de la contrefaçon et de la supercherie. Votre fausse identité est si bien construite que vous la portez comme un second visage. Chaque rencontre est une opportunité de marquer des points."
+    }
+  ],
+  "competences": "Escamotage, Tromperie",
+  "outils": "kit de contrefaçon, kit de déguisement",
+  "langues": null,
+  "equipement": "des vêtements fins, un kit de déguisement, des outils d'escroquerie de votre choix (10 bouteilles bouchonnées remplies d'un liquide coloré, dés truqués, cartes marquées, fausse chevalière de duc, ...) et une bourse contenant 15 po.",
+  "traits": [
+    {
+      "id": "arnaque-preferee",
+      "ordre": 1,
+      "code": 4,
+      "titre": "Arnaque préférée",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Tout charlatan a son arnaque de prédilection. Choisissez une escroquerie ou tirez aléatoirement sur la table ci-dessous."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "1 Je truque un jeu de chance. 2 Je rogne les pièces de monnaie ou contrefait des documents. 3 Je m'introduis dans la vie des gens pour jouer de leurs faiblesses et récupérer leur fortune. 4 Je change d'identité comme de chemise. 5 J'exécute des tours de passe-passe aux coins de rues. 6 Je convaincs les gens qu'une camelote sans valeur vaut largement l'argent qu'ils ont obtenu en travaillant durement."
+        }
+      ]
+    },
+    {
+      "id": "fausse-identite",
+      "ordre": 2,
+      "code": 5,
+      "titre": "Fausse identité",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous vous êtes créé une fausse identité, ce qui inclut des documents, des relations établies et du maquillage qui vous permet d'assumer ce rôle. De plus, vous pouvez contrefaire des documents, dont des papiers officiels et des lettres personnelles, à condition que vous ayez déjà vu un exemplaire de ce type de document, ou l'écriture que vous essayez d'imiter."
+        }
+      ]
+    }
+  ]
+}

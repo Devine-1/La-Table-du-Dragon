@@ -1,0 +1,125 @@
+{
+  "id": "gardien_des_nuees",
+  "nom": "Gardien des nuées",
+  "classe": null,
+  "niveaux": [
+    3,
+    7,
+    11,
+    15
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Certains rôdeurs, éprouvant une profonde affinité avec leur environnement, finissent par se lier magiquement avec un essaim d'esprits de la nature."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Cette nuée devient alors un véritable atout martial ainsi qu'un compagnon très précieux pour le rôdeur. Certains Gardiens des nuées, parias ou ermites, s'isolent avec leur essaim plutôt que de devoir souffrir la compagnie d'autrui. D'autres n'hésitent pas à fonder des communautés dynamiques qui coopèrent pour le bien de toutes celles et ceux qu'ils considèrent comme membres de la nuée."
+    }
+  ],
+  "traits": [
+    {
+      "id": "magie-du-gardien-des-nuees",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Magie du gardien des nuées",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 3, vous apprenez le sort mineur main de mage si vous ne le connaissez pas déjà. Quand vous le lancez, la main prend la forme d'une nuée d'esprits de la nature. Vous apprenez également un sort supplémentaire lorsque vous atteignez certains niveaux dans cette classe, comme indiqué dans la table ci-dessous. Ces sorts sont considérés comme des sorts de rôdeur pour vous, et ne comptent pas dans la limite des sorts de rôdeur connus."
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "Sort"
+          ],
+          "lignes": [
+            [
+              "3",
+              "lueurs féeriques"
+            ],
+            [
+              "5",
+              "toile d'araignée"
+            ],
+            [
+              "9",
+              "forme gazeuse"
+            ],
+            [
+              "13",
+              "insecte géant"
+            ],
+            [
+              "17",
+              "fléau d'insectes"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nuee-groupee",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Nuée groupée",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 3, vous attirez magiquement une nuée d'esprits féeriques qui ressemblent à des bêtes de taille TP de votre choix. La nuée reste dans votre espace, rampant sur vous ou sur vos vêtements, ou bien volant juste autour de vous dans votre espace. Au prix d'une action bonus, vous pouvez agiter la nuée pour 1 minute. Pendant cette durée, une partie de la nuée s'accroche à votre arme ou suit vos coups quand vous attaquez : une fois par tour, lorsque vous touchez une créature lors d'une attaque avec une arme, vous pouvez infliger 1d6 dégâts de force supplémentaires à cette créature et la nuée bouge la créature de 1,50 mètre vers vous ou loin de vous (selon votre choix). Au niveau 11, les dégâts supplémentaires passent à 2d6. Vous pouvez utiliser cette capacité un nombre de fois égal à votre modificateur de Sagesse (minimum 1) et vous regagnez les utilisations dépensées lorsque vous terminez un repos long."
+        }
+      ]
+    },
+    {
+      "id": "maree-grouillante",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 7,
+      "titre": "Marée grouillante",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 7, vous pouvez concentrer une partie de la nuée en une masse resserrée qui vous soulève ou vous fait glisser. Lorsque vous activez cette capacité, choisissez l'un des avantages suivants :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Votre vitesse de marche augmente de 3 mètres et vous pouvez prendre l'action Se désengager en tant qu'action bonus.",
+            "Vous gagnez une vitesse d'escalade égale à votre vitesse de marche. Vous pouvez escalader des surfaces difficiles, même les plafonds, sans effectuer de jet de caractéristique.",
+            "Vous gagnez une vitesse de vol de 3 mètres et pouvez faire du vol stationnaire."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yeux-patrouilleurs",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 11,
+      "titre": "Yeux patrouilleurs",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 11, au prix d'une action, vous pouvez modeler magiquement un des esprits de votre nuée pour lui donner la forme d'une bête de taille TP de votre choix. La transformation dure 1 heure, après quoi l'esprit disparaît. Pendant cette durée, l'esprit à une vitesse de 12 mètres qu'il peut utiliser pour marcher, grimper, voler ou nager. L'esprit possède vos sens et vous relaie par télépathie ce qu'il voit ou entend. Pendant votre tour, vous pouvez parler au travers de l'esprit, lui commander de bouger par télépathie, et il peut Se cacher en utilisant votre bonus aux jets de Dextérité (Discrétion). L'esprit a une CA de 18. S'il prend des dégâts, vous devez réussir un jet de sauvegarde de Sagesse (DD 10 ou la moitié des dégâts subits, selon le plus grand des deux) ou l'esprit disparaît. Au prix d'une action, vous pouvez renvoyer l'esprit prématurément. Dans ce cas, vous pouvez vous téléporter magiquement dans un espace inoccupé dans un rayon de 1,50 mètre autour de la position où l'esprit a disparu. Une fois que vous avez utilisé cette capacité, vous devez terminer un repos long avant de pouvoir l'utiliser à nouveau, ou dépenser un emplacement de sort de niveau 3 ou supérieur."
+        }
+      ]
+    },
+    {
+      "id": "tempete-de-serviteurs",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 15,
+      "titre": "Tempête de serviteurs",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 15, votre nuée peut former une tempête d'esprits qui drainent la vie des autres. Au prix d'une action, vous créez une sphère magique remplie d'une nuée enragée centrée en un point que vous pouvez voir jusqu'à 36 mètres de vous. La sphère a un rayon de 3 mètres et dure 1 minute. La sphère est un terrain difficile pour les créatures autres que vous. Une créature autre que vous qui commence son tour dans la sphère doit effectuer un jet de sauvegarde de Constitution contre le DD de sauvegarde de vos sorts. En cas d'échec, la créature subit 2d8 dégâts nécrotiques et est aveuglée jusqu'au début de son prochain tour. En cas de réussite, elle ne prend que la moitié des dégâts et n'est pas aveuglée. Au début de votre tour, si une ou plusieurs créatures de taille P ou supérieure ont pris des dégâts nécrotiques de la nuée, vous regagnez 1d8 points de vie. Aux tours suivants, vous pouvez utiliser une action bonus pour bouger la sphère jusqu'à 9 mètres. Quand vous activez cette capacité, vous pouvez choisir n'importe quel nombre de créatures que vous pouvez voir afin qu'elles ne soient pas affectées. Une fois que vous avez utilisé cette capacité, vous devez terminer un repos long avant de pouvoir l'utiliser à nouveau, ou dépenser un emplacement de sort de niveau 4 ou supérieur."
+        }
+      ]
+    }
+  ]
+}

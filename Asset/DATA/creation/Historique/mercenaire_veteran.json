@@ -1,0 +1,28 @@
+{
+  "id": "mercenaire_veteran",
+  "nom": "Mercenaire vétéran",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Ancien soldat de fortune, vous avez vendu votre épée aux plus offrants. Vous connaissez les compagnies de mercenaires et leurs commandants. Votre expérience du combat et des camps vous permet de toujours trouver du travail. La guerre est votre métier et la survie votre seule allégeance."
+    }
+  ],
+  "competences": "Athlétisme, Persuasion",
+  "outils": "Un jeu, Véhicules (terrestres)",
+  "langues": null,
+  "equipement": "Un uniforme de votre compagnie (de même qualité qu'une tenue de voyageur), un insigne de votre rang, un jeu de votre choix, une bourse contenant ce qui reste de votre dernière solde (10PO)",
+  "traits": [
+    {
+      "id": "vie-de-mercenaire",
+      "ordre": 1,
+      "code": 4,
+      "titre": "Vie de mercenaire",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous connaissez la vie de mercenaire comme seul quelqu'un qui en a fait l'expérience le peut. Vous êtes capable d'identifier les compagnies de mercenaires à leur enblème et vous possédez quelques informations sur celles-ci, dont le nom et la réputation de leurs commandants et dirigeants et l'identité de leurs derniers employeurs. Vous êtes capable de trouver les tavernes et salles de fêtes où les mercenaires se réunissent dans n'importe quelle ville tant que vous parlez la langue locale. Entre deux véhicules, vous êtes en mesure de trouver assez de travail en tant que mercenaire pour mener un confortable train de vie."
+        }
+      ]
+    }
+  ]
+}

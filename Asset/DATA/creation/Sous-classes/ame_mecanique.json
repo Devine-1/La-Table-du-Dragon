@@ -1,0 +1,129 @@
+{
+  "id": "ame_mecanique",
+  "nom": "Âme mécanique",
+  "classe": null,
+  "niveaux": [
+    1,
+    6,
+    14,
+    18
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "La force cosmique de l'ordre vous a investi de magie."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Cette puissance émane de Méchanus ou d'un royaume du même genre ; un plan d'existence entièrement régi par l'efficacité mécanique. Vous, ou l'un de vos ancêtres, vous êtes retrouvé impliqué dans les machinations des modrons, résidents très disciplinés de Méchanus. Votre aïeul a d'ailleurs peut-être participé à la Grande marche des modrons. Quelle que soit l'origine de votre pouvoir, cette manifestation de l'ordre déconcerte probablement autrui, mais elle s'inscrit selon vous dans un système grandiose."
+    }
+  ],
+  "traits": [
+    {
+      "id": "magie-du-mecanisme",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 1,
+      "titre": "Magie du mécanisme",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous apprenez des sorts supplémentaires lorsque vous atteignez certains niveaux dans cette classe, comme indiqué dans le tableau ci-dessous. Vous considérez chacun de ces sorts comme un sort d'ensorceleur, mais ils ne comptent pas dans le nombre de sorts d'ensorceleur que vous connaissez. Ces sorts ne peuvent pas être remplacés lorsque vous gagnez un niveau dans cette classe."
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "Sort"
+          ],
+          "lignes": [
+            [
+              "1",
+              "alarme, protection contre le mal et le bien"
+            ],
+            [
+              "3",
+              "sens des pièges, métal brûlant"
+            ],
+            [
+              "5",
+              "contresort, glyphe de protection"
+            ],
+            [
+              "7",
+              "oeil magique, sphère résiliente d'Otiluke"
+            ],
+            [
+              "9",
+              "animation d'objets, mur de force"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "retablissement-d-equilibre",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 1,
+      "titre": "Rétablissement d'équilibre",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre connexion avec le plan d'un ordre absolu vous permet d'amortir les moments chaotiques. Lorsqu'une créature que vous pouvez voir dans un rayon de 18 mètres autour de vous est sur le point de lancer un d20 avec un avantage ou un désavantage, vous pouvez utiliser votre réaction pour éviter que le jet ne soit affecté par un avantage ou un désavantage. Vous pouvez utiliser cette capacité un nombre de fois égal à votre modificateur de Charisme (minimum une fois), et vous récupérez toutes les utilisations dépensées lorsque vous terminez un repos long."
+        }
+      ]
+    },
+    {
+      "id": "rempart-de-la-loi",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 6,
+      "titre": "Rempart de la loi",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez imprégner une créature d'un bouclier scintillant d'ordre. Par une action, vous pouvez dépenser de 1 à 5 points de sorcellerie pour créer une protection magique autour de vous ou d'une autre créature que vous pouvez voir dans un rayon de 9 mètres autour de vous. La protection dure jusqu'à ce que vous terminiez un repos long ou jusqu'à ce que vous utilisiez à nouveau cette capacité. La protection est représentée par un nombre de d8 égal au nombre de points de sorcellerie dépensés pour la créer. Lorsque la créature protégée subit des dégâts, elle peut utiliser sa réaction pour dépenser un certain nombre de ces dés, les lancer et réduire les dégâts subis du total des dés dépensés."
+        }
+      ]
+    },
+    {
+      "id": "transe-de-l-ordre",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 14,
+      "titre": "Transe de l'ordre",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous gagnez la capacité d'entrer dans un état de conscience du mécanisme par une action bonus. Pendant la minute suivante, les jets d'attaque contre vous ne peuvent pas bénéficier d'un avantage, et chaque fois que vous effectuez un jet d'attaque, de caractéristique ou de sauvegarde, vous pouvez traiter un résultat de 9 ou moins comme un 10. Une fois que vous avez utilisé cette action, vous ne pouvez pas l'utiliser de nouveau avant d'avoir terminé un repos long ou d'avoir dépensé 5 points de sorcellerie pour pouvoir l'utiliser de nouveau."
+        }
+      ]
+    },
+    {
+      "id": "cavalcade-du-mecanisme",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 18,
+      "titre": "Cavalcade du mécanisme",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous invoquez des esprits de l'ordre pour rétablir l'équilibre autour de vous. Par une action, vous invoquez les esprits dans un cube de 9 mètres de côté centré sur vous. Les esprits ressemblent à des modrons ou à d'autres artificiels de votre choix. Les esprits sont intangibles et invulnérables, travaillent rapidement et efficacement, et créent dans le cube les effets suivants avant de disparaître :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Les esprits restaurent jusqu'à 100 points de vie, répartis comme vous le voulez parmi les créatures de votre choix situées dans le cube.",
+            "Tout objet endommagé situé entièrement dans le cube est réparé.",
+            "Tous les sorts de niveau 6 ou inférieur prennent fin sur les créatures et les objets de votre choix situés dans le cube."
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Une fois que vous avez utilisé cette action, vous ne pouvez pas l'utiliser de nouveau avant d'avoir terminé un repos long ou d'avoir dépensé 7 points de sorcellerie pour pouvoir l'utiliser de nouveau."
+        }
+      ]
+    }
+  ]
+}

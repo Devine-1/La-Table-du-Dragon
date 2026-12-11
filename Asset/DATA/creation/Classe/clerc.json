@@ -1,0 +1,675 @@
+{
+  "id": "clerc",
+  "nom": "Clerc",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les bras et les yeux levés en direction du soleil, une prière sur les lèvres, un elfe commence à briller d'une lumière intérieure qui s'en va guérir ses compagnons usés par le combat. Chantant une chanson de gloire, un nain fait osciller sa hache en de larges mouvements circulaires afin de couper les rangs orcs face à lui, criant des louanges aux dieux à chaque ennemi qui tombe. Jetant une malédiction sur les morts-vivants qui s'avancent, un humain brandit son symbole sacré alors qu'une lumière se libère de celui-ci pour repousser les zombis qui se pressaient sur ses compagnons."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les clercs sont des intermédiaires entre le monde des mortels et les plans éloignés des dieux. Aussi variés que les dieux qu'ils servent, les clercs s'efforcent d'incarner l'œuvre de leurs divinités. Un clerc est imprégné de magie divine, ce n'est pas un religieux ordinaire."
+    }
+  ],
+  "traits": [
+    {
+      "id": "creer-un-clerc",
+      "ordre": 1,
+      "code": 99,
+      "titre": "Créer un clerc",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous créez un clerc, la question la plus importante à considérer est quelle divinité servir et quels sont les principes que vous voulez que votre personnage incarne. Vérifiez auprès de votre MD quels sont les dieux permis dans votre campagne. Une fois que vous avez choisi une divinité, pensez à la relation entre votre clerc et ce dieu."
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Êtes-vous entré à son service volontairement ?",
+            "Ou bien est-ce le dieu qui vous a choisi, vous poussant à son service sans prendre en compte vos souhaits ?",
+            "Comment les prêtres du temple de votre foi vous considèrent-ils : comme un champion ou comme un fauteur de troubles ?",
+            "Quels sont vos objectifs ? Est-ce que votre divinité a en tête une tâche spéciale pour vous ?",
+            "Ou vous efforcez-vous de prouver que vous êtes digne d'une grande quête ?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "ordre": 2,
+      "code": 98,
+      "titre": "Base",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "**Dés de vie :** 1d8 par niveau de clerc"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Points de vie au niveau 1 :** 8 + Mod de CON"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Armures :** armures légères, armures intermédiaires, boucliers / **Armes:** armes courantes"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Outils :** aucun"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Jets de sauvegarde :** Sagesse, Charisme"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Compétences :** choisissez deux compétences parmi les suivantes : Histoire, Médecine, Perspicacité, Persuasion, Religion"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Équipement**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "(a) une masse d'armes ou (b) un marteau de guerre (si vous maîtrisez cette arme); (a) une armure d'écailles, (b) une armure de cuir ou (c) une cotte de maille (si vous maîtrisez son port); (a) une arbalète légère avec 20 carreaux ou (b) n'importe quelle arme courante; (a) un paquetage d'ecclésiastique ou (b) un paquetage d'explorateur; un bouclier et un symbole sacré"
+        }
+      ]
+    },
+    {
+      "id": "incantations",
+      "ordre": 3,
+      "code": 1,
+      "titre": "Incantations",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "En tant que conduit de transit de la puissance divine, vous êtes à même de lancer des sorts de clerc."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**TOURS DE MAGIE**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 1, vous connaissez trois tours de magie que vous choisissez. Vous apprendrez d'autres tours de magie aux niveaux 4 et 10."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**PRÉPARER ET LANCER DES SORTS**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour lancer un sort, vous devez dépenser un emplacement d'un niveau équivalent ou supérieur à ce sort. Après un long repos, vous regagnez accès aux emplacements dépensés. Choisissez dans la liste des sorts de clerc des sorts que vous pouvez lancer afin de les préparer. Vous pouvez en choisir un nombre égal à votre Mod. de SAG + votre niveau de clerc (minimum 1 sort). Vous devez choisir des sorts pour lesquels vous possédez au moins un emplacement de niveau équivalent."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Par exemple, clerc de niveau 3, vous avez 4 emplacements de sorts de niveau 1 et 2 emplacements de niveau 2. Avec une Sagesse de 16, votre liste de sorts préparés peut compter 6 sorts de niveau 1 ou 2 que vous pouvez combiner comme vous le souhaitez. Si vous préparez le sort de niveau 1 soin des blessures, vous pouvez le lancer en dépensant un emplacement"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "de sort de niveau 1 ou 2. Lancer le sort ne l'efface pas de votre liste de sorts préparés."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez changer votre liste de sorts préparés à la fin d'un long repos"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**CARACTÉRISTIQUE D'INCANTATION**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous utilisez la Sagesse comme caractéristique d'incantation pour lancer les sorts de clerc."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**DD d'un jet de sauvegarde=** 8 + votre bonus de maîtrise+ votre modificateur de Sagesse"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Modificateur de sort de combat=** votre bonus de maîtrise+ votre modificateur de Sagesse"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**INCANTATION RITUELLE**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez lancer un sort de clerc que vous connaissez et que vous avez préparé sous la forme d'un rituel."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**FOCALISEUR D'INCANTATION**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez utiliser un symbole sacré (voir le chapitre 5, Équipement) comme focaliseur d'incantation pour vos sorts de clerc."
+        }
+      ]
+    },
+    {
+      "id": "evolution-du-clerc",
+      "ordre": 4,
+      "code": 8,
+      "titre": "Évolution du clerc",
+      "contenu": [
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "BM",
+            "Aptitudes",
+            "Tours de magie connus",
+            "1er",
+            "2e",
+            "3e",
+            "4e",
+            "5e",
+            "6e",
+            "7e",
+            "8e",
+            "9e"
+          ],
+          "lignes": [
+            [
+              "1",
+              "2",
+              "Incantation, Domaine divin",
+              "3",
+              "2",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "2",
+              "2",
+              "Conduit divin (1/repos), Capacité de domaine divin",
+              "3",
+              "3",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "3",
+              "2",
+              "-",
+              "3",
+              "4",
+              "2",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "4",
+              "2",
+              "Amélioration de caractéristiques",
+              "4",
+              "4",
+              "3",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "5",
+              "3",
+              "Destruction des morts-vivants (FP 1/2)",
+              "4",
+              "4",
+              "3",
+              "2",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "6",
+              "3",
+              "Conduit divin (2/repos), Capacité de domaine divin",
+              "4",
+              "4",
+              "3",
+              "3",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "7",
+              "3",
+              "-",
+              "4",
+              "4",
+              "3",
+              "3",
+              "1",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "8",
+              "3",
+              "Amélioration de caractéristiques, Capacité de domaine divin,Destruction des morts-vivants (FP 1)",
+              "4",
+              "4",
+              "3",
+              "3",
+              "2",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "9",
+              "4",
+              "-",
+              "4",
+              "4",
+              "3",
+              "3",
+              "3",
+              "1",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "10",
+              "4",
+              "Intervention divine",
+              "5",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "11",
+              "4",
+              "Destruction des morts-vivants (FP 2)",
+              "5",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2",
+              "1",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "12",
+              "4",
+              "Amélioration de caractéristiques",
+              "5",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2",
+              "1",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "13",
+              "5",
+              "-",
+              "5",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2",
+              "1",
+              "1",
+              "-",
+              "-"
+            ],
+            [
+              "14",
+              "5",
+              "Destruction des morts-vivants (FP 3)",
+              "5",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2",
+              "1",
+              "1",
+              "-",
+              "-"
+            ],
+            [
+              "15",
+              "5",
+              "-",
+              "5",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2",
+              "1",
+              "1",
+              "1",
+              "-"
+            ],
+            [
+              "16",
+              "5",
+              "Amélioration de caractéristiques",
+              "5",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2",
+              "1",
+              "1",
+              "1",
+              "-"
+            ],
+            [
+              "17",
+              "6",
+              "Destruction des morts-vivants (FP 4), Capacité de domaine divin",
+              "5",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2",
+              "1",
+              "1",
+              "1",
+              "1"
+            ],
+            [
+              "18",
+              "6",
+              "Conduit divin (3/repos)",
+              "5",
+              "4",
+              "3",
+              "3",
+              "3",
+              "3",
+              "1",
+              "1",
+              "1",
+              "1"
+            ],
+            [
+              "19",
+              "6",
+              "Amélioration de caractéristiques",
+              "5",
+              "4",
+              "3",
+              "3",
+              "3",
+              "3",
+              "2",
+              "1",
+              "1",
+              "1"
+            ],
+            [
+              "20",
+              "6",
+              "Intervention divine supérieure",
+              "5",
+              "4",
+              "3",
+              "3",
+              "3",
+              "3",
+              "2",
+              "2",
+              "1",
+              "1"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "domaine-divin",
+      "ordre": 5,
+      "code": 3,
+      "titre": "Domaine divin",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Choisissez un domaine lié à votre déité : guerre, lumière, nature, ruse, savoir, tempête, vie..."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Dès le niveau 1, le choix de votre domaine vous permet d'accéder à des sorts de domaine et d'autres aptitudes. Il vous permet aussi d'utiliser la canalisation d'énergie divine de diverses manières supplémentaires quand vous gagnez cette aptitude au niveau 2 et lui apporte des améliorations aux niveaux 6, 8 et 17."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**SORTS DE DOMAINES**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "À chaque domaine correspond une liste de sorts qui lui est propre, des sorts de domaines auxquels vous avez accès quand vous atteignez les niveaux de clercs indiqués dans la section consacrée au domaine que vous avez choisi. Une fois que vous avez appris un sort de domaine, vous pouvez considérer qu'il est toujours préparé et il n'est pas comptabilisé dans le nombre de sorts que vous pouvez préparer chaque jour. Si vous avez appris un sort de domaine qui n'apparaît pas dans la liste des sorts de clercs, vous pouvez quand même le considérer comme un sort de clerc en ce qui vous concerne."
+        }
+      ]
+    },
+    {
+      "id": "canalisation-d-energie-divine",
+      "ordre": 6,
+      "code": 2,
+      "titre": "Canalisation d'énergie divine",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 2, vous apprenez à canaliser directement l'énergie divine qui émane de votre déité et vous pouvez utiliser cette énergie pour alimenter vos effets magiques."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous débutez avec deux effets de ce type : renvoi des morts vivants et un effet déterminé par votre domaine. Certains domaines vous permettent d'acquérir des effets supplémentaires à certains niveaux. Cela est alors indiqué dans la section les détaillant."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Quand vous utilisez canalisation d'énergie divine, vous choisissez l'effet que vous souhaitez produire. Après avoir utilisé une fois cette aptitude, vous devez finir un court repos ou un long repos pour pouvoir l'utiliser de nouveau. Certains effets de la canalisation d'énergie divine entraînent des jets de sauvegarde. Quand vous utilisez un tel effet avec un personnage de cette classe, vous devez utiliser un DD égal au DD des jets de sauvegarde de vos sorts de clerc."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 6, vous pouvez utiliser l'aptitude canalisation d'énergie divine deux fois entre des périodes de repos puis trois fois à partir du niveau 18. Quand vous finissez un court repos ou un long repos, vous récupérez toutes les utilisations préalablement dépensées."
+        }
+      ]
+    },
+    {
+      "id": "canalisation-d-energie-divine-renvoi-des-morts-vivant",
+      "ordre": 7,
+      "code": 4,
+      "titre": "Canalisation d'énergie divine : Renvoi des morts-vivant",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 2,"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez utiliser une action pour brandir votre symbole sacré et prononcer une prière contre les morts-vivants. Dans un rayon de 9 mètres, chaque mort-vivant qui peut vous voir ou vous entendre doit faire un jet de sauvegarde de Sagesse."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Si une créature rate son jet de sauvegarde, elle est sous l'effet du renvoi pendant 1 minute ou jusqu'à ce qu'elle subisse des dégâts."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Une créature sous l'effet d'un renvoi doit passer ses tours à s'éloigner aussi loin de vous que possible et elle ne peut pas s'approcher volontairement à moins de 9 mètres de vous. Elle est aussi dans l'impossibilité d'utiliser des réactions."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Elle peut seulement utiliser l'action se précipiter ou tenter d'échapper à un effet qui l'empêche de se déplacer. Si la créature n'a nulle part où aller, elle peut utiliser l'action esquiver."
+        }
+      ]
+    },
+    {
+      "id": "destructiondes-morts-vivant",
+      "ordre": 8,
+      "code": 5,
+      "titre": "Destructiondes morts-vivant",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 5,"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Quand un mort-vivant échoue à son jet de sauvegarde contre votre aptitude renvoi des morts-vivants, il est immédiatement détruit si son indice de dangerosité est inférieur ou égal à un certain seuil (voir le tableau Destruction des morts-vivants)."
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau de clerc",
+            "Détruit les mort-vivants"
+          ],
+          "lignes": [
+            [
+              "5",
+              "1/2 ou moins"
+            ],
+            [
+              "8",
+              "1 ou moins"
+            ],
+            [
+              "11",
+              "2 ou moins"
+            ],
+            [
+              "14",
+              "3 ou moins"
+            ],
+            [
+              "17",
+              "4 ou moins"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "impacts-benis",
+      "ordre": 9,
+      "code": 9,
+      "titre": "Impacts bénis",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "***(Aptitude optionnelle TASHA)***"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Aptitude de clerc de niveau 8, qui remplace l'aptitude Impact divin ou Incantation puissante Vous êtes béni de puissance divine lors des batailles. Lorsqu'une créature subit des dégâts par l'un de vos sorts mineurs ou l'une de vos attaques d'arme, vous pouvez aussi lui infliger ld8 dégâts radiants. Une fois ces dégâts infligés, vous ne pouvez plus utiliser cette aptitude jusqu'au début de votre tour suivant."
+        }
+      ]
+    },
+    {
+      "id": "intervention-divine",
+      "ordre": 10,
+      "code": 6,
+      "titre": "Intervention divine",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 10 vous pouvez faire appel à votre déité pour intervenir en votre faveur en cas de besoin impérieux. Implorer l'aide de votre divinité vous coûte une action."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Décrivez le type d'assistance que vous demandez et lancer un dl00. Si votre résultat est inférieur ou égal à votre niveau de clerc, votre déité intervient en votre faveur."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Le MD choisit la nature de l'intervention.** Un effet de sort de clerc ou de sort de domaine de clerc, par exemple, fonctionne bien. Si votre déité est intervenue, vous ne pouvez plus utiliser cette aptitude pendant 7 jours. Sinon, vous pourrez l'utiliser de nouveau dès que vous aurez terminé un long repos."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 20, votre déité répond automatiquement à votre appel, vous n'avez donc plus besoin de jeter de dé."
+        }
+      ]
+    },
+    {
+      "id": "reapprovisionnement-divin",
+      "ordre": 11,
+      "code": 7,
+      "titre": "Réapprovisionnement divin",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "***(Aptitude optionnelle TASHA)***"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez dépenser une utilisation de votre Conduit divin pour alimenter vos sorts. Par une action bonus, vous touchez votre symbole sacré en adressant une prière pour récupérer un emplacement de sort dépensé, dont le niveau ne peut être supérieur à la moitié de votre bonus de maîtrise (arrondi au supérieur)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le nombre de fois que vous pouvez recourir à cette aptitude dépend du niveau que vous avez atteint dans cette classe : une fois au niveau 2, deux fois au niveau 6, trois fois au niveau 18. Vous récupérez ce quota en terminant un repos long."
+        }
+      ]
+    },
+    {
+      "id": "sorts-mineurs-souples",
+      "ordre": 12,
+      "code": 8,
+      "titre": "Sorts mineurs souples",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "***(Aptitude optionnelle TASHA)***"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Chaque fois que vous atteignez dans cette classe un niveau qui vous octroie l'aptitude Amélioration de caractéristique, vous pouvez remplacer un sort mineur appris par l'aptitude Sorts de cette classe par un autre sort mineur de la liste de sorts du clerc."
+        }
+      ]
+    }
+  ]
+}

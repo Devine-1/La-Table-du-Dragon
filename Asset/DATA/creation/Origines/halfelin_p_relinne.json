@@ -1,0 +1,71 @@
+{
+  "id": "halfelin_p_relinne",
+  "nom": "Halfelin P'relinne",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Certains halfelins se souviennent d'un temps où leurs ancêtres étaient libres, indépendants et forts. Ils se rappellent même du P'rel, l'ancien royaume halfelin, disparu voilà des milliers d'années. Ils clament haut et fort que ce royaume n'avait rien à envier à ceux des autres peuples et désirent même ardemment réunir un jour sous la même bannière tous les pentrefl afin de le rebâtir et de le voir ressurgir enfin, redonnant à ce peuple une vraie place au sein du monde."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les P'rellines vivent souvent dans des pentrefl isolés où ils cultivent l'histoire de ce passé glorieux (que bien des érudits jugent fantasmé) en attendant le retour de l'enfant qui montera de nouveau sur le trône pour devenir leur roi. Mais on en trouve aussi au sein de toutes les communautés, même parfois dans certaines familles halfelines de maison."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Évidemment, aucun d'entre eux ne considère Eiren comme un royaume, ce dernier étant soumis à l'Empire. Ils regardent même souvent de haut ceux qui s'en contentent"
+    }
+  ],
+  "augmentation_caracteristiques": "Votre Dextérité augmente de 2. Votre Charisme augmente de 1.",
+  "age": "Un halfelin atteint l'âge adulte à 20 ans et a une longévité de 150 ans environ.",
+  "alignement": null,
+  "taille": "Les halfelins mesurent environ 90 cm de haut pour un poids aux alentours de 18 kg. Votre taille est Petite (P).",
+  "vitesse": "Votre vitesse de base est de 7,50 mètres.",
+  "langues": "Vous pouvez parler, lire et écrire le commun et le halfelin. La langue halfeline n'est pas secrète, mais les halfelins sont réticents à la partager avec d'autres. Ils écrivent très peu, et par conséquent ne possèdent pas un riche corpus de littérature. Leur tradition orale, cependant, est très forte. Presque tous les halfelins parlent le commun pour converser avec les gens qui partagent les terres qu'ils habitent ou sur lesquelles ils voyagent.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "chanceux",
+      "ordre": 1,
+      "titre": "Chanceux",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous obtenez un 1 au dé d'un jet d'attaque, de caractéristique ou de sauvegarde, vous pouvez relancer le dé et devez alors utiliser ce nouveau résultat."
+        }
+      ]
+    },
+    {
+      "id": "brave",
+      "ordre": 2,
+      "titre": "Brave",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez un avantage aux jets de sauvegarde pour ne pas être effrayé."
+        }
+      ]
+    },
+    {
+      "id": "agilite-halfeline",
+      "ordre": 3,
+      "titre": "Agilité halfeline",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez passer dans l'espace de toute créature d'une taille supérieure à la vôtre."
+        }
+      ]
+    },
+    {
+      "id": "inflexible",
+      "ordre": 4,
+      "titre": "Inflexible",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Porté par la conviction que vous êtes investi d'une mission presque sacrée, plus rien ne peut vous effrayer. Une fois par jour, vous pouvez lancer le sort héroïsme sur vous-même. Votre caractéristique d'incantation pour ce sort est le Charisme. Ce sort, lancé de cette façon, n'utilise aucun emplacement de sort. Si vous choisissez une classe de personnage capable de lancer ce sort, il est alors considéré comme connu ou comme toujours préparé (en plus des sorts que vous êtes normalement capable de préparer). Vous pouvez alors le lancer de cette manière ou en dépensant un emplacement de sort, selon votre préférence."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "cercle_du_crepuscule",
+  "nom": "Cercle du crépuscule",
+  "classe": null,
+  "niveaux": [
+    2,
+    6,
+    10,
+    14
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Le cercle du crépuscule cherche à exterminer les créatures mortes-vivantes et à préserver le cycle naturel de la vie et de la mort qui règne sur le cosmos. Leur magie leur permet de manipuler la frontière entre la vie et la mort, en envoyant leurs ennemis trouver un dernier repos tout en préservant leurs alliés de ce sort. Ces druides cherchent des terres qui ont été contaminées par des morts-vivants. Ces lieux sont sinistres et inquiétant."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Anciennes forêts vibrantes devenues sombres, lieux hantés dépourvus d'animaux et remplis de plantes qui meurent lentement mais surement. Le cercle du crépuscule va dans ces lieux pour bannir les morts-vivants et rétablir la vie."
+    }
+  ],
+  "traits": [
+    {
+      "id": "recolte-de-la-faucheuse",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 2,
+      "titre": "Récolte de la faucheuse",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 2, vous apprenez à défaire et à récolter l'énergie vitale des autres créatures. Vous pouvez augmenter vos sorts pour drainer la force vitale des créatures. Vous avez une réserve d'énergie représentée par un nombre de d10 égal à votre niveau de druide. Lorsque vous lancez des dés de dégâts pour un sort, vous pouvez augmenter ceux-ci en dépensant des dés de votre réserve d'énergie. Vous pouvez dépenser jusqu'à un nombre de dés égal à la moitié de votre niveau de druide. Lancez les dés dépensés et ajoutez le résultat aux dégâts comme des dégâts nécrotiques. Si vous tuez une ou plusieurs créatures hostiles avec un sort augmenté de cette façon, vous ou un allié de votre choix que vous pouvez voir dans un rayon de 9 mètres autour de vous regagnez 2 points de vie par dé utilisé pour augmenter les dégâts du sort, ou 5 points de vie par dé si au moins une des créatures tuées était un mort-vivant. Vous récupérez les dés dépensés lorsque vous terminez un repos long."
+        }
+      ]
+    },
+    {
+      "id": "discours-au-dela-de-la-tombe",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 6,
+      "titre": "Discours au-delà de la tombe",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 6, vous gagnez la capacité d'aller au-delà du voile de la mort à la recherche de connaissances. En utilisant cette capacité, vous pouvez lancer le sort communication avec les morts sans composantes matérielles, et vous comprenez ce que la cible de ce sort dit. Celle-ci peut comprendre vos questions, même si vous ne partagez pas la même langue ou si elle n'est pas assez intelligente pour parler. Une fois que vous avez utilisé cette capacité, vous devez terminer un repos court ou long avant de pouvoir l'utiliser à nouveau."
+        }
+      ]
+    },
+    {
+      "id": "gardien-du-seuil",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 10,
+      "titre": "Gardien du seuil",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 10, vous gagnez la résistance aux dégâts nécrotiques et radiants. En outre, tant que vous n'êtes pas incapable d'agir, tout allié dans un rayon de 9 mètres autour de vous a un avantage aux jets de sauvegarde contre la mort."
+        }
+      ]
+    },
+    {
+      "id": "chemins-des-morts",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 14,
+      "titre": "Chemins des morts",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 14, votre maîtrise de la mort vous permet de parcourir les chemins utilisés par les fantômes et autres esprits. En utilisant cette capacité, vous pouvez lancer le sort forme éthérée. Une fois le sort terminé, vous ne pouvez pas le lancer de nouveau via cette capacité tant que vous n'avez pas terminé un repos court ou long."
+        }
+      ]
+    }
+  ]
+}

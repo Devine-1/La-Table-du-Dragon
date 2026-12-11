@@ -1,0 +1,67 @@
+{
+  "id": "demi_orc",
+  "nom": "Demi-Orc",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Que ce soit unis sous la direction d'un puissant occultiste ou lors de trêves après des années de conflit, les tribus orcs et humaines forment parfois des alliances, unissant leurs forces en une horde encore plus grande qui engendre la terreur dans les terres civilisées proches."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Et lorsque ces alliances sont scellées par des mariages, des demi-orcs naissent. Certains deviennent de fiers chefs de tribus orcs, leur sang humain leur donnant un avantage sur leurs rivaux orcs. Certains s'aventurent dans le monde afin de prouver leur valeur parmi les humains ou d'autres races plus civilisées. Beaucoup d'entre eux deviennent alors des aventuriers, acquérant la grandeur à travers leurs hauts faits et la notoriété à travers leurs coutumes barbares et leur fureur sauvage."
+    }
+  ],
+  "augmentation_caracteristiques": "Votre valeur de Force augmente de 2 et votre valeur de Constitution de 1.",
+  "age": "Les demi-orcs deviennent matures un peu plus vite que les humains. Ils sont considérés comme adultes vers 14 ans. Par contre, ils vieillissent plus vite et vivent rarement plus de 75 ans.",
+  "alignement": "Les demi-orcs héritent d'une tendance au chaos de leurs parents orcs et ils ne sont pas forcément enclins au bien. Les demi-orcs élevés parmi les orcs et qui souhaitent continuer de vivre avec eux ont généralement un alignement Mauvais.",
+  "taille": "Les demi-orcs sont plus larges et plus corpulents que les humains. Les plus petits d'entre eux mesurent 1,60 mètre, et les plus grands dépassent facilement 2 mètres. Ils sont de taille moyenne.",
+  "vitesse": "Votre vitesse au sol de base est de 9 mètres.",
+  "langues": "Vous pouvez parler, lire et écrire le commun et l'orc. L'orc est une langue rude et grinçante qui utilise beaucoup de consonnes dures. Elle ne possède pas d'alphabet propre, et lorsque quelqu'un veut écrire quelque chose en orc, il utilise l'alphabet nain.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "vision-dans-le-noir",
+      "ordre": 1,
+      "titre": "Vision dans le noir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Grâce à votre sang orc, vous avez hérité d'une vision supérieure dans l'obscurité et dans la lumière faible. Dans un rayon de 18 mètres, vous pouvez voir dans une zone de lumière faible comme s'il s'agissait d'une lumière vive et dans l'obscurité comme s'il s'agissait d'une lumière faible. Par contre, vous ne distinguez pas les couleurs dans l'obscurité, seulement des nuances de gris."
+        }
+      ]
+    },
+    {
+      "id": "menacant",
+      "ordre": 2,
+      "titre": "Menaçant",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous gagnez la maîtrise de la compétence Intimidation."
+        }
+      ]
+    },
+    {
+      "id": "endurance-implacable",
+      "ordre": 3,
+      "titre": "Endurance implacable",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous tombez à 0 point de vie, mais que vous n'êtes pas tué sur le coup, vous pouvez passer à 1 point de vie à la place. Vous devez terminer un repos long avant de pouvoir utiliser cette capacité de nouveau."
+        }
+      ]
+    },
+    {
+      "id": "attaques-sauvages",
+      "ordre": 4,
+      "titre": "Attaques sauvages",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous réalisez un coup critique lors d'une attaque au corps à corps avec une arme, vous pouvez lancer l'un des dés de dégâts de l'arme une deuxième fois et l'ajouter aux dégâts supplémentaires du coup critique."
+        }
+      ]
+    }
+  ]
+}

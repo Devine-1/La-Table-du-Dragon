@@ -1,0 +1,152 @@
+{
+  "id": "domaine_de_la_paix",
+  "nom": "Domaine de la paix",
+  "classe": null,
+  "niveaux": [
+    1,
+    2,
+    6,
+    8,
+    17
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Le baume de la paix nourrit le cceur des communautés équilibrées, l'harmonie entre les nations et l'âme des bienfaisants. Les dieux de la paix exhortent toute sorte de peuples à résoudre les conflits et à se dresser contre les forces qui menacent la sérénité. La table « Divinités de la Paix » présente une liste de dieux associés à ce domaine."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les clercs du Domaine de la Paix président à la signature de traités et sont régulièrement appelés à arbitrer des disputes. Leurs bénédictions rapprochent les gens et les poussent à partager leurs fardeaux, tandis que leur assistance magique soutient celles et ceux qui luttent pour préserver la paix."
+    }
+  ],
+  "traits": [
+    {
+      "id": "sorts-de-domaine",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 1,
+      "titre": "Sorts de domaine",
+      "contenu": [
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "Sort"
+          ],
+          "lignes": [
+            [
+              "1",
+              "Injonction, Soin des blessures"
+            ],
+            [
+              "3",
+              "Apaisement des émotions, Suggestion"
+            ],
+            [
+              "5",
+              "Langues, Petite hutte de Léomund"
+            ],
+            [
+              "7",
+              "Aura de pureté, Sphère résiliente d'Otiluke"
+            ],
+            [
+              "9",
+              "Mur de force, Sanctification"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "protection-de-la-paix",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 1,
+      "titre": "Protection de la paix",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Dès le niveau 1, tant que vous n'êtes équipé ni d'une armure, ni d'un bouclier, votre CA est égale à 10 + votre modificateur de Charisme + votre modificateur de Sagesse. Celui qui suit plusieurs voies a plus de mal à se trouver : un personnage multiclassé ne peut obtenir ainsi plus d'un point de CA au dessus de 10 par niveau de clerc et par caractéristique."
+        }
+      ]
+    },
+    {
+      "id": "benediction-des-langues",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 1,
+      "titre": "Bénédiction des langues",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 1, vous apprenez deux langues de votre choix."
+        }
+      ]
+    },
+    {
+      "id": "canalisation-divine-zone-neutre",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 2,
+      "titre": "Canalisation divine : zone neutre",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 2, vous pouvez utiliser votre Canalisation divine pour protéger contre les attaques un nombre maximal de créatures égal à votre modificateur de charisme, à condition qu'elles soient situées à 9 mètres ou moins de vous. Tout adversaire qui cible directement une créature protégée avec une attaque ou un sort offensif doit d'abord effectuer un jet de sauvegarde de Charisme contre le DD de vos sorts. En cas d'échec, l'adversaire doit choisir une nouvelle cible ou perdre son attaque ou son sort. La créature protégée perd la protection si elle fait des dégâts à qui que ce soit ou s'éloigne de plus de 9 mètres de vous. Sinon, la capacité dure une heure."
+        }
+      ]
+    },
+    {
+      "id": "canalisation-divine-lecture-des-pensees",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 6,
+      "titre": "Canalisation divine : lecture des pensées",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 6, vous pouvez utiliser vote Canalisation divine pour lire les pensées d'une créature. Vous pouvez ensuite avoir accès à l'esprit de la créature et la commander. Par une action, choisissez une créature que vous pouvez voir située à 18 mètres ou moins de vous. La créature doit effectuer un jet de sauvegarde de Sagesse contre le DD de vos sorts. Si la créature le réussi, vous ne pouvez réutiliser cette capacité sur la créature qu'après avoir terminé un repos long. Si la créature échoue, vous pouvez lire la surface de ses pensées (celles les plus en vue dans son esprit, représentant ses émotions et ce à quoi elle pense actuellement) lorsqu'elle est à 18 mètres ou moins de vous. Cet effet dure une minute. Pendant cette durée, vous pouvez utiliser votre action pour mettre fin à cet effet et lancer le sort Suggestion à la créature sans consommer d'emplacement de sort. La créature échoue automatiquement son jet de sauvegarde contre ce sort."
+        }
+      ]
+    },
+    {
+      "id": "parole-d-evangile",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 8,
+      "titre": "Parole d'évangile",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 8, vos mots sont imprégnés d'énergie divine. Vous avez avantage aux jets de compétences charisme (persuasion) et charisme (intimidation) destinés à prôner la paix ou à ouvrer pour elle sans engager de sacrifice. Lorsque vous atteignez le niveau 14, vos sorts non-violents sont imprégnés de la parole divine. La cible d'un de vos sorts qui n'infligent pas de dégâts a le désavantage aux jets de sauvegarde. Vous pouvez utiliser jusqu'à deux fois cette capacité. Ensuite, vous devez attendre la fin d'un repos long pour récupérer ces deux utilisations."
+        }
+      ]
+    },
+    {
+      "id": "soins-protecteur",
+      "ordre": 7,
+      "code": 7,
+      "niveau": 17,
+      "titre": "Soins Protecteur",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 17, quand vous soignez une créature, vous pouvez la bénir, en la plaçant sous l'égide de la paix divine. La créature reste bénie pour une minute, tant qu'elle n'attaque pas ou ne lance pas de sort offensif. Elle bénéficie de l'avantage sur ses jets de sauvegarde."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Quelque chose dans l'expression de son visage, dans sa position corporelle, ou même dans la disposition des lieux autour d'elle, confère une impression d'apaisement, de douceur et de lumière, et n'importe quelle créature le remarque et y est sensible. Quiconque essaie de l'attaquer doit réussir un jet de sauvegarde de Charisme contre le DD de vos sorts ou son attaque échoue automatiquement (son arme peut sembler refuser de lui obéir, sa main trembler, etc)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "De plus, si la créature bénie subit le moindre dommage, l'auteur desdits dommages (même s'il ne la visait pas directement et même s'il ne s'agissait pas d'une attaque) subit automatiquement 4d6 points de dégâts psychiques, en raison du conflit interne provoqué par un tel sacrilège, et doit réaliser un jet de sauvegarde de Charisme contre le DD de vos sorts. En cas d'échec, il a le désavantage à son prochain de sauvegarde, quel que soit le moment où il aura lieu, car son acte est répréhensible."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez utiliser jusqu'à trois fois cette capacité. Ensuite, vous devez attendre la fin d'un repos long pour récupérer ces trois utilisations."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "laboureur",
+  "nom": "Laboureur",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Fils de la terre, vous travaillez les champs et connaissez la vie rurale. Vous maîtrisez un artisanat utile et savez trouver refuge chez les paysans. Votre héritage familial et vos outils sont vos seuls trésors. La terre vous a nourri, mais l'aventure vous appelle maintenant."
+    }
+  ],
+  "competences": "Athlétisme, Dressage",
+  "outils": "Véhicules (terrestres), un ensemble d'outils d'artisan au choix entre des outils de forgeron, de cordonnier, de tanneur, de menuisier, de maçon, de potier, de bricoleur, de brasseur ou de charpentier.",
+  "langues": null,
+  "equipement": "Ensemble d'outils d'artisan, habits courants, objet hérité de l'un de vos parents dont la valeur est sentimentale, pelle, bourse contenant 10 po",
+  "traits": [
+    {
+      "id": "solidarite-populaire",
+      "ordre": 1,
+      "code": 4,
+      "titre": "Solidarité populaire",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Les gens du commun se reconnaissent facilement entre eux et se serrent les coudes. Dans n'importe quelle communauté rurale, vous recevez facilement le gîte et le couvert chez l'habitant, souvent en échange de menus travaux. De plus, quand vous en avez besoin, vous trouvez toujours une tâche pouvant vous rapporter quelques pièces durement gagnées dans une ferme des environs. vous savez aussi reconnaître des signes indiquant la proximité d'une ferme, d'un village ou d'un hameau à quelques kilomètres à la ronde, et pouvez le trouver sans effort."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "college_de_la_tragedie",
+  "nom": "Collège de la tragédie",
+  "classe": null,
+  "niveaux": [
+    3,
+    6,
+    14
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Toutes les grandes histoires ne se terminent pas par une victoire triomphale. Beaucoup les contes se terminent par la mort et le désespoir, et les bardes du Collège de la tragédie, sachez que le chagrin et le pathos sont des émotions tout aussi puissant que la joie et le plaisir. Ces bardes se spécialisent dans le pouvoir de la narration tragique, tissant des mots et des sorts ensemble à un effet dramatique et dévastateur"
+    }
+  ],
+  "traits": [
+    {
+      "id": "poesie-dans-la-misere",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Poésie dans la misère",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous rejoignez le Collège de la Tragédie au niveau 3, vous apprenez à apprivoiser la beauté de l'échec, trouvant l'inspiration même dans les pires caprices du destin. Chaque fois que vous ou un allié situé à moins de 9 mètres obtenez un 1 sur un d20 lors d'un jet d'attaque, d'un test de caractéristique ou d'un jet de sauvegarde, vous pouvez utiliser votre réaction pour instruire et récupérer une utilisation de votre capacité Inspiration bardique."
+        }
+      ]
+    },
+    {
+      "id": "destin-douloureux",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Destin douloureux",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 3, vous exploitez la vulnérabilité d'un ennemi pour lui instiller un profond sentiment de tristesse et de fatalité. Lorsqu'une créature est contrainte, par vous ou un allié visible, à effectuer un jet de sauvegarde, vous pouvez dépenser une utilisation de votre Inspiration bardique pour remplacer ce jet par un jet de Charisme. Si la cible rate son jet de sauvegarde, lancez un dé d'Inspiration bardique. Elle subit des dégâts psychiques égaux au résultat et est rongée par le regret pendant 1 minute. Si ses points de vie tombent à 0 durant cette période et qu'elle est capable de parler, elle est magiquement contrainte de prononcer des paroles finales d'une poésie sombre avant de succomber à ses blessures. Une fois cette capacité utilisée, vous ne pouvez plus l'utiliser avant d'avoir terminé un repos court ou long."
+        }
+      ]
+    },
+    {
+      "id": "conte-de-l-orgueil",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 6,
+      "titre": "Conte de l'orgueil",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 6, vous apprenez à tisser un récit magique qui révèle l'arrogance fatale de vos ennemis. Lorsqu'une créature vous inflige un coup critique, à vous ou à un allié situé à moins de 18 mètres et que vous pouvez voir, vous pouvez utiliser votre réaction et dépenser une utilisation de votre Inspiration bardique pour cibler la créature attaquante et évoquer l'histoire de sa chute. Pendant 1 minute, ou jusqu'à ce que la cible subisse un coup critique, toute attaque d'arme contre elle inflige un coup critique sur un jet de 18 à 20. Au niveau 14, la plage de coups critiques de cette capacité passe à 17-20."
+        }
+      ]
+    },
+    {
+      "id": "inarretable",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 6,
+      "titre": "Inarrêtable",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 6 également, vos paroles peuvent tordre le cours du destin et transformer la promesse d'un désespoir futur en triomphe. Lorsque vous effectuez un jet d'attaque ou de sauvegarde, vous bénéficiez d'un bonus de +10, mais votre prochain jet d'attaque ou de sauvegarde subit un malus de -10. Si vous ne l'utilisez pas, ce malus disparaît après un repos court ou long. Vous ne pouvez plus utiliser cette capacité avant d'avoir terminé un repos court ou long, ou avant que vos points de vie ne tombent à 0."
+        }
+      ]
+    },
+    {
+      "id": "aureole-du-pathos",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 14,
+      "titre": "Auréole du Pathos",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 14, vous pouvez, par une action, toucher une créature consentante et l'imprégner d'héroïsme tragique. Pendant 1 minute, la créature est enveloppée d'une musique funèbre et de chants fantomatiques, ce qui lui confère les avantages et inconvénients suivants :- La créature bénéficie d'un bonus de +4 à sa CA.- Elle a l'avantage aux jets d'attaque et de sauvegarde.- Lorsqu'elle touche une cible avec une attaque d'arme ou un sort, cette cible subit 1d10 dégâts radiants supplémentaires.- Toute attaque d'arme contre la créature inflige un coup critique sur un jet de 18 à 20.- À la fin de cet effet, la créature tombe immédiatement à 0 point de vie et est mourante. Une fois cette capacité utilisée, vous ne pouvez plus l'utiliser avant d'avoir terminé un repos long."
+        }
+      ]
+    }
+  ]
+}

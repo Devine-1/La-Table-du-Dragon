@@ -1,0 +1,129 @@
+{
+  "id": "voie_des_fleurs",
+  "nom": "Voie des fleurs",
+  "classe": null,
+  "niveaux": [
+    3,
+    6,
+    11,
+    17
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Le moine qui suit la voie des fleurs est un contemplatif, un jardinier rigoureux qui médite et trouve la paix intérieure à travers l'art floral, l'harmonie des formes et la sculpture des arbres miniatures."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "À le voir aussi calme et détaché, on pourrait douter de sa force. Mais solide sur ses fondations, enraciné profondément dans le sol, c'est à l'intérieur du moine que se trouve la source de son pouvoir."
+    }
+  ],
+  "traits": [
+    {
+      "id": "magie-des-plantes",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Magie des plantes",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous choisissez cette tradition au niveau 3, vous devenez capable de lancer des sorts de druide issus de la liste ci-après en dépensant des points de ki. Chaque sort lancé vous coûte un nombre de points de ki égal à son niveau. Le nombre maximal de points de ki que vous pouvez dépenser pour lancer un sort ne doit pas dépasser votre bonus de maîtrise. La Sagesse est votre caractéristique d'incantation pour lancer vos sorts."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La difficulté des jets de sauvegarde est égale à celle de vos aptitudes de ki."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Chaque matin après un repos long, vous préparez les sorts de druide que vous pourrez lancer pendant la journée. Il vous faut dix minutes de méditation (ou d'art floral ou de jardinage) par sort que vous préparez et vous pouvez préparer un nombre de sorts égal à votre bonus de maîtrise parmi les sorts que vous pouvez lancer."
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau du sort",
+            "Sort"
+          ],
+          "lignes": [
+            [
+              "1",
+              "baies nourricières, enchevêtrement."
+            ],
+            [
+              "2",
+              "croissance d'épines, peau d'écorce."
+            ],
+            [
+              "3",
+              "communication avec les plantes, croissance végétale."
+            ],
+            [
+              "4",
+              "liane chasseresse, terrain hallucinatoire."
+            ],
+            [
+              "5",
+              "communion avec la nature, passage par les arbres."
+            ],
+            [
+              "6",
+              "mur d'épines, transport végétal."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pacifisme",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Pacifisme",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Également au niveau 3, votre immobilité est trompeuse : car vous êtes pleinement conscient de la présence de vos ennemis. Si vous n'avez pas réalisé d'action offensive lors de votre tour, vous pouvez utiliser votre réaction pour lancer votre dé d'arts martiaux et l'ajouter à votre CA contre une attaque jusqu'à votre prochain tour."
+        }
+      ]
+    },
+    {
+      "id": "enracine",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 6,
+      "titre": "Enraciné",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 6, votre équilibre plonge ses racines dans les courants telluriques du monde : vous ne pouvez plus être mis à terre ni repoussé (subir un déplacement) contre votre gré."
+        }
+      ]
+    },
+    {
+      "id": "maitre-de-la-taille",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 11,
+      "titre": "Maître de la taille",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Le bonsaï peut être aussi vieux que le chêne majestueux. Vous avez appris des plantes que la force intérieure n'est pas liée à la taille et que l'espace occupé par un être vivant peut être plié par la volonté. À partir du niveau 11, vous pouvez lancer le sort agrandir/rétrécir sur vous-même en dépensant 2 points de Ki. Lorsque vous lancez ce sort via cette aptitude, il ne nécessite pas de concentration. Lorsque vous utilisez la possibilité de rétrécissement du sort, vous gagnez +1 en CA et obtenez un avantage à tous les tests de Dextérité."
+        }
+      ]
+    },
+    {
+      "id": "regeneration",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 17,
+      "titre": "Régénération",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 17, vous pouvez régénérer votre énergie vitale en laissant l'énergie du sol remonter à travers vos pieds et circuler en vous, à la façon dont un arbre fait repousser les branches taillées lorsque le printemps arrive. En dépensant 6 points de Ki, vous pouvez lancer le sort régénération sur vous-même tant que vous avez les pieds en contact avec la terre. Le sort cesse de faire effet si vous vous déplacez. Vous pouvez utiliser cette aptitude une fois entre deux repos longs."
+        }
+      ]
+    }
+  ]
+}

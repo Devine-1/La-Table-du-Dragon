@@ -1,0 +1,28 @@
+{
+  "id": "trappeur",
+  "nom": "Trappeur",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Chasseur de fourrure et expert des terres sauvages, vous vivez de la nature. Vous savez toujours trouver un abri et identifier les plantes utiles. Vos pièges et votre couverture de fourrure témoignent de votre mode de vie. L'hiver comme l'été, vous survivez là où d'autres succombent."
+    }
+  ],
+  "competences": "Discrétion, Survie",
+  "outils": "Un type de jeu, un ensemble d'outils d'artisans au choix entre ustensiles de cuisinier, outils de tanneur, de potier, de forgeron, de tisserand ou de menuisier.",
+  "langues": null,
+  "equipement": "Tenue de voyageur, couverture, boîte à amadou, fourrure d'un animal que vous avez tué et qui vous sert de couverture, piège à mâchoires, bourse contenant 10 po.",
+  "traits": [
+    {
+      "id": "besoin-de-personne",
+      "ordre": 1,
+      "code": 4,
+      "titre": "Besoin de personne",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez appris à vous débrouiller seul. Vous savez toujours où trouver un abri discret où se reposer et faire du feu la nuit tombée. De plus, vous repérez facilement les zones contenant des herbes médicinales ou des champignons comestibles."
+        }
+      ]
+    }
+  ]
+}

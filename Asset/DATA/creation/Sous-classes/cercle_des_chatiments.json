@@ -1,0 +1,133 @@
+{
+  "id": "cercle_des_chatiments",
+  "nom": "Cercle des châtiments",
+  "classe": null,
+  "niveaux": [
+    2,
+    6,
+    10,
+    14
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "On dit que les druides sont les protecteurs de la nature."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Le Cercle des Châtiments rassemble ceux qui pensent que protéger la nature signifie châtier ceux qui la détruisent. Ses membres ont appris à se battre, à blesser leurs ennemis, mais ne se sont jamais réellement attardés sur le soutien et la guérison."
+    }
+  ],
+  "traits": [
+    {
+      "id": "guerisseur-de-pacotille",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 2,
+      "titre": "Guérisseur de pacotille",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 2, vous décidez de vous concentrer davantage sur les dégâts infligés par vos sorts que sur le soutien à vos alliés. Lorsque vous lancez les dés afin de déterminer le nombre de points de vie rendus par un sort de guérison rendant des PV (comme soin des blessures, mot de guérison ou soin des blessures de groupe par exemple), vous ne pouvez pas ajouter votre bonus de caractéristique au nombre de points de vie rendus si le sort le permet. Vous devez en outre relancer les dés ayant obtenu le maximum (8 sur 1d8 par exemple) puis utiliser le nouveau résultat. De plus, tout sort rendant un nombre fixe de points de vie ne rend que la moitié du nombre prévu. Enfin, cette règle s'applique même aux sorts obtenus via des dons, des objets magiques ou un multiclassage."
+        }
+      ]
+    },
+    {
+      "id": "puissance-vengeresse",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 2,
+      "titre": "Puissance vengeresse",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Toujours au niveau 2, lorsque vous lancez un tour de magie infligeant des dégâts, vous pouvez ajouter votre bonus de maîtrise aux dégâts infligés par le sort. De plus, vous obtenez le tour de magie gourdin magique s'il ne fait pas partie de votre liste de sorts. Vous pouvez aussi ajouter votre bonus de maîtrise aux dégâts infligés par un gourdin ou un bâton enchanté par ce tour de magie."
+        }
+      ]
+    },
+    {
+      "id": "sorts-du-chatiment",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 2,
+      "titre": "Sorts du Châtiment",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez appris à canaliser la magie afin de châtier les ennemis du monde naturel. Du niveau 2 au niveau 9, vous obtenez accès aux sorts suivants. Ces sorts sont toujours préparés et ils ne comptent pas dans le nombre maximal de sorts que vous pouvez préparer. Si vous apprenez un sort qui n'apparaît pas dans la liste de sorts de druide, considérez-le quand même comme un sort de druide."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "2 bouclier"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "3 rayon ardent"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "4 rayon de lune"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "5 boule de feu"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "6 caresse du vampire"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "7 flétrissement"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "8 bouclier de feu"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "9 fléau d'insectes"
+        }
+      ]
+    },
+    {
+      "id": "resistance-naturelle",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 6,
+      "titre": "Résistance naturelle",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 6, votre corps s'est accoutumé aux substances empoisonnées émises par certaines créatures et plantes. Vous êtes immunisé aux dégâts de poison et à l'état empoisonné. De plus, vous obtenez la maîtrise des jets de sauvegarde de Constitution."
+        }
+      ]
+    },
+    {
+      "id": "reaction-violente",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 10,
+      "titre": "Réaction violente",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 10, vous pouvez utiliser un tour de magie au lieu d'une attaque de corps à corps lorsque vous obtenez une attaque d'opportunité. De plus, vous obtenez une attaque d'opportunité sur un ennemi quand ce dernier vous attaque avec une attaque d'arme ou de sort à distance et qu'il manque son attaque."
+        }
+      ]
+    },
+    {
+      "id": "puissance-de-la-nature",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 14,
+      "titre": "Puissance de la nature",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 14, vous pouvez utiliser une utilisation de votre forme sauvage afin de lancer le sort invoquer une fée ou invoquer un élémentaire à son niveau normal, et ce même si vous n'avez pas préparé ces sorts. Au niveau 20, vous ne pouvez le faire que trois fois entre deux repos courts ou longs. De plus vous avez désormais l'avantage à vos jets de sauvegarde pour garder votre concentration."
+        }
+      ]
+    }
+  ]
+}

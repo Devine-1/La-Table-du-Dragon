@@ -1,0 +1,28 @@
+{
+  "id": "homme_medecine",
+  "nom": "Homme-médecine",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Guérisseur des terres sauvages, vous soignez par les plantes et les remèdes naturels. Vous savez survivre en pleine nature et trouver les ressources nécessaires à la vie. Votre connexion avec les forces primitives vous donne une sagesse ancienne. Vous êtes le médecin de ceux que la civilisation a oubliés."
+    }
+  ],
+  "competences": "Médecine, Nature.",
+  "outils": "Matériel d'herboriste.",
+  "langues": "Une langue au choix.",
+  "equipement": "Sac contenant une tente et une couverture, bâton de marche, tenue de voyageur, matériel d'herboriste, bourse contenant des bijoux et des morceaux d'ivoire pour une valeur de 10 po.",
+  "traits": [
+    {
+      "id": "fils-de-la-nature",
+      "ordre": 1,
+      "code": 5,
+      "titre": "Fils de la nature",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous savez survivre dans la nature. Vous trouvez toujours les points d'eau, les buissons de baies et les lieux propices à la chasse. Vous savez lire la nature et n'êtes jamais vraiment perdu. De plus, vous savez identifier les indices attestant de la présence d'autres clans primitifs : si un tel clan, ou une tribu (ou même un individu) est présent, vous savez remonter la trace jusqu'à son campement."
+        }
+      ]
+    }
+  ]
+}

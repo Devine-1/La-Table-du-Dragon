@@ -1,0 +1,79 @@
+{
+  "id": "tabaxi",
+  "nom": "Tabaxi",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vagabonds par essence, les tabaxis restent rarement longtemps au même endroit. Ils aiment souvent collectionner les artefacts dignes d'intérêt, découvrir de nouvelles histoires et contempler toutes les merveilles du monde. Curieux, ils tentent de percer tous les secrets et retrouver tous les trésors perdus et toutes les légendes oubliées."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les Chultiens surnomment les tabaxis \"peuple félin\" ou \"peuple léopard\". Rarement mauvais, ils forment un peuple cultivé."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Au Chult, certains tabaxis proposent leurs services de guide. D'autres s'aventurent dans la jungle en petits groupes pour chasser les grungs et les gobelins, pour des raisons qui leur sont propres."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les ménestrels tabaxis se regroupent en petites troupes et se sentent partout chez eux. Ils gagnent leur vie en jouant de la musique et en racontant des histoires."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Vieillesse, Vers la fin de leur vie, les vénérables tabaxis quittent parfois leur famille pour s'aventurer dans la nature afin de mourir comme des chasseurs."
+    }
+  ],
+  "augmentation_caracteristiques": null,
+  "age": null,
+  "alignement": null,
+  "taille": "Votre taille est Moyenne (M) ou Petite (P). Vous choisissez la taille lorsque vous sélectionnez cette race.",
+  "vitesse": "Votre vitesse de base au sol est de 9 mètres et vous disposez d'une vistesse d'escalade égale à votre vitesse au sol",
+  "langues": null,
+  "type_creature": "Vous êtes un humanoïde.",
+  "traits": [
+    {
+      "id": "agilite-feline",
+      "ordre": 1,
+      "titre": "Agilité féline",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vos réflexes et votre agilité vous permettent des pointes de vitesse. Lorsque vous vous déplacez à votre tour de combat, vous pouvez doubler votrre vitesse jusqu'à la fin de ce tour. Une fois ce trait employé, vous ne pouvez plus le réutiliser tant que vous n'avez pas passé l'un de vos tours à vous déplacer de 0m."
+        }
+      ]
+    },
+    {
+      "id": "griffes-felines",
+      "ordre": 2,
+      "titre": "Griffes félines",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez vous servir de vos griffes pour effectuer des attaques à mains nues. Si vous touchez avec une telle attaque, vous infligez des dégâts tranchants égaux à 1d6 + votre modificateur de Force, au lieu des dégâts contondants normalement associés aux attaques à mains nues."
+        }
+      ]
+    },
+    {
+      "id": "talent-du-felin",
+      "ordre": 3,
+      "titre": "Talent du félin",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous disposez de la maîtrise des compétences Discrétion et Perception."
+        }
+      ]
+    },
+    {
+      "id": "vision-dans-le-noir",
+      "ordre": 4,
+      "titre": "Vision dans le noir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez voir à 18 mètres dans une lumière faible comme vous verriez avec une lumière vive, et dans le noir comme vous verriez avec une lumière faible. Dans le noir, vous ne discernez pas les couleurs, uniquement des nuances de gris."
+        }
+      ]
+    }
+  ]
+}

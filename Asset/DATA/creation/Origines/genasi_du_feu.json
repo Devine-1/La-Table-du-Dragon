@@ -1,0 +1,56 @@
+{
+  "id": "genasi_du_feu",
+  "nom": "Génasi du feu",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "En tant que génasi du feu, vous avez hérité de l'humeur instable et de l'esprit vif de l'efrit. Vous avez tendance à être impatient et impulsif. Plutôt que de cacher votre apparence particulière, vous exultez dans celle-ci."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Quasiment tous les génasis du feu ont une température corporelle élevée, comme s'ils brulaient de l'intérieur. Cette impression est renforcée par leur couleur de peau dans les tons rouge flamme, noir comme le charbon ou gris comme la cendre. Les plus proches des humains physiquement auront des cheveux rouge vif, frémissant lors d'émotions extrêmes, alors que des spécimens plus atypiques arboreront de véritables flammes dansantes sur leur tête. La voix d'un génasi du feu peut sonner comme le crépitement d'un feu et leurs yeux flamboient lors qu'ils s'énervent. Certains émettront une légère odeur de souffre."
+    }
+  ],
+  "augmentation_caracteristiques": "Votre Constitution augmente de 2.",
+  "age": "Les génasis vieillissent au même rythme que les humains et atteignent l'âge adulte peu avant 20 ans. En revanche, ils vivent un peu plus vieux que les humains, jusqu'à 120 ans.",
+  "alignement": "Indépendants et autonomes, les génasis tendent vers un alignement neutre.",
+  "taille": "Les génasis sont aussi diversifiés que leurs parents mortels mais mesurent généralement une taille similaire à celle des humains, entre 1,50 et 1,80 m. Votre taille est Moyenne.",
+  "vitesse": "Votre vitesse de base est de 9 mètres.",
+  "langues": "Vous pouvez parler, lire et écrire le commun et le primordial. Le primordial est une langue gutturale avec des syllabes rudes et des consonnes dures.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "resistance-au-feu",
+      "ordre": 1,
+      "titre": "Résistance au feu",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez la résistance aux dégâts de feu"
+        }
+      ]
+    },
+    {
+      "id": "vision-dans-le-noir",
+      "ordre": 2,
+      "titre": "Vision dans le noir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Dans un rayon de 18 mètres, vous pouvez voir dans une zone de lumière faible comme s'il s'agissait d'une lumière vive et dans l'obscurité comme s'il s'agissait d'une lumière faible. Par contre, vous ne distinguez pas les couleurs dans l'obscurité, seulement des nuances de gris."
+        }
+      ]
+    },
+    {
+      "id": "flambee-innee",
+      "ordre": 3,
+      "titre": "Flambée innée",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous connaissez le sort mineur Flammes. Dès le niveau 3, vous pouvez lancer le sort Mains brûlantes par ce trait. A partir du niveau 5, vous pouvez lancer le sort Lame de feusur vous-même sans composant matériel. Une fois l'un de ces sorts lancés, vous devez terminer un repos long pour pouvoir relancer ainsi le sort en question. Vous pouvez aussi lancer ces deux sorts grâce à des emplacements de sorts éventuels. L'intelligence, la sagesse ou le charisme est votre caractéristique d'incantation."
+        }
+      ]
+    }
+  ]
+}

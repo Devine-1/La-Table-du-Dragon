@@ -1,0 +1,102 @@
+{
+  "id": "lancier_du_crepuscule",
+  "nom": "Lancier du crépuscule",
+  "classe": null,
+  "niveaux": [
+    3,
+    7,
+    10,
+    15,
+    18
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vous êtes (ou étiez) un membre du Régiment du Crépuscule (ainsi nommé parce que le service de ses soldats prend fin plutôt que d'être une occupation permanente), entraîné à l'usage de la pique et aux techniques de formation."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Vous savez qu'après la faveur des dieux, la plus grande force d'un soldat est ses camarades."
+    }
+  ],
+  "traits": [
+    {
+      "id": "frappe-de-harcelement",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Frappe de harcèlement",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 3, lorsque vous choisissez cet archétype, quand une créature que vous pouvez voir entre dans la portée de votre allonge, vous pouvez utiliser votre réaction pour bousculer la créature. Pour utiliser cette capacité, vous devez manier une coutille, une hallebarde, une lance, une pique ou une lance d'arçon."
+        }
+      ]
+    },
+    {
+      "id": "combat-a-la-lance",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Combat à la lance",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 3, lorsque vous maniez une lance, ses dégâts passent à 1d8, et ses dégâts polyvalents passent à 1d10."
+        }
+      ]
+    },
+    {
+      "id": "phalange",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 7,
+      "titre": "Phalange",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 7, vous soutenez vos alliés lorsque vous combattez au coude à coude. Tant qu'un allié qui n'est pas neutralisé se trouve dans un rayon de 1,5 m de vous, vous pouvez effectuer l'action Aider par une action bonus pour assister l'attaque d'un allié ou un test de Force (Athlétisme) ou de Dextérité (Acrobaties)."
+        }
+      ]
+    },
+    {
+      "id": "ennemi-des-tenebres",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 10,
+      "titre": "Ennemi des ténèbres",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 10, votre foi et votre entraînement font de vous un ennemi redoutable des créatures des ténèbres. Une fois par tour, vous pouvez obtenir un avantage sur un jet d'attaque ou un test de caractéristique effectué contre un fiélon, un mort-vivant ou une créature de l'ombre."
+        }
+      ]
+    },
+    {
+      "id": "ceder-du-terrain",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 15,
+      "titre": "Céder du terrain",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 15, une fois par tour, lorsque vous êtes touché par une attaque de mêlée, vous pouvez choisir de vous éloigner de 1,5 mètre de l'attaquant sans provoquer d'attaque d'opportunité. Si vous le faites, l'attaquant subit 1d6 points de dégâts du type de ceux infligés par votre arme. Pour utiliser cette capacité, vous devez manier une coutille, une hallebarde, une lance, une pique ou une lance d'arçon."
+        }
+      ]
+    },
+    {
+      "id": "protection-du-soleil-eternel",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 18,
+      "titre": "Protection du Soleil Éternel",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 18, vous avez l'avantage sur les jets de sauvegarde contre les sorts. Si vous échouez à un jet de sauvegarde contre l'état charmé ou terrorisé, vous pouvez choisir de le réussir à la place. Vous pouvez utiliser cette capacité un nombre de fois égal à la moitié de votre bonus de maîtrise."
+        }
+      ]
+    }
+  ]
+}

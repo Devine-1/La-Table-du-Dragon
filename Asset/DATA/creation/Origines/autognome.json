@@ -1,0 +1,93 @@
+{
+  "id": "autognome",
+  "nom": "Autognome",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les autognomes sont des êtres mécaniques construits par des gnomes des roches à leur image, généralement avec un but particulier en tête."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Par exemple, un gnome peut construire un autognome pour avoir un collègue inébranlable ou un compagnon fidèle. Parfois, à cause d'un dysfonctionnement ou d'une circonstance unique, un autognome se sépare de son créateur et vit sa vie tout seul. Un autognome ressemble à son créateur, et la plupart des autognomes sont programmés pour parler et comprendre le gnome."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les composants internes utilisés dans la fabrication d'un autognome peuvent varier énormément : l'un pourrait avoir un véritable coeur battant dans sa cavité thoracique, tandis qu'un autre pourrait être alimenté par de la poussière d'étoiles ou des engrenages mécaniques complexes."
+    }
+  ],
+  "augmentation_caracteristiques": null,
+  "age": null,
+  "alignement": null,
+  "taille": "Votre taille est Petite (P).",
+  "vitesse": "Votre vitesse de base est de 9 mètres.",
+  "langues": null,
+  "type_creature": "Vous êtes un artificiel.",
+  "traits": [
+    {
+      "id": "blinde",
+      "ordre": 1,
+      "titre": "Blindé",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous êtes enfermé dans un métal mince ou autre matériau solide. Si vous ne portez pas d'armure, votre Classe d'armure de base est de 13 + votre modificateur de Dextérité."
+        }
+      ]
+    },
+    {
+      "id": "construit-pour-le-succes",
+      "ordre": 2,
+      "titre": "Construit pour le succès",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez ajouter un d4 à un jet d'attaque, de caractéristique ou de sauvegarde que vous effectuez, et pouvez le faire après avoir vu le d20 mais avant que les effets du jet ne soient connus. Vous pouvez utiliser ce trait un nombre de fois égal à votre bonus de maîtrise, et vous récupérez toutes les utilisations dépensées lorsque vous terminez un repos long."
+        }
+      ]
+    },
+    {
+      "id": "nature-mecanique",
+      "ordre": 3,
+      "titre": "Nature mécanique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez la résistance aux dégâts de poison, une immunité aux maladies, et vous avez un avantage aux jets de sauvegarde pour ne pas être paralysé ou empoisonné. Vous n'avez pas besoin de manger, de boire ni de respirer."
+        }
+      ]
+    },
+    {
+      "id": "repos-de-la-sentinelle",
+      "ordre": 4,
+      "titre": "Repos de la sentinelle",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous prenez un repos long, vous passez au moins 6 heures dans un état inactif et immobile, au lieu de dormir. Dans cet état, vous semblez inerte, mais vous n'êtes pas inconscient."
+        }
+      ]
+    },
+    {
+      "id": "conception-specialisee",
+      "ordre": 5,
+      "titre": "Conception spécialisée",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous gagnez la maîtrise de deux outils de votre choix."
+        }
+      ]
+    },
+    {
+      "id": "vraie-vie",
+      "ordre": 6,
+      "titre": "Vraie vie",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Si on lance le sort réparation sur vous, vous pouvez dépenser un dé de vie, le lancer et regagner un nombre de points de vie égal au résultat plus votre modificateur de Constitution (minimum 1 point de vie). De plus, votre créateur vous a conçu pour pouvoir bénéficier de sorts courants qui préservent la vie mais qui n'affectent normalement pas les artificiels : soin des blessures, mot de guérison et stabilisation."
+        }
+      ]
+    }
+  ]
+}

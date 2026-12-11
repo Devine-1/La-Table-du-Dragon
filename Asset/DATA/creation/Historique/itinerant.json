@@ -1,0 +1,28 @@
+{
+  "id": "itinerant",
+  "nom": "Itinérant",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Voyageur sans racines, vous parcourez les routes en quête de nouveaux horizons. Votre art ou votre savoir vous permettent de gagner votre vie au gré des rencontres. Vous connaissez les coutumes des villages et savez vous y faire accepter. Chaque aube est une promesse de départ et chaque crépuscule une invitation au repos."
+    }
+  ],
+  "competences": "Représentation, Survie.",
+  "outils": "Véhicules (terrestres) ou véhicules (marins).",
+  "langues": "Une langue au choix",
+  "equipement": "Tenue de voyageur, costume ou vêtements tape-à-l'oeil, tente pour une personne et couverture, sac de voyage, bourse contenant 10 po.",
+  "traits": [
+    {
+      "id": "voyageur",
+      "ordre": 1,
+      "code": 5,
+      "titre": "Voyageur",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous connaissez les coutumes des petites communautés et des villages que vous traversez. Vous avez compris comment faire en sorte que l'on vous accepte sans pour autant vous imposer trop longtemps. Vous êtes capable de repérer la présence d'une communauté civilisée à plusieurs kilomètres, sachant où en trouver les traces. De plus, on vous offre toujours le gîte et le couvert, pour une nuit tout du moins."
+        }
+      ]
+    }
+  ]
+}

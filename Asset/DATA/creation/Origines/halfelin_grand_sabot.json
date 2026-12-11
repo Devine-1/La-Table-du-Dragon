@@ -1,0 +1,71 @@
+{
+  "id": "halfelin_grand_sabot",
+  "nom": "Halfelin Grand-Sabot",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les halfelins grands-sabots sont des cousins des halfelins pieds-légers. Leur vie de labeur les a rendus plus grands, plus musculeux, et beaucoup plus sédentaires. Ils dépassent souvent le mètre, quelques-uns pouvant presque passer pour de petits humains. Ils restent tout de même assez fluets."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Il arrive que l'on retrouve chez eux aussi des traits d'autres races, comme des oreilles pointues ou un système pileux important. Ils goûtent à la compagnie des autres races, en particulier pour le commerce et les divertissements, et sont très sociables. Néanmoins, ils aiment se retrouver entre eux une fois leurs activités terminées. Ainsi, les villes où ils se sont établis comptent usuellement des quartiers résidentiels peuplés uniquement de grands-sabots."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Ils aménagent des logements confortables dans le style des halfelins pieds-légers, tout en exerçant leur métier dans d'autres quartiers"
+    }
+  ],
+  "augmentation_caracteristiques": "Votre Dextérité augmente de 2. Votre Constitution augmente de 1.",
+  "age": "Un halfelin atteint l'âge adulte à 20 ans et a une longévité de 150 ans environ.",
+  "alignement": null,
+  "taille": "Les halfelins mesurent environ 90 cm de haut pour un poids aux alentours de 18 kg. Votre taille est Petite (P).",
+  "vitesse": "Votre vitesse de base est de 7,50 mètres.",
+  "langues": "Vous pouvez parler, lire et écrire le commun et le halfelin. La langue halfeline n'est pas secrète, mais les halfelins sont réticents à la partager avec d'autres. Ils écrivent très peu, et par conséquent ne possèdent pas un riche corpus de littérature. Leur tradition orale, cependant, est très forte. Presque tous les halfelins parlent le commun pour converser avec les gens qui partagent les terres qu'ils habitent ou sur lesquelles ils voyagent.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "chanceux",
+      "ordre": 1,
+      "titre": "Chanceux",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous obtenez un 1 au dé d'un jet d'attaque, de caractéristique ou de sauvegarde, vous pouvez relancer le dé et devez alors utiliser ce nouveau résultat."
+        }
+      ]
+    },
+    {
+      "id": "brave",
+      "ordre": 2,
+      "titre": "Brave",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez un avantage aux jets de sauvegarde pour ne pas être effrayé."
+        }
+      ]
+    },
+    {
+      "id": "agilite-halfeline",
+      "ordre": 3,
+      "titre": "Agilité halfeline",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez passer dans l'espace de toute créature d'une taille supérieure à la vôtre."
+        }
+      ]
+    },
+    {
+      "id": "petit-mais-imposant",
+      "ordre": 4,
+      "titre": "Petit mais imposant",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez appris à vous imposer et à ne jamais vous laisser marcher sur les pieds, mais toujours avec tact. Quand vous utilisez la compétence Persuasion, vous pouvez décider de relancer votre jet, mais vous devez le faire avant de savoir si c'est un échec ou une réussite. Si vous aviez l'avantage ou le désavantage sur le test, vous effectuez la relance avec celui-ci. Vous devez effectuer un repos long avant de pouvoir utiliser de nouveau cette capacité."
+        }
+      ]
+    }
+  ]
+}

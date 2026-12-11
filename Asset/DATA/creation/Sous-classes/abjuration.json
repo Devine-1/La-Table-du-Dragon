@@ -1,0 +1,84 @@
+{
+  "id": "abjuration",
+  "nom": "Abjuration",
+  "classe": null,
+  "niveaux": [
+    2,
+    6,
+    10,
+    14
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "L'école d'abjuration se focalise sur la magie qui bloque, bannit ou protège. Les détracteurs de cette école disent que sa tradition porte sur le déni et la négation plutôt que sur l'affirmation positive. Vous comprenez, cependant, que mettre fin à des effets nocifs, protéger les faibles et bannir les mauvaises influences est tout sauf un vide philosophique. C'est une vocation fière et respectée. Appelés abjurateurs, les membres de cette école sont recherchés lorsque des esprits maléfiques requièrent un exorcisme, quand des lieux importants doivent être protégés contre l'espionnage magique, et quand des portails vers d'autres plans d'existence doivent être fermés."
+    }
+  ],
+  "traits": [
+    {
+      "id": "abjurateur-erudit",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 2,
+      "titre": "Abjurateur érudit",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 2, lorsque vous choisissez cette école, l'or et le temps que vous devez dépenser pour copier un sort d'abjuration dans votre grimoire est divisé par deux."
+        }
+      ]
+    },
+    {
+      "id": "protection-arcanique",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 2,
+      "titre": "Protection arcanique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 2, vous pouvez tisser la magie autour de vous pour vous protéger. Lorsque vous lancez un sort d'abjuration de niveau 1 ou plus, vous pouvez utiliser simultanément un brin de la magie du sort pour créer un sceau arcanique sur vous-même qui dure jusqu'à ce que vous terminiez un repos long. Le sceau possède des points de vie égaux à deux fois votre niveau de magicien + votre modificateur d'Intelligence. Chaque fois que vous subissez des dégâts, le sceau prend les dommages à votre place. Si ces dommages réduisent le sceau à 0 point de vie, vous prenez les dommages restants. À 0 point de vie, le sceau ne peut plus absorber les dégâts, mais sa magie persiste. Chaque fois que vous lancez un sort d'abjuration de niveau 1 ou plus, le sceau récupère un nombre de points de vie égal à deux fois le niveau du sort. Une fois que vous créez un sceau, vous ne pouvez pas en créer d'autres jusqu'à ce que vous ayez terminé un repos long."
+        }
+      ]
+    },
+    {
+      "id": "protection-projetee",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 6,
+      "titre": "Protection projetée",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 6, quand une créature que vous pouvez voir dans un rayon de 9 mètres autour de vous subit des dégâts, vous pouvez utiliser votre réaction et absorber ses dommages grâce à votre Protection arcanique. Si ces dommages réduisent le sceau à 0 point de vie, la créature protégée prend les dommages restants."
+        }
+      ]
+    },
+    {
+      "id": "abjuration-amelioree",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 10,
+      "titre": "Abjuration améliorée",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 10, quand vous lancez un sort d'abjuration et que celui-ci vous oblige à faire un jet de caractéristique (comme avec contresort ou dissipation de la magie), vous ajoutez votre bonus de maîtrise au jet de caractéristique."
+        }
+      ]
+    },
+    {
+      "id": "resistance-aux-sorts",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 14,
+      "titre": "Résistance aux sorts",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 14, vous avez un avantage aux jets de sauvegarde contre les sorts. En outre, vous avez la résistance contre les dégâts des sorts."
+        }
+      ]
+    }
+  ]
+}

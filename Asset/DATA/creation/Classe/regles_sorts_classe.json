@@ -1,0 +1,93 @@
+{
+ "_aide": "Comment chaque classe obtient ses sorts. mode 'prepares' : nombre = modificateur de la caractéristique + niveau (niveau 'plein') ou + moitié du niveau (niveau 'moitie'), avec un minimum. mode 'connus' : voir le tableau d'évolution de la classe. 'grimoire' : sorts ajoutés gratuitement à chaque niveau. 'repos_court' : 'emplacements':'tous' rend tous les emplacements à la fin d'un repos court ; 'memo' affiche un rappel pendant le repos court ({n} = moitié du niveau, arrondie au supérieur). 'colonne_connus' / 'colonne_tours' : nom de la colonne du tableau de classe qui donne le nombre de sorts connus / de tours de magie connus au niveau du personnage (affiché dans l'onglet Sorts).",
+ "artificier": {
+  "mode": "prepares",
+  "carac": "int",
+  "niveau": "moitie",
+  "min": 1,
+  "texte": "Choisissez autant de sorts que votre mod. d'INT + la moitié du niveau d'artificier (min. un sort). Ces sorts doivent être d'un niveau pour lequel vous disposez d'emplacements."
+ },
+ "barde": {
+  "mode": "connus",
+  "texte": "La table du barde montre combien d'emplacements de sorts vous avez pour lancer vos sorts de barde de niveau 1 et supérieur.",
+  "colonne_connus": "Sorts connus"
+ },
+ "clerc": {
+  "mode": "prepares",
+  "carac": "sag",
+  "niveau": "plein",
+  "min": 1,
+  "texte": "Vous pouvez en choisir un nombre égal à votre mod. de SAG + votre niveau de clerc (minimum 1 sort). Vous devez choisir des sorts pour lesquels vous possédez au moins un emplacement de niveau équivalent.",
+  "colonne_tours": "Tours de magie connus"
+ },
+ "druide": {
+  "mode": "prepares",
+  "carac": "sag",
+  "niveau": "plein",
+  "min": 1,
+  "texte": "Choisissez un nombre de sorts de druide égal à votre mod. de SAG + votre niveau de druide (minimum 1 sort). Vous devez choisir des sorts que vous pouvez lancer, pour lesquels vous disposez d'un emplacement de sort.",
+  "colonne_tours": "0e"
+ },
+ "ensorceleur": {
+  "mode": "connus",
+  "texte": "La table de l'ensorceleur montre combien d'emplacements de sorts vous avez pour lancer vos sorts d'ensorceleur de niveau 1 et supérieur.",
+  "colonne_tours": "0e"
+ },
+ "magicien": {
+  "mode": "prepares",
+  "carac": "int",
+  "niveau": "plein",
+  "min": 1,
+  "grimoire": 2,
+  "grimoire_depart": 6,
+  "texte": "Vous choisissez un nombre de sorts égal à votre mod. d'INT + votre niveau de magicien (minimum 1 sort). Vous devez choisir des sorts que vous pouvez lancer.",
+  "grimoire_texte": "Chaque fois que vous gagnez un niveau de magicien, vous pouvez ajouter gratuitement 2 sorts de magicien de votre choix dans votre grimoire.",
+  "repos_court": {
+   "memo": "Restauration magique : une fois par jour, à la fin d'un repos court, vous pouvez récupérer des emplacements de sort dont le niveau combiné est au plus égal à la moitié de votre niveau de magicien, arrondi au supérieur ({n} ici), sans emplacement de niveau 6 ou plus."
+  },
+  "colonne_tours": "Tours de magie connus"
+ },
+ "occultiste": {
+  "mode": "connus",
+  "texte": "L'occultiste n'a pas besoin de préparer ses sorts : il en connaît peu et dispose de très peu d'emplacements.",
+  "repos_court": {
+   "emplacements": "tous",
+   "memo": "Vos emplacements de sort d'occultiste sont tous regagnés à la fin d'un repos court."
+  },
+  "colonne_connus": "Sorts connus",
+  "colonne_tours": "Tour de magie"
+ },
+ "paladin": {
+  "mode": "prepares",
+  "carac": "cha",
+  "niveau": "moitie",
+  "min": 1,
+  "texte": "Choisissez autant de sorts que votre mod. de CHA + la moitié du niveau de paladin (min. un sort)."
+ },
+ "rodeur": {
+  "mode": "connus",
+  "texte": "La table du rôdeur montre combien d'emplacements de sorts vous avez pour lancer vos sorts de rôdeur de niveau 1 et supérieur.",
+  "colonne_connus": "Sort connus"
+ },
+ "sous_classes": {
+  "_aide": "Sous-classes lanceuses de sorts : les emplacements, sorts connus et sorts mineurs sont lus dans le tableau du fichier de la sous-classe (colonnes Niv, Sorts mineurs, Sorts connus, Slots Niv1 à Niv4). 'carac' = caractéristique d'incantation (for, dex, con, int, sag, cha) ; laissez null tant qu'elle n'est pas connue : le DD et le bonus d'attaque ne s'affichent alors pas.",
+  "escroc_arcanique": {
+   "liste": "Magicien",
+   "carac": "int",
+   "mode": "connus",
+   "texte": "La table de la sous-classe montre de combien d'emplacements de sorts vous disposez pour lancer vos sorts de magicien de niveau 1 et supérieur."
+  },
+  "aubelame": {
+   "liste": "Clerc",
+   "carac": null,
+   "mode": "connus",
+   "texte": "La table de la sous-classe montre de combien d'emplacements de sorts vous disposez pour lancer vos sorts de clerc de niveau 1 et supérieur."
+  },
+  "chevalier_occulte": {
+   "liste": "Magicien",
+   "carac": "int",
+   "mode": "connus",
+   "texte": "La table de la sous-classe montre de combien d'emplacements de sorts vous disposez pour lancer vos sorts de magicien de niveau 1 et supérieur."
+  }
+ }
+}

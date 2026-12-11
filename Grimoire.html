@@ -1,0 +1,1489 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Grimoire du Mage Dément</title>
+    <style>
+      /* ───────── Polices (dossier Asset/Font) ───────── */
+      @font-face {
+        font-family: "Cinzel Deco";
+        src: url("Asset/Font/CinzelDecorative-Bold.ttf");
+        font-weight: 700;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "IM Fell";
+        src: url("Asset/Font/IMFellEnglish-Regular.ttf");
+        font-style: normal;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "IM Fell";
+        src: url("Asset/Font/IMFellEnglish-Italic.ttf");
+        font-style: italic;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "Cormorant";
+        src: url("Asset/Font/CormorantGaramond-Regular.ttf");
+        font-weight: 400;
+        font-style: normal;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "Cormorant";
+        src: url("Asset/Font/CormorantGaramond-SemiBoldItalic.ttf");
+        font-weight: 600;
+        font-style: italic;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "Medieval";
+        src: url("Asset/Font/MedievalSharp-Regular.ttf");
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "Hand";
+        src: url("Asset/Font/EduNSWACTHandPre-Medium.ttf");
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "Stamp";
+        src: url("Asset/Font/TopSecretStamp-Regular.ttf");
+        font-display: swap;
+      }
+
+      :root {
+        --ink: #2a1a10;
+        --ink-soft: #5b4331;
+        --blood: #5e1914;
+        --blood-d: #3d0f0b;
+        --gold: #9c7a1e;
+        --gold-l: #c9a227;
+        --parch: rgba(246, 234, 208, 0.86);
+        --parch-solid: #f4e7c8;
+        --line: rgba(94, 25, 20, 0.28);
+        --f-title: "Cinzel Deco", "Cinzel", Georgia, serif;
+        --f-name: "IM Fell", "IM Fell English", Georgia, serif;
+        --f-body: "Cormorant", "Cormorant Garamond", Georgia, serif;
+        --f-label: "Medieval", "MedievalSharp", Georgia, serif;
+        --f-hand: "Hand", "Edu NSW ACT Hand Pre", cursive;
+        --f-stamp: "Stamp", "Top Secret Stamp", Impact, sans-serif;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+      }
+      body {
+        background: #e8d6ac url("Asset/image/Fond-DND.jpg") center/cover fixed;
+        color: var(--ink);
+        font-family: var(--f-body);
+        font-size: 18px;
+        line-height: 1.45;
+        overflow: hidden;
+      }
+      button,
+      input,
+      select {
+        font: inherit;
+        color: inherit;
+      }
+      button {
+        cursor: pointer;
+      }
+      :focus-visible {
+        outline: 2px solid var(--blood);
+        outline-offset: 2px;
+      }
+
+      .app {
+        display: grid;
+        grid-template-rows: auto 1fr;
+        height: 100dvh;
+      }
+      header.top {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        padding: 10px 18px;
+        background: linear-gradient(180deg, var(--blood), var(--blood-d));
+        color: #f6ead0;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+        border-bottom: 2px solid var(--gold-l);
+      }
+      header.top h1 {
+        font-family: var(--f-title);
+        font-size: clamp(1.15rem, 2.2vw, 1.7rem);
+        margin: 0;
+        letter-spacing: 0.04em;
+        font-weight: 700;
+        white-space: nowrap;
+      }
+      header.top p {
+        margin: 0;
+        font-family: var(--f-hand);
+        font-size: 0.85rem;
+        opacity: 0.8;
+        flex: 1;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .btn.back {
+        display: inline-flex !important;
+        align-items: center;
+        text-decoration: none;
+      }
+      .btn.perso {
+        display: inline-flex !important;
+        align-items: center;
+        background: #1d6b6f;
+        border-color: #7fd0d4;
+        color: #fff;
+      }
+      .btn.perso:hover {
+        background: #15545a;
+      }
+      .seal.perso {
+        background: #1d6b6f !important;
+        color: #fff;
+        box-shadow: inset 0 0 0 2px #7fd0d4;
+      }
+      .row.perso {
+        border-left: 4px solid #1d6b6f;
+      }
+      .sheet.perso,
+      .sheet.perso::before {
+        border-color: #1d6b6f;
+      }
+      .pbanner {
+        display: table;
+        margin: 0 auto 6px;
+        font-family: var(--f-label);
+        font-size: 0.8rem;
+        color: #fff;
+        background: #1d6b6f;
+        border-radius: 10px;
+        padding: 1px 12px;
+      }
+      .pact {
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-top: 14px;
+      }
+      dialog {
+        max-width: 760px;
+        width: 92vw;
+        max-height: 88vh;
+        overflow: auto;
+        background: #f4e7c8;
+        border: 2px solid #1d6b6f;
+        border-radius: 10px;
+        color: var(--ink);
+        font-family: var(--f-body);
+      }
+      dialog::backdrop {
+        background: rgba(30, 15, 5, 0.55);
+      }
+      .fgrid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 8px;
+      }
+      dialog label,
+      .lb {
+        display: block;
+        font-family: var(--f-label);
+        font-size: 0.85rem;
+        color: var(--blood);
+      }
+      dialog input:not([type="checkbox"]),
+      dialog select,
+      dialog textarea {
+        width: 100%;
+        min-height: 38px;
+        padding: 4px 8px;
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        background: #fffcf0;
+        font: 1rem var(--f-body);
+      }
+      label.in {
+        display: inline-flex !important;
+        gap: 4px;
+        align-items: center;
+        margin: 2px 10px 2px 0;
+        color: var(--ink) !important;
+        font-family: var(--f-body) !important;
+        font-size: 1rem !important;
+      }
+      .mrow {
+        display: flex !important;
+        gap: 8px;
+        align-items: center;
+        padding: 3px 0;
+        border-bottom: 1px dotted var(--line);
+        color: var(--ink) !important;
+        font-family: var(--f-body) !important;
+        font-size: 1.05rem !important;
+      }
+      #count {
+        margin-left: auto;
+        font-family: var(--f-label);
+        font-size: 0.95rem;
+        white-space: nowrap;
+      }
+      .btn {
+        min-height: 42px;
+        padding: 0 16px;
+        border-radius: 8px;
+        border: 1px solid var(--blood);
+        background: transparent;
+        font-family: var(--f-label);
+        font-size: 0.95rem;
+      }
+      .btn:hover {
+        background: rgba(94, 25, 20, 0.1);
+      }
+      .btn.primary {
+        background: var(--blood);
+        color: #f6ead0;
+      }
+      .btn.primary:hover {
+        background: var(--blood-d);
+      }
+      header.top .btn {
+        border-color: rgba(246, 234, 208, 0.6);
+        color: #f6ead0;
+        display: none;
+      }
+      header.top .btn:hover {
+        background: rgba(255, 255, 255, 0.14);
+      }
+      #badge {
+        display: none;
+        margin-left: 6px;
+        background: var(--gold-l);
+        color: var(--blood-d);
+        border-radius: 10px;
+        padding: 0 7px;
+        font-size: 0.8rem;
+      }
+
+      main {
+        display: grid;
+        grid-template-columns: 290px minmax(320px, 400px) 1fr;
+        gap: 14px;
+        padding: 14px;
+        min-height: 0;
+        position: relative;
+      }
+      .pane {
+        background: var(--parch);
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        box-shadow:
+          0 2px 10px rgba(60, 30, 10, 0.2),
+          inset 0 0 40px rgba(150, 110, 50, 0.14);
+        min-height: 0;
+        overflow: auto;
+        overscroll-behavior: contain;
+      }
+
+      /* ───────── Filtres ───────── */
+      #filters {
+        padding: 14px;
+      }
+      .fg {
+        margin-bottom: 16px;
+      }
+      .fg > label,
+      .fg > .lbl {
+        display: block;
+        font-family: var(--f-label);
+        color: var(--blood);
+        font-size: 0.95rem;
+        margin-bottom: 6px;
+        letter-spacing: 0.03em;
+      }
+      #q {
+        width: 100%;
+        min-height: 44px;
+        padding: 0 12px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: rgba(255, 252, 240, 0.9);
+        font-size: 1.05rem;
+      }
+      .deep {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-top: 8px;
+        font-size: 0.95rem;
+        color: var(--ink-soft);
+      }
+      .deep input {
+        width: 18px;
+        height: 18px;
+        accent-color: var(--blood);
+      }
+      .chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+      .chip {
+        min-height: 38px;
+        padding: 0 12px;
+        border: 1px solid var(--line);
+        border-radius: 19px;
+        background: rgba(255, 252, 240, 0.7);
+        font-family: var(--f-name);
+        font-size: 1rem;
+        line-height: 1;
+      }
+      .chip:hover {
+        border-color: var(--blood);
+      }
+      .chip[aria-pressed="true"] {
+        background: var(--blood);
+        border-color: var(--blood);
+        color: #f6ead0;
+      }
+      .chips.lv {
+        display: grid;
+        grid-template-columns: repeat(6, 1fr);
+      }
+      .chips.lv .chip {
+        padding: 0;
+        border-radius: 8px;
+        font-family: var(--f-title);
+        font-size: 0.95rem;
+      }
+      select {
+        width: 100%;
+        min-height: 42px;
+        padding: 0 10px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: rgba(255, 252, 240, 0.9);
+        font-size: 1rem;
+      }
+      .reset {
+        width: 100%;
+      }
+
+      /* ───────── Liste ───────── */
+      #list {
+        padding: 0;
+      }
+      .grp {
+        position: sticky;
+        top: 0;
+        z-index: 2;
+        padding: 6px 14px;
+        background: rgba(94, 25, 20, 0.92);
+        color: #f6ead0;
+        font-family: var(--f-title);
+        font-size: 0.9rem;
+        letter-spacing: 0.06em;
+      }
+      .row {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        width: 100%;
+        min-height: 58px;
+        padding: 8px 14px;
+        border: 0;
+        border-bottom: 1px solid rgba(94, 25, 20, 0.14);
+        background: transparent;
+        text-align: left;
+      }
+      .row:hover {
+        background: rgba(201, 162, 39, 0.18);
+      }
+      .row[aria-current="true"] {
+        background: rgba(94, 25, 20, 0.14);
+        box-shadow: inset 4px 0 0 var(--blood);
+      }
+      .seal {
+        flex: none;
+        width: 34px;
+        height: 34px;
+        border-radius: 50%;
+        display: grid;
+        place-items: center;
+        background: var(--blood);
+        color: #f6ead0;
+        font-family: var(--f-title);
+        font-size: 0.95rem;
+        box-shadow: inset 0 0 0 2px rgba(201, 162, 39, 0.7);
+      }
+      .seal.t {
+        background: transparent;
+        color: var(--blood);
+        box-shadow: inset 0 0 0 2px var(--blood);
+      }
+      .seal.sp {
+        background: var(--gold);
+      }
+      .rtxt {
+        flex: 1;
+        min-width: 0;
+      }
+      .rname {
+        font-family: var(--f-name);
+        font-size: 1.12rem;
+        line-height: 1.15;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .rmeta {
+        font-size: 0.9rem;
+        color: var(--ink-soft);
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .rtags {
+        flex: none;
+        display: flex;
+        gap: 4px;
+      }
+      .rtags b {
+        font-family: var(--f-stamp);
+        font-weight: 400;
+        font-size: 0.7rem;
+        color: #8b1a1a;
+        border: 1.5px solid #8b1a1a;
+        border-radius: 3px;
+        padding: 1px 4px;
+        opacity: 0.85;
+      }
+      .empty {
+        padding: 30px 18px;
+        text-align: center;
+        font-family: var(--f-hand);
+        color: var(--ink-soft);
+      }
+
+      /* ───────── Fiche du sort ───────── */
+      #detail {
+        padding: 18px;
+        background: transparent;
+        border: 0;
+        box-shadow: none;
+        overflow: auto;
+      }
+      .sheet {
+        max-width: 780px;
+        margin: 0 auto;
+        padding: 26px 34px 30px;
+        background: var(--parch-solid);
+        border: 1px solid var(--blood);
+        border-radius: 6px;
+        box-shadow:
+          0 4px 18px rgba(60, 30, 10, 0.28),
+          inset 0 0 60px rgba(150, 110, 50, 0.18);
+        position: relative;
+      }
+      .sheet::before {
+        content: "";
+        position: absolute;
+        inset: 7px;
+        border: 1px solid var(--gold);
+        border-radius: 3px;
+        pointer-events: none;
+      }
+      .nav {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 10px;
+      }
+      .nav .btn {
+        min-width: 44px;
+        padding: 0 12px;
+      }
+      .nav .pos {
+        flex: 1;
+        text-align: center;
+        font-family: var(--f-label);
+        font-size: 0.9rem;
+        color: var(--ink-soft);
+      }
+      #back {
+        display: none;
+      }
+      .sheet h2 {
+        font-family: var(--f-title);
+        color: var(--blood);
+        font-size: clamp(1.5rem, 2.6vw, 2.2rem);
+        line-height: 1.15;
+        margin: 6px 0 2px;
+        text-align: center;
+        font-weight: 700;
+        text-wrap: balance;
+      }
+      .en {
+        font-family: var(--f-hand);
+        text-align: center;
+        color: var(--ink-soft);
+        font-size: 1rem;
+        margin: 0;
+      }
+      .sub {
+        font-family: var(--f-name);
+        font-style: italic;
+        text-align: center;
+        font-size: 1.15rem;
+        margin: 8px 0 0;
+      }
+      .orn {
+        height: 18px;
+        margin: 12px 0;
+        position: relative;
+      }
+      .orn::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 50%;
+        height: 1px;
+        background: linear-gradient(
+          90deg,
+          transparent,
+          var(--gold),
+          transparent
+        );
+      }
+      .orn::after {
+        content: "";
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        width: 9px;
+        height: 9px;
+        background: var(--blood);
+        transform: translate(-50%, -50%) rotate(45deg);
+        box-shadow: 0 0 0 3px var(--parch-solid);
+      }
+      .stamps {
+        display: flex;
+        justify-content: center;
+        gap: 14px;
+        margin: 6px 0 4px;
+        min-height: 0;
+      }
+      .stamp {
+        font-family: var(--f-stamp);
+        color: #8b1a1a;
+        border: 3px solid #8b1a1a;
+        border-radius: 5px;
+        padding: 2px 10px;
+        font-size: 1.05rem;
+        letter-spacing: 0.08em;
+        transform: rotate(-4deg);
+        opacity: 0.82;
+      }
+      .stamp:nth-child(2) {
+        transform: rotate(3deg);
+      }
+      .stats {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px 24px;
+      }
+      .stat .k {
+        font-family: var(--f-label);
+        color: var(--blood);
+        font-size: 0.9rem;
+      }
+      .stat .v::first-letter {
+        text-transform: uppercase;
+      }
+      .stat .v {
+        font-family: var(--f-name);
+        font-size: 1.15rem;
+        line-height: 1.25;
+      }
+      .stat.wide {
+        grid-column: 1/-1;
+      }
+      .vsm {
+        display: inline-flex;
+        gap: 5px;
+        vertical-align: middle;
+        margin-right: 8px;
+      }
+      .vsm i {
+        width: 28px;
+        height: 28px;
+        border-radius: 50%;
+        display: grid;
+        place-items: center;
+        font-style: normal;
+        font-family: var(--f-title);
+        font-size: 0.85rem;
+        border: 1.5px solid var(--blood);
+        color: var(--blood);
+      }
+      .vsm i.on {
+        background: var(--blood);
+        color: #f6ead0;
+      }
+      .mat {
+        display: block;
+        font-style: italic;
+        font-size: 1rem;
+        color: var(--ink-soft);
+        margin-top: 3px;
+      }
+      .body p {
+        margin: 0 0 0.75em;
+        font-size: 1.22rem;
+        line-height: 1.5;
+        text-wrap: pretty;
+      }
+      .sup {
+        margin-top: 14px;
+        padding: 10px 14px;
+        border-left: 3px solid var(--gold);
+        background: rgba(201, 162, 39, 0.12);
+        font-family: var(--f-hand);
+        font-size: 1.02rem;
+        line-height: 1.55;
+      }
+      .cls {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        margin-top: 6px;
+      }
+      .cls span {
+        padding: 3px 12px;
+        border: 1px solid var(--blood);
+        border-radius: 14px;
+        font-family: var(--f-name);
+        font-size: 1rem;
+      }
+      .src {
+        margin-top: 16px;
+        text-align: right;
+        font-family: var(--f-name);
+        font-style: italic;
+        font-size: 0.95rem;
+        color: var(--ink-soft);
+      }
+      .welcome {
+        margin: 12vh auto 0;
+        max-width: 420px;
+        text-align: center;
+        font-family: var(--f-hand);
+        font-size: 1.25rem;
+        color: var(--ink-soft);
+        line-height: 1.7;
+      }
+      .welcome big {
+        display: block;
+        font-family: var(--f-title);
+        font-size: 2rem;
+        color: var(--blood);
+        margin-bottom: 10px;
+      }
+
+      /* ───────── Chargement / erreur ───────── */
+      #boot {
+        position: fixed;
+        inset: 0;
+        display: grid;
+        place-items: center;
+        background: rgba(232, 214, 172, 0.9);
+        z-index: 50;
+        padding: 20px;
+      }
+      .box {
+        max-width: 520px;
+        background: var(--parch-solid);
+        border: 1px solid var(--blood);
+        border-radius: 8px;
+        padding: 24px 28px;
+        text-align: center;
+        box-shadow: 0 6px 24px rgba(0, 0, 0, 0.3);
+      }
+      .box h3 {
+        font-family: var(--f-title);
+        color: var(--blood);
+        margin: 0 0 8px;
+      }
+      .box p {
+        margin: 8px 0;
+      }
+      .box small {
+        display: block;
+        color: var(--ink-soft);
+        font-size: 0.9rem;
+        word-break: break-all;
+      }
+      .drop {
+        margin-top: 14px;
+        border: 2px dashed var(--gold);
+        border-radius: 8px;
+        padding: 16px;
+      }
+      .drop.over {
+        background: rgba(201, 162, 39, 0.2);
+      }
+      .scrim {
+        display: none;
+        position: fixed;
+        inset: 0;
+        background: rgba(30, 15, 5, 0.45);
+        z-index: 20;
+      }
+
+      /* ───────── Tablette (2 colonnes, filtres en tiroir) ───────── */
+      @media (max-width: 1179px) {
+        main {
+          grid-template-columns: minmax(300px, 380px) 1fr;
+        }
+        header.top .btn.tog {
+          display: inline-flex;
+          align-items: center;
+        }
+        header.top p {
+          display: none;
+        }
+        #filters {
+          position: fixed;
+          z-index: 30;
+          left: 0;
+          top: 0;
+          bottom: 0;
+          width: min(340px, 88vw);
+          border-radius: 0 12px 12px 0;
+          transform: translateX(-102%);
+          transition: transform 0.22s ease;
+          background: var(--parch-solid);
+        }
+        body.fopen #filters {
+          transform: none;
+        }
+        body.fopen .scrim {
+          display: block;
+        }
+      }
+      @media (min-width: 760px) and (max-width: 899px) {
+        main {
+          grid-template-columns: minmax(270px, 320px) 1fr;
+        }
+        .sheet {
+          padding: 22px 22px 26px;
+        }
+      }
+      /* ───────── Étroit : fiche en plein écran ───────── */
+      @media (max-width: 759px) {
+        main {
+          grid-template-columns: 1fr;
+        }
+        #detail {
+          position: fixed;
+          z-index: 25;
+          inset: 0;
+          background: var(--parch-solid);
+          transform: translateX(102%);
+          transition: transform 0.22s ease;
+          padding: 10px;
+        }
+        body.dopen #detail {
+          transform: none;
+        }
+        #back {
+          display: inline-flex;
+          align-items: center;
+        }
+        .sheet {
+          padding: 20px 18px 24px;
+        }
+        .stats {
+          grid-template-columns: 1fr;
+        }
+      }
+      @media (pointer: coarse) {
+        .chip {
+          min-height: 44px;
+        }
+        .row {
+          min-height: 64px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * {
+          transition: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="app">
+      <header class="top">
+        <div class="hl" id="hnav"></div>
+        <div class="ht" id="hct"></div>
+        <div class="hr">
+          <button
+            class="btn tog"
+            id="ftog"
+            type="button"
+            aria-controls="filters"
+          >
+            Filtres<span id="badge"></span></button
+          ><span
+            id="count"
+            aria-live="polite"
+            style="font-family: var(--f-label); font-size: 0.9rem"
+          ></span
+          ><button class="btn perso" id="bnew" type="button">
+            ✚ Créer un sort</button
+          ><button class="btn perso" id="bman" type="button">
+            Mes sorts perso
+          </button>
+        </div>
+      </header>
+      <main>
+        <aside class="pane" id="filters" aria-label="Filtres"></aside>
+        <section
+          class="pane"
+          id="list"
+          aria-label="Liste des sorts"
+          tabindex="-1"
+        ></section>
+        <article class="pane" id="detail" aria-live="polite"></article>
+      </main>
+    </div>
+    <div class="scrim" id="scrim"></div>
+    <div id="boot">
+      <div class="box">
+        <h3>Ouverture du grimoire…</h3>
+        <p>Chargement des sortilèges.</p>
+      </div>
+    </div>
+
+    <script src="Asset/JS/entete.js"></script>
+    <script src="Asset/JS/sorts.js"></script>
+    <script>
+      /* ═════════ Configuration ═════════ */
+      const DATA_URL = "Asset/DATA/Grimoire/grimoire_dnd.json";
+
+      const { parseSpell, norm, CLASSES } = GrimoireLib; // parseur partagé : Asset/JS/sorts.js
+
+      /* ═════════ État ═════════ */
+      const $ = (s) => document.querySelector(s);
+      const esc = (s) =>
+        String(s).replace(
+          /[&<>"']/g,
+          (c) =>
+            ({
+              "&": "&amp;",
+              "<": "&lt;",
+              ">": "&gt;",
+              '"': "&quot;",
+              "'": "&#39;",
+            })[c],
+        );
+      const cap = (s) => (s ? s.charAt(0).toUpperCase() + s.slice(1) : s);
+      const S = {
+        all: [],
+        view: [],
+        sel: null,
+        q: "",
+        deep: false,
+        lv: new Set(),
+        ec: new Set(),
+        cl: new Set(),
+        rit: false,
+        conc: false,
+        perso: false,
+        raw: [],
+        src: "",
+        sort: "niveau",
+      };
+      const MQ_WIDE = matchMedia("(min-width:1180px)"),
+        MQ_NARROW = matchMedia("(max-width:759px)");
+
+      /* ═════════ Chargement ═════════ */
+      async function load() {
+        try {
+          const r = await fetch(DATA_URL, { cache: "no-cache" });
+          if (!r.ok) throw new Error("HTTP " + r.status);
+          start(await r.json());
+        } catch (e) {
+          bootError(e);
+        }
+      }
+      function bootError(e) {
+        $("#boot").innerHTML = `<div class="box"><h3>Grimoire introuvable</h3>
+    <p>Le fichier de sorts n'a pas pu être chargé :</p><small>${esc(DATA_URL)}</small>
+    <p>${esc(e.message || e)}. Ouvrez la page depuis votre serveur local (pas en double-cliquant sur le fichier), ou chargez le JSON à la main :</p>
+    <div class="drop" id="drop"><input type="file" id="file" accept=".json,application/json"><p>…ou déposez <b>grimoire_dnd.json</b> ici</p></div></div>`;
+        const take = (f) =>
+          f &&
+          f
+            .text()
+            .then((t) => start(JSON.parse(t)))
+            .catch((err) => bootError(err));
+        $("#file").onchange = (ev) => take(ev.target.files[0]);
+        const d = $("#drop");
+        d.ondragover = (ev) => {
+          ev.preventDefault();
+          d.classList.add("over");
+        };
+        d.ondragleave = () => d.classList.remove("over");
+        d.ondrop = (ev) => {
+          ev.preventDefault();
+          take(ev.dataTransfer.files[0]);
+        };
+      }
+      function start(json) {
+        if (!Array.isArray(json))
+          throw new Error("Format inattendu : une liste de sorts est attendue");
+        S.raw = json;
+        rebuildAll();
+        buildFilters();
+        bind();
+        apply();
+        showDetail(null);
+        $("#boot").remove();
+      }
+
+      /* ═════════ Filtres ═════════ */
+      const LEVELS = [
+        [0, "T"],
+        [1, "1"],
+        [2, "2"],
+        [3, "3"],
+        [4, "4"],
+        [5, "5"],
+        [6, "6"],
+        [7, "7"],
+        [8, "8"],
+        [9, "9"],
+        [99, "Sp"],
+      ];
+      const CORE = [
+        "abjuration",
+        "invocation",
+        "divination",
+        "enchantement",
+        "évocation",
+        "illusion",
+        "nécromancie",
+        "transmutation",
+      ];
+      function buildFilters() {
+        const ecoles = [
+          ...new Set(S.all.map((s) => s.ecole).filter(Boolean)),
+        ].sort((a, b) => {
+          const ia = CORE.indexOf(a),
+            ib = CORE.indexOf(b);
+          return (
+            (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib) || a.localeCompare(b, "fr")
+          );
+        });
+        const classes = CLASSES.filter((c) =>
+          S.all.some((s) => s.classes.includes(c)),
+        );
+        const srcs = [
+          ...new Set(S.all.map((s) => s.source).filter(Boolean)),
+        ].sort((a, b) => a.localeCompare(b, "fr"));
+        const chip = (k, v, t) =>
+          `<button type="button" class="chip" data-k="${k}" data-v="${esc(v)}" aria-pressed="false">${esc(t)}</button>`;
+        $("#filters").innerHTML = `
+    <div class="fg"><label for="q">Rechercher</label>
+      <input id="q" type="search" placeholder="Nom du sort…" autocomplete="off">
+      <label class="deep"><input type="checkbox" id="deep"> Chercher aussi dans le texte</label></div>
+    <div class="fg"><span class="lbl">Niveau</span><div class="chips lv">${LEVELS.map(([v, t]) => chip("lv", v, t).replace('class="chip"', `class="chip" title="${v === 0 ? "Tour de magie" : v === 99 ? "Spéciale" : "Niveau " + v}"`)).join("")}</div></div>
+    <div class="fg"><span class="lbl">École</span><div class="chips">${ecoles.map((e) => chip("ec", e, cap(e))).join("")}</div></div>
+    <div class="fg"><span class="lbl">Classes</span><div class="chips">${classes.map((c) => chip("cl", c, c)).join("")}</div></div>
+    <div class="fg"><span class="lbl">Particularités</span><div class="chips">${chip("rit", "1", "Rituel")}${chip("conc", "1", "Concentration")}${chip("perso", "1", "Perso")}</div></div>
+    <div class="fg"><label for="src">Source</label><select id="src"><option value="">Toutes</option>${srcs.map((s) => `<option>${esc(s)}</option>`).join("")}</select></div>
+    <div class="fg"><label for="sort">Trier par</label><select id="sort"><option value="niveau">Niveau, puis nom</option><option value="nom">Nom (A → Z)</option><option value="ecole">École, puis niveau</option></select></div>
+    <button type="button" class="btn reset" id="reset">Réinitialiser les filtres</button>`;
+      }
+      function bind() {
+        $("#filters").addEventListener("click", (e) => {
+          const c = e.target.closest(".chip");
+          if (!c) return;
+          const k = c.dataset.k,
+            v = k === "lv" ? +c.dataset.v : c.dataset.v;
+          if (["rit", "conc", "perso"].includes(k)) S[k] = !S[k];
+          else {
+            const set = S[k];
+            set.has(v) ? set.delete(v) : set.add(v);
+          }
+          c.setAttribute(
+            "aria-pressed",
+            ["rit", "conc", "perso"].includes(k) ? S[k] : S[k].has(v),
+          );
+          apply();
+        });
+        $("#q").addEventListener("input", (e) => {
+          S.q = e.target.value;
+          apply();
+        });
+        $("#q").addEventListener("keydown", (e) => {
+          if (e.key === "Enter" && S.view[0]) select(S.view[0].id);
+          if (e.key === "Escape") {
+            e.target.value = "";
+            S.q = "";
+            apply();
+          }
+        });
+        $("#deep").addEventListener("change", (e) => {
+          S.deep = e.target.checked;
+          apply();
+        });
+        $("#src").addEventListener("change", (e) => {
+          S.src = e.target.value;
+          apply();
+        });
+        $("#sort").addEventListener("change", (e) => {
+          S.sort = e.target.value;
+          apply();
+        });
+        $("#reset").addEventListener("click", reset);
+        $("#list").addEventListener("click", (e) => {
+          const r = e.target.closest(".row");
+          if (r) select(+r.dataset.id, true);
+        });
+        $("#detail").addEventListener("click", (e) => {
+          const b = e.target.closest("[data-nav]");
+          if (!b) return;
+          if (b.dataset.nav === "back") document.body.classList.remove("dopen");
+          else step(+b.dataset.nav);
+        });
+        $("#ftog").addEventListener("click", () =>
+          document.body.classList.toggle("fopen"),
+        );
+        $("#scrim").addEventListener("click", () =>
+          document.body.classList.remove("fopen"),
+        );
+        document.addEventListener("keydown", (e) => {
+          const typing = /INPUT|SELECT|TEXTAREA/.test(
+            document.activeElement.tagName,
+          );
+          if (e.key === "/" && !typing) {
+            e.preventDefault();
+            document.body.classList.add("fopen");
+            $("#q").focus();
+          } else if (
+            !typing &&
+            (e.key === "ArrowDown" || e.key === "ArrowUp")
+          ) {
+            e.preventDefault();
+            step(e.key === "ArrowDown" ? 1 : -1);
+          } else if (e.key === "Escape")
+            document.body.classList.remove("fopen", "dopen");
+        });
+      }
+      function reset() {
+        Object.assign(S, {
+          q: "",
+          deep: false,
+          rit: false,
+          conc: false,
+          perso: false,
+          src: "",
+        });
+        S.lv.clear();
+        S.ec.clear();
+        S.cl.clear();
+        $("#q").value = "";
+        $("#deep").checked = false;
+        $("#src").value = "";
+        document
+          .querySelectorAll(".chip")
+          .forEach((c) => c.setAttribute("aria-pressed", "false"));
+        apply();
+      }
+
+      /* ═════════ Filtrage / tri / liste ═════════ */
+      const byName = (a, b) =>
+        a.nom.localeCompare(b.nom, "fr", { sensitivity: "base" });
+      const SORTS = {
+        niveau: (a, b) => a.niveau - b.niveau || byName(a, b),
+        nom: byName,
+        ecole: (a, b) =>
+          (CORE.indexOf(a.ecole) + 1 || 99) -
+            (CORE.indexOf(b.ecole) + 1 || 99) ||
+          a.ecole.localeCompare(b.ecole, "fr") ||
+          a.niveau - b.niveau ||
+          byName(a, b),
+      };
+      const groupOf = (s) =>
+        S.sort === "niveau"
+          ? s.niveau === 0
+            ? "Tours de magie"
+            : s.niveauLabel
+          : S.sort === "ecole"
+            ? cap(s.ecole) || "Sans école"
+            : (norm(s.nom)[0] || "#").toUpperCase();
+      function apply() {
+        const q = norm(S.q);
+        S.view = S.all
+          .filter(
+            (s) =>
+              (!q || s._s.includes(q) || (S.deep && s._t.includes(q))) &&
+              (!S.lv.size || S.lv.has(s.niveau)) &&
+              (!S.ec.size || S.ec.has(s.ecole)) &&
+              (!S.cl.size || s.classes.some((c) => S.cl.has(c))) &&
+              (!S.rit || s.rituel) &&
+              (!S.perso || s.perso) &&
+              (!S.conc || s.concentration) &&
+              (!S.src || s.source === S.src),
+          )
+          .sort(SORTS[S.sort]);
+        renderList();
+        const n = S.view.length,
+          t = S.all.length;
+        $("#count").textContent = n === t ? `${t} sorts` : `${n} / ${t} sorts`;
+        const act =
+          S.lv.size +
+          S.ec.size +
+          S.cl.size +
+          (S.rit ? 1 : 0) +
+          (S.perso ? 1 : 0) +
+          (S.conc ? 1 : 0) +
+          (S.src ? 1 : 0) +
+          (q ? 1 : 0);
+        const b = $("#badge");
+        b.textContent = act;
+        b.style.display = act ? "inline" : "none";
+      }
+      function renderList() {
+        if (!S.view.length) {
+          $("#list").innerHTML =
+            '<div class="empty">Aucun sort ne répond à ces critères…</div>';
+          return;
+        }
+        let g = null,
+          h = "";
+        for (const s of S.view) {
+          const k = groupOf(s);
+          if (k !== g) {
+            g = k;
+            h += `<div class="grp">${esc(k)}</div>`;
+          }
+          const seal =
+            s.niveau === 0
+              ? '<span class="seal t">T</span>'
+              : s.niveau === 99
+                ? '<span class="seal sp">Sp</span>'
+                : `<span class="seal">${s.niveau}</span>`;
+          const meta = [s.ecole, s.portee, s.duree]
+            .filter(Boolean)
+            .map(cap)
+            .join(" · ");
+          h += `<button type="button" class="row${s.perso ? " perso" : ""}" data-id="${s.id}" ${S.sel === s.id ? 'aria-current="true"' : ""}>${s.perso ? seal.replace('class="seal', 'class="seal perso') : seal}
+      <span class="rtxt"><span class="rname" style="display:block">${esc(s.nom)}</span><span class="rmeta" style="display:block">${esc(meta)}</span></span>
+      <span class="rtags">${s.perso ? '<b style="color:#1d6b6f;border-color:#1d6b6f">P</b>' : ""}${s.rituel ? "<b>R</b>" : ""}${s.concentration ? "<b>C</b>" : ""}</span></button>`;
+        }
+        $("#list").innerHTML = h;
+      }
+
+      /* ═════════ Fiche ═════════ */
+      function select(id, fromClick) {
+        S.sel = id;
+        document
+          .querySelectorAll(".row[aria-current]")
+          .forEach((r) => r.removeAttribute("aria-current"));
+        const r = document.querySelector(`.row[data-id="${id}"]`);
+        if (r) {
+          r.setAttribute("aria-current", "true");
+          const L = $("#list"),
+            top = r.offsetTop - 34,
+            bot = r.offsetTop + r.offsetHeight;
+          if (top < L.scrollTop) L.scrollTop = top;
+          else if (bot > L.scrollTop + L.clientHeight)
+            L.scrollTop = bot - L.clientHeight;
+        }
+        showDetail(S.all[id]);
+        if (MQ_NARROW.matches) document.body.classList.add("dopen");
+        $("#detail").scrollTop = 0;
+      }
+      function step(d) {
+        if (!S.view.length) return;
+        const i = S.view.findIndex((s) => s.id === S.sel);
+        const j =
+          i < 0
+            ? d > 0
+              ? 0
+              : S.view.length - 1
+            : Math.min(S.view.length - 1, Math.max(0, i + d));
+        select(S.view[j].id);
+      }
+      function showDetail(s) {
+        const el = $("#detail");
+        if (!s) {
+          el.innerHTML =
+            '<div class="welcome"><big>Grimoire</big>Choisissez un sortilège dans la liste pour en lire la fiche.<br>Astuce : touches ↑ ↓ pour feuilleter, / pour chercher.</div>';
+          return;
+        }
+        const i = S.view.findIndex((x) => x.id === s.id);
+        const pos = i < 0 ? "hors filtre" : `${i + 1} / ${S.view.length}`;
+        const sub =
+          s.niveau === 0
+            ? `Tour de magie${s.ecoleFull ? " · " + cap(s.ecoleFull) : ""}`
+            : s.niveau === 99
+              ? "Spéciale" + (s.ecoleFull ? " · " + cap(s.ecoleFull) : "")
+              : `Niveau ${s.niveau} · ${cap(s.ecoleFull)}`;
+        const stat = (k, v, cls = "") =>
+          v
+            ? `<div class="stat ${cls}"><div class="k">${k}</div><div class="v">${v}</div></div>`
+            : "";
+        const vsm =
+          s.flags.length || s.materiel
+            ? `<span class="vsm">${["V", "S", "M"].map((f) => `<i class="${s.flags.includes(f) ? "on" : ""}" title="${{ V: "Verbale", S: "Gestuelle", M: "Matérielle" }[f]}">${f}</i>`).join("")}</span>`
+            : "";
+        const compo = s.composantes
+          ? vsm +
+            (s.flags.length ? "" : esc(s.composantes)) +
+            (s.materiel ? `<span class="mat">${esc(s.materiel)}</span>` : "")
+          : "";
+        el.innerHTML = `<div class="sheet${s.perso ? " perso" : ""}">
+    <div class="nav"><button class="btn" id="back" data-nav="back" type="button">← Liste</button>
+      <button class="btn" data-nav="-1" type="button" aria-label="Sort précédent">◀</button><span class="pos">${pos}</span>
+      <button class="btn" data-nav="1" type="button" aria-label="Sort suivant">▶</button></div>
+    ${s.perso ? '<div class="pbanner">Sort personnalisé</div>' : ""}<h2>${esc(s.nom)}</h2>${s.nomEn ? `<p class="en">${esc(s.nomEn)}</p>` : ""}
+    <p class="sub">${esc(sub)}</p>
+    ${s.rituel || s.concentration ? `<div class="stamps">${s.rituel ? '<span class="stamp">Rituel</span>' : ""}${s.concentration ? '<span class="stamp">Concentration</span>' : ""}</div>` : ""}
+    <div class="orn"></div>
+    <div class="stats">${stat("Temps d’incantation", esc(s.temps))}${stat("Portée", esc(s.portee))}${stat("Composantes", compo, s.materiel.length > 60 ? "wide" : "")}${stat("Durée", esc(s.duree))}</div>
+    <div class="orn"></div>
+    <div class="body">${s.texte.map((p) => `<p>${esc(p)}</p>`).join("")}</div>
+    ${s.sup ? `<div class="sup">${esc(s.sup)}</div>` : ""}
+    ${s.classes.length ? `<div class="orn"></div><div class="stat"><div class="k">Classes</div></div><div class="cls">${s.classes.map((c) => `<span>${esc(c)}</span>`).join("")}</div>` : ""}
+    ${s.source ? `<div class="src">${esc(s.source)}</div>` : ""}
+    <div class="pact">${s.perso ? '<button class="btn perso" data-pa="edit">Modifier</button><button class="btn" data-pa="x1">Exporter ce sort</button><button class="btn" data-pa="del">Supprimer</button>' : ""}<button class="btn" data-pa="dup">Créer un sort perso à partir de celui-ci</button></div>
+  </div>`;
+      }
+
+      /* ═════════ Sorts personnalisés (stockés dans le navigateur, partagés avec la fiche) ═════════ */
+      const PC = () => GrimoireLib.getPerso(),
+        uidn = () =>
+          "p" +
+          Date.now().toString(36) +
+          Math.random().toString(36).slice(2, 5);
+      const SCH = [
+        "abjuration",
+        "invocation",
+        "divination",
+        "enchantement",
+        "évocation",
+        "illusion",
+        "nécromancie",
+        "transmutation",
+      ];
+      function rebuildAll() {
+        S.all = S.raw.concat(PC()).map(parseSpell);
+      }
+      function afterPerso(uid) {
+        rebuildAll();
+        apply();
+        const s = S.all.find((x) => x.uid && x.uid === uid);
+        if (s) select(s.id);
+        else {
+          S.sel = null;
+          showDetail(null);
+        }
+      }
+      function dlg(html) {
+        let d = $("#dlg");
+        if (!d) {
+          d = document.createElement("dialog");
+          d.id = "dlg";
+          document.body.append(d);
+        }
+        d.innerHTML = html;
+        if (!d.open) d.showModal();
+        return d;
+      }
+      function dl(data, name) {
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(
+          new Blob([JSON.stringify(data, null, 1)], {
+            type: "application/json",
+          }),
+        );
+        a.download = name;
+        a.click();
+      }
+      function form(base) {
+        const s = base || {
+            nom: "",
+            nomEn: "",
+            niveau: 1,
+            ecoleFull: "",
+            temps: "1 action",
+            portee: "",
+            duree: "Instantanée",
+            flags: [],
+            materiel: "",
+            classes: [],
+            texte: [],
+            sup: "",
+          },
+          uid = base && base.perso ? base.uid : "";
+        const d =
+          dlg(`<form id="pf"><h2 style="font-family:var(--f-title);color:#1d6b6f;margin-top:0">${uid ? "Modifier le sort perso" : base ? "Nouveau sort perso (copie)" : "Nouveau sort perso"}</h2><div class="fgrid">
+    <label>Nom<input name="nom" required value="${esc(s.nom)}"></label><label>Nom anglais (facultatif)<input name="nom_en" value="${esc(s.nomEn)}"></label>
+    <label>Niveau<select name="niveau">${[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 99].map((l) => `<option value="${l}" ${l == s.niveau ? "selected" : ""}>${l === 0 ? "Tour de magie" : l === 99 ? "Spéciale" : "Niveau " + l}</option>`).join("")}</select></label>
+    <label>École (ex. évocation (rituel))<input name="ecole" list="sch" value="${esc(s.ecoleFull)}"><datalist id="sch">${SCH.map((x) => `<option value="${x}">`).join("")}</datalist></label>
+    <label>Temps d’incantation<input name="temps" value="${esc(s.temps)}"></label><label>Portée<input name="portee" value="${esc(s.portee)}"></label>
+    <label>Durée (« Concentration, … » si concentration)<input name="duree" value="${esc(s.duree)}"></label>
+    <div><span class="lb">Composantes</span>${["V", "S", "M"].map((f) => `<label class="in"><input type="checkbox" name="f${f}" ${s.flags.includes(f) ? "checked" : ""}> ${f}</label>`).join("")}<input name="materiel" placeholder="Matière (si M)" value="${esc(s.materiel)}"></div></div>
+    <div style="margin:8px 0"><span class="lb">Classes</span>${CLASSES.map((c) => `<label class="in"><input type="checkbox" name="c_${c}" ${s.classes.includes(c) ? "checked" : ""}> ${c}</label>`).join("")}</div>
+    <label>Description (un paragraphe par ligne)<textarea name="texte" rows="7">${esc(s.texte.join("\n"))}</textarea></label>
+    <label style="margin-top:6px">Aux niveaux supérieurs (facultatif)<textarea name="sup" rows="2">${esc((s.sup || "").replace(/^Aux?\s+niveaux?\s+supérieurs?\.?\s*/i, ""))}</textarea></label>
+    <div class="pact"><button class="btn" type="button" id="fc">Annuler</button><button class="btn perso" type="submit">Enregistrer</button></div></form>`);
+        $("#fc").onclick = () => d.close();
+        $("#pf").onsubmit = (e) => {
+          e.preventDefault();
+          const f = new FormData(e.target),
+            v = (n) => (f.get(n) || "").toString().trim(),
+            sup = v("sup");
+          const raw = {
+            uid: uid || uidn(),
+            perso: true,
+            nom: v("nom"),
+            nom_en: v("nom_en"),
+            niveau: v("niveau") == 99 ? "Spéciale" : v("niveau"),
+            ecole: v("ecole"),
+            temps_incantation: v("temps"),
+            portee: v("portee"),
+            composantes:
+              ["V", "S", "M"].filter((x) => f.get("f" + x)).join(", ") +
+              (v("materiel") ? ` (${v("materiel")})` : ""),
+            duree: v("duree"),
+            classes: CLASSES.filter((c) => f.get("c_" + c)),
+            description: [
+              ...v("texte")
+                .split("\n")
+                .map((x) => x.trim())
+                .filter(Boolean),
+              ...(sup ? ["Aux niveaux supérieurs. " + sup] : []),
+            ].join("\n"),
+            source: "Personnalisé",
+          };
+          const L = PC(),
+            i = L.findIndex((x) => x.uid === raw.uid);
+          i < 0 ? L.push(raw) : (L[i] = raw);
+          GrimoireLib.setPerso(L);
+          d.close();
+          afterPerso(raw.uid);
+        };
+      }
+      function manager() {
+        const L = PC(),
+          d =
+            dlg(`<h2 style="font-family:var(--f-title);color:#1d6b6f;margin-top:0">Mes sorts personnalisés (${L.length})</h2>${L.length ? `<label class="in"><input type="checkbox" id="mall"> Tout sélectionner</label>${L.map((x) => `<label class="mrow"><input type="checkbox" class="msel" value="${esc(x.uid)}"><b>${esc(x.nom)}</b><span style="opacity:.7">${x.niveau == 0 ? "Tour de magie" : x.niveau === "Spéciale" ? "Spéciale" : "Niveau " + x.niveau} · ${esc(x.ecole || "")}</span></label>`).join("")}` : "<p>Aucun sort personnalisé pour l’instant.</p>"}
+    <div class="pact"><button class="btn perso" id="mxs">Exporter la sélection</button><button class="btn perso" id="mxa">Exporter tout</button><button class="btn" id="mi">Importer une liste…</button><button class="btn" id="md">Supprimer la sélection</button><button class="btn" id="mc">Fermer</button></div><input type="file" id="mf" accept=".json" hidden>`);
+        const sel = () =>
+            [...d.querySelectorAll(".msel:checked")].map((x) => x.value),
+          need = () => {
+            const s = sel();
+            if (!s.length) alert("Cochez au moins un sort.");
+            return s;
+          };
+        if ($("#mall"))
+          $("#mall").onchange = (e) =>
+            d
+              .querySelectorAll(".msel")
+              .forEach((c) => (c.checked = e.target.checked));
+        $("#mxs").onclick = () => {
+          const s = need();
+          if (s.length)
+            dl(
+              L.filter((x) => s.includes(x.uid)),
+              "sorts_perso_selection.json",
+            );
+        };
+        $("#mxa").onclick = () =>
+          L.length
+            ? dl(L, "sorts_perso.json")
+            : alert("Aucun sort à exporter.");
+        $("#md").onclick = () => {
+          const s = need();
+          if (s.length && confirm(s.length + " sort(s) supprimé(s) ?")) {
+            GrimoireLib.setPerso(L.filter((x) => !s.includes(x.uid)));
+            afterPerso();
+            manager();
+          }
+        };
+        $("#mi").onclick = () => $("#mf").click();
+        $("#mc").onclick = () => d.close();
+        $("#mf").onchange = async (e) => {
+          try {
+            let a = JSON.parse(await e.target.files[0].text());
+            a = Array.isArray(a) ? a : a.sorts;
+            const cur = PC();
+            let n = 0;
+            (a || [])
+              .filter((r) => r && r.nom)
+              .forEach((r) => {
+                r.perso = true;
+                r.uid = r.uid || uidn();
+                r.source = r.source || "Personnalisé";
+                const i = cur.findIndex(
+                  (x) => x.uid === r.uid || norm(x.nom) === norm(r.nom),
+                );
+                i < 0 ? cur.push(r) : (cur[i] = { ...r, uid: cur[i].uid });
+                n++;
+              });
+            GrimoireLib.setPerso(cur);
+            afterPerso();
+            manager();
+            alert(
+              n + " sort(s) importé(s) (un sort de même nom est remplacé).",
+            );
+          } catch (err) {
+            alert("Fichier illisible : " + err.message);
+          }
+        };
+      }
+      $("#bnew").onclick = () => form(null);
+      $("#bman").onclick = manager;
+      $("#detail").addEventListener("click", (e) => {
+        const b = e.target.closest("[data-pa]");
+        if (!b) return;
+        const s = S.all.find((x) => x.id === S.sel);
+        if (!s) return;
+        if (b.dataset.pa === "dup")
+          form({ ...s, perso: false, nom: s.nom + " (perso)" });
+        else if (b.dataset.pa === "edit") form(s);
+        else if (b.dataset.pa === "x1")
+          dl([s.raw], "sort_" + norm(s.nom).replace(/\W+/g, "_") + ".json");
+        else if (
+          b.dataset.pa === "del" &&
+          confirm("Supprimer « " + s.nom + " » ?")
+        ) {
+          GrimoireLib.setPerso(PC().filter((x) => x.uid !== s.uid));
+          afterPerso();
+        }
+      });
+
+      Entete.init();
+      load();
+    </script>
+  </body>
+</html>

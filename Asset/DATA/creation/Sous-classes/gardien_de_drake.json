@@ -1,0 +1,235 @@
+{
+  "id": "gardien_de_drake",
+  "nom": "Gardien de drake",
+  "classe": null,
+  "niveaux": [
+    3,
+    7,
+    11,
+    15
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Votre connexion avec le monde naturel prend la forme d'un esprit draconique, qui peut se manifester sous la forme physique d'un drake. Au fur et à mesure que vos pouvoirs grandissent, votre drake grandit également, passant d'un petit compagnon à quatre pattes à une majestueuse créature ailée assez grande et assez forte pour que vous puissiez la chevaucher."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "En chemin, vous gagnez une part croissante du pouvoir impressionnant des dragons. Définissez comment votre rôdeur a gagné son lien avec le drake."
+    }
+  ],
+  "traits": [
+    {
+      "id": "origine",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Origine",
+      "contenu": [
+        {
+          "type": "tableau",
+          "colonnes": [
+            "d6",
+            "Origine"
+          ],
+          "lignes": [
+            [
+              "1",
+              "Vous avez étudié une griffe ou une écaille de dragon, ou une babiole du trésor d'un dragon, et avez créé votre lien grâce à la magie draconique persistante de cet objet."
+            ],
+            [
+              "2",
+              "Un ordre secret de rôdeurs qui collectionnent et gardent les traditions draconiques vous a appris leurs secrets."
+            ],
+            [
+              "3",
+              "Un dragon vous a donné une géode ou une pierre précieuse pour que vous vous en occupiez. À votre grande surprise, le drake est né de cette pierre."
+            ],
+            [
+              "4",
+              "Vous avez bu quelques gouttes de sang de dragon, imprégnant pour toujours votre magie de la nature avec un pouvoir draconique."
+            ],
+            [
+              "5",
+              "Une ancienne inscription en draconique sur une pierre dressée vous a donné du pouvoir lorsque vous l'avez lu à haute voix."
+            ],
+            [
+              "6",
+              "Vous avez fait un rêve lucide d'un homme mystérieux, accompagné de sept canaris jaunes, qui vous a averti d'une catastrophe imminente. Quand vous vous êtes réveillé, votre drake était là, vous regardant."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "don-draconique",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Don draconique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Le lien que vous partagez avec votre drake crée une connexion plus profonde avec les dragons, vous permettant de les comprendre et de renforcer votre présence. Vous bénéficiez des avantages suivants :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Thaumaturgie. Vous apprenez le sort mineur thaumaturgie, qui est un sort de rôdeur pour vous.",
+            "Langue des dragons. Vous apprenez à parler, lire et écrire le draconique, ou une autre langue de votre choix."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "compagnon-drake",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 3,
+      "titre": "Compagnon drake",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Par une action, vous pouvez invoquer magiquement le drake qui vous est lié. Celui-ci apparaît dans un espace inoccupé de votre choix dans un rayon de 9m autour de vous. Le drake est amical avec vous et vos compagnons et obéit à vos ordres. Lorsque vous invoquez le drake, choisissez un type de dégâts parmi ceux indiqués dans son trait Essence draconique. Vous pouvez déterminer les caractéristiques cosmétiques du drake telles que sa couleur, la texture de ses écailles ou tout effet visible de son Essence draconique ; votre choix n'a aucun effet sur ses statistiques de jeu. En combat, le drake partage votre tour d'initiative, mais il prend son tour immédiatement après le vôtre. Il peut se déplacer et utiliser sa réaction tout seul, mais la seule action qu'il entreprend à son tour est l'action Esquiver, à moins que vous ne preniez une action bonus à votre tour pour lui ordonner de faire une autre action. Cette action peut être l'une de son bloc de stat ou une autre action. Si vous êtes incapable d'agir, le drake peut prendre n'importe quelle action de son choix, pas seulement Esquiver. Le drake reste présent jusqu'à ce qu'il soit réduit à 0 PV, jusqu'à ce que vous utilisiez cette capacité pour invoquer à nouveau le drake, ou jusqu'à ce que vous mouriez. Tout ce que le drake portait ou transportait est laissé derrière lui lorsque le drake disparaît. Une fois que vous avez invoqué le drake, vous devez terminer un repos long ou dépenser un emplacement de sort de niveau 1 ou supérieur pour l'invoquer de nouveau."
+        }
+      ]
+    },
+    {
+      "id": "compagnon-drake-2",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 3,
+      "titre": "Compagnon drake",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "*Dragon de taille*"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Classe d'Armure** 14 + BM (armure naturelle),"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Points de vie** 5 + cinq fois votre niveau de rôdeur (le drake a un nombre de dés de vie [d10] égal à votre niveau de rôdeur)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Vitesse** 12 m"
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "FOR",
+            "DEX",
+            "CON",
+            "INT",
+            "SAG",
+            "CHA"
+          ],
+          "lignes": [
+            [
+              "16 (+3)",
+              "12 (+1)",
+              "15 (+2)",
+              "8 (-1)",
+              "14 (+2)",
+              "8 (-1)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Jets de sauvegarde** Dex +1 plus BM, Sag +2 plus BM,"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Immunité** aux dégâts déterminés par le trait Essence draconique du drake,"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Sens vision** dans le noir 12 m, **Perception passive** 12,"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Langues** draconique, Puissance -, Bonus de maîtrise égal au votre"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Essence draconique.** Lorsque vous invoquez le drake, choisissez un type de dégâts : acide, froid, feu, foudre ou poison. Le type choisi détermine l'immunité aux dégâts du drake et les dégâts de son trait Coups imprégnés."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**ACTIONS**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Morsure.** Attaque au corps à corps avec une arme : +3 plus BM au toucher, allonge 1,50 m, une cible. Touché : 1d6 plus BM dégâts perforants."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**RÉACTION**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Coups imprégnés.** Quand une autre créature dans un rayon de 9 m du drake et qu'il peut voir touche une cible lors d'une attaque avec une arme, le drake imprègne l'attaque de son essence, qui inflige alors 1d6 dégâts supplémentaires du type déterminé par son Essence draconique."
+        }
+      ]
+    },
+    {
+      "id": "lien-du-croc-et-d-ecailles",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 7,
+      "titre": "Lien du croc et d'écailles",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Le lien que vous partagez avec votre drake s'intensifie, vous protégeant et attisant la fureur du drake. Lorsque votre drake est invoqué, il développe des ailes dans son dos et obtient une vitesse de vol égale à sa vitesse de marche. De plus, tant que votre drake est invoqué, vous et lui bénéficiez des avantages suivants :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Monture drake. Le drake atteint une taille M. Reflétant votre lien spécial, vous pouvez utiliser le drake comme monture même si votre taille est M. Lorsque vous montez votre drake, celui-ci ne peut pas utiliser la vitesse de vol de cette capacité.",
+            "Croc magique. L'attaque de morsure du drake inflige 1d6 dégâts supplémentaires du type choisi pour son Essence draconique.",
+            "Résistance. Vous gagnez la résistance au type de dégâts choisi pour l'Essence draconique du drake."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "souffle-de-drake",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 11,
+      "titre": "Souffle de drake",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Par une action, vous pouvez produire un souffle causant des dégâts dans un cône de 9 mètres ou faire souffler votre drake. Choisissez un type de dégâts : acide, froid, feu, foudre ou poison (ce choix ne doit pas forcément correspondre à l'Essence draconique de votre drake). Chaque créature dans le cône doit effectuer un jet de sauvegarde de Dextérité contre le DD de sauvegarde de vos sorts, subissant 8d6 dégâts en cas d'échec, ou la moitié de ces dégâts en cas de réussite. Ces dégâts augmentent à 10d6 lorsque vous atteignez le niveau 15 dans cette classe. Une fois que vous avez utilisé cette capacité, vous devez terminer un repos long avant de pouvoir l'utiliser à nouveau, ou utiliser un emplacement de sort de niveau 3 ou supérieur."
+        }
+      ]
+    },
+    {
+      "id": "lien-parfait",
+      "ordre": 7,
+      "code": 7,
+      "niveau": 15,
+      "titre": "Lien parfait",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre lien avec votre drake atteint le summum de sa puissance. Tant que votre drake est invoqué, vous et lui bénéficiez des avantages suivants :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Morsure puissante. L'attaque de morsure du drake inflige 1d6 dégâts supplémentaires du type choisi pour son Essence draconique (pour un total de 2d6 dégâts supplémentaires).",
+            "Grand drake. Le drake devient de taille G. Lorsque vous montez votre drake, il n'est plus interdit d'utiliser la vitesse de vol de Lien du croc et d'écailles.",
+            "Résistance réflexive. Lorsque vous ou le drake subissez des dégâts alors que vous êtes à moins de 9 mètres l'un de l'autre, vous pouvez utiliser votre réaction pour vous donner à vous-même ou au drake une résistance à ce type de dégâts."
+          ]
+        }
+      ]
+    }
+  ]
+}

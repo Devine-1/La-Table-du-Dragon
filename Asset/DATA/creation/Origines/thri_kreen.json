@@ -1,0 +1,90 @@
+{
+  "id": "thri_kreen",
+  "nom": "Thri-Kreen",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les thri-kreen ont des traits insectoïdes et deux paires de bras. Leurs corps sont enfermés dans de une chitine protectrice. Ils peuvent modifier la coloration de cette carapace pour se fondre dans leur environnement naturel."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Bien que les thri-kreen ne dorment pas, ils ont besoin de périodes d'inactivité pour se revitaliser. Pendant ces périodes, ils sont pleinement conscients et conscients de ce qui se passe autour d'eux. Les thri-kreen parlent en faisant claquer leurs mandibules et en agitant leurs antennes, indiquant aux autres thri-kreen ce qu'ils pensent et ressentent."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les autres créatures trouvent cette méthode de communication difficile à interpréter et impossible à reproduire. Pour interagir avec les autres, les thri-kreen s'appuient sur une forme de télépathie."
+    }
+  ],
+  "augmentation_caracteristiques": null,
+  "age": null,
+  "alignement": null,
+  "taille": "Votre taille est Moyenne (M) ou Petite (P). Vous choisissez la taille lorsque vous sélectionnez cette race.",
+  "vitesse": "Votre vitesse de base est de 9 mètres",
+  "langues": null,
+  "type_creature": "Vous êtes une monstruosité.",
+  "traits": [
+    {
+      "id": "carapace-de-cameleon",
+      "ordre": 1,
+      "titre": "Carapace de caméléon",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Tant que vous ne portez pas d'armure, votre carapace vous donne une Classe d'armure de base de 13 + votre modificateur de Dextérité. Par une action, vous pouvez changer la couleur de votre carapace pour qu'elle corresponde à la couleur et à la texture de votre environnement, ce qui vous donne un avantage aux jets de Dextérité (Discrétion) effectués pour vous cacher dans cet environnement."
+        }
+      ]
+    },
+    {
+      "id": "vision-dans-le-noir",
+      "ordre": 2,
+      "titre": "Vision dans le noir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez voir à 18 mètres dans une lumière faible comme vous verriez avec une lumière vive, et dans le noir comme vous verriez avec une lumière faible. Dans le noir, vous ne discernez pas les couleurs, uniquement des nuances de gris."
+        }
+      ]
+    },
+    {
+      "id": "bras-secondaires",
+      "ordre": 3,
+      "titre": "Bras secondaires",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez deux bras secondaires légèrement plus petits au-dessous de votre paire de bras principale. Les bras secondaires fonctionnent comme vos bras principaux, avec les exceptions suivantes :"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez utiliser un bras secondaire pour manier une arme qui a la propriété légère, mais vous ne pouvez pas utiliser un bras secondaire pour manier d'autres types d'armes."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous ne pouvez pas utiliser un bouclier avec un bras secondaire."
+        }
+      ]
+    },
+    {
+      "id": "revitalisation-sans-sommeil",
+      "ordre": 4,
+      "titre": "Revitalisation sans sommeil",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous n'avez pas besoin de dormir et pouvez choisir de rester conscient pendant un repos long, même si vous devez toujours vous abstenir de toute activité intense pour profiter du repos."
+        }
+      ]
+    },
+    {
+      "id": "telepathie-thri-kreen",
+      "ordre": 5,
+      "titre": "Télépathie thri-kreen",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez la capacité magique de communiquer mentalement avec n'importe quel nombre de créatures consentantes que vous pouvez voir à 36 mètres ou moins de vous. Une créature contactée n'a pas besoin de partager une langue avec vous, mais elle doit être capable de comprendre au moins une langue. Votre lien télépathique avec une créature est rompu si vous et la créature vous déplacez à plus de 36 mètres l'un de l'autre, si l'un de vous est incapable d'agir, ou si l'un de vous rompt mentalement le contact (aucune action requise)."
+        }
+      ]
+    }
+  ]
+}

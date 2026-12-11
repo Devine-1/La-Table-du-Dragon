@@ -1,0 +1,59 @@
+{
+  "id": "agent_de_faction",
+  "nom": "Agent de faction",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vous avez travaillé pour une organisation politique, religieuse ou criminelle en tant qu'agent infiltré ou opérateur officiel. Vous maîtrisez les codes secrets et les réseaux de contacts. Votre allégeance vous donne accès à des ressources cachées. Dans l'ombre, vous servez les intérêts de votre faction."
+    }
+  ],
+  "competences": "Perspicacité et une compétence basée sur l'intelligence, la sagesse ou le charisme en fonction de votre faction",
+  "outils": null,
+  "langues": "Deux de votre choix",
+  "equipement": "Un insigne ou un emblème de votre faction, une copie d'un des textes fondateurs de celle-ci(ou un livre de code pour une faction clandestine), des vêtements communs et une bourse contenant 15 PO",
+  "traits": [
+    {
+      "id": "refuge",
+      "ordre": 1,
+      "code": 4,
+      "titre": "Refuge",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "En tant qu'agent de faction, vous aves accès à un réseau secret de soutiens et d'autres agents qui peuvent vous aider lors de vos aventures. Vous connaissez les signes secrets et les mots de passe qui vous permettent d'identifier ces agents, qui sont en mesure de vous donner accès à une planque, de vous fournir le gîte et le couvert gratuitement, ou de vous aider à récolter des informations. Ces agents ne risquent cependant jamais leur vie ou leur couverture pour vous"
+        }
+      ]
+    },
+    {
+      "id": "factions",
+      "ordre": 2,
+      "code": 5,
+      "titre": "Factions",
+      "contenu": [
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Factions de la côte des épées"
+          ],
+          "lignes": [
+            [
+              "Les Ménestrels"
+            ],
+            [
+              "L'ordre du Gantelet"
+            ],
+            [
+              "L'Enclave d'émeraude"
+            ],
+            [
+              "L'Alliance des seigneurs"
+            ],
+            [
+              "Le Zhentarim"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

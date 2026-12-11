@@ -1,0 +1,71 @@
+{
+  "id": "halfelin_sagespectre",
+  "nom": "Halfelin Sagespectre",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les halfelins sagespectres sont sauvages et quasi barbares. Ils quittent rarement les confins de leurs forêts profondes, où ils mènent une existence nomade. Ils y fréquentent essentiellement les membres de leur propre clan et gardent leurs distances avec les étrangers. Si ces derniers insistent, les plus chanceux survivent pour regretter leur incursion en territoire sagespectre."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les sagespectres sont des solitaires, ils n'ont guère de contact avec l'extérieur et se sentent mal à l'aise en compagnie d'étrangers."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Suite au massacre de bien des leurs en - 65 CV dans le Luiren, les halfelins sagespectres qui partirent s'exiler au Bois de Chondal firent voeu de silence jusqu'à ce qu'ils eussent expié les sauvageries de leur passé. Bien que cette expiation soit lointaine, les halfelins sagespectres tournent sept fois leur langue dans leur bouche avant de parler."
+    }
+  ],
+  "augmentation_caracteristiques": "Votre Dextérité augmente de 2. Votre Sagesse augmente de 1.",
+  "age": "Un halfelin atteint l'âge adulte à 20 ans et a une longévité de 150 ans environ.",
+  "alignement": null,
+  "taille": "Les halfelins mesurent environ 90 cm de haut pour un poids aux alentours de 18 kg. Votre taille est Petite (P).",
+  "vitesse": "Votre vitesse de base est de 7,50 mètres.",
+  "langues": "Vous pouvez parler, lire et écrire le commun et le halfelin. La langue halfeline n'est pas secrète, mais les halfelins sont réticents à la partager avec d'autres. Ils écrivent très peu, et par conséquent ne possèdent pas un riche corpus de littérature. Leur tradition orale, cependant, est très forte. Presque tous les halfelins parlent le commun pour converser avec les gens qui partagent les terres qu'ils habitent ou sur lesquelles ils voyagent.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "chanceux",
+      "ordre": 1,
+      "titre": "Chanceux",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous obtenez un 1 au dé d'un jet d'attaque, de caractéristique ou de sauvegarde, vous pouvez relancer le dé et devez alors utiliser ce nouveau résultat."
+        }
+      ]
+    },
+    {
+      "id": "brave",
+      "ordre": 2,
+      "titre": "Brave",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez un avantage aux jets de sauvegarde pour ne pas être effrayé."
+        }
+      ]
+    },
+    {
+      "id": "agilite-halfeline",
+      "ordre": 3,
+      "titre": "Agilité halfeline",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez passer dans l'espace de toute créature d'une taille supérieure à la vôtre."
+        }
+      ]
+    },
+    {
+      "id": "communication-silencieuse",
+      "ordre": 4,
+      "titre": "Communication silencieuse",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez communiquer par télépathie avec n'importe quelle créature qui se trouve dans un rayon de 9m. Cette créature ne vous comprend que si vous avez un langage en commun. Vous ne pouvez parler ainsi qu'à une créature à la fois"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "necromancie",
+  "nom": "Nécromancie",
+  "classe": null,
+  "niveaux": [
+    2,
+    6,
+    10,
+    14
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "L'école de nécromancie explore les forces cosmiques de la vie, de la mort et de la non-vie. Si vous concentrez vos études sur cette tradition, vous apprendrez à manipuler l'énergie qui anime tous les êtres vivants. Plus tard, vous apprendrez même à détruire le corps d'une créature en absorbant sa force de vie, transformant l'énergie vitale en pouvoir magique que vous pouvez manipuler. La plupart des personnes voient des nécromanciens comme des personnes menaçantes, voire même infâmes, en raison de leur association avec le thème de la mort. Mais tous les nécromanciens ne sont pas mauvais, même si les forces qu'ils manipulent sont considérées comme tabou par beaucoup de sociétés."
+    }
+  ],
+  "traits": [
+    {
+      "id": "necromancien-erudit",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 2,
+      "titre": "Nécromancien érudit",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 2, lorsque vous choisissez cette école, l'or et le temps que vous devez dépenser pour copier un sort de nécromancie dans votre grimoire est réduit de moitié."
+        }
+      ]
+    },
+    {
+      "id": "sinistre-moisson",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 2,
+      "titre": "Sinistre moisson",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 2, vous gagnez la possibilité de récolter l'énergie de la vie des créatures que vous tuez avec vos sorts. Une fois par tour, quand vous tuez une ou plusieurs créatures avec un sort de niveau 1 ou plus, vous regagnez un nombre de points de vie égal au double du niveau de sort, ou au triple du niveau si le sort appartient à l'école de nécromancie. Cet avantage ne s'applique pas lorsque vous tuez des artificiels ou des morts-vivants."
+        }
+      ]
+    },
+    {
+      "id": "serviteurs-morts-vivants",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 6,
+      "titre": "Serviteurs morts-vivants",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 6, vous ajoutez le sort animation des morts à votre grimoire s'il n'y est pas déjà. Quand vous lancez animation des morts, vous pouvez cibler un cadavre ou un tas d'os supplémentaire, créant un autre zombi ou squelette, le cas échéant. Chaque fois que vous créez un mort-vivant en utilisant un sort de nécromancie, il obtient des avantages supplémentaires :- Le maximum de points de vies de la créature est augmenté d'un montant égal à votre niveau de magicien.- La créature ajoute votre bonus de maîtrise à ses jets de dégâts avec une arme."
+        }
+      ]
+    },
+    {
+      "id": "insensibilite-a-la-non-vie",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 10,
+      "titre": "Insensibilité à la non-vie",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 10, vous avez la résistance aux dégâts nécrotiques, et votre maximum de points de vie ne peut être réduit. Vous avez passé tant de temps face à des morts-vivants que les forces qui les animent vous ont habitué à certains de leurs pires effets."
+        }
+      ]
+    },
+    {
+      "id": "controle-des-morts-vivants",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 14,
+      "titre": "Contrôle des morts-vivants",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 14, vous pouvez utiliser la magie pour contrôler des morts-vivants, même ceux créés par d'autres magiciens. En dépensant une action vous pouvez choisir un mort-vivant situé dans un rayon de 18 mètres autour de vous et que vous pouvez voir. Cette créature doit faire un jet de sauvegarde de Charisme contre le DD de sauvegarde de vos sorts. Si elle réussit, vous ne pouvez plus utiliser cette capacité de nouveau sur elle. Si elle échoue, elle devient amicale envers vous et obéit à vos ordres jusqu'à ce que vous utilisiez cette capacité de nouveau. Les morts-vivants intelligents sont plus difficiles à contrôler de cette façon. Si la cible a une Intelligence de 8 ou plus, elle a un avantage à son jet de sauvegarde. Si elle échoue au jet de sauvegarde et possède une Intelligence de 12 ou plus, elle peut répéter son jet de sauvegarde à la fin de chaque heure, jusqu'à ce qu'elle réussisse et se libère."
+        }
+      ]
+    }
+  ]
+}

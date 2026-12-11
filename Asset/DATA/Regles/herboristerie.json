@@ -1,0 +1,168 @@
+{
+ "id": "herboristerie",
+ "titre": "Herboristerie",
+ "sections": [
+  {
+   "id": "presentation",
+   "titre": "Herboristerie",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "En explorant la forêt, un garde forestier peut rapidement trouver des ingrédients spéciaux pour créer des cataplasmes, des pommades et des remèdes. Ces concoctions puissantes sont créées à partir des ingrédients naturels de leur environnement, bien que leur puissance s’estompe rapidement une fois acquises."
+    },
+    {
+     "t": "h3",
+     "texte": "Le kit d’herboristerie"
+    },
+    {
+     "t": "p",
+     "texte": "Un kit d’herboristerie comprend :"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "des pochettes pour ranger les herbes,",
+      "une cisaille,",
+      "des gants en cuir pour la collecte des plantes,",
+      "un mortier et un pilon,",
+      "plusieurs bocaux et flacons en verre."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "La maîtrise de ce kit vous permet d’ajouter votre bonus de maîtrise à tous les tests de kit d’herboristerie (Sagesse) et vous permet de créer toutes les recettes que vous connaissez."
+    }
+   ]
+  },
+  {
+   "id": "cueillette",
+   "titre": "Cueillette et artisanat",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Afin de créer vos recettes, vous devez passer du temps à chercher les bons ingrédients."
+    },
+    {
+     "t": "ol",
+     "items": [
+      "**Choisissez la recette** que vous souhaitez fabriquer.",
+      "**Pendant 1 heure**, vous fouillez le terrain dans lequel vous vous trouvez afin de trouver les ingrédients appropriés (fleurs rares, mousse, etc.).",
+      "Au bout de cette heure, vous effectuez un **test de kit d’herboristerie : Sagesse + bonus de maîtrise.**"
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Ce test détermine si vous localisez les herbes recherchées et créez la recette."
+    },
+    {
+     "t": "h3",
+     "texte": "Cueillette de plantes médicinales variées"
+    },
+    {
+     "t": "p",
+     "texte": "Elle est nécessaire pour la création de potions de soin et d’autres recettes alchimiques. Pour trouver les plantes, il faut se trouver dans la forêt et les chercher activement : pour chaque heure passée à chercher, l’utilisateur trouve 1d20 + SAG + maîtrise du kit d’herboriste."
+    },
+    {
+     "t": "h3",
+     "texte": "Terrain de prédilection (Rôdeur)"
+    },
+    {
+     "t": "p",
+     "texte": "Tant qu’un rôdeur se trouve dans son terrain de prédilection, il effectue les tests de kit d’herboristerie requis **avec avantage.**"
+    },
+    {
+     "t": "h3",
+     "texte": "Dégradation"
+    },
+    {
+     "t": "alerte",
+     "texte": "Une fois créée, une recette perd en efficacité après **24 heures.**"
+    }
+   ]
+  },
+  {
+   "id": "recettes",
+   "titre": "Recettes",
+   "blocs": [
+    {
+     "t": "h3",
+     "texte": "Recettes connues"
+    },
+    {
+     "t": "p",
+     "texte": "Les personnages ayant la maîtrise du kit d’herboristerie connaissent **3 recettes** et peuvent en apprendre de nouvelles en trouvant d’autres herboristes, des notes d’herboristerie, ou en expérimentant avec des plantes de leur environnement."
+    },
+    {
+     "t": "h3",
+     "texte": "Environnement"
+    },
+    {
+     "t": "p",
+     "texte": "Chaque recette indique l’environnement où trouver les ingrédients. À la discrétion du MJ, il peut être possible de les trouver ailleurs, généralement avec désavantage. Certaines recettes peuvent exiger des ingrédients très spécialisés : cela peut nécessiter une quête, ou des semaines, voire des années de recherche."
+    }
+   ]
+  },
+  {
+   "id": "voyage",
+   "titre": "En voyageant",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "En voyageant, vous pouvez renoncer à chercher de la nourriture pour chercher des ingrédients pour une recette spécifique. Dans ce cas :"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "vous ne pouvez effectuer aucune autre tâche ;",
+      "vous devez faire attention à ne pas vous éloigner du groupe."
+     ]
+    },
+    {
+     "t": "h3",
+     "texte": "Rythme de voyage"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Normal :** ingrédients pour 1 recette toutes les 3 heures",
+      "**Lent :** ingrédients pour 1 recette toutes les 2 heures",
+      "**Rapide :** aucun ingrédient"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "analyse",
+   "titre": "Analyse d’un article",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Si vous trouvez un article à base de plantes, vous pouvez l’analyser avec votre kit d’herboristerie."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Durée :** 1 heure",
+      "L’article est **détruit pendant l’analyse.**",
+      "À la fin : test de kit d’herboristerie (**Sagesse + maîtrise**).",
+      "Si vous atteignez ou dépassez le DD « maître » de l’objet, vous apprenez la recette. Sinon, l’objet est détruit et vous n’apprenez rien."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achat",
+   "titre": "Achat d’articles",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Vous pouvez acheter des recettes et/ou leurs articles auprès d’herboristes. Le coût indiqué dans chaque recette correspond au prix d’achat d’un article auprès d’un herboriste."
+    },
+    {
+     "t": "alerte",
+     "texte": "**Tous les articles achetés expirent dans les 24 heures suivant l’achat.**"
+    }
+   ]
+  }
+ ]
+}

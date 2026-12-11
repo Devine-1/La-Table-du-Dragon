@@ -1,0 +1,71 @@
+{
+  "id": "halfelin_pied_leger",
+  "nom": "Halfelin Pied-Léger",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les halfelins pieds-légers sont ceux qui ressemblent le plus aux halfelins typiques. Assez petits, une peau hâlée par la vie à l'extérieur, des cheveux lisses, plus châtains que bruns, des yeux foncés et pétillants."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Ils sont plus portés sur le voyage que leurs congénères et aiment les vêtements réellement confortables et fonctionnels. Ils cohabitent communément avec d'autres races dans les grandes villes humaines, naines ou elfes, ou bien choisissent une vie nomade au sein de caravanes où la mixité raciale est fréquente. Les humains apprécient de rejoindre ces longues processions où l'on trouve presque toujours un barde qui écrit l'histoire de la communauté. De cette proximité naissent parfois des enfants métissés. En l'espace de quelques siècles, les sangs humains, nains et parfois elfes qui se sont ajoutés à celui des halfelins pieds-légers ont doté ces halfelins de capacités nouvelles, les rendant encore plus débrouillards et faisant d'eux des compagnons presque indispensables."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Dans les grandes villes, ces halfelins deviennent d'excellents monte-en-l'air ou les bras droits de l'ombre de commerçants pas totalement honnêtes. Les aventuriers halfelins appartiennent majoritairement aux pieds-légers."
+    }
+  ],
+  "augmentation_caracteristiques": "Votre Dextérité augmente de 2. Votre Charisme augmente de 1.",
+  "age": "Un halfelin atteint l'âge adulte à 20 ans et a une longévité de 150 ans environ.",
+  "alignement": null,
+  "taille": "Les halfelins mesurent environ 90 cm de haut pour un poids aux alentours de 18 kg. Votre taille est Petite (P).",
+  "vitesse": "Votre vitesse de base est de 7,50 mètres.",
+  "langues": "Vous pouvez parler, lire et écrire le commun et le halfelin. La langue halfeline n'est pas secrète, mais les halfelins sont réticents à la partager avec d'autres. Ils écrivent très peu, et par conséquent ne possèdent pas un riche corpus de littérature. Leur tradition orale, cependant, est très forte. Presque tous les halfelins parlent le commun pour converser avec les gens qui partagent les terres qu'ils habitent ou sur lesquelles ils voyagent.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "chanceux",
+      "ordre": 1,
+      "titre": "Chanceux",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous obtenez un 1 au dé d'un jet d'attaque, de caractéristique ou de sauvegarde, vous pouvez relancer le dé et devez alors utiliser ce nouveau résultat."
+        }
+      ]
+    },
+    {
+      "id": "brave",
+      "ordre": 2,
+      "titre": "Brave",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez un avantage aux jets de sauvegarde pour ne pas être effrayé."
+        }
+      ]
+    },
+    {
+      "id": "agilite-halfeline",
+      "ordre": 3,
+      "titre": "Agilité halfeline",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez passer dans l'espace de toute créature d'une taille supérieure à la vôtre."
+        }
+      ]
+    },
+    {
+      "id": "discretion-naturelle",
+      "ordre": 4,
+      "titre": "Discrétion naturelle",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez tenter de vous cacher si vous vous trouvez derrière une créature d'une taille supérieure à la vôtre."
+        }
+      ]
+    }
+  ]
+}

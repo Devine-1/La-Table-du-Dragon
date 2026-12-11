@@ -1,0 +1,130 @@
+{
+  "id": "tueur_de_monstres",
+  "nom": "Tueur de monstres",
+  "classe": null,
+  "niveaux": [
+    3,
+    7,
+    11,
+    15
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vous vous êtes donné pour mission de chasser les créatures de la nuit et les autres entités qui font usage d'une sombre magie."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Un tueur de monstres traque les vampires, les dragons, les fées maléfiques, les fi.élans et les autres menaces magiques. Ces tueurs ont été formés à des techniques surnaturelles adaptées aux combats contre de tels monstres et ils sont des experts pour dénicher et vaincre ces puissants ennemis mystiques."
+    }
+  ],
+  "traits": [
+    {
+      "id": "magie-du-tueur-de-monstres",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Magie du tueur de monstres",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 3, vous apprenez un sort supplémentaire quand vous atteignez certains niveaux dans cette classe, comme indiqué dans la table ci-dessous. Ces sorts sont considérés comme des sorts de rôdeur pour vous, et ne comptent pas dans la limite des sorts de rôdeur connus."
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "Sort"
+          ],
+          "lignes": [
+            [
+              "3",
+              "protection contre le mal et le bie"
+            ],
+            [
+              "5",
+              "zone de vérité"
+            ],
+            [
+              "9",
+              "cercle magique"
+            ],
+            [
+              "13",
+              "bannissement"
+            ],
+            [
+              "17",
+              "immobilisation de monstre"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sens-du-chasseur",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Sens du chasseur",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 3, vous gagnez la capacité d'étudier une créature et de discerner magiquement comment la vaincre. Par une action bonus, choisissez une créature que vous pouvez voir dans un rayon de 18 mètres autour de vous. Vous devinez immédiatement les vulnérabilités, les immunités et les résistances de la cible. Si la créature est insensible aux divinations magiques, vous sentez qu'elle n'a aucune immunité, résistance ou vulnérabilité. Vous pouvez utiliser cette capacité un nombre de fois égal à votre modificateur de Sagesse (minimum une fois). Vous récupérez toutes les utilisations lorsque vous terminez un repos long."
+        }
+      ]
+    },
+    {
+      "id": "proie-du-tueur",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 3,
+      "titre": "Proie du tueur",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 3, vous pouvez concentrer votre ire sur un ennemi, augmentant ainsi les dégâts que vous lui infligez. Par une action bonus, vous désignez une créature que vous pouvez voir dans un rayon de 18 mètres autour de vous comme la cible de cette capacité. La première fois que vous touchez cette cible lors d'une attaque avec une arme, elle subit 1d6 dégâts supplémentaires de l'arme. Cet avantage dure jusqu'à ce que vous finissiez un repos court ou long. Il se termine plus tôt si vous désignez une autre créature."
+        }
+      ]
+    },
+    {
+      "id": "defense-surnaturelle",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 7,
+      "titre": "Défense surnaturelle",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 7, vous gagnez une résilience supplémentaire contre les attaques de votre proie sur votre esprit et votre corps. Chaque fois que la cible de votre Proie du tueur vous oblige à faire un jet de sauvegarde ou que vous effectuez un jet de caractéristique pour échapper d'une lutte avec cette cible, ajoutez 1d6 à votre jet."
+        }
+      ]
+    },
+    {
+      "id": "nemesis-d-utilisateur-de-la-magie",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 11,
+      "titre": "Némésis d'utilisateur de la magie",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 11, vous gagnez la capacité de contrer la magie de quelqu'un d'autre. Lorsque vous voyez une créature lancer un sort ou se téléporter à 18 mètres ou moins de vous, vous pouvez utiliser votre réaction pour essayer de contrer sa magie. La créature doit réussir un jet de sauvegarde de Sagesse contre le DD de sauvegarde de vos sorts, ou son sort ou sa téléportation échoue et est perdue. Une fois que vous avez utilisé cette capacité, vous devez terminer un repos court ou long avant de pouvoir l'utiliser à nouveau."
+        }
+      ]
+    },
+    {
+      "id": "contre-attaque-du-tueur",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 15,
+      "titre": "Contre-attaque du tueur",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 15, vous avez la possibilité de contre-attaquer lorsque votre proie tente de vous nuire. Si la cible de votre Proie du tueur vous oblige à faire un jet de sauvegarde, vous pouvez utiliser votre réaction pour faire une attaque avec une arme contre elle. Vous réalisez cette attaque immédiatement avant de faire le jet de sauvegarde. Si l'attaque touche, votre jet de sauvegarde réussit automatiquement, en plus des effets normaux de l'attaque."
+        }
+      ]
+    }
+  ]
+}

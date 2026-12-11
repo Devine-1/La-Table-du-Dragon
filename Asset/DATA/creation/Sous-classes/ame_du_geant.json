@@ -1,0 +1,140 @@
+{
+  "id": "ame_du_geant",
+  "nom": "Âme du géant",
+  "classe": null,
+  "niveaux": [
+    1,
+    6,
+    14,
+    18
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Autrefois, les géants vivaient dans un fabuleux royaume connu sous le nom d'Ostoria, un paradis pour ses habitants qui reflétait leur maîtrise du monde des mortels. Puis Ostoria déclina et les géants furent dispersés et défaits."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Lors de cette époque mythique, les géants accordèrent un fragment de leur grande puissance à une poignée d'élus choisis parmi le petit peuple, mais ces personnes choyées furent emportées par la même tragédie qui accabla Ostoria. Depuis, elles se sont dispersées à travers les nombreux mondes du multivers et de temps à autre, le don des géants se manifeste chez un des leurs descendants, leur octroyant une source de magie qui leur permet de commander les éléments et d'obtenir la puissance d'un géant."
+    }
+  ],
+  "traits": [
+    {
+      "id": "resistance-de-jotun",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 1,
+      "titre": "Résistance de Jotun",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "La résistance des géants imprègne votre corps. Au niveau 1, votre maximum de points de vie augmente de 1 et il augmente à nouveau de 1 chaque fois que vous gagnez un niveau dans cette classe."
+        }
+      ]
+    },
+    {
+      "id": "marque-de-l-ordning",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 1,
+      "titre": "Marque de l'Ordning",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 1, vous découvrez en vous-même des capacités innées pour la magie qui repose sur votre héritage de géant. Choisissez un des types de géant dans la table ci-dessous. Aux niveaux 1 et 3, vous apprenez les sorts associés au type de votre choix, comme indiqué dans la table."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Ces sorts sont considérés comme des sorts d'ensorceleur pour vous, mais ils ne sont pas comptabilisés dans le nombre de sorts que vous connaissez:"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Géant des nuages:** nappe de brouillard, illusion mineure (niveau 1), invisibilité (niveau 3)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Géant du feu:** mains brûlantes, trait de feu (niveau 1), sphère de feu (niveau 3)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Géant du givre:** armure d'Agathys, rayon de givre (niveau 1), immobilisation de personne (niveau 3)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Géant des collines:** héroïsme, gourdin magique (niveau 1), agrandissement/rapetissement (niveau 3)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Géant des pierres:** enchevêtrement, résistance (niveau 1), croissance d'épines (niveau 3),"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Géant des tempêtes:** poigne électrique, vague tonnante (niveau 1), bourrasque (niveau 3)"
+        }
+      ]
+    },
+    {
+      "id": "ame-de-l-ostoria-perdue",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 6,
+      "titre": "Âme de l'Ostoria perdue",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 6, vous obtenez un bénéfice à chaque fois que vous incantez un sort octroyé par votre capacité Marque de l'Ordning:"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Géant des nuages.** Immédiatement après avoir lancé un de vos sorts de la Marque d'Ordning, vous pouvez vous téléporter magiquement au prix d'une action bonus. Vous vous téléportez dans un espace inoccupé que vous pouvez voir et qui est situé à une distance en mètre égale ou inférieure à 3 + (votre modificateur de Constitution x 0,3). /"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Géant du feu.** Vous obtenez un bonus aux jets de dégâts infligés par les sorts de votre Marque d'Ordning égal à votre modificateur de Constitution (minimum 1)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Géant du givre.** Immédiatement après avoir lancé un de vos sorts de la Marque d'Ordning, vous obtenez des points de vie temporaires équivalents à votre modificateur de Constitution (minimum 1). Toutefois, si le sort est armure d'Agathys, vous augmentez plutôt les points de vie temporaires obtenus par le sort d'une valeur égale à votre modificateur de Constitution (minimum 1)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Géant des collines.** Immédiatement après avoir lancé un de vos sorts de la Marque d'Ordning, vous pouvez cibler jusqu'à deux créatures visibles situées à 1,50 mètre ou moins de vous. Chaque cible doit réussir un jet de sauvegarde de Force opposé au DD de sauvegarde de vos sorts, sans quoi elle est repoussée d'un nombre de mètres équivalent à 1,50 + (votre modificateur de Constitution (minimum +1) x 0,3). La cible peut choisir de volontairement rater la sauvegarde."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Géant des pierres.** Immédiatement après avoir lancé un de vos sorts de la Marque d'Ordning, vous obtenez un bonus à la CA égal à votre modificateur de Constitution (minimum +1) jusqu'à la fin de votre prochain tour."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Géant des tempêtes.** Immédiatement après avoir lancé un de vos sorts de la Marque d'Ordning, jusqu'à trois créatures que vous pouvez voir et qui sont situées à 9 mètres ou moins de vous subissent des dégâts de foudre équivalents à votre modificateur de Constitution (minimum 1)."
+        }
+      ]
+    },
+    {
+      "id": "rage-de-l-ostoria-dechue",
+      "ordre": 4,
+      "code": 5,
+      "niveau": 14,
+      "titre": "Rage de l'Ostoria déchue",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 14, vous obtenez la faculté de canaliser l'âme de vos ancêtres dans votre physionomie. Lorsque, à votre tour, vous entamez l'incantation d'un sort d'ensorceleur qui consomme un emplacement de sort, vous pouvez augmenter votre catégorie de taille d'un cran, de taille M à G par exemple. Cette augmentation dure 1 minute. Elle cesse prématurément si vous mourrez ou si vous êtes incapable d'agir. Jusqu'à ce que l'effet se termine, vous obtenez les avantages suivants : Vos points de vie actuels et votre maximum de points de vie augmentent de 1 par niveau d'ensorceleur. Votre allonge augmente de 1,50 mètre. Votre vitesse de marche augmente de 1,50 mètre. Vous avez un avantage à vos jets de sauvegarde de Force et aux jets de Force. Vous obtenez un bonus aux dégâts pour vos attaques au corps à corps avec une arme égal à votre modificateur de Constitution (minimum +1). Lorsque vous utilisez cette capacité, vous ne pouvez plus y recourir avant d'avoir terminé un repos court ou long.t."
+        }
+      ]
+    },
+    {
+      "id": "benediction-du-pere-de-tout",
+      "ordre": 5,
+      "code": 6,
+      "niveau": 18,
+      "titre": "Bénédiction du Père de Tout",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 18, votre valeur de Constitution augmente de 2, jusqu'à un maximum de 22. De plus, vous pouvez utiliser Rage de l'Ostoria déchue deux fois entre les repos, mais pas plus d'une fois par tour. Si vous utilisez cette capacité alors que vous êtes déjà sous son effet, les augmentations de taille, de points de vie, d'allonge et de vitesse de marche sont cumulatives."
+        }
+      ]
+    }
+  ]
+}

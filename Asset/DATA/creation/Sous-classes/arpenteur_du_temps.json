@@ -1,0 +1,142 @@
+{
+  "id": "arpenteur_du_temps",
+  "nom": "Arpenteur du temps",
+  "classe": null,
+  "niveaux": [
+    3,
+    7,
+    11,
+    15
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Certains artefacts, maléfices et rituels confèrent à des individus particuliers un contrôle limité sur l'écoulement du temps. Les aventuriers détenteurs de ces pouvoirs tendent à se montrer distants avec le reste de la civilisation, ayant souvent vécu bien plus longtemps que ce que leur apparence laisse suggérer."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Cela est parfois dû à une capacité de voir l'avenir, à un vieillissement ralenti ou bien au fait d'avoir voyagé à travers les époques."
+    }
+  ],
+  "traits": [
+    {
+      "id": "magie-d-arpenteur-du-temps",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Magie d'arpenteur du temps",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 3, vous apprenez un sort supplémentaire lorsque vous atteignez certains niveaux dans cette classe, comme le montre la table ci-dessous. Le sort compte comme un sort de rôdeur pour vous, mais il ne compte pas dans le nombre de sorts de rôdeur que vous connaissez."
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "Sort"
+          ],
+          "lignes": [
+            [
+              "3",
+              "feuille morte"
+            ],
+            [
+              "5",
+              "augure"
+            ],
+            [
+              "9",
+              "hâte"
+            ],
+            [
+              "13",
+              "divination"
+            ],
+            [
+              "17",
+              "immobilisation de monstre"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "flot-du-temps",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Flot du temps",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Toujours au niveau 3, vous devenez capable d'exercer votre influence sur le cours du temps au prix de grands efforts. Vous pouvez utiliser une action bonus pour dépenser un emplacement de sort et activer l'un des effets suivants de votre choix :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Vous pouvez réaliser une action supplémentaire en plus de votre action normale, à votre tour, durant ce round.",
+            "Vous désignez une créature à 9 mètres ou moins de vous, que vous pouvez voir et qui n'a pas encore joué lors de ce tour. Qu'importe sa place initiale dans l'ordre d'initiative, elle jouera juste après vous à partir de ce tour et jusqu'à ce que vous lanciez une nouvelle initiative.",
+            "Vous désignez une créature à 9 mètres ou moins de vous, que vous pouvez voir et qui a déjà joué lors de ce tour. Qu'importe sa place initiale dans l'ordre d'initiative, elle jouera juste avant vous à partir du prochain tour et jusqu'à ce que vous lanciez une nouvelle initiative."
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Une fois que vous avez utilisé cette capacité, vous devez finir un repos court avant de pouvoir l'utiliser à nouveau."
+        }
+      ]
+    },
+    {
+      "id": "attaque-supplementaire",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 7,
+      "titre": "Attaque supplémentaire",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 5, vous pouvez attaquer deux fois, au lieu d'une seule, chaque fois que vous réalisez l'action Attaquer durant votre tour."
+        }
+      ]
+    },
+    {
+      "id": "longueur-d-avance",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 7,
+      "titre": "Longueur d'avance",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 7, votre capacité à agir plus vite que quiconque et à obtenir des aperçus du futur vous permet d'attaquer le premier quoi qu'il arrive. Lorsque vous tenez une arme, vous pouvez effectuer une unique attaque sur une cible à portée avant même que l'ordre d'initiative soit déterminé (vous devez ensuite effectuer un jet d'initiative et vous y conformer pour le restant du combat). Cela s'applique même lorsque vous êtes surpris."
+        }
+      ]
+    },
+    {
+      "id": "endurance-intemporelle",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 11,
+      "titre": "Endurance intemporelle",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 11, votre existence temporellement décalée vous permet de ralentir les effets de la fatigue. Votre niveau d'épuisement est toujours considéré comme inférieur de 2 crans à ce qu'il est en réalité. Ainsi, vous n'avez pas de désavantage lors des jets de caractéristique avant d'avoir un niveau d'épuisement de 3."
+        }
+      ]
+    },
+    {
+      "id": "recuperation-acceleree",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 15,
+      "titre": "Récupération accélérée",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 15, votre maîtrise des flots du temps vous permet de récupérer vos forces plus vite que la moyenne. Vous récupérez désormais vos emplacements de sorts dépensés et vous réduisez 1 niveau d'épuisement lorsque vous terminez un repos court ou long. De plus, lors d'un repos court, vous pouvez récupérer l'équivalent de votre dé de vie plus votre modificateur de Sagesse, sans dépenser de dé de vie."
+        }
+      ]
+    }
+  ]
+}

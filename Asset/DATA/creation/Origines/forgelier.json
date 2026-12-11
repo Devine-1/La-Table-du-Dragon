@@ -1,0 +1,95 @@
+{
+  "id": "forgelier",
+  "nom": "Forgelier",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les forgeliers ont été construits pour se battre lors de la Dernière guerre. Les premiers d'entre-eux étaient des automates stupides, mais la Maison Cannith a mobilisé d'énormes moyens afin d'améliorer ces soldats d'acier."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Une avancée inattendue a alors produit des soldats pleinement conscients à base de matériaux organiques et inorganiques. Les forgeliers peuvent être fabriqués à partir de bois et de métal, et ressentir de la douleur et de l'émotion. Construits comme des armes, ils doivent maintenant se trouver un but après la guerre. Un forgelier peut être un inébranlable allié, une machine à tuer au coeur froid, ou un visionnaire en quête de but et de sens."
+    }
+  ],
+  "augmentation_caracteristiques": "Votre Constitution augmente de 2 et une autre caractéristique de votre choix augmente de 1.",
+  "age": "Un forgelier typique a entre deux et trente ans. La durée de vie maximale d'un forgelier reste un mystère ; jusqu'à présent les forgeliers n'ont montré aucun signe de détérioration à cause de l'âge. Vous êtes immunisé contre les effets de l'âge.",
+  "alignement": "La plupart des forgeliers aiment l'ordre et la discipline, tendant vers la loi et la neutralité, mais certains adoptent la moralité (ou son absence) des êtres avec lesquels ils ont servi.",
+  "taille": "Votre taille est Moyenne. Pour déterminer votre taille et votre poids, vous pouvez utiliser la table suivante :\nTaille de base / Modif de taille (cm) / Poids de base / Modif de pds (kg)\n1,80 m +2d6 x 2,50 120 kg +2d6 x 2",
+  "vitesse": "Votre vitesse de base est de 9 mètres.",
+  "langues": "Vous pouvez parler, lire et écrire le commun et une autre langue de votre choix.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "resistance-des-forgeliers",
+      "ordre": 1,
+      "titre": "Résistance des forgeliers",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez été créé pour avoir une force étonnante, qui est représentée par les avantages suivants :"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez un avantage aux jets de sauvegarde contre l'état empoisonné et la résistance aux dégâts de poison."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous n'avez pas besoin de manger, ni de boire ni de respirer."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous êtes immunisé contre les maladies."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous n'avez pas besoin de dormir et la magie ne peut pas vous endormir."
+        }
+      ]
+    },
+    {
+      "id": "repos-de-la-sentinelle",
+      "ordre": 2,
+      "titre": "Repos de la sentinelle",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous prenez un repos long, vous devez passer au moins six heures dans un état inactif et immobile plutôt que de dormir. Dans cet état, vous semblez inerte, mais cela ne vous rend pas inconscient, et vous pouvez voir et entendre normalement."
+        }
+      ]
+    },
+    {
+      "id": "protection-integree",
+      "ordre": 3,
+      "titre": "Protection intégrée",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre corps possède des couches de protection intégrée qui peuvent être améliorées par une armure :"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous gagnez un bonus de +1 à la Classe d'Armure."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous ne pouvez mettre une armure que si vous la maîtrisez. Pour mettre une armure, vous devez l'incorporer à votre corps. Cela vous prend 1 heure, durant laquelle vous restez en contact avec l'armure. Quitter une armure vous prend également 1 heure. Vous pouvez vous reposer pendant que vous mettez ou quittez une armure de cette manière."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Tant que vous êtes en vie, votre armure ne peut pas être quittée de votre corps contre votre volonté."
+        }
+      ]
+    },
+    {
+      "id": "conception-specialisee",
+      "ordre": 4,
+      "titre": "Conception spécialisée",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous obtenez la maîtrise d'une compétence de votre choix et d'un outil de votre choix."
+        }
+      ]
+    }
+  ]
+}

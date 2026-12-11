@@ -1,0 +1,71 @@
+{
+  "id": "minotaure",
+  "nom": "Minotaure",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Le minotaure est un sauvage conquérant, un carnivore qui ne vit que pour le plaisir de chasser."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les minotaures sont souvent cruels, stupides et violents, mais sont de loyaux et courageux camarades. L'odeur du sang et le craquement des os les plongent dans une rage sanguinaire, étouffant leur"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Un minotaure a le poil brun ou noir. Souvent taché du sang de ses ennemis, il empeste la mort."
+    }
+  ],
+  "augmentation_caracteristiques": null,
+  "age": null,
+  "alignement": null,
+  "taille": "Votre taille est Moyenne (M).",
+  "vitesse": "Votre vitesse de base est de 9 mètres.",
+  "langues": null,
+  "type_creature": "Vous êtes un humanoïde.",
+  "traits": [
+    {
+      "id": "boutoir",
+      "ordre": 1,
+      "titre": "Boutoir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Aussitôt après avoir touché une créature avec une attaque de corps à corps à votre tour, dans le cadre de l'action Attaquer, vous pouvez tenter de pousser cette cible avec vos cornes par une action bonus§. La cible doit se trouver à 1,5m ou moins de vous et sa catégorie de taille ne doit pas dépasser la vôtre de plus d'un cran. Si la cible ne réussit pas un JDS de Force dont le DD est égal à 8 + votre bonus de maîtrise + votre modificateur de Force, vous l'éloignez de vous d'un maximum de 3m."
+        }
+      ]
+    },
+    {
+      "id": "cornes",
+      "ordre": 2,
+      "titre": "Cornes",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vos cornes vous permettent d'effectuer des attaques à mains nues. Si vous touchez avec une telle attaque, vous infligez des dégâts perforants égaux à 1d6+votre modificateur de Force, au lieu des dégâts contondants normalement associés aux attaques à mains nues"
+        }
+      ]
+    },
+    {
+      "id": "encornade",
+      "ordre": 3,
+      "titre": "Encornade",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Ausssitôt après avoir entrepris l'action foncer à votre tour et vous être déplacé d'au moins 6m, vous pouvez effectuer une attaque de corps à corps avec vos cornes par une action bonus"
+        }
+      ]
+    },
+    {
+      "id": "memoire-des-labyrinthes",
+      "ordre": 4,
+      "titre": "Mémoire des labyrinthes",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous savez toujours où se trouve le nord et êtes avantagé à tout test de Sagesse (survie) visant à vous orienter ou à suivre des traces."
+        }
+      ]
+    }
+  ]
+}

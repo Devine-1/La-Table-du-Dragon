@@ -1,0 +1,93 @@
+{
+  "id": "kubea_ghinduk",
+  "nom": "Kubea ghinduk",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "homme Serpent"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Plus fins, moins puissants que leurs congénères kubea ssyere, les kubea ghinduk sont généralement dévolus à des tâches moins physiques. Les ghinduk sont extrêmement compétents et maîtrisent tous, instinctivement et dès leur naissance, plusieurs artisanats. Ce sont des bâtisseurs, des penseurs, mais aussi des shamans."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "En effet, les ghinduks entendent, pour certains, l'appelle de la Mère des oeufs, une entité mystérieuse qui guide ses enfants à travers les méandres de la vie. Ils écoutent ses conseils, entendent ses paroles et les retranscrivent. Il n'existe aucun rituel lié à la Mère des oeufs. Elle est présente partout autour d'eux. Et elle veille, attendant l'avènement de Gusshurwa, la Révélation, où ses enfants comprendront enfin leur rôle dans ce monde hostile."
+    }
+  ],
+  "augmentation_caracteristiques": "Votre valeur de Sagesse augmente de 2. Votre valeur de Charisme augmente de 1.",
+  "age": "Les hommes serpents peuvent vivre bien plus longtemps qu'un être humain. Ils atteignent leur maturité à l'âge de 13 ans environ, mais peuvent vivre jusqu'à 150 ans. Cependant, ils peuvent prolonger leur durée de vie en se plongeant dans de longues hibernations qui leur permettent de survivre des dizaines, parfois des centaines, d'années avant de se réveiller de nouveau. Néanmoins, seuls les plus sages des hommes serpents sont capables d'un tel exploit.",
+  "alignement": null,
+  "taille": "Les hommes serpents sont légèrement plus grands que des humains et mesurent de 1,70 à 2 mètres. Bien que filiforme, leur corps est dense. Ils pèsent rarement moins de 75 kilos et peuvent aller jusqu'à 130 kilos.",
+  "vitesse": "Votre vitesse au sol de base est de 9 mètres.",
+  "langues": "Vous pouvez parler le commercial. Vous parlez l'uru-uraca, la langue des hommes serpents. Vous pouvez, au choix, parler une autre langue ou lire et écrire l'uru-uraca.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "langage-des-emotions",
+      "ordre": 1,
+      "titre": "Langage des émotions",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous maîtrisez l'imssugassma. Vous pouvez communiquer avec d'autres hommes serpents dans un rayon de 36 mètres. Il faut cependant pour cela que vous et votre interlocuteur vous regardiez droit dans les yeux. Vous ne pouvez échanger de mots, uniquement des émotions et des sensations."
+        }
+      ]
+    },
+    {
+      "id": "regard-derangeant",
+      "ordre": 2,
+      "titre": "Regard dérangeant",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre corps, votre visage et vos yeux ont quelque chose de clairement froid et étrange, effrayant pour les uns, fascinant pour les autres. Vous maîtrisez, au choix, la compétence Charisme (Intimidation) ou la compétence Charisme (Persuasion)."
+        }
+      ]
+    },
+    {
+      "id": "sang-froid",
+      "ordre": 3,
+      "titre": "Sang froid",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre sang froid ne vous apporte pas que des bénéfices. Vous êtes vulnérable aux dégâts de froid."
+        }
+      ]
+    },
+    {
+      "id": "artisan-emerite",
+      "ordre": 4,
+      "titre": "Artisan émérite",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous maîtrisez deux outils d'artisans de votre choix"
+        }
+      ]
+    },
+    {
+      "id": "revelation",
+      "ordre": 5,
+      "titre": "Révélation",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez parfois des intuitions, comme si la Mère des oeufs vous murmurait à l'oreille quelques mots pour vous aider, anticiper une situation difficile. Lorsqu'une créature ou un PNJ effectue un test de caractéristique en opposition avec vous ou un test d'attaque, vous pouvez décider de demander au MJ de refaire ce test. Vous devez effectuer un repos long avant de pouvoir réutiliser cette capacité."
+        }
+      ]
+    },
+    {
+      "id": "metamorphe",
+      "ordre": 6,
+      "titre": "Métamorphe",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous êtes capable de transformer votre corps afin de de ressembler à un être humain normal. Vous pouvez utiliser une action afin de vous métamorphoser. Votre visage devient humain et votre queue disparaît. Votre transformation n'est pas parfaite : un individu peut dépenser une action pour vous examiner et effectuer un test d'Intelligence (Investigation) contre une difficulté de 8 + votre modificateur de Charisme + votre bonus de maîtrise. S'il le réussit, il réalise que quelque chose ne va pas, aperçoit l'espace d'un instant vos pupilles fendues, remarque furtivement des écailles sur votre main, etc."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,347 @@
+{
+  "id": "alchimiste",
+  "nom": "Alchimiste",
+  "classe": null,
+  "niveaux": [
+    3,
+    5,
+    9,
+    15
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Un alchimiste est un expert dans la combinaison de réactifs chimiques pour produire des effets mystiques."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les alchimistes utilisent leurs créations pour donner la vie et la reprendre. L'alchimie est la plus ancienne des traditions d'artificier, et sa polyvalence est appréciée depuis longtemps, en temps de guerre comme en temps de paix."
+    }
+  ],
+  "traits": [
+    {
+      "id": "maitrise-d-outils",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Maîtrise D'Outils",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous recevez la maîtrise du matériel d'alchimiste. Si vous en êtes déjà doté, vous recevez la maîtrise d'un autre type d'outils d'artisan de votre choix."
+        }
+      ]
+    },
+    {
+      "id": "sorts-d-alchimiste",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Sorts D'Alchimiste",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous atteignez certains niveaux dans cette classe, certains sorts sont toujours préparés en ce qui vous concerne. Ces sorts sont considérés pour vous comme des sorts d'artificier, mais ne sont pas décomptés du nombre de sorts d'artificier que vous pouvez préparer."
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "Sorts"
+          ],
+          "lignes": [
+            [
+              "3",
+              "Mot de guérison, rayon empoisonné"
+            ],
+            [
+              "5",
+              "Flèche acide de Melf"
+            ],
+            [
+              "9",
+              "Forme gazeuse, Mot de guérison de groupe"
+            ],
+            [
+              "13",
+              "Flétrissement, Protection contre la mort"
+            ],
+            [
+              "17",
+              "Brume mortelle, Rappel à la vie"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "elixir-experimental",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 3,
+      "titre": "Élixir Expérimental",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Chaque fois que vous terminez un repos long, vous pouvez produire magiquement un élixir expérimental dans une fiole vide que vous touchez. Déterminez-en l'effet au hasard selon la table. Cet effet s'active dès que quelqu'un boit l'élixir. Avec une action, une créature peut ingérer l'élixir ou le faire boire à une créature neutralisée. Vous pouvez créer des élixirs expérimentaux supplémentaires en dépensant un emplacement de sort du 1er niveau ou supérieur par élixir. Vous consacrez une action à créer l'élixir dans une fiole vide que vous touchez. La création d'un élixir expérimental vous demande d'être équipé de matériel d'alchimiste, sachant que chaque élixir ainsi créé dure jusqu'à ce que vous le buviez ou que vous terminiez un repos long. Lorsque vous atteignez certains niveaux de cette classe, vous pouvez créer davantage d'élixirs à l'issue d'un repos long : 2 au niveau 6, 3 au niveau 15. Déterminez aléatoirement et individuellement l'effet. Chaque élixir demande une fiole séparée."
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Jet",
+            "Effet"
+          ],
+          "lignes": [
+            [
+              "13",
+              "Guérison. Le buveur récupère autant de points de vie que 2d4 + votre modificateur d'intelligence."
+            ],
+            [
+              "2",
+              "Rapidité. La vitesse au sol du buveur augmente de 3 m pendant l heure."
+            ],
+            [
+              "3",
+              "Résistance. Le buveur reçoit un bonus de +1 à la CA pendant 10 minutes."
+            ],
+            [
+              "4",
+              "Audace. Le buveur peut lancer un d4 et en ajouter le résultat à tous ses jets d'attaque et de sauvegarde effectués durant la prochaine minute."
+            ],
+            [
+              "5",
+              "Vol. Le buveur acquiert une vitesse de vol de 3 m pendant 10 minutes."
+            ],
+            [
+              "6",
+              "Transformation. Le corps du buveur se transforme comme par le biais du sort modification d'apparence. Le buveur détermine la nature de la transformation, dont les effets persistent pendant 10 minutes."
+            ]
+          ]
+        }
+      ],
+      "versions_par_niveau": [
+        {
+          "niveau": 3,
+          "contenu": [
+            {
+              "type": "paragraphe",
+              "texte": "Chaque fois que vous terminez un repos long, vous pouvez produire magiquement un élixir expérimental dans une fiole vide que vous touchez. Déterminez-en l'effet au hasard selon la table. Cet effet s'active dès que quelqu'un boit l'élixir. Avec une action, une créature peut ingérer l'élixir ou le faire boire à une créature neutralisée. Vous pouvez créer des élixirs expérimentaux supplémentaires en dépensant un emplacement de sort du 1er niveau ou supérieur par élixir. Vous consacrez une action à créer l'élixir dans une fiole vide que vous touchez. La création d'un élixir expérimental vous demande d'être équipé de matériel d'alchimiste, sachant que chaque élixir ainsi créé dure jusqu'à ce que vous le buviez ou que vous terminiez un repos long. Lorsque vous atteignez certains niveaux de cette classe, vous pouvez créer davantage d'élixirs à l'issue d'un repos long : 2 au niveau 6, 3 au niveau 15. Déterminez aléatoirement et individuellement l'effet. Chaque élixir demande une fiole séparée."
+            },
+            {
+              "type": "tableau",
+              "colonnes": [
+                "Jet",
+                "Effet"
+              ],
+              "lignes": [
+                [
+                  "1",
+                  "Guérison. Le buveur récupère autant de points de vie que 2d4 + votre modificateur d'intelligence."
+                ],
+                [
+                  "2",
+                  "Rapidité. La vitesse au sol du buveur augmente de 3 m pendant l heure."
+                ],
+                [
+                  "3",
+                  "Résistance. Le buveur reçoit un bonus de +1 à la CA pendant 10 minutes."
+                ],
+                [
+                  "4",
+                  "Audace. Le buveur peut lancer un d4 et en ajouter le résultat à tous ses jets d'attaque et de sauvegarde effectués durant la prochaine minute."
+                ],
+                [
+                  "5",
+                  "Vol. Le buveur acquiert une vitesse de vol de 3 m pendant 10 minutes."
+                ],
+                [
+                  "6",
+                  "Transformation. Le corps du buveur se transforme comme par le biais du sort modification d'apparence. Le buveur détermine la nature de la transformation, dont les effets persistent pendant 10 minutes."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "niveau": 5,
+          "contenu": [
+            {
+              "type": "paragraphe",
+              "texte": "Chaque fois que vous terminez un repos long, vous pouvez produire magiquement un élixir expérimental dans une fiole vide que vous touchez. Déterminez-en l'effet au hasard selon la table. Cet effet s'active dès que quelqu'un boit l'élixir. Avec une action, une créature peut ingérer l'élixir ou le faire boire à une créature neutralisée. Vous pouvez créer des élixirs expérimentaux supplémentaires en dépensant un emplacement de sort du 1er niveau ou supérieur par élixir. Vous consacrez une action à créer l'élixir dans une fiole vide que vous touchez. La création d'un élixir expérimental vous demande d'être équipé de matériel d'alchimiste, sachant que chaque élixir ainsi créé dure jusqu'à ce que vous le buviez ou que vous terminiez un repos long. Lorsque vous atteignez certains niveaux de cette classe, vous pouvez créer davantage d'élixirs à l'issue d'un repos long : 2 au niveau 6, 3 au niveau 15. Déterminez aléatoirement et individuellement l'effet. Chaque élixir demande une fiole séparée."
+            },
+            {
+              "type": "tableau",
+              "colonnes": [
+                "Jet",
+                "Effet"
+              ],
+              "lignes": [
+                [
+                  "3",
+                  "Guérison. Le buveur récupère autant de points de vie que 2d4 + votre modificateur d'intelligence."
+                ],
+                [
+                  "2",
+                  "Rapidité. La vitesse au sol du buveur augmente de 3 m pendant l heure."
+                ],
+                [
+                  "3",
+                  "Résistance. Le buveur reçoit un bonus de +1 à la CA pendant 10 minutes."
+                ],
+                [
+                  "4",
+                  "Audace. Le buveur peut lancer un d4 et en ajouter le résultat à tous ses jets d'attaque et de sauvegarde effectués durant la prochaine minute."
+                ],
+                [
+                  "5",
+                  "Vol. Le buveur acquiert une vitesse de vol de 3 m pendant 10 minutes."
+                ],
+                [
+                  "6",
+                  "Transformation. Le corps du buveur se transforme comme par le biais du sort modification d'apparence. Le buveur détermine la nature de la transformation, dont les effets persistent pendant 10 minutes."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "niveau": 9,
+          "contenu": [
+            {
+              "type": "paragraphe",
+              "texte": "Chaque fois que vous terminez un repos long, vous pouvez produire magiquement un élixir expérimental dans une fiole vide que vous touchez. Déterminez-en l'effet au hasard selon la table. Cet effet s'active dès que quelqu'un boit l'élixir. Avec une action, une créature peut ingérer l'élixir ou le faire boire à une créature neutralisée. Vous pouvez créer des élixirs expérimentaux supplémentaires en dépensant un emplacement de sort du 1er niveau ou supérieur par élixir. Vous consacrez une action à créer l'élixir dans une fiole vide que vous touchez. La création d'un élixir expérimental vous demande d'être équipé de matériel d'alchimiste, sachant que chaque élixir ainsi créé dure jusqu'à ce que vous le buviez ou que vous terminiez un repos long. Lorsque vous atteignez certains niveaux de cette classe, vous pouvez créer davantage d'élixirs à l'issue d'un repos long : 2 au niveau 6, 3 au niveau 15. Déterminez aléatoirement et individuellement l'effet. Chaque élixir demande une fiole séparée."
+            },
+            {
+              "type": "tableau",
+              "colonnes": [
+                "Jet",
+                "Effet"
+              ],
+              "lignes": [
+                [
+                  "7",
+                  "Guérison. Le buveur récupère autant de points de vie que 2d4 + votre modificateur d'intelligence."
+                ],
+                [
+                  "2",
+                  "Rapidité. La vitesse au sol du buveur augmente de 3 m pendant l heure."
+                ],
+                [
+                  "3",
+                  "Résistance. Le buveur reçoit un bonus de +1 à la CA pendant 10 minutes."
+                ],
+                [
+                  "4",
+                  "Audace. Le buveur peut lancer un d4 et en ajouter le résultat à tous ses jets d'attaque et de sauvegarde effectués durant la prochaine minute."
+                ],
+                [
+                  "5",
+                  "Vol. Le buveur acquiert une vitesse de vol de 3 m pendant 10 minutes."
+                ],
+                [
+                  "6",
+                  "Transformation. Le corps du buveur se transforme comme par le biais du sort modification d'apparence. Le buveur détermine la nature de la transformation, dont les effets persistent pendant 10 minutes."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "niveau": 15,
+          "contenu": [
+            {
+              "type": "paragraphe",
+              "texte": "Chaque fois que vous terminez un repos long, vous pouvez produire magiquement un élixir expérimental dans une fiole vide que vous touchez. Déterminez-en l'effet au hasard selon la table. Cet effet s'active dès que quelqu'un boit l'élixir. Avec une action, une créature peut ingérer l'élixir ou le faire boire à une créature neutralisée. Vous pouvez créer des élixirs expérimentaux supplémentaires en dépensant un emplacement de sort du 1er niveau ou supérieur par élixir. Vous consacrez une action à créer l'élixir dans une fiole vide que vous touchez. La création d'un élixir expérimental vous demande d'être équipé de matériel d'alchimiste, sachant que chaque élixir ainsi créé dure jusqu'à ce que vous le buviez ou que vous terminiez un repos long. Lorsque vous atteignez certains niveaux de cette classe, vous pouvez créer davantage d'élixirs à l'issue d'un repos long : 2 au niveau 6, 3 au niveau 15. Déterminez aléatoirement et individuellement l'effet. Chaque élixir demande une fiole séparée."
+            },
+            {
+              "type": "tableau",
+              "colonnes": [
+                "Jet",
+                "Effet"
+              ],
+              "lignes": [
+                [
+                  "13",
+                  "Guérison. Le buveur récupère autant de points de vie que 2d4 + votre modificateur d'intelligence."
+                ],
+                [
+                  "2",
+                  "Rapidité. La vitesse au sol du buveur augmente de 3 m pendant l heure."
+                ],
+                [
+                  "3",
+                  "Résistance. Le buveur reçoit un bonus de +1 à la CA pendant 10 minutes."
+                ],
+                [
+                  "4",
+                  "Audace. Le buveur peut lancer un d4 et en ajouter le résultat à tous ses jets d'attaque et de sauvegarde effectués durant la prochaine minute."
+                ],
+                [
+                  "5",
+                  "Vol. Le buveur acquiert une vitesse de vol de 3 m pendant 10 minutes."
+                ],
+                [
+                  "6",
+                  "Transformation. Le corps du buveur se transforme comme par le biais du sort modification d'apparence. Le buveur détermine la nature de la transformation, dont les effets persistent pendant 10 minutes."
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "erudit-alchimique",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 5,
+      "titre": "Érudit Alchimique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre savoir-faire en matière de chimie magique est tel que les soins et dommages dont vous êtes capable par leur biais s'améliore. Chaque fois que vous lancez un sort en recourant à votre matériel d'alchimiste comme focaliseur d'incantation, vous recevez un bonus à un jet associé au sort. Il doit s'agir d'un jet qui rend des points de vie ou d'un jet de dégâts infligeant des dégâts d'acide, de feu, nécrotiques ou de poison. Le bonus est égal à votre modificateur d'intelligence (minimum de+1)."
+        }
+      ]
+    },
+    {
+      "id": "ingredients-revigorants",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 9,
+      "titre": "Ingrédients Revigorants",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez intégrer des ingrédients revigorants à certaines de vos réalisations :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Chaque fois qu'une créature boit un élixir expérimental de votre création, elle reçoit autant de points de vie temporaires que 2d6 + votre modificateur d'intelligence (minimum de 1 point de vie temporaire).",
+            "Vous pouvez lancer restauration partielle sans dépenser d'emplacement de sort ni devoir préparer le sort, à condition de recourir à du matériel d'alchimiste comme focaliseur d'incantation. Vous pouvez opérer ainsi autant de fois que votre modificateur d'intelligence (minimum d'une fois) et vous récupérez ce quota en terminant un repos long."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maitrise-chimique",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 15,
+      "titre": "Maîtrise Chimique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez été exposé à tant de produits chimiques qu'ils présentent pour vous peu de risques et vous permettent de vite mettre un terme à certains maux :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Vous recevez la résistance aux dégâts d'acide et de poison, et êtes immunisé contre l'état empoisonné.",
+            "Vous pouvez lancer restauration suprême et soins sans dépenser d'emplacement de sort ni devoir préparer le sort, à condition de recourir à du matériel d'alchimiste comme focaliseur d'incantation. Une fois que vous avez lancé l'un de ces sorts par le biais de cette aptitude, il vous faut terminer un repos long pour pouvoir le refaire."
+          ]
+        }
+      ]
+    }
+  ]
+}

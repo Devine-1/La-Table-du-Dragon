@@ -1,0 +1,67 @@
+{
+  "id": "gnome_des_forets",
+  "nom": "Gnome des forêts",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les gnomes des forêts se réunissent dans des communautés cachées au sein des forêts, souvent loin des routes et des chemins de la civilisation. Timides et discrets, ces gnomes évitent la confrontation autant que possible en utilisant l'illusion et la ruse pour se cacher des menaces ou pour masquer leur fuite s'ils ont été débusqués."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les gnomes des forêts ont tendance à être amicaux avec les autres habitants des bois, et considèrent les elfes et les fées bonnes comme leurs alliés les plus importants. Ils se lient aussi d'amitié avec les petits animaux de la forêt, sur lesquels ils comptent pour obtenir des informations sur les menaces qui pourraient planer sur leurs terres."
+    }
+  ],
+  "augmentation_caracteristiques": "Votre Intelligence augmente de 2. Votre Dextérité augmente de 1.",
+  "age": "Les gnomes vieillissent au même rythme que les humains, et la plupart passent à l'âge adulte aux alentours de 40 ans. Ils peuvent vivre 350 ans, voire jusqu'à 500 ans.",
+  "alignement": null,
+  "taille": "Les gnomes mesurent entre 90 cm et 1,20 m pour un poids aux alentours de 18 kg. Votre taille est Petite (P).",
+  "vitesse": "Votre vitesse de base est de 7,50 mètres.",
+  "langues": "Vous parlez, lisez et écrivez le commun et le gnome. La langue gnome, qui utilise l'alphabet nain, est connue pour ses traités techniques et ses catalogues de connaissances sur le monde naturel.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "vision-dans-le-noir",
+      "ordre": 1,
+      "titre": "Vision dans le noir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Habitué à vivre sous terre, vous avez une vision supérieure dans le noir et les conditions de faible éclairage. Vous pouvez voir à 18 mètres dans une lumière faible comme vous verriez avec une lumière vive, et dans le noir comme vous verriez avec une lumière faible. Dans le noir, vous ne discernez pas les couleurs, uniquement des nuances de gris."
+        }
+      ]
+    },
+    {
+      "id": "ruse-gnome",
+      "ordre": 2,
+      "titre": "Ruse gnome",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez un avantage aux jets de sauvegarde d'Intelligence, de Sagesse et de Charisme contre la magie."
+        }
+      ]
+    },
+    {
+      "id": "illusionniste-ne",
+      "ordre": 3,
+      "titre": "Illusionniste-né",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous connaissez le sort mineur illusion mineure. L'Intelligence est votre caractéristique d'incantation pour ce sort."
+        }
+      ]
+    },
+    {
+      "id": "communication-avec-les-petits-animaux",
+      "ordre": 4,
+      "titre": "Communication avec les petits animaux",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "En dépensant une action, lorsque vous êtes en pleine forêt, vous pouvez appeler un petit animal : un petit oiseau ou un rongeur. Vous sifflez et, au bout d'une minute, une créature se présente à vous. Cette dernière doit être présente dans les environs afin de répondre à l'appel. Vous projetez votre esprit et vos sens en elle. Vous pouvez prendre son contrôle et voir et entendre par ses yeux et ses oreilles. La projection dure 10 min et ne vous permet pas d'éloigner la créature de plus de 500m de vous. Vous ne pouvez pas voir, entendre, ni agir avec votre propre corps."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,658 @@
+{
+  "id": "druide",
+  "nom": "Druide",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Tenant bien haut un bâton noueux couronné de houx, une elfe convoque la fureur des tempêtes et en appelle à la puissance foudroyante des éclairs pour punir les porteurs de torches orcs qui menacent sa forêt. Sous forme de léopard, s'accroupissant sur la branche d'un grand arbre à l'abri des regards, un humain scrute à travers la jungle l'étrange construction d'un temple de l'Air du Mal élémentaire, gardant un œil fixé sur les activités des cultistes. Brandissant une épée faîte de feu pur, un demi-elfe charge dans la masse des soldats squelettes, brisant la magie antinaturelle qui a donné à ces immondes créatures un dérisoire semblant de vie."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Que ce soit en faisant appel aux forces élémentaires naturelles ou en imitant les créatures du monde animal, les druides sont des incarnations de la force, de la ruse, et de la colère de la nature. Ils ne se proclament pas maîtres de la nature. Ils se voient plutôt comme des extensions de la volonté indomptable de la nature."
+    }
+  ],
+  "traits": [
+    {
+      "id": "creer-un-druide",
+      "ordre": 1,
+      "code": 99,
+      "titre": "Créer un druide",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous faites un druide, déterminez pourquoi votre personnage possède un lien si fort avec la nature."
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Votre personnage vit peut être dans une société où la Vieille Foi prospère encore, ou bien a-t-il été élevé par un druide après avoir été abandonné dans les profondeurs de la forêt.",
+            "Votre personnage a peut-être eu une rencontre dramatique avec un esprit de la nature, se retrouvant face à face avec un aigle géant ou un loup sanguinaire, mais réchappant à cette expérience.",
+            "Il est peut-être né lors d'un ouragan ou d'une éruption volcanique, ce qui a été interprété comme le signe que devenir druide faisait partie de la destinée de votre personnage.",
+            "Avez-vous toujours couru l'aventure pour répondre à votre appel druidique, ou avez-vous d'abord passé du temps à vous occuper d'un bosquet ou d'une source sacrée ?",
+            "Votre terre a peut-être été souillée par le mal, et vous vous êtes engagé dans une carrière d'aventurier dans l'espoir de trouver un nouveau chez-vous ou une nouvelle raison d'être."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "ordre": 2,
+      "code": 1,
+      "titre": "Base",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "**Dés de vie :** 1d8 par niveau de druide"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Points de vie au niveau 1:** 8 + votre Mod. de CON"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Armures :** armures légères, armures intermédiaires, bouclier"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "*(les druides n'utilisent pas d'armures ni de boucliers faits en métal)*"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Armes:** gourdin, dague, fléchette, javeline, massue, bâton, cimeterre, serpe, fronde, lance"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Outils:** matériel d'herboriste"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Jets de sauvegarde :** Intelligence, Sagesse"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Compétences :** choisissez deux compétences parmi les suivantes: Arcanes, Dressage, Médecine, Nature, Perception, Perspicacité, Religion et Survie."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Équipement**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "(a) un bouclier de bois ou (b) n'importe quelle arme courante; (a) un cimeterre ou (b) n'importe quelle arme de corps à corps courante; une armure de cuir, un paquetage d'explorateur et un focaliseur druidique"
+        }
+      ]
+    },
+    {
+      "id": "druidique",
+      "ordre": 3,
+      "code": 1,
+      "titre": "Druidique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous connaissez le druidique, la langue secrète des druides. Vous pouvez parler cette langue et l'utiliser pour laisser des messages cachés. Vous, ainsi que toutes les autres personnes qui parlent le druidique, repérez immédiatement de tels messages."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "D'autres créatures peuvent aussi repérer la présence d'un message en réussissant un test de Sagesse (Perception) DD 15, mais elles doivent faire appel à la magie si elles veulent le déchiffrer."
+        }
+      ]
+    },
+    {
+      "id": "incantations",
+      "ordre": 4,
+      "code": 1,
+      "titre": "Incantations",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vos pouvoirs découlant de l'essence divine de la nature elle-même, vous êtes en mesure de lancer des sorts qui vous permettent de transformer cette essence selon votre volonté."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**TOURS DE MAGIE:** Au niveau 1, vous connaissez deux tours de magie que vous choisissez dans la liste de sorts de druide. Vous apprendrez d'autres tours de magie de druide aux niveaux 4 et 10."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**PRÉPARER ET LANCER DES SORTS:** Pour lancer un sort de druide, vous devez dépenser un emplacement d'un niveau équivalent ou supérieur. Après un long repos, vous regagnez accès à tous les emplacements dépensés. Choisissez dans la liste des sorts de druide des sorts que vous pouvez lancer afin de les préparer. Choisissez un nombre de sorts de druide **égal à votre MOD de SAG + votre Nv de druide (minimum 1 sort)**. Vous devez choisir des sorts que vous pouvez lancer pour lesquels vous disposez d'un emplacement de sort."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Par exemple, druide de niveau 3, vous avez 4 emplacements de sorts de niveau 1 et 2 emplacements de niveau 2. Avec 16 en Sagesse, votre liste de sorts compte 6 sorts de niveau 1 ou 2 que vous combinez. Si vous préparez le sort de niveau 1 soin des blessures, vous pouvez le lancer en dépensant un emplacement de niveau 1 ou 2. Vous pouvez changer votre liste de sorts préparés à la fin d'un long repos."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**CARACTÉRISTIQUE D'INCANTATION**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La caractéristique d'incantation qui vous permet de lancer les sorts de druide est la Sagesse, car votre magie découle de votre dévotion et de votre lien avec la nature. Vous utilisez votre Sagesse dès qu'un sort de druide vous requiert votre caractéristique d'incantation pour être lancé."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "De plus, vous utilisez votre modificateur de Sagesse quand vous déterminez le DD dujet de sauvegarde d'un sort de druide que vous avez lancé ou quand vous faites une attaque avec un sort."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**DD d'un jet de sauvegarde=** 8 + BM + votre Mod. de SAG"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Modificateur de sort de combat =** BM + votre Mod. de SAG"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**INCANTATION RITUELLE**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez lancer un sort de druide que vous connaissez et que vous avez préparé sous la forme d'un rituel."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**FOCALISEUR D'INCANTATION**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez utiliser un focaliseur druidique (voir le chapitre 5, Équipement) comme focaliseur d'incantation pour vos sorts de druide."
+        }
+      ]
+    },
+    {
+      "id": "evolution-du-druide",
+      "ordre": 5,
+      "code": 8,
+      "titre": "Évolution du druide",
+      "contenu": [
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "BM",
+            "Aptitudes",
+            "0e",
+            "1er",
+            "2e",
+            "3e",
+            "4e",
+            "5e",
+            "6e",
+            "7e",
+            "8e",
+            "9e"
+          ],
+          "lignes": [
+            [
+              "1",
+              "2",
+              "Druidique, Incantation",
+              "2",
+              "2",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "2",
+              "2",
+              "Forme sauvage, Cercle druidique",
+              "2",
+              "3",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "3",
+              "2",
+              "-",
+              "2",
+              "4",
+              "2",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "4",
+              "2",
+              "Forme sauvage améliorée, Amélioration de caractéristiques",
+              "3",
+              "4",
+              "3",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "5",
+              "3",
+              "-",
+              "3",
+              "4",
+              "3",
+              "2",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "6",
+              "3",
+              "Capacité de cercle druidique",
+              "3",
+              "4",
+              "3",
+              "3",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "7",
+              "3",
+              "-",
+              "3",
+              "4",
+              "3",
+              "3",
+              "1",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "8",
+              "3",
+              "Forme sauvage améliorée, Amélioration de caractéristiques",
+              "3",
+              "4",
+              "3",
+              "3",
+              "2",
+              "-",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "9",
+              "4",
+              "-",
+              "3",
+              "4",
+              "3",
+              "3",
+              "3",
+              "1",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "10",
+              "4",
+              "Capacité de cercle druidique",
+              "4",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2",
+              "-",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "11",
+              "4",
+              "-",
+              "4",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2",
+              "1",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "12",
+              "4",
+              "Amélioration de caractéristiques",
+              "4",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2",
+              "1",
+              "-",
+              "-",
+              "-"
+            ],
+            [
+              "13",
+              "5",
+              "-",
+              "4",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2",
+              "1",
+              "1",
+              "-",
+              "-"
+            ],
+            [
+              "14",
+              "5",
+              "Capacité de cercle druidique",
+              "4",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2",
+              "1",
+              "1",
+              "-",
+              "-"
+            ],
+            [
+              "15",
+              "5",
+              "-",
+              "4",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2",
+              "1",
+              "1",
+              "1",
+              "-"
+            ],
+            [
+              "16",
+              "5",
+              "Amélioration de caractéristiques",
+              "4",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2",
+              "1",
+              "1",
+              "1",
+              "-"
+            ],
+            [
+              "17",
+              "6",
+              "-",
+              "4",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2",
+              "1",
+              "1",
+              "1",
+              "1"
+            ],
+            [
+              "18",
+              "6",
+              "Jeunesse éternelle, Incantation animale",
+              "4",
+              "4",
+              "3",
+              "3",
+              "3",
+              "3",
+              "1",
+              "1",
+              "1",
+              "1"
+            ],
+            [
+              "19",
+              "6",
+              "Amélioration de caractéristiques",
+              "4",
+              "4",
+              "3",
+              "3",
+              "3",
+              "3",
+              "2",
+              "1",
+              "1",
+              "1"
+            ],
+            [
+              "20",
+              "6",
+              "Archidruide",
+              "4",
+              "4",
+              "3",
+              "3",
+              "3",
+              "3",
+              "2",
+              "2",
+              "1",
+              "1"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "forme-animale",
+      "ordre": 6,
+      "code": 2,
+      "titre": "Forme animale",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 2,"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez dépenser une action pour vous métamorphoser en un animal que vous avez déjà vu. Vous pouvez utiliser cette aptitude 2 fois. Vous devez ensuite finir un court repos ou un long repos pour récupérer les utilisations. Votre niveau de druide détermine en quel animal vous pouvez vous transformer."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 2, par exemple, vous pouvez vous transformer en n'importe quel animal doté d'une dangerosité égal ou inférieur à 1/4 et qui n'a pas de vol ni de nage."
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "ID",
+            "Limitations",
+            "Exemple"
+          ],
+          "lignes": [
+            [
+              "2",
+              "1/4",
+              "Pas de vitesse de vol ni de nage",
+              "Loup"
+            ],
+            [
+              "4",
+              "1/2",
+              "Pas de vitesse de vol",
+              "Crocodile"
+            ],
+            [
+              "8",
+              "-",
+              "-",
+              "Aigle géant"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Vous conservez votre forme sauvage pendant un nombre d'heures équivalant à la moitié de votre niveau de druide (arrondi à l'inférieur).**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous reprenez alors votre forme normale, sauf si vous utilisez une nouvelle fois cette aptitude. Vous pouvez reprendre votre forme originelle par anticipation en utilisant une action bonus. Vous retrouvez votre forme normale si vous perdez conscience, si vous êtes réduit à 0 point de vie ou si vous mourez."
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Vos statistiques de jeu sont remplacées par celles de l'animal dont vous avez pris la forme, mais vous conservez votre alignement, votre personnalité et vos **valeurs d'intelligence, de Sagesse et de Charisme**. Vous conservez aussi toutes vos compétences et vos maîtrises de jets de sauvegarde, auxquelles s'ajoutent celles de la créature dont vous avez pris la forme. Si cette créature dispose d'une maîtrise similaire à l'une des vôtres, mais avec un bonus supérieur, vous utilisez le bonus de la créature au lieu du vôtre. Par contre, si elle possède des actions légendaires ou des actions d'antre, vous ne pouvez pas les utiliser.",
+            "Quand vous vous transformez, vous adoptez aussi les dés de vie et les points de vie de la créature. Quand vous reprenez votre forme normale, vous retrouvez le nombre de points de vie que vous aviez avant de vous transformer. Néanmoins, si vous retrouvez votre forme normale après avoir été réduit à 0 point de vie, tous les dégâts excédentaires sont transférés sur votre forme normale."
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Par exemple, si vous subissez 10 dégâts sous votre forme sauvage alors qu'il vous reste seulement 1 point de vie, vous reprenez votre forme normale et subissez 9 dégâts sous cette forme. Tant que ces dégâts excédentaires ne réduisent pas vos points de vie à 0, vous restez conscient."
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Vous ne pouvez pas lancer de sort et vos capacités à parler et à accomplir une action nécessitant l'usage de mains sont limitées. En revanche, la transformation ne brise pas votre concentration sur un sort que vous avez déjà lancé et ne vous empêche pas d'accomplir des actions qui font partie d'un sort.",
+            "Vous conservez les avantages de toute aptitude propre à votre classe, à votre race ou à toute autre source et vous pouvez les utiliser dans la mesure où votre forme sauvage en est physiquement capable. Néanmoins, vous ne pouvez pas utiliser vos sens spéciaux, comme la vision dans le noir, à moins que votre nouvelle forme ne possède elle aussi ce sens.",
+            "Vous choisissez quelle partie de votre équipement tombe au sol à l'emplacement que vous occupez et quelle partie fusionne avec votre nouvelle forme ou est portée par celle-ci. L'équipement que vous portez sous votre forme sauvage fonctionne normalement, mais c'est au MD de décider si cette forme est physiquement capable de porter une pièce d'équipement. Votre équipement ne se transforme pas pour s'adapter à votre nouvelle forme et toute pièce d'équipement qui ne peut pas être porté par cette créature tombe au sol ou fusionne avec vous au moment de votre transformation. L'équipement qui fusionne avec vous sous votre forme sauvage n'a aucun effet jusqu'à ce que vous retrouviez votre forme normale."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cercle-druidique",
+      "ordre": 7,
+      "code": 3,
+      "titre": "Cercle druidique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 2, vous choisissez un cercle druidique qui représente votre connexion à la nature : Cercle de la terre, de la lune, des rêves, des spores, du berger, du crépuscule, des astres, ou d'autres."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Votre choix vous confère des capacités aux niveaux 2, 6, 10 et 14."
+        }
+      ]
+    },
+    {
+      "id": "jeunesse-eternelle",
+      "ordre": 8,
+      "code": 5,
+      "titre": "Jeunesse éternelle",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 18, la magie primitive que vous maniez ralentit votre vieillissement. Pour chaque décennie qui passe, votre corps ne vieillit que d'un an."
+        }
+      ]
+    },
+    {
+      "id": "incantation-animale",
+      "ordre": 9,
+      "code": 6,
+      "titre": "Incantation animale",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 18, vous pouvez lancer la plupart de vos sorts de druide quelle que soit la forme que vous prenez grâce à l'aptitude forme sauvage. Vous pouvez exécuter les composantes verbales et somatiques d'un sort de druide sous votre forme sauvage, mais vous ne pouvez pas utiliser de composantes matérielles."
+        }
+      ]
+    },
+    {
+      "id": "archidruide",
+      "ordre": 10,
+      "code": 7,
+      "titre": "Archidruide",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 20, vous pouvez utiliser votre forme sauvage aussi souvent que vous le voulez."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "De plus, vous pouvez ignorer les composantes verbales et somatiques de vos sorts de druide ainsi que les composantes matérielles qui n'ont pas de coût et ne sont pas consommées par le sort. Cet avantage est valable à la fois sous votre forme normale et sous votre forme sauvage."
+        }
+      ]
+    },
+    {
+      "id": "compagnon-sauvage",
+      "ordre": 11,
+      "code": 8,
+      "titre": "Compagnon sauvage",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "***(Aptitude optionnelle TASHA)***"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous recevez la capacité de convoquer un esprit prenant une forme animale : au prix d'une action, vous pouvez dépenser une utilisation de votre aptitude Forme sauvage pour lancer le sort appel de familier, sans composantes matérielles."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous lancez le sort par ce biais, le familier est une fée et non une bête, et il disparaît au bout d'un nombre d'heures égal à la moitié de votre niveau de druide."
+        }
+      ]
+    },
+    {
+      "id": "sorts-mineurs-souples",
+      "ordre": 12,
+      "code": 9,
+      "titre": "Sorts mineurs souples",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "***(Aptitude optionnelle TASHA)***"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Chaque fois que vous atteignez dans cette classe un niveau qui vous octroie l'aptitude Amélioration de caractéristique, vous pouvez remplacer un sort mineur appris par l'aptitude Sorts de cette classe par un autre sort mineur de la liste de sorts du clerc."
+        }
+      ]
+    }
+  ]
+}

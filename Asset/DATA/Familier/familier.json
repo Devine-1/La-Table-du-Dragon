@@ -1,0 +1,715 @@
+{
+ "_aide": "Configuration de la page familier.html. 'selon' : quel mode s'applique à quel personnage (classe = id de classe, sc = id de sous-classe ; le premier qui correspond gagne). Le mode 'familier' (appel de familier) est toujours disponible. Mouvements : 'marche' = vitesse au sol d'au moins 6 m (ou escalade / fouissement), 'nage' = vitesse de nage, 'vol' = vitesse de vol. Les restrictions de la forme sauvage sont modifiables dans la page (selon l'origine et le lore du personnage) ; les profils ci-dessous ne sont que des modèles de départ. Textes de règles : **gras** accepté. Modes de créature liée (défenseur d'acier, esprit des fournaises, compagnon drake) : bloc 'profil' + 'texte' avec formules. Variables : niv (niveau dans la classe qui donne la capacité), NT (niveau total), BM, mod_for…mod_cha (modificateurs du personnage), mod_c_for…mod_c_cha (de la créature), dd, att_sort, ca, pv, a_perso, d_perso. Syntaxe du texte : {=formule}, {+=formule} (avec signe), {d=formule} (« + n » ou « − n »), {si condition}…{/si}, {essence}. 'compteurs' : capacités à usages limités (rec = court ou long).",
+ "selon": [
+  {
+   "mode": "esprit_fournaises",
+   "sc": "cercle_des_fournaises"
+  },
+  {
+   "mode": "drake",
+   "sc": "gardien_de_drake"
+  },
+  {
+   "mode": "defenseur",
+   "sc": "forgeron_de_guerre"
+  },
+  {
+   "mode": "forme_sauvage",
+   "classe": "druide"
+  },
+  {
+   "mode": "compagnon",
+   "sc": "maitre_des_betes"
+  }
+ ],
+ "bouton": {
+  "forme_sauvage": "Forme sauvage",
+  "compagnon": "Compagnon",
+  "defenseur": "Défenseur d'acier",
+  "familier": "Familier",
+  "esprit_fournaises": "Esprit des fournaises",
+  "drake": "Compagnon drake"
+ },
+ "seuil_marche_m": 6,
+ "competences": [
+  {
+   "id": "acrobatics",
+   "nom": "Acrobaties",
+   "carac": "dex"
+  },
+  {
+   "id": "arcana",
+   "nom": "Arcanes",
+   "carac": "int"
+  },
+  {
+   "id": "athletics",
+   "nom": "Athlétisme",
+   "carac": "for"
+  },
+  {
+   "id": "stealth",
+   "nom": "Discrétion",
+   "carac": "dex"
+  },
+  {
+   "id": "animal-handling",
+   "nom": "Dressage",
+   "carac": "sag"
+  },
+  {
+   "id": "sleight-of-hand",
+   "nom": "Escamotage",
+   "carac": "dex"
+  },
+  {
+   "id": "history",
+   "nom": "Histoire",
+   "carac": "int"
+  },
+  {
+   "id": "intimidation",
+   "nom": "Intimidation",
+   "carac": "cha"
+  },
+  {
+   "id": "insight",
+   "nom": "Intuition",
+   "carac": "sag"
+  },
+  {
+   "id": "investigation",
+   "nom": "Investigation",
+   "carac": "int"
+  },
+  {
+   "id": "medicine",
+   "nom": "Médecine",
+   "carac": "sag"
+  },
+  {
+   "id": "nature",
+   "nom": "Nature",
+   "carac": "int"
+  },
+  {
+   "id": "perception",
+   "nom": "Perception",
+   "carac": "sag"
+  },
+  {
+   "id": "persuasion",
+   "nom": "Persuasion",
+   "carac": "cha"
+  },
+  {
+   "id": "religion",
+   "nom": "Religion",
+   "carac": "int"
+  },
+  {
+   "id": "performance",
+   "nom": "Représentation",
+   "carac": "cha"
+  },
+  {
+   "id": "survival",
+   "nom": "Survie",
+   "carac": "sag"
+  },
+  {
+   "id": "deception",
+   "nom": "Supercherie",
+   "carac": "cha"
+  }
+ ],
+ "modes": {
+  "forme_sauvage": {
+   "titre": "Forme sauvage",
+   "sous_titre": "Druide : se transformer en bête déjà vue",
+   "niveau_min": 2,
+   "ressource": "forme_sauvage",
+   "duree_heures_div": 2,
+   "paliers": [
+    {
+     "niv": 2,
+     "fp": "1/4",
+     "autorise": [
+      "marche"
+     ]
+    },
+    {
+     "niv": 4,
+     "fp": "1/2",
+     "autorise": [
+      "marche",
+      "nage"
+     ]
+    },
+    {
+     "niv": 8,
+     "fp": "1",
+     "autorise": [
+      "marche",
+      "nage",
+      "vol"
+     ]
+    }
+   ],
+   "profils": {
+    "standard": {
+     "nom": "Standard (règle du livre)",
+     "paliers": [
+      [
+       "marche"
+      ],
+      [
+       "marche",
+       "nage"
+      ],
+      [
+       "marche",
+       "nage",
+       "vol"
+      ]
+     ]
+    },
+    "marin": {
+     "nom": "Druide de la mer (nage, puis nage et vol, puis tout)",
+     "paliers": [
+      [
+       "nage"
+      ],
+      [
+       "nage",
+       "vol"
+      ],
+      [
+       "nage",
+       "vol",
+       "marche"
+      ]
+     ]
+    }
+   },
+   "sous_classes": {
+    "cercle_de_la_lune": {
+     "nom": "Cercle de la lune",
+     "fp": [
+      {
+       "niv": 2,
+       "fp": "1"
+      },
+      {
+       "niv": 6,
+       "fp": "niv/3"
+      }
+     ],
+     "note": "Forme sauvage en action bonus. En forme sauvage : action bonus pour dépenser un emplacement de sort et récupérer 1d8 PV par niveau d'emplacement. Le FP maximum de la table est ignoré, les restrictions de déplacement restent.",
+     "soin_emplacement": "1d8",
+     "element": {
+      "niv": 10,
+      "cout": 2,
+      "types": [
+       "elementaire"
+      ]
+     },
+     "memo": [
+      {
+       "titre": "Forme sauvage de combat",
+       "niveau": 2,
+       "texte": "Lorsque vous choisissez ce cercle au niveau 2, vous obtenez la possibilité d'utiliser Forme sauvage durant votre tour par une action bonus, au lieu d'une action. De plus, lorsque vous êtes transformé via Forme sauvage, vous pouvez utiliser une action bonus pour dépenser un emplacement de sort et récupérer ainsi 1d8 points de vie par niveau d'emplacement de sort dépensé."
+      },
+      {
+       "titre": "Formes du cercle",
+       "niveau": 2,
+       "texte": "Les rites de votre cercle vous permettent de prendre la forme d'animaux plus dangereux. À partir du niveau 2, vous pouvez utiliser Forme sauvage pour vous transformer en une bête de facteur de puissance inférieur ou égal à 1 (ignorez la colonne FP maximum de la table Types de bêtes, vous êtes cependant toujours soumis aux autres restrictions). À partir du niveau 6, vous pouvez vous transformer en une bête de facteur de puissance inférieur ou égal à votre niveau de druide divisé par 3, arrondi à l'entier inférieur."
+      },
+      {
+       "titre": "Forme sauvage élémentaire",
+       "niveau": 10,
+       "texte": "Au niveau 10, vous pouvez dépenser deux utilisations de Forme sauvage en même temps pour vous transformer en un élémentaire de l'air, de l'eau, de la terre ou du feu."
+      }
+     ]
+    }
+   },
+   "regles": [
+    {
+     "titre": "Principe",
+     "blocs": [
+      {
+       "t": "p",
+       "texte": "À partir du niveau 2, vous pouvez utiliser votre action pour prendre par magie la forme d'une **bête que vous avez déjà vue** auparavant. Vous pouvez utiliser ce pouvoir **deux fois**. Vous récupérez les utilisations dépensées après avoir effectué un repos court ou long."
+      },
+      {
+       "t": "p",
+       "texte": "Votre niveau de druide détermine le type de bête dont vous pouvez prendre l'apparence (table des restrictions). Au niveau 2, par exemple, vous pouvez vous transformer en n'importe quelle bête de facteur de puissance 1/4 ou inférieur qui n'a ni vitesse de vol ni vitesse de nage."
+      },
+      {
+       "t": "p",
+       "texte": "Ces restrictions peuvent changer selon l'origine et le lore du personnage : un druide de la mer, par exemple, connaîtrait les animaux nageurs et volants avant les terrestres. Elles se règlent dans le panneau « Restrictions »."
+      }
+     ]
+    },
+    {
+     "titre": "Durée et retour à la normale",
+     "blocs": [
+      {
+       "t": "p",
+       "texte": "Vous pouvez rester sous forme de bête un nombre d'heures égal à la **moitié de votre niveau de druide** (arrondi à l'entier inférieur). Une fois le temps écoulé, vous reprenez votre forme normale à moins que vous ne dépensiez une nouvelle utilisation de cette capacité."
+      },
+      {
+       "t": "p",
+       "texte": "Vous pouvez revenir plus tôt à votre forme normale en utilisant une **action bonus** lors de votre tour. Vous revenez automatiquement à votre forme normale si vous tombez inconscient, si vous tombez à 0 point de vie ou si vous mourez."
+      }
+     ]
+    },
+    {
+     "titre": "Tant que vous êtes transformé",
+     "blocs": [
+      {
+       "t": "ul",
+       "items": [
+        "**Statistiques :** vos statistiques de jeu sont remplacées par celles de la bête, mais vous conservez votre alignement, votre personnalité et vos valeurs de **Charisme, Intelligence et Sagesse**. Vous conservez vos maîtrises de jets de sauvegarde et de compétences, en plus de gagner celles de la créature. Si la créature a les mêmes maîtrises que vous et que son bonus dans ce bloc de stat est supérieur au vôtre, utilisez son bonus. Vous ne pouvez pas utiliser les actions légendaires ni les actions de repaire de la créature.",
+        "**Points de vie :** vous endossez les points de vie et les dés de vie de la bête. Quand vous reprenez votre forme, vous récupérez les points de vie que vous aviez avant la transformation. Si vous reprenez votre forme parce que vous êtes tombé à 0 point de vie, **tous les dégâts supplémentaires sont encaissés par les points de vie de votre forme normale** : tant que ces dégâts ne la font pas tomber à 0, vous ne sombrez pas dans l'inconscience.",
+        "**Sorts et parole :** vous ne pouvez pas lancer de sorts, et votre capacité à parler ou à effectuer une action qui demande des mains est limitée à ce qu'offre la forme de bête. Vous transformer ne brise pas votre concentration sur un sort déjà lancé, ni ne vous empêche d'utiliser une action pour rediriger un sort comme appel de la foudre.",
+        "**Capacités :** vous conservez les bénéfices de toutes vos capacités de classe, de race ou d'autre origine, et vous pouvez les utiliser si vous en êtes physiquement capable. Vous ne pouvez pas utiliser de sens spéciaux, comme la vision dans le noir, sauf si la nouvelle forme les possède.",
+        "**Équipement :** vous choisissez s'il tombe au sol, fusionne avec votre nouvelle forme ou est porté par elle. L'équipement porté fonctionne correctement, mais le MD décide pour chaque pièce si la forme peut la porter. L'équipement ne change pas de taille ni de forme ; celui qui fusionne n'a aucun effet tant que vous restez sous cette forme."
+       ]
+      }
+     ]
+    }
+   ],
+   "memo_utilisations": "Nombre d'utilisations : 2 fois par repos court ou long, quel que soit le niveau (sauf au niveau 20 avec Archidruide, qui permet un usage illimité)."
+  },
+  "compagnon": {
+   "titre": "Compagnon du rôdeur",
+   "sous_titre": "Maître des bêtes : votre compagnon animal",
+   "niveau_min": 3,
+   "contraintes": {
+    "taille_max": "M",
+    "fp_max": "1/4",
+    "type": "bête"
+   },
+   "pv_min_par_niveau": 4,
+   "regles": [
+    {
+     "titre": "Compagnon du rôdeur (niveau 3)",
+     "blocs": [
+      {
+       "t": "p",
+       "texte": "Au niveau 3, vous gagnez un compagnon animal qui vous accompagne lors de vos aventures et qui est entraîné pour combattre à vos côtés. Choisissez une **bête de taille M maximum** et dont le **facteur de puissance est de 1/4 ou moins** (le bestiaire présente les caractéristiques du faucon, du molosse et de la panthère par exemple)."
+      },
+      {
+       "t": "p",
+       "texte": "Ajoutez votre **bonus de maîtrise** à la CA de la bête, à ses jets d'attaque et de dégâts, ainsi qu'aux jets de sauvegarde et aux compétences qu'elle maîtrise. Son maximum de points de vie est égal à son maximum normal ou à **quatre fois votre niveau de rôdeur** (selon le plus haut des deux). Comme toute créature, le compagnon peut dépenser des dés de vie durant un repos court."
+      }
+     ]
+    },
+    {
+     "titre": "Ordres",
+     "blocs": [
+      {
+       "t": "p",
+       "texte": "L'animal obéit à vos ordres du mieux qu'il peut. Son tour se déroule au **même score d'initiative que vous**. Lors de votre tour, vous pouvez lui ordonner verbalement de se déplacer où vous le souhaitez (aucune action requise)."
+      },
+      {
+       "t": "p",
+       "texte": "Vous pouvez utiliser votre **action** pour lui ordonner verbalement de réaliser l'action Attaquer, Aider, Foncer ou Se désengager. Si vous ne lui ordonnez rien, par défaut il prend l'action **Esquiver**. Une fois acquise la capacité d'Attaque supplémentaire, vous pouvez réaliser une attaque avec une arme tout en commandant à votre animal de réaliser l'action Attaquer."
+      },
+      {
+       "t": "p",
+       "texte": "Si vous êtes absent ou incapable d'agir, la bête agit d'elle-même, vous protégeant et se protégeant en priorité. Elle n'a pas besoin d'être commandée pour utiliser sa réaction, comme pour une attaque d'opportunité."
+      }
+     ]
+    },
+    {
+     "titre": "Voyage et remplacement",
+     "blocs": [
+      {
+       "t": "p",
+       "texte": "Lorsque vous voyagez sur votre terrain favori avec votre bête pour unique compagnie, vous pouvez vous déplacer discrètement à votre rythme normal."
+      },
+      {
+       "t": "p",
+       "texte": "Si votre animal meurt, vous pouvez en obtenir un autre en passant **8 heures** à vous lier par magie avec une autre bête qui n'est pas hostile envers vous, du même type que la précédente ou totalement différent."
+      }
+     ]
+    }
+   ],
+   "memo_liste": "Choisissez une bête de taille M maximum et dont le facteur de puissance est de 1/4 ou moins (le bestiaire présente les caractéristiques du faucon, du molosse et de la panthère par exemple)."
+  },
+  "defenseur": {
+   "titre": "Défenseur d'acier",
+   "sous_titre": "Artificier forgeron de guerre : votre compagnon artificiel",
+   "niveau_min": 3,
+   "incantation": "int",
+   "libelle_nouveau": "Nouveau défenseur (repos long)",
+   "nouveau_reset": true,
+   "msg_nouveau": "Nouveau défenseur d'acier créé (le précédent est détruit).",
+   "msg_zero": "Le défenseur d'acier est détruit. Réanimable en moins d'une heure avec vos outils de forgeron (emplacement de niveau 1 minimum) ; sinon, un nouveau à la fin d'un repos long.",
+   "compteurs": [
+    {
+     "id": "rep",
+     "nom": "Réparation",
+     "max": 3,
+     "rec": "long"
+    }
+   ],
+   "profil": {
+    "nom": "Défenseur d'acier",
+    "type": "artificiel",
+    "alignement": "non aligné",
+    "pattes": true,
+    "taille": [
+     [
+      "M",
+      1
+     ]
+    ],
+    "ca": "15 + (niv>=15)*2",
+    "ca_type": "armure naturelle",
+    "pv": "2 + mod_int + 5*niv",
+    "dv": 8,
+    "vitesses": [
+     {
+      "t": "marche",
+      "m": 12
+     }
+    ],
+    "carac": {
+     "for": 14,
+     "dex": 12,
+     "con": 14,
+     "int": 4,
+     "sag": 10,
+     "cha": 6
+    },
+    "sauvegardes": {
+     "dex": "mod + BM",
+     "con": "mod + BM"
+    },
+    "competences": {
+     "athletics": "mod + BM",
+     "perception": "mod + 2*BM"
+    },
+    "imm_degats": "poison",
+    "imm_etats": "charmé, empoisonné, épuisement",
+    "sens": "vision dans le noir 18 m",
+    "vision_noir_m": 18,
+    "langues": "comprend les langues que vous parlez"
+   },
+   "texte": "## Capacités\n_**Vigilant.**_ Le défenseur ne peut pas être surpris.\n\n## Actions\n_**Morsure de force.**_ Attaque au corps à corps avec une arme : {+=BM+mod_int+a_perso} pour toucher, allonge 1,50 m, une cible que vous pouvez voir. _Touché :_ {=4+BM+d_perso} (1d8{d=BM+d_perso}) dégâts de force.\n\n_**Réparation (3/jour).**_ Les mécanismes magiques à l'intérieur du défenseur d'acier restaurent {=9+BM} (2d8 + {=BM}) points de vie sur lui-même ou sur un artificiel ou un objet dans un rayon de 1,50 m.\n\n## Réaction\n_**Parade d'attaque.**_ Le défenseur d'acier impose un désavantage au jet d'attaque d'une créature qu'il peut voir et qui se trouve à 1,50 m ou moins de lui, à condition que le jet d'attaque soit contre une créature autre que le défenseur.{si niv>=15} Quand il s'en sert, l'assaillant subit des dégâts de force égaux à (1d4{d=mod_int}).{/si}",
+   "calcul": [
+    "CA : 15{si niv>=15} + 2 (Défenseur amélioré){/si}{si ca_perso} + {=ca_perso} (perso){/si} = {=ca}",
+    "PV : 2 + mod. INT ({=mod_int}) + 5 × niveau ({=niv}){si pv_perso} + {=pv_perso} (perso){/si} = {=pv}",
+    "Attaque : bonus de maîtrise ({=BM}) + mod. INT ({=mod_int}){si a_perso} + {=a_perso} (perso){/si} = {+=BM+mod_int+a_perso}",
+    "Dégâts : 1d8{d=BM+d_perso} (force)",
+    "Réparation : 2d8 + {=BM}",
+    "Sauvegardes Dex et Con : mod. + {=BM}",
+    "Athlétisme : mod. de FOR + {=BM} ; Perception : mod. de SAG + 2 × {=BM} (maîtrise doublée)"
+   ],
+   "regles": [
+    {
+     "titre": "Défenseur d'acier (niveau 3)",
+     "blocs": [
+      {
+       "t": "p",
+       "texte": "Vos bricolages dans vos temps libres ont donné naissance à un compagnon fidèle, un défenseur d'acier. Il est amical envers vous et vos compagnons, et obéit à vos ordres. Vous déterminez l'apparence de la créature et si elle a deux ou quatre pattes ; ce choix n'a aucun effet sur ses statistiques."
+      }
+     ]
+    },
+    {
+     "titre": "Ordres",
+     "blocs": [
+      {
+       "t": "p",
+       "texte": "En combat, le défenseur d'acier **partage votre initiative, mais prend son tour immédiatement après le vôtre**. Il peut bouger et utiliser sa réaction par lui-même, mais la seule action qu'il peut entreprendre à son tour est **Esquiver**, à moins que vous ne preniez une **action bonus** à votre tour pour lui ordonner d'entreprendre l'une des actions de son bloc de stat, ou bien une action parmi Aider, Chercher, Foncer, Se cacher et Se désengager."
+      }
+     ]
+    },
+    {
+     "titre": "Soins et remplacement",
+     "blocs": [
+      {
+       "t": "p",
+       "texte": "Si le sort **réparation** est lancé sur le défenseur d'acier, il récupère 2d6 points de vie. S'il est mort depuis moins d'une heure, vous pouvez par une action utiliser vos outils de forgeron pour le ramener à la vie, à condition de vous trouver à 1,50 m ou moins de lui et de dépenser un emplacement de sort de niveau 1 ou supérieur. Il revient à la vie avec tous ses points de vie."
+      },
+      {
+       "t": "p",
+       "texte": "À la fin d'un repos long, vous pouvez créer un **nouveau défenseur d'acier** si vous avez vos outils de forgeron avec vous. Si vous avez déjà un défenseur dû à cette capacité, le premier périt immédiatement."
+      }
+     ]
+    }
+   ]
+  },
+  "familier": {
+   "titre": "Familier",
+   "sous_titre": "Appel de familier, compagnon de pacte ou autre créature qui vous suit",
+   "niveau_min": 1,
+   "sort_regle": "Appel de familier",
+   "regles": []
+  },
+  "esprit_fournaises": {
+   "titre": "Esprit des fournaises",
+   "sous_titre": "Druide, cercle des fournaises : votre esprit élémentaire",
+   "niveau_min": 2,
+   "incantation": "sag",
+   "libelle_nouveau": "Réinvoquer l'esprit",
+   "msg_nouveau": "Esprit des fournaises réinvoqué : points de vie restaurés (n'oubliez pas de dépenser une utilisation de Forme sauvage).",
+   "msg_zero": "L'esprit des fournaises tombe à 0 point de vie : il disparaît. Vous pouvez le réinvoquer en dépensant une utilisation de Forme sauvage.",
+   "compteurs": [
+    {
+     "id": "tp",
+     "nom": "Téléportation fougueuse",
+     "max": 1,
+     "rec": "court"
+    }
+   ],
+   "profil": {
+    "nom": "Esprit des fournaises",
+    "type": "élémentaire",
+    "alignement": "tout alignement chaotique",
+    "taille": [
+     [
+      "P",
+      1
+     ]
+    ],
+    "ca": "13",
+    "ca_type": "armure naturelle",
+    "pv": "mod_c_con + mod_sag + 5*niv",
+    "dv": 0,
+    "vitesses": [
+     {
+      "t": "marche",
+      "m": 7.5
+     },
+     {
+      "t": "vol",
+      "m": 9,
+      "stationnaire": true
+     }
+    ],
+    "carac": {
+     "for": 10,
+     "dex": 14,
+     "con": 14,
+     "int": 13,
+     "sag": 15,
+     "cha": 11
+    },
+    "sauvegardes": {
+     "dex": "4 + BM - 2",
+     "con": "4 + BM - 2",
+     "sag": "4 + BM - 2"
+    },
+    "competences": {
+     "nature": "4 + BM - 2"
+    },
+    "imm_degats": "feu",
+    "imm_etats": "charmé, effrayé, agrippé, à terre, entravé",
+    "sens": "vision dans le noir 18 m",
+    "vision_noir_m": 18,
+    "langues": "comprend les langues que vous parlez"
+   },
+   "texte": "_**Lien de l'âme.**_ Les chiffres suivants augmentent de 1 lorsque votre bonus de maîtrise augmente de 1 : les bonus de compétence de l'esprit et les jets de sauvegarde ci-dessus, les bonus au toucher et aux dégâts de son Germe de flamme et le bonus aux dégâts de sa Téléportation fougueuse.\n\n## Actions (requiert votre action bonus)\n_**Germe de flamme.**_ Attaque à distance avec une arme : {+=BM+2+a_perso} au toucher, portée 9 m, une cible que vous pouvez voir. _Touché :_ {=3+BM+d_perso} (1d6{d=BM+d_perso}) dégâts de feu.\n\n_**Téléportation fougueuse (recharge après un repos court ou long).**_ L'esprit et toute créature consentante de votre choix à 1,50 m ou moins de lui se téléportent jusqu'à 9 m dans des espaces inoccupés que vous pouvez voir. Chaque créature à 3 m ou moins de l'espace laissé libre par l'esprit doit réussir un jet de sauvegarde de Dextérité contre le DD de vos sorts ({=dd}) ou subir {=3+BM} (1d6{d=BM}) dégâts de feu.",
+   "notes": [
+    "{si niv>=6}Lien amélioré : quand vous lancez un sort de feu ou de soin alors que l'esprit est invoqué, lancez un d8 et ajoutez-le à un jet du sort ; vos sorts à portée autre que personnelle peuvent partir de l'esprit.{/si}"
+   ],
+   "calcul": [
+    "PV : mod. CON de l'esprit ({=mod_c_con}) + mod. SAG ({=mod_sag}) + 5 × niveau de druide ({=niv}){si pv_perso} + {=pv_perso} (perso){/si} = {=pv}",
+    "Sauvegardes, Nature, Germe de flamme (toucher : +2 + bonus de maîtrise) et dégâts : +1 chaque fois que le bonus de maîtrise ({=BM}) augmente de 1",
+    "DD de la Téléportation fougueuse : 8 + {=BM} + mod. SAG ({=mod_sag}) = {=dd}"
+   ],
+   "regles": [
+    {
+     "titre": "Lien amélioré (niveau 6)",
+     "blocs": [
+      {
+       "t": "p",
+       "texte": "Au niveau 6, le lien avec votre esprit des fournaises améliore vos sorts de destruction et de restauration. Chaque fois que vous lancez un sort qui inflige des dégâts de feu ou restitue des points de vie alors que votre esprit des fournaises est invoqué, lancez un d8. Vous gagnez un bonus à un jet du sort égal au nombre obtenu. De plus, lorsque vous lancez un sort avec une portée autre que personnelle, le sort peut provenir de vous ou de votre esprit des fournaises."
+      }
+     ]
+    },
+    {
+     "titre": "Flammes de vie (niveau 10)",
+     "blocs": [
+      {
+       "t": "p",
+       "texte": "À partir du niveau 10, vous pouvez transformer la mort en flammes de vitalité. Quand une créature de taille P ou supérieure que vous pouvez voir meurt à 9 m ou moins de vous ou de votre esprit des fournaises, vous pouvez utiliser votre réaction pour faire jaillir des flammes primitives du corps. Quand une créature que vous pouvez voir touche ces flammes, la créature regagne des points de vie ou subit des dégâts de feu (selon votre choix) égaux à 2d10 + votre modificateur de Sagesse. Les flammes disparaissent après qu'une créature les ait touchées ou après 1 minute. Vous pouvez utiliser cette capacité un nombre de fois égal à votre modificateur de Sagesse (minimum une fois). Vous récupérez toutes les utilisations lorsque vous terminez un repos long."
+      }
+     ]
+    },
+    {
+     "titre": "Endurance flamboyante (niveau 14)",
+     "blocs": [
+      {
+       "t": "p",
+       "texte": "Au niveau 14, le lien avec votre esprit des fournaises est tellement fort que les coups fatals ne font que renforcer votre résistance. Si vous tombez à 0 point de vie et que vous ne mourez pas immédiatement, vous passez en fait à 1 point de vie, gagnez des points de vie temporaires égaux à cinq fois votre niveau de druide et toutes les créatures de votre choix dans un rayon de 9 mètres autour de vous et que vous pouvez voir subissent des dégâts de feu égaux à 2d10 + votre niveau de druide. Une fois que vous avez utilisé cette capacité, vous devez terminer un repos long avant de pouvoir l'utiliser de nouveau."
+      }
+     ]
+    }
+   ]
+  },
+  "drake": {
+   "titre": "Compagnon drake",
+   "sous_titre": "Rôdeur, gardien de drake : le drake qui vous est lié",
+   "niveau_min": 3,
+   "incantation": "sag",
+   "essence": [
+    "acide",
+    "froid",
+    "feu",
+    "foudre",
+    "poison"
+   ],
+   "libelle_nouveau": "Invoquer à nouveau le drake",
+   "msg_nouveau": "Drake invoqué à nouveau : points de vie restaurés. Une fois invoqué, il faut un repos long ou un emplacement de sort de niveau 1 ou supérieur pour le réinvoquer.",
+   "msg_zero": "Le drake tombe à 0 point de vie : il disparaît. Vous pouvez l'invoquer à nouveau (repos long ou emplacement de sort de niveau 1 ou supérieur).",
+   "compteurs": [
+    {
+     "id": "inv",
+     "nom": "Invocation du drake",
+     "max": 1,
+     "rec": "long",
+     "niv": 3
+    },
+    {
+     "id": "souffle",
+     "nom": "Souffle de drake",
+     "max": 1,
+     "rec": "long",
+     "niv": 11
+    }
+   ],
+   "profil": {
+    "nom": "Compagnon drake",
+    "type": "dragon",
+    "alignement": "",
+    "taille": [
+     [
+      "P",
+      1
+     ],
+     [
+      "M",
+      7
+     ],
+     [
+      "G",
+      15
+     ]
+    ],
+    "ca": "14 + BM",
+    "ca_type": "armure naturelle",
+    "pv": "5 + 5*niv",
+    "dv": 10,
+    "vitesses": [
+     {
+      "t": "marche",
+      "m": 12
+     },
+     {
+      "t": "vol",
+      "m": "marche",
+      "niv": 7
+     }
+    ],
+    "carac": {
+     "for": 16,
+     "dex": 12,
+     "con": 15,
+     "int": 8,
+     "sag": 14,
+     "cha": 8
+    },
+    "sauvegardes": {
+     "dex": "mod + BM",
+     "sag": "mod + BM"
+    },
+    "competences": {},
+    "imm_degats": "{essence}",
+    "imm_etats": "",
+    "sens": "vision dans le noir 12 m",
+    "vision_noir_m": 12,
+    "langues": "draconique"
+   },
+   "texte": "_**Essence draconique.**_ Lorsque vous invoquez le drake, choisissez un type de dégâts : acide, froid, feu, foudre ou poison. Le type choisi détermine l'immunité aux dégâts du drake et les dégâts de son trait Attaques imprégnées. Essence actuelle : {essence}.\n\n## Actions\n_**Morsure.**_ Attaque au corps à corps avec une arme : {+=mod_c_for+BM+a_perso} au toucher, allonge 1,50 m, une cible. _Touché :_ {=3+BM+d_perso} (1d6{d=BM+d_perso}) dégâts perforants.{si niv>=7 && niv<15} Elle inflige en plus 3 (1d6) dégâts supplémentaires de type {essence} (Croc magique).{/si}{si niv>=15} Elle inflige en plus 7 (2d6) dégâts supplémentaires de type {essence} (Morsure puissante).{/si}\n\n## Réactions\n_**Attaques imprégnées.**_ Quand une autre créature dans un rayon de 9 m du drake et qu'il peut voir touche une cible lors d'une attaque avec une arme, le drake imprègne l'attaque de son essence, qui inflige alors 3 (1d6) dégâts supplémentaires du type déterminé par son Essence draconique ({essence}).",
+   "notes": [
+    "{si niv>=7}Lien du croc et d'écailles : le drake a des ailes (vol égal à sa vitesse de marche, impossible s'il est monté) et peut servir de monture ; vous gagnez la résistance aux dégâts de type {essence}.{/si}",
+    "{si niv>=11}Souffle de drake : cône de 9 m, jet de sauvegarde de Dextérité DD {=dd}, {=niv>=15?10:8}d6 dégâts (acide, froid, feu, foudre ou poison au choix), moitié en cas de réussite ; une fois par repos long ou avec un emplacement de sort de niveau 3 ou supérieur.{/si}",
+    "{si niv>=15}Lien parfait : le drake est de taille G ; une fois monté, il peut utiliser son vol ; Résistance réflexive (réaction) pour vous ou le drake à moins de 9 m.{/si}"
+   ],
+   "calcul": [
+    "CA : 14 + bonus de maîtrise ({=BM}) = {=ca}",
+    "PV : 5 + 5 × niveau de rôdeur ({=niv}){si pv_perso} + {=pv_perso} (perso){/si} = {=pv}",
+    "Morsure : {+=mod_c_for+BM+a_perso} au toucher ; 1d6{d=BM+d_perso} perforants",
+    "Sauvegardes Dex et Sag : mod. + {=BM}",
+    "DD de votre souffle : 8 + {=BM} + mod. SAG ({=mod_sag}) = {=dd}"
+   ],
+   "regles": [
+    {
+     "titre": "Compagnon drake (niveau 3)",
+     "blocs": [
+      {
+       "t": "p",
+       "texte": "Par une action, vous pouvez invoquer magiquement le drake qui vous est lié. Celui-ci apparaît dans un espace inoccupé de votre choix dans un rayon de 9 m autour de vous. Le drake est amical avec vous et vos compagnons et obéit à vos ordres. Lorsque vous invoquez le drake, choisissez un type de dégâts parmi ceux indiqués dans son trait Essence draconique. Vous pouvez déterminer les caractéristiques cosmétiques du drake telles que sa couleur, la texture de ses écailles ou tout effet visible de son Essence draconique ; votre choix n'a aucun effet sur ses statistiques de jeu."
+      },
+      {
+       "t": "p",
+       "texte": "En combat, le drake partage votre tour d'initiative, mais il prend son tour immédiatement après le vôtre. Il peut se déplacer et utiliser sa réaction tout seul, mais la seule action qu'il entreprend à son tour est l'action Esquiver, à moins que vous ne preniez une action bonus à votre tour pour lui ordonner de faire une autre action. Cette action peut être l'une de son bloc de stat ou une autre action. Si vous êtes incapable d'agir, le drake peut prendre n'importe quelle action de son choix, pas seulement Esquiver."
+      },
+      {
+       "t": "p",
+       "texte": "Le drake reste présent jusqu'à ce qu'il soit réduit à 0 PV, jusqu'à ce que vous utilisiez cette capacité pour invoquer à nouveau le drake, ou jusqu'à ce que vous mouriez. Tout ce que le drake portait ou transportait est laissé derrière lui lorsque le drake disparaît. Une fois que vous avez invoqué le drake, vous devez terminer un repos long ou dépenser un emplacement de sort de niveau 1 ou supérieur pour l'invoquer de nouveau."
+      }
+     ]
+    },
+    {
+     "titre": "Lien du croc et d'écailles (niveau 7)",
+     "blocs": [
+      {
+       "t": "p",
+       "texte": "Le lien que vous partagez avec votre drake s'intensifie, vous protégeant et attisant la fureur du drake. Lorsque votre drake est invoqué, il développe des ailes dans son dos et obtient une vitesse de vol égale à sa vitesse de marche. De plus, tant que votre drake est invoqué, vous et lui bénéficiez des avantages suivants :"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "**Monture drake.** Le drake atteint une taille M. Reflétant votre lien spécial, vous pouvez utiliser le drake comme monture même si votre taille est M. Lorsque vous montez votre drake, celui-ci ne peut pas utiliser la vitesse de vol de cette capacité.",
+        "**Croc magique.** L'attaque de morsure du drake inflige 1d6 dégâts supplémentaires du type choisi pour son Essence draconique.",
+        "**Résistance.** Vous gagnez la résistance au type de dégâts choisi pour l'Essence draconique du drake."
+       ]
+      }
+     ]
+    },
+    {
+     "titre": "Souffle de drake (niveau 11)",
+     "blocs": [
+      {
+       "t": "p",
+       "texte": "Par une action, vous pouvez produire un souffle causant des dégâts dans un cône de 9 mètres ou faire souffler votre drake. Choisissez un type de dégâts : acide, froid, feu, foudre ou poison (ce choix ne doit pas forcément correspondre à l'Essence draconique de votre drake). Chaque créature dans le cône doit effectuer un jet de sauvegarde de Dextérité contre le DD de sauvegarde de vos sorts, subissant 8d6 dégâts en cas d'échec, ou la moitié de ces dégâts en cas de réussite. Ces dégâts augmentent à 10d6 lorsque vous atteignez le niveau 15 dans cette classe. Une fois que vous avez utilisé cette capacité, vous devez terminer un repos long avant de pouvoir l'utiliser à nouveau, ou utiliser un emplacement de sort de niveau 3 ou supérieur."
+      }
+     ]
+    },
+    {
+     "titre": "Lien parfait (niveau 15)",
+     "blocs": [
+      {
+       "t": "p",
+       "texte": "Votre lien avec votre drake atteint le summum de sa puissance. Tant que votre drake est invoqué, vous et lui bénéficiez des avantages suivants :"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "**Morsure puissante.** L'attaque de morsure du drake inflige 1d6 dégâts supplémentaires du type choisi pour son Essence draconique (pour un total de 2d6 dégâts supplémentaires).",
+        "**Grand drake.** Le drake devient de taille G. Lorsque vous montez votre drake, il n'est plus interdit d'utiliser la vitesse de vol de Lien du croc et d'écailles.",
+        "**Résistance réflexive.** Lorsque vous ou le drake subissez des dégâts alors que vous êtes à moins de 9 mètres l'un de l'autre, vous pouvez utiliser votre réaction pour vous donner à vous-même ou au drake une résistance à ce type de dégâts."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

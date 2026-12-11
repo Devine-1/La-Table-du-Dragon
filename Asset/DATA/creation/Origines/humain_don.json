@@ -1,0 +1,57 @@
+{
+  "id": "humain_don",
+  "nom": "Humain (don)",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Variante humain"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Si votre MD utilise la règle optionnelle des dons, il peut vous autoriser à utiliser cette variante des traits pour les humains, qui remplace le +1 à toutes les caractéristiques."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Augmentation de caractéristiques. Deux caractéristiques différentes de votre choix augmentent de 1."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Compétence. Vous gagnez la maîtrise d'une compétence de votre choix."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Don. Vous obtenez un don de votre choix."
+    }
+  ],
+  "augmentation_caracteristiques": "Deux caractéristiques différentes de votre choix augmentent de 1.",
+  "age": "Les humains atteignent l'âge adulte peu avant 20 ans et vivent moins d'un siècle.",
+  "alignement": null,
+  "taille": "Les humains ont des tailles et des complexions très variables, pouvant mesurer depuis 1,55 mètre jusqu'à bien plus de 1,85 mètre. Quelle que soit votre taille à l'intérieur de cette plage, votre taille est Moyenne (M).",
+  "vitesse": "Votre vitesse de base est de 9 mètres.",
+  "langues": "Vous pouvez parler, lire et écrire le commun et une langue supplémentaire de votre choix. Les humains apprennent généralement les langues des peuples avec lesquels ils traitent, y compris les dialectes obscurs. Ils sont friands de saupoudrer leur discours avec des mots empruntés à d'autres langues comme les malédictions orcs, les expressions musicales elfiques, les expressions militaires naines, et ainsi de suite.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "competence",
+      "ordre": 1,
+      "titre": "Compétence",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous gagnez la maîtrise d'une compétence de votre choix."
+        }
+      ]
+    },
+    {
+      "id": "don",
+      "ordre": 2,
+      "titre": "Don",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous obtenez un don de votre choix."
+        }
+      ]
+    }
+  ]
+}

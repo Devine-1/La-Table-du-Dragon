@@ -1,0 +1,28 @@
+{
+  "id": "initie",
+  "nom": "Initié",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vous avez été initié aux mystères d'une religion ancienne, entre rites et connaissances secrètes. Votre foi vous ouvre les portes des temples et vous vaut le respect des croyants. Vous maîtrisez les cérémonies et savez lire les signes sacrés. Votre dévotion est un feu qui brûle en vous, inépuisable."
+    }
+  ],
+  "competences": "Investigation, Religion.",
+  "outils": "Un instrument de musique (utilisé dans les cérémonies de votre religion) ou un ensemble d'outils d'artisan.",
+  "langues": "Une langue au choix.",
+  "equipement": "Symbole sacré (qui vous a été remis quand vous êtes entré dans les ordres), instrument de musique ou outils d'artisan, tenue de cérémonie, habits courants, bourse contenant 10 po",
+  "traits": [
+    {
+      "id": "refuge-du-pelerin",
+      "ordre": 1,
+      "code": 5,
+      "titre": "Refuge du pèlerin",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous êtes un acolyte et recevez le respect de ceux qui partagent votre foi. Vous pouvez accomplir les cérémonies religieuses liées à votre déité. Vous et vos compagnons d'aventure pouvez espérer recevoir des soins gratuits dans les temples, autels et autres endroits dédiés à la divinité que vous vénérez. Cela ne vous dispense par contre pas de fournir les ingrédients nécessaires au lancement des sorts. Ceux qui partagent votre religion peuvent aussi vous donner (mais seulement à vous) de quoi mener un train de vie modeste."
+        }
+      ]
+    }
+  ]
+}

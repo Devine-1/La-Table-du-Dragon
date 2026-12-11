@@ -1,0 +1,358 @@
+[
+ {
+  "id": "acolyte",
+  "nom": "Acolyte"
+ },
+ {
+  "id": "agent_de_faction",
+  "nom": "Agent de faction"
+ },
+ {
+  "id": "anthropologue",
+  "nom": "Anthropologue"
+ },
+ {
+  "id": "archeologue",
+  "nom": "Archéologue"
+ },
+ {
+  "id": "artisan_de_guilde",
+  "nom": "Artisan de guilde"
+ },
+ {
+  "id": "artisan_local",
+  "nom": "Artisan local"
+ },
+ {
+  "id": "artiste",
+  "nom": "Artiste"
+ },
+ {
+  "id": "assassin",
+  "nom": "Assassin"
+ },
+ {
+  "id": "bandit_de_grand_chemin",
+  "nom": "Bandit de grand chemin"
+ },
+ {
+  "id": "batard",
+  "nom": "Bâtard"
+ },
+ {
+  "id": "cambrioleur",
+  "nom": "Cambrioleur"
+ },
+ {
+  "id": "captif",
+  "nom": "Captif"
+ },
+ {
+  "id": "charlatan",
+  "nom": "Charlatan"
+ },
+ {
+  "id": "chasseur",
+  "nom": "Chasseur"
+ },
+ {
+  "id": "chasseur_de_primes_urbain",
+  "nom": "Chasseur de primes urbain"
+ },
+ {
+  "id": "chevalier",
+  "nom": "Chevalier"
+ },
+ {
+  "id": "ciseleur_de_runes",
+  "nom": "Ciseleur de runes"
+ },
+ {
+  "id": "colporteur",
+  "nom": "Colporteur"
+ },
+ {
+  "id": "commercant",
+  "nom": "Commerçant"
+ },
+ {
+  "id": "crapule",
+  "nom": "Crapule"
+ },
+ {
+  "id": "criminel",
+  "nom": "Criminel"
+ },
+ {
+  "id": "cuisinier",
+  "nom": "Cuisinier"
+ },
+ {
+  "id": "devot",
+  "nom": "Dévot"
+ },
+ {
+  "id": "eclaireur",
+  "nom": "Eclaireur"
+ },
+ {
+  "id": "enfant_des_rues",
+  "nom": "Enfant des rues"
+ },
+ {
+  "id": "ermite",
+  "nom": "Ermite"
+ },
+ {
+  "id": "erudit",
+  "nom": "Erudit"
+ },
+ {
+  "id": "espion",
+  "nom": "Espion"
+ },
+ {
+  "id": "explorateur",
+  "nom": "Explorateur"
+ },
+ {
+  "id": "fugitif",
+  "nom": "Fugitif"
+ },
+ {
+  "id": "garde",
+  "nom": "Garde"
+ },
+ {
+  "id": "gardien_des_portails",
+  "nom": "Gardien des portails"
+ },
+ {
+  "id": "gardien_tribal",
+  "nom": "Gardien tribal"
+ },
+ {
+  "id": "gens_du_voyage",
+  "nom": "Gens du voyage"
+ },
+ {
+  "id": "gigantin",
+  "nom": "Gigantin"
+ },
+ {
+  "id": "gladiateur",
+  "nom": "Gladiateur"
+ },
+ {
+  "id": "grand_voyageur",
+  "nom": "Grand voyageur"
+ },
+ {
+  "id": "guide",
+  "nom": "Guide"
+ },
+ {
+  "id": "habitant_de_la_foret",
+  "nom": "Habitant de la forêt"
+ },
+ {
+  "id": "hante",
+  "nom": "Hanté"
+ },
+ {
+  "id": "heros_du_peuple",
+  "nom": "Héros du peuple"
+ },
+ {
+  "id": "historique_sur_mesure",
+  "nom": "Historique sur mesure"
+ },
+ {
+  "id": "homme_de_loi",
+  "nom": "Homme de loi"
+ },
+ {
+  "id": "homme_medecine",
+  "nom": "Homme-médecine"
+ },
+ {
+  "id": "idiot_du_village",
+  "nom": "Idiot du village"
+ },
+ {
+  "id": "initie",
+  "nom": "Initié"
+ },
+ {
+  "id": "inquisiteur",
+  "nom": "Inquisiteur"
+ },
+ {
+  "id": "itinerant",
+  "nom": "Itinérant"
+ },
+ {
+  "id": "journalier",
+  "nom": "Journalier"
+ },
+ {
+  "id": "juriste",
+  "nom": "Juriste"
+ },
+ {
+  "id": "laboureur",
+  "nom": "Laboureur"
+ },
+ {
+  "id": "limier",
+  "nom": "Limier"
+ },
+ {
+  "id": "manouvrier",
+  "nom": "Manouvrier"
+ },
+ {
+  "id": "marchand_de_guilde",
+  "nom": "Marchand de guilde"
+ },
+ {
+  "id": "marin",
+  "nom": "Marin"
+ },
+ {
+  "id": "medecin",
+  "nom": "Médecin"
+ },
+ {
+  "id": "mendiant",
+  "nom": "Mendiant"
+ },
+ {
+  "id": "mercenaire_veteran",
+  "nom": "Mercenaire vétéran"
+ },
+ {
+  "id": "militaire",
+  "nom": "Militaire"
+ },
+ {
+  "id": "misereux",
+  "nom": "Miséreux"
+ },
+ {
+  "id": "naturaliste",
+  "nom": "Naturaliste"
+ },
+ {
+  "id": "noble",
+  "nom": "Noble"
+ },
+ {
+  "id": "noblese_d_epee",
+  "nom": "Noblese d'épée"
+ },
+ {
+  "id": "noblesse_de_robe",
+  "nom": "Noblesse de robe"
+ },
+ {
+  "id": "officier",
+  "nom": "Officier"
+ },
+ {
+  "id": "orphelin",
+  "nom": "Orphelin"
+ },
+ {
+  "id": "palefrenier",
+  "nom": "Palefrenier"
+ },
+ {
+  "id": "patrouilleur",
+  "nom": "Patrouilleur"
+ },
+ {
+  "id": "philosophe_planaire",
+  "nom": "Philosophe planaire"
+ },
+ {
+  "id": "pilleur_de_ruines",
+  "nom": "Pilleur de ruines"
+ },
+ {
+  "id": "pirate",
+  "nom": "Pirate"
+ },
+ {
+  "id": "precepteur",
+  "nom": "Précepteur"
+ },
+ {
+  "id": "predicateur",
+  "nom": "Prédicateur"
+ },
+ {
+  "id": "primitif",
+  "nom": "Primitif"
+ },
+ {
+  "id": "rebouteux",
+  "nom": "Rebouteux"
+ },
+ {
+  "id": "repenti",
+  "nom": "Repenti"
+ },
+ {
+  "id": "sage",
+  "nom": "Sage"
+ },
+ {
+  "id": "saltimbanque",
+  "nom": "Saltimbanque"
+ },
+ {
+  "id": "sang_bleu",
+  "nom": "Sang bleu"
+ },
+ {
+  "id": "sauvageon",
+  "nom": "Sauvageon"
+ },
+ {
+  "id": "serveur",
+  "nom": "Serveur"
+ },
+ {
+  "id": "serviteur",
+  "nom": "Serviteur"
+ },
+ {
+  "id": "soldat",
+  "nom": "Soldat"
+ },
+ {
+  "id": "solitaire",
+  "nom": "Solitaire"
+ },
+ {
+  "id": "trappeur",
+  "nom": "Trappeur"
+ },
+ {
+  "id": "vagabond",
+  "nom": "Vagabond"
+ },
+ {
+  "id": "villageois",
+  "nom": "Villageois"
+ },
+ {
+  "id": "voleur_a_la_tire",
+  "nom": "Voleur à la tire"
+ },
+ {
+  "id": "voyageur",
+  "nom": "Voyageur"
+ }
+]

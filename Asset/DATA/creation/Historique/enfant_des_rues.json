@@ -1,0 +1,28 @@
+{
+  "id": "enfant_des_rues",
+  "nom": "Enfant des rues",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vous avez grandi dans les ruelles d'une grande ville, apprenant à survivre par vos seules ressources. Vous connaissez les passages secrets et les raccourcis invisibles aux autres. Votre petite souris et votre couteau sont vos seuls compagnons fidèles. La ville est votre terrain de jeu et son anonymité votre protection."
+    }
+  ],
+  "competences": "Discrétion, Escamotage",
+  "outils": "kit de déguisement, outils de voleur",
+  "langues": null,
+  "equipement": "un petit couteau, une carte de la ville dans laquelle vous avez grandi, une souris domestiquée, un souvenir de vos parents, des vêtements communs et une bourse contenant 10 po.",
+  "traits": [
+    {
+      "id": "secrets-de-la-ville",
+      "ordre": 1,
+      "code": 4,
+      "titre": "Secrets de la ville",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous connaissez les ruelles secrètes et vous vous déplacez à toute vitesse dans les cités. Vous pouvez trouver des passages dans un labyrinthe urbain, passages que d'autres rateraient. Lorsque vous n'êtes pas dans une situation de combat, vous (et les compagnons que vous menez) pouvez vous déplacer en ville d'un point à un autre deux fois plus rapidement que ce que votre vitesse vous permettrait en temps normal."
+        }
+      ]
+    }
+  ]
+}

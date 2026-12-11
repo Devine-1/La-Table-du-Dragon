@@ -1,0 +1,2702 @@
+{
+ "artificier": {
+  "nom": "Artificier",
+  "de_vie": 8,
+  "sauvegardes": [
+   "con",
+   "int"
+  ],
+  "incantation": "int",
+  "ressource": "Objet imprégné",
+  "base": "Dés de vie: 1d8 par niveau d'artificier\nPV au niveau 1: 8+ Mod. de CON\nArmures: légères, intermédiaires, bouclier / Armes: courantes\nOutils: outils de bricoleur, outils de voleur, un type d'outils d'artisan de votre choix\nJets de sauvegarde: Constitution, Intelligence\nCompétences: deux au choix parmi Arcanes, Escamotage, Histoire, Investigation, Médecine, Nature, Perception\nEQUIPEMENT DE DEPART\nDeux armes courantes de votre choix; une arbalète légère et 20 carreaux; au choix : une armure de cuir clouté ou une armure d'écailles; des outils de voleur et un paquetage d'exploration souterraine \nSi vous renoncez à cet équipement de départ ainsi qu'aux objets octroyés par votre historique, vous débutez avec 4 x 10 po pour vous acheter du matériel.",
+  "emplacements": {
+   "1": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "2": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "3": [
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "4": [
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "5": [
+    4,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "6": [
+    4,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "7": [
+    4,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "8": [
+    4,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "9": [
+    4,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "10": [
+    4,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "11": [
+    4,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "12": [
+    4,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "13": [
+    4,
+    3,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "14": [
+    4,
+    3,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "15": [
+    4,
+    3,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "16": [
+    4,
+    3,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "17": [
+    4,
+    3,
+    3,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "18": [
+    4,
+    3,
+    3,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "19": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "20": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "ameliorations": [
+   4,
+   8,
+   12,
+   16,
+   19
+  ]
+ },
+ "barbare": {
+  "nom": "Barbare",
+  "de_vie": 12,
+  "sauvegardes": [
+   "for",
+   "con"
+  ],
+  "incantation": null,
+  "ressource": null,
+  "base": "Dés de vie : 1d12 par niveau de barbare\nPoints de vie au niveau 1 : 12 + Mod. de CON\nArmures: armures légères, armures intermédiaires, bouclier / Armes : armes courantes, armes de guerre\nOutils : aucun\nJets desauvegarde: Force, Constitution\nCompétences : deux au choix parmi : Athlétisme, Dressage,\nIntimidation, Nature, Perception et Survie\nÉQUIPEMENT\n(a) une hache à deux mains ou (b) n'importe quelle arme de\nguerre de corps à corps ; (a) deux hachettes ou (b) n'importe quelle arme courante ; un paquetage d'explorateur et quatre javelines",
+  "emplacements": {},
+  "ameliorations": [
+   4,
+   8,
+   12,
+   16,
+   19
+  ]
+ },
+ "barde": {
+  "nom": "Barde",
+  "de_vie": 8,
+  "sauvegardes": [
+   "dex",
+   "cha"
+  ],
+  "incantation": "cha",
+  "ressource": "Inspiration bardique",
+  "base": "Dés de vie: 1d8 par niveau de barde\nPoints de vie au niveau 1 : 8 + votre Mod. de CON\nArmures: armures légères / Armes: armes courantes, arbalète de poing, épée, rapière, épée courte\nOutils: trois instruments de musique de votre choix\nJets de sauvegarde : Dextérité, Charisme\nCompétences: trois au choix\nÉQUIPEMENT\n(a) une rapière, (b) une épée longue ou (c) n'importe quelle\narme courante; (a) un paquetage de diplomate ou (b) un paquetage d'artiste; (a) un luth ou (b) n'importe quel autre instrument de musique; une armure de cuir et une dague",
+  "emplacements": {
+   "1": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "2": [
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "3": [
+    4,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "4": [
+    4,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "5": [
+    4,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "6": [
+    4,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "7": [
+    4,
+    3,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "8": [
+    4,
+    3,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "9": [
+    4,
+    3,
+    3,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "10": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "11": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    1,
+    0,
+    0,
+    0
+   ],
+   "12": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    1,
+    0,
+    0,
+    0
+   ],
+   "13": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    1,
+    1,
+    0,
+    0
+   ],
+   "14": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    1,
+    1,
+    0,
+    0
+   ],
+   "15": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    1,
+    1,
+    1,
+    0
+   ],
+   "16": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    1,
+    1,
+    1,
+    0
+   ],
+   "17": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "18": [
+    4,
+    3,
+    3,
+    3,
+    3,
+    1,
+    1,
+    1,
+    1
+   ],
+   "19": [
+    4,
+    3,
+    3,
+    3,
+    3,
+    2,
+    1,
+    1,
+    1
+   ],
+   "20": [
+    4,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    1,
+    1
+   ]
+  },
+  "ameliorations": [
+   4,
+   8,
+   12,
+   16,
+   19
+  ]
+ },
+ "clerc": {
+  "nom": "Clerc",
+  "de_vie": 8,
+  "sauvegardes": [
+   "sag",
+   "cha"
+  ],
+  "incantation": "sag",
+  "ressource": "Canalisation d'énergie divine",
+  "base": "Dés de vie : 1d8 par niveau de clerc\nPoints de vie au niveau 1 : 8 + Mod de CON\nArmures : armures légères, armures intermédiaires, boucliers / Armes: armes courantes\nOutils : aucun\nJets de sauvegarde : Sagesse, Charisme\nCompétences : choisissez deux compétences parmi les suivantes : Histoire, Médecine, Perspicacité, Persuasion, Religion\nÉQUIPEMENT\n(a) une masse d'armes ou (b) un marteau de guerre (si vous\nmaîtrisez cette arme); (a) une armure d'écailles, (b) une armure de cuir ou (c) une cotte de maille (si vous maîtrisez son port); (a) une arbalète légère avec 20 carreaux ou (b) n'importe quelle arme courante; (a) un paquetage d'ecclésiastique ou (b) un paquetage d'explorateur; un bouclier et un symbole sacré",
+  "emplacements": {
+   "1": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "2": [
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "3": [
+    4,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "4": [
+    4,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "5": [
+    4,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "6": [
+    4,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "7": [
+    4,
+    3,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "8": [
+    4,
+    3,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "9": [
+    4,
+    3,
+    3,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "10": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "11": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    1,
+    0,
+    0,
+    0
+   ],
+   "12": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    1,
+    0,
+    0,
+    0
+   ],
+   "13": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    1,
+    1,
+    0,
+    0
+   ],
+   "14": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    1,
+    1,
+    0,
+    0
+   ],
+   "15": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    1,
+    1,
+    1,
+    0
+   ],
+   "16": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    1,
+    1,
+    1,
+    0
+   ],
+   "17": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "18": [
+    4,
+    3,
+    3,
+    3,
+    3,
+    1,
+    1,
+    1,
+    1
+   ],
+   "19": [
+    4,
+    3,
+    3,
+    3,
+    3,
+    2,
+    1,
+    1,
+    1
+   ],
+   "20": [
+    4,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    1,
+    1
+   ]
+  },
+  "ameliorations": [
+   4,
+   8,
+   12,
+   16,
+   19
+  ]
+ },
+ "druide": {
+  "nom": "Druide",
+  "de_vie": 8,
+  "sauvegardes": [
+   "int",
+   "sag"
+  ],
+  "incantation": "sag",
+  "ressource": "Forme animale",
+  "base": "Dés de vie : 1d8 par niveau de druide\nPoints de vie au niveau 1: 8 + votre Mod. de CON\nArmures : armures légères, armures intermédiaires, bouclier\n(les druides n'utilisent pas d'armures ni de boucliers\nfaits en métal) / Armes: gourdin, dague, fléchette, javeline, massue, bâton, cimeterre, serpe, fronde, lance\nOutils: matériel d'herboriste\nJets de sauvegarde : Intelligence, Sagesse\nCompétences : choisissez deux compétences parmi les suivantes: Arcanes, Dressage, Médecine, Nature, Perception, Perspicacité, Religion et Survie.\nÉQUIPEMENT\n(a) un bouclier de bois ou (b) n'importe quelle arme courante; (a) un cimeterre ou (b) n'importe quelle arme de corps à corps courante; une armure de cuir, un paquetage d'explorateur et un focaliseur druidique",
+  "emplacements": {
+   "1": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "2": [
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "3": [
+    4,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "4": [
+    4,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "5": [
+    4,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "6": [
+    4,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "7": [
+    4,
+    3,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "8": [
+    4,
+    3,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "9": [
+    4,
+    3,
+    3,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "10": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "11": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    1,
+    0,
+    0,
+    0
+   ],
+   "12": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    1,
+    0,
+    0,
+    0
+   ],
+   "13": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    1,
+    1,
+    0,
+    0
+   ],
+   "14": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    1,
+    1,
+    0,
+    0
+   ],
+   "15": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    1,
+    1,
+    1,
+    0
+   ],
+   "16": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    1,
+    1,
+    1,
+    0
+   ],
+   "17": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "18": [
+    4,
+    3,
+    3,
+    3,
+    3,
+    1,
+    1,
+    1,
+    1
+   ],
+   "19": [
+    4,
+    3,
+    3,
+    3,
+    3,
+    2,
+    1,
+    1,
+    1
+   ],
+   "20": [
+    4,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    1,
+    1
+   ]
+  },
+  "ameliorations": [
+   4,
+   8,
+   12,
+   16,
+   19
+  ]
+ },
+ "ensorceleur": {
+  "nom": "Ensorceleur",
+  "de_vie": 6,
+  "sauvegardes": [
+   "con",
+   "cha"
+  ],
+  "incantation": "cha",
+  "ressource": "Point de sorcellerie",
+  "base": "Dés de vie : 1d6 par niveau d'ensorceleur\nPoints de vie au niveau 1: 6 + Mod. de CON\nArmures: aucune / Armes: dague, fléchette, fronde, bâton, arbalète légère\nOutils : aucun\nJets de sauvegarde: Constitution, Charisme\nCompétences : choisissez deux compétences parmi les suivantes : Arcanes, Intimidation, Persuasion, Religion et Supercherie\nÉQUIPEMENT\n(a) une arbalète légère et 20 carreaux ou (b) n'importe quelle\narme courante / (a) une sacoche à composantes ou (b) un focaliseur arcanique / (a) un paquetage d'exploration souterraine ou (b) un paquetage d'explorateur / deux dagues",
+  "emplacements": {
+   "1": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "2": [
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "3": [
+    4,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "4": [
+    4,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "5": [
+    4,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "6": [
+    4,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "7": [
+    4,
+    3,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "8": [
+    4,
+    3,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "9": [
+    4,
+    3,
+    3,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "10": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "11": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    1,
+    0,
+    0,
+    0
+   ],
+   "12": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    1,
+    0,
+    0,
+    0
+   ],
+   "13": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    1,
+    1,
+    0,
+    0
+   ],
+   "14": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    1,
+    1,
+    0,
+    0
+   ],
+   "15": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    1,
+    1,
+    1,
+    0
+   ],
+   "16": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    1,
+    1,
+    1,
+    0
+   ],
+   "17": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "18": [
+    4,
+    3,
+    3,
+    3,
+    3,
+    1,
+    1,
+    1,
+    1
+   ],
+   "19": [
+    4,
+    3,
+    3,
+    3,
+    3,
+    2,
+    1,
+    1,
+    1
+   ],
+   "20": [
+    4,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    1,
+    1
+   ]
+  },
+  "ameliorations": [
+   4,
+   8,
+   12,
+   16,
+   19
+  ]
+ },
+ "guerrier": {
+  "nom": "Guerrier",
+  "de_vie": 10,
+  "sauvegardes": [
+   "for",
+   "con"
+  ],
+  "incantation": null,
+  "ressource": null,
+  "base": "Dés devie: 1d10 par niveau de guerrier\nPoints de vie au niveau 1 : 10 + votre modificateur\nde Constitution\nArmures: toutes les armures, bouclier / Armes : armes courantes, armes de guerre\nOutils : aucun\nJets de sauvegarde : Force, Constitution\nCompétences : choisissez deux compétences parmi les suivantes : Acrobaties, Athlétisme, Dressage, Histoire, Intimidation, Perception, Perspicacité et Survie.\nÉQUIPEMENT\n(a) une cotte de mailles ou (b) une armure de cuir, un arc long\net 20 flèches. / (a) une arme de guerre et un bouclier ou (b) deux armes de guerre / (a) une arbalète légère avec 20 carreaux ou (b) deux hachettes / (a) un paquetage d'exploration souterraine ou (b) un paquetage d'explorateur",
+  "emplacements": {
+   "1": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "2": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "3": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "4": [
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "5": [
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "6": [
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "7": [
+    4,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "8": [
+    4,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "9": [
+    4,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "10": [
+    4,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "11": [
+    4,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "12": [
+    4,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "13": [
+    4,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "14": [
+    4,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "15": [
+    4,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "16": [
+    4,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "17": [
+    4,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "18": [
+    4,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "19": [
+    4,
+    3,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "20": [
+    4,
+    3,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "ameliorations": [
+   4,
+   6,
+   8,
+   12,
+   14,
+   16,
+   19
+  ]
+ },
+ "magicien": {
+  "nom": "Magicien",
+  "de_vie": 6,
+  "sauvegardes": [
+   "int",
+   "sag"
+  ],
+  "incantation": "int",
+  "ressource": "Autre",
+  "base": "Dés de vie: 1d6 par niveau de magicien\nPoints de vie au niveau 1 : 6 + Mod. de CON\nArmures: aucune / Armes : dague, fléchette, fronde, bâton, arbalète légère\nOutils: aucun\nJets de sauvegarde : Intelligence, Sagesse\nCompétences: choisissez deux compétences parmi les suivantes : Arcanes, Histoire, Investigation, Médecine, Perspicacité et Religion.\nÉQUIPEMENT: (a) un bâton ou (b) une dague; (a) une sacoche à composantes ou (b) un focaliseur arcanique; (a) un paquetage d'érudit ou (b) un paquetage d'explorateur; un grimoire",
+  "emplacements": {
+   "1": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "2": [
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "3": [
+    4,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "4": [
+    4,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "5": [
+    4,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "6": [
+    4,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "7": [
+    4,
+    3,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "8": [
+    4,
+    3,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "9": [
+    4,
+    3,
+    3,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "10": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "11": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    1,
+    0,
+    0,
+    0
+   ],
+   "12": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    1,
+    0,
+    0,
+    0
+   ],
+   "13": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    1,
+    1,
+    0,
+    0
+   ],
+   "14": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    1,
+    1,
+    0,
+    0
+   ],
+   "15": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    1,
+    1,
+    1,
+    0
+   ],
+   "16": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    1,
+    1,
+    1,
+    0
+   ],
+   "17": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "18": [
+    4,
+    3,
+    3,
+    3,
+    3,
+    1,
+    1,
+    1,
+    1
+   ],
+   "19": [
+    4,
+    3,
+    3,
+    3,
+    3,
+    2,
+    1,
+    1,
+    1
+   ],
+   "20": [
+    4,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    1,
+    1
+   ]
+  },
+  "ameliorations": [
+   4,
+   8,
+   12,
+   16,
+   19
+  ]
+ },
+ "moine": {
+  "nom": "Moine",
+  "de_vie": 8,
+  "sauvegardes": [
+   "for",
+   "dex"
+  ],
+  "incantation": null,
+  "ressource": null,
+  "base": "Dés de vie: 1d8 par niveau de moine\nPoints de vie au niveau 1 : 8 + Mod. de CON\nArmures:aucune / Armes: armes courantes, épées courtes\nOutils : choisissez un type d'outils d'artisan ou un\ninstrument de musique\nJets de sauvegarde : Force, Dextérité\nCompétences : choisissez deux compétences parmi : Acrobaties, Athlétisme, Histoire, Perspicacité, Religion et Discrétion\nÉQUIPEMENT: (a) une épée courte ou (b) n'importe quelle arme courante; (a) un paquetage d'exploration souterraine ou (b) un paque­tage d'explorateur; 10 fléchettes",
+  "emplacements": {},
+  "ameliorations": [
+   4,
+   8,
+   12,
+   16,
+   19
+  ]
+ },
+ "occultiste": {
+  "nom": "Occultiste",
+  "de_vie": 8,
+  "sauvegardes": [
+   "sag",
+   "cha"
+  ],
+  "incantation": "cha",
+  "ressource": "Arcanum mystique",
+  "base": "Dés de vie : 1d8 par niveau de sorcier\nPoints de vie au niveau 1 : 8 + Mod. de CON\nArmures : armures légères / Armes : armes courantes\nOutils : aucun\nJets de sauvegarde : Sagesse, Charisme\nCompétences : choisissez deux compétences parmi les suivantes : Arcanes, Histoire, Intimidation, Investigation, Nature, Religion et Supercherie\nÉQUIPEMENT : (a) une arbalète légère et 20 carreaux ou (b) n'importe quelle arme courante; (a) une sacoche à composantes ou (b) un focaliseur arcanique; (a) un paquetage d'érudit ou (b) un paquetage d'exploration souterraine; une armure de cuir, n'importe quelle arme courante et deux dagues",
+  "emplacements": {
+   "1": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "2": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "3": [
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "4": [
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "5": [
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "6": [
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "7": [
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "8": [
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "9": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "10": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "11": [
+    0,
+    0,
+    0,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   "12": [
+    0,
+    0,
+    0,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   "13": [
+    0,
+    0,
+    0,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   "14": [
+    0,
+    0,
+    0,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   "15": [
+    0,
+    0,
+    0,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   "16": [
+    0,
+    0,
+    0,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   "17": [
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0
+   ],
+   "18": [
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0
+   ],
+   "19": [
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0
+   ],
+   "20": [
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "ameliorations": [
+   4,
+   8,
+   12,
+   16,
+   19
+  ]
+ },
+ "paladin": {
+  "nom": "Paladin",
+  "de_vie": 10,
+  "sauvegardes": [
+   "sag",
+   "cha"
+  ],
+  "incantation": "cha",
+  "ressource": "Imposition des mains",
+  "base": "Dés de vie: 1d10 par niveau de paladin\nPoints de vie au niveau 1 : 10 + votre modificateur\nde Constitution\nArmures: toutes les armures, bouclier / Armes: armes courantes, armes de guerre\nOutils: aucun\nJets de sauvegarde : Sagesse, Charisme\nCompétences : choisissez deux compétences parmi les suivantes : Athlétisme, Intimidation, Médecine, Perspicacité, Persuasion et Religion.\nÉQUIPEMENT: (a) une arme de guerre et un bouclier ou(b) deux armes de guerre; (a) cinq javelines ou (b) n'importe quelle arme de corps à corps courante; (a) un paquetage d'ecclésiastique ou (b) un paquetage d'explorateur; une cotte de mailles et un symbole sacré",
+  "emplacements": {
+   "1": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "2": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "3": [
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "4": [
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "5": [
+    4,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "6": [
+    4,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "7": [
+    4,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "8": [
+    4,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "9": [
+    4,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "10": [
+    4,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "11": [
+    4,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "12": [
+    4,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "13": [
+    4,
+    3,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "14": [
+    4,
+    3,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "15": [
+    4,
+    3,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "16": [
+    4,
+    3,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "17": [
+    4,
+    3,
+    3,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "18": [
+    4,
+    3,
+    3,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "19": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "20": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "ameliorations": [
+   4,
+   8,
+   12,
+   16,
+   19
+  ]
+ },
+ "rodeur": {
+  "nom": "Rôdeur",
+  "de_vie": 10,
+  "sauvegardes": [
+   "for",
+   "dex"
+  ],
+  "incantation": "sag",
+  "ressource": "Autre",
+  "base": "Dés de vie: 1d10 par niveau de rôdeur\nPoints de vie au niveau 1 : 10 + Mod. de CON\nArmures: armures légères, armures intermédiaires, bouclier / Armes: armes courantes, armes de guerre\nOutils: aucun\nJets de sauvegarde : Force, Dextérité\nCompétences : choisissez trois compétences parmi Athlétisme, Discrétion, Dressage, Investigation, Nature, Perception, Perspicacité et Survie.\nÉQUIPEMENT : (a) une armure d'écailles ou (b) une armure de cuir; (a) deux épées courtes ou (b) deuxarmes courantes de corps à corps; (a) un paquetage d'explorationsouterraine ou (p) un paque­tage d'explorateur; un arc long et un carquois contenant 20 flèches",
+  "emplacements": {
+   "1": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "2": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "3": [
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "4": [
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "5": [
+    4,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "6": [
+    4,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "7": [
+    4,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "8": [
+    4,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "9": [
+    4,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "10": [
+    4,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "11": [
+    4,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "12": [
+    4,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "13": [
+    4,
+    3,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "14": [
+    4,
+    3,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "15": [
+    4,
+    3,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "16": [
+    4,
+    3,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "17": [
+    4,
+    3,
+    3,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "18": [
+    4,
+    3,
+    3,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "19": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "20": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "ameliorations": [
+   4,
+   8,
+   12,
+   16,
+   19
+  ]
+ },
+ "roublard": {
+  "nom": "Roublard",
+  "de_vie": 8,
+  "sauvegardes": [
+   "dex",
+   "int"
+  ],
+  "incantation": null,
+  "ressource": null,
+  "base": "Dés de vie: 1d8 par niveau de roublard\nPoints de vie au niveau 1 : 8 + Mod. de CON\nArmures:armures légères / Armes :armes courantes, arbalète de poing, épée longue, rapière, épées courte\nOutils :outils de voleur\nJets de sauvegarde : Dextérité, Intelligence\nCompétences: choisissez quatre compétences parmi les suivantes : Acrobaties, Athlétisme, Discrétion, Escamotage, Intimidation, Investigation, Perception, Perspicacité, Persuasion, Représentation et Supercherie.\nÉQUIPEMENT : (a) une rapière ou (b) une épée courte; (a) un arc court et un carquois avec 20 flèches ou (b) une épée\ncourte; (a) un paquetage de cambrioleur, (b) un paquetage d'exploration souterraine, ou (c) un paquetage d'explorateur; (a) une armure de cuir, deux dagues et des outils de voleur",
+  "emplacements": {
+   "1": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "2": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "3": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "4": [
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "5": [
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "6": [
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "7": [
+    4,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "8": [
+    4,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "9": [
+    4,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "10": [
+    4,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "11": [
+    4,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "12": [
+    4,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "13": [
+    4,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "14": [
+    4,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "15": [
+    4,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "16": [
+    4,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "17": [
+    4,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "18": [
+    4,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "19": [
+    4,
+    3,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "20": [
+    4,
+    3,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "ameliorations": [
+   4,
+   8,
+   10,
+   12,
+   16,
+   19
+  ]
+ },
+ "chasseur_de_sang": {
+  "nom": "Chasseur de sang",
+  "de_vie": 10,
+  "sauvegardes": [
+   "dex",
+   "int"
+  ],
+  "incantation": null,
+  "ressource": "Hémocraft",
+  "base": "Dés de Vie : 1d10 par niveau de Chasseur de Sang\nPoints de Vie au Niveau 1 : 10 + votre modificateur de Constitution\nArmures : Armure légère, armure intermédiaire, boucliers\nArmes : Armes simples, armes martiales\nOutils : Matériel d'alchimiste\nJets de Sauvegarde : Dextérité, Intelligence\nCompétences : Choisissez trois parmi Acrobaties, Arcanes, Athlétisme, Histoire, Perspicacité, Investigation, Religion, et Survie\nÉquipement: Une arme martiale ou deux armes simples, Une arbalète légère et 20 carreaux, Une armure en cuir clouté ou une armure en écailles, Un sac d'explorateur et du matériel d'alchimiste",
+  "emplacements": {},
+  "ameliorations": [
+   4,
+   8,
+   12,
+   16,
+   19
+  ]
+ }
+}

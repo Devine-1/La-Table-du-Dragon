@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Le matos des pégu</title>
+    <style>
+      @font-face {
+        font-family: "Cinzel Deco";
+        src: url("Asset/Font/CinzelDecorative-Bold.ttf");
+        font-weight: 700;
+      }
+      @font-face {
+        font-family: "IM Fell";
+        src: url("Asset/Font/IMFellEnglish-Regular.ttf");
+      }
+      @font-face {
+        font-family: "Cormorant";
+        src: url("Asset/Font/CormorantGaramond-Regular.ttf");
+      }
+      @font-face {
+        font-family: "Medieval";
+        src: url("Asset/Font/MedievalSharp-Regular.ttf");
+      }
+      :root {
+        --ink: #2b1f17;
+        --blood: #5e1914;
+        --gold: #c9a227;
+        --line: rgba(94, 25, 20, 0.35);
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #e8d6ac url("Asset/image/Fond-DND.jpg") center/cover fixed;
+        color: var(--ink);
+        font:
+          17px/1.4 Cormorant,
+          Georgia,
+          serif;
+      }
+      .page {
+        max-width: 1700px;
+        margin: 0 auto;
+        padding: 16px;
+      }
+      .sheet {
+        background: rgba(255, 253, 248, 0.93);
+        border: 2px solid var(--blood);
+        border-radius: 12px;
+        padding: 20px 26px;
+        box-shadow: 0 10px 30px rgba(17, 12, 8, 0.25);
+      }
+      h1 {
+        font:
+          700 2rem "Cinzel Deco",
+          Georgia,
+          serif;
+        color: var(--blood);
+        text-align: center;
+        margin: 0;
+        padding-bottom: 10px;
+        border-bottom: 2px solid var(--gold);
+      }
+      .sub {
+        text-align: center;
+        font:
+          italic 1rem "IM Fell",
+          Georgia,
+          serif;
+        color: #5b4331;
+        margin: 8px 0 14px;
+      }
+      .tools {
+        display: flex;
+        gap: 12px;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin-bottom: 16px;
+      }
+      #q {
+        width: min(520px, 100%);
+        min-height: 42px;
+        padding: 0 12px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: #fffcf0;
+        font:
+          1.05rem Cormorant,
+          Georgia,
+          serif;
+        color: var(--ink);
+      }
+      .btn {
+        min-height: 42px;
+        padding: 0 16px;
+        border: 1px solid var(--blood);
+        border-radius: 8px;
+        background: transparent;
+        color: var(--blood);
+        font:
+          0.95rem Medieval,
+          Georgia,
+          serif;
+        cursor: pointer;
+      }
+      .btn:hover {
+        background: rgba(94, 25, 20, 0.1);
+      }
+      #n {
+        font:
+          0.95rem Medieval,
+          Georgia,
+          serif;
+        color: var(--blood);
+      }
+      .cols {
+        display: grid;
+        gap: 20px;
+        align-items: start;
+      }
+      .col {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        min-width: 0;
+      }
+      .blk {
+        background: linear-gradient(
+          180deg,
+          rgba(255, 255, 255, 0.75),
+          rgba(232, 220, 198, 0.35)
+        );
+        border: 2px solid var(--blood);
+        border-radius: 8px;
+        padding: 12px 14px;
+      }
+      .blk > h2 {
+        font:
+          700 1.15rem "Cinzel Deco",
+          Georgia,
+          serif;
+        color: var(--blood);
+        margin: 0 0 8px;
+        padding-bottom: 6px;
+        border-bottom: 1px solid var(--gold);
+      }
+      .blk h3 {
+        font:
+          700 0.95rem "Cinzel Deco",
+          Georgia,
+          serif;
+        color: var(--blood);
+        margin: 12px 0 4px;
+        opacity: 0.9;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 0.92rem;
+        line-height: 1.35;
+      }
+      th,
+      td {
+        border: 1px solid var(--line);
+        padding: 3px 7px;
+        text-align: left;
+        vertical-align: top;
+      }
+      th {
+        background: rgba(94, 25, 20, 0.1);
+        font:
+          0.82rem Medieval,
+          Georgia,
+          serif;
+        color: var(--blood);
+      }
+      tbody tr:nth-child(even) {
+        background: rgba(201, 162, 39, 0.09);
+      }
+      tbody tr:hover {
+        background: rgba(201, 162, 39, 0.22);
+      }
+      .kit {
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        padding: 6px 10px;
+        margin: 6px 0;
+        background: rgba(255, 252, 240, 0.7);
+      }
+      .kit b {
+        font-family: "IM Fell", Georgia, serif;
+        font-size: 1.05rem;
+      }
+      .kit span {
+        display: block;
+        font-size: 0.92rem;
+        color: #5b4331;
+      }
+      .hide {
+        display: none;
+      }
+      .vide {
+        text-align: center;
+        padding: 30px;
+        font:
+          italic 1.1rem "IM Fell",
+          Georgia,
+          serif;
+        color: #5b4331;
+      }
+      #err {
+        padding: 14px;
+        border: 1px solid #a11a1a;
+        background: #fff3c4;
+        border-radius: 8px;
+        margin-bottom: 12px;
+      }
+      @media (max-width: 1100px) {
+        .cols {
+          grid-template-columns: 1fr 1fr !important;
+        }
+      }
+      @media (max-width: 720px) {
+        .cols {
+          grid-template-columns: 1fr !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="top">
+      <div class="hl" id="hnav"></div>
+      <div class="ht" id="hct"></div>
+      <div class="hr"></div>
+    </header>
+    <div class="page">
+      <div class="sheet">
+        <h1>Le matos des pégu</h1>
+        <div class="sub">
+          Référence complète du matériel, Donjons &amp; Dragons 5e
+        </div>
+        <div class="tools">
+          <input
+            id="q"
+            type="search"
+            placeholder="Rechercher un objet, une arme, une propriété…"
+            autocomplete="off"
+          /><button class="btn" id="raz" type="button">Effacer</button
+          ><span id="n"></span>
+        </div>
+        <div id="err" hidden></div>
+        <div class="cols" id="cols"></div>
+        <div class="vide hide" id="vide">
+          Aucun objet ne correspond à cette recherche.
+        </div>
+      </div>
+    </div>
+    <footer id="ft"></footer>
+    <script src="Asset/JS/entete.js"></script>
+    <script>
+      const B = "Asset/DATA/Inventaire/",
+        $ = (s) => document.querySelector(s);
+      const esc = (s) =>
+        String(s ?? "").replace(
+          /[&<>"]/g,
+          (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c],
+        );
+      const nz = (s) =>
+        String(s)
+          .normalize("NFD")
+          .replace(/[\u0300-\u036f]/g, "")
+          .toLowerCase();
+      const get = (u) =>
+        fetch(B + u).then((r) => {
+          if (!r.ok) throw Error(u + " : HTTP " + r.status);
+          return r.json();
+        });
+      const table = (h, rows) =>
+        `<table><thead><tr>${h.map((c) => `<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>${rows.map((r) => `<tr>${r.map((c) => `<td>${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
+      async function start() {
+        Entete.init();
+        const bad = [],
+          tol = (u, d) =>
+            get(u).catch((e) => {
+              bad.push(e.message);
+              return d;
+            });
+        const [eq, gr, as, sa] = await Promise.all([
+          tol("equipement_dnd.json", []),
+          tol("groupes_matos.json", { colonnes: [] }),
+          tol("armures_speciales.json", []),
+          tol("sacs_dnd.json", { sacs: [] }),
+        ]);
+        if (bad.length) {
+          const e = $("#err");
+          e.hidden = false;
+          e.innerHTML =
+            "<b>Fichiers non lus :</b><br>" +
+            bad.map(esc).join("<br>") +
+            "<br>Ouvrez la page depuis votre serveur local.";
+        }
+        const cat = Object.fromEntries(eq.map((c) => [c.categorie, c])),
+          used = new Set();
+        const cols =
+          gr.colonnes && gr.colonnes.length
+            ? gr.colonnes
+            : [[{ titre: "Matériel", categories: eq.map((c) => c.categorie) }]];
+        $("#cols").style.gridTemplateColumns = `repeat(${cols.length},1fr)`;
+        $("#cols").innerHTML = cols
+          .map(
+            (col) =>
+              `<div class="col">${col
+                .map((g) => {
+                  const cs = (g.categories || []).filter((n) => cat[n]);
+                  cs.forEach((n) => used.add(n));
+                  const sansTitre =
+                    cs.length == 1 && !g.special && cs[0] == g.titre;
+                  let h = cs
+                    .map(
+                      (n) =>
+                        `<div class="cat">${sansTitre ? "" : `<h3>${esc(n)}</h3>`}${table(
+                          cat[n].colonnes,
+                          cat[n].objets.map((o) =>
+                            cat[n].colonnes.map((c) => o[c] ?? ""),
+                          ),
+                        )}</div>`,
+                    )
+                    .join("");
+                  if (g.special == "armures_speciales" && as.length)
+                    h += `<div class="cat"><h3>Armures spéciales (classes et origines)</h3>${table(
+                      ["Armure", "CA", "Description"],
+                      as.map((a) => [a.nom, a.ca, a.description || ""]),
+                    )}</div>`;
+                  if (g.special == "sacs" && sa.sacs && sa.sacs.length)
+                    h += sa.sacs
+                      .map(
+                        (s) =>
+                          `<div class="kit"><b>${esc(s.nom)}</b> (${esc(s.prix)})<span>${esc(s.description)}</span></div>`,
+                      )
+                      .join("");
+                  return h
+                    ? `<section class="blk"><h2>${esc(g.titre)}</h2>${h}</section>`
+                    : "";
+                })
+                .join("")}</div>`,
+          )
+          .join("");
+        // catégories absentes de groupes_matos.json : ajoutées en fin de page
+        const rest = eq.filter((c) => !used.has(c.categorie));
+        if (rest.length)
+          $("#cols").lastElementChild.insertAdjacentHTML(
+            "beforeend",
+            `<section class="blk"><h2>Autres</h2>${rest
+              .map(
+                (c) =>
+                  `<div class="cat"><h3>${esc(c.categorie)}</h3>${table(
+                    c.colonnes,
+                    c.objets.map((o) => c.colonnes.map((k) => o[k] ?? "")),
+                  )}</div>`,
+              )
+              .join("")}</section>`,
+          );
+        document
+          .querySelectorAll("tbody tr,.kit")
+          .forEach((r) => (r._t = nz(r.innerText)));
+        filtre();
+      }
+      function filtre() {
+        const q = nz($("#q").value.trim()),
+          rows = [...document.querySelectorAll("tbody tr,.kit")];
+        let n = 0;
+        rows.forEach((r) => {
+          const ok = !q || r._t.includes(q);
+          r.classList.toggle("hide", !ok);
+          if (ok) n++;
+        });
+        document
+          .querySelectorAll(".cat")
+          .forEach((c) =>
+            c.classList.toggle(
+              "hide",
+              !c.querySelector("tbody tr:not(.hide)") &&
+                !!c.querySelector("tbody"),
+            ),
+          );
+        document
+          .querySelectorAll(".blk")
+          .forEach((b) =>
+            b.classList.toggle(
+              "hide",
+              !b.querySelector("tbody tr:not(.hide),.kit:not(.hide)"),
+            ),
+          );
+        document
+          .querySelectorAll(".col")
+          .forEach((c) =>
+            c.classList.toggle("hide", !c.querySelector(".blk:not(.hide)")),
+          );
+        $("#n").textContent = q
+          ? `${n} résultat${n > 1 ? "s" : ""} sur ${rows.length}`
+          : `${rows.length} fiches de matériel`;
+        $("#vide").classList.toggle("hide", n > 0);
+      }
+      $("#q").addEventListener("input", filtre);
+      $("#raz").addEventListener("click", () => {
+        $("#q").value = "";
+        filtre();
+        $("#q").focus();
+      });
+      document.addEventListener("keydown", (e) => {
+        if (e.key == "/" && document.activeElement != $("#q")) {
+          e.preventDefault();
+          $("#q").focus();
+        }
+      });
+      start().catch((e) => {
+        const x = $("#err");
+        x.hidden = false;
+        x.textContent = "Erreur : " + e.message;
+      });
+    </script>
+  </body>
+</html>

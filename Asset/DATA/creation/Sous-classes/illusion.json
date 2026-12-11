@@ -1,0 +1,84 @@
+{
+  "id": "illusion",
+  "nom": "Illusion",
+  "classe": null,
+  "niveaux": [
+    2,
+    6,
+    10,
+    14
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vous concentrez vos études sur la magie qui éblouit les sens, embrouille l'esprit et trompe même les plus sages. Votre magie est subtile, mais les illusions fabriquées par votre esprit vif rend réel ce qui semble impossible. Quelques illusionnistes, dont de nombreux gnomes magiciens, sont de petits filous qui n'utilisent leurs sorts que pour divertir. D'autres sont les plus sinistres maîtres de la tromperie, utilisant leurs illusions pour effrayer et tromper les autres afin d'obtenir un gain personnel."
+    }
+  ],
+  "traits": [
+    {
+      "id": "illusionniste-erudit",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 2,
+      "titre": "Illusionniste érudit",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 2, lorsque vous choisissez cette école, l'or et le temps que vous devez dépenser pour copier un sort d'illusion dans votre grimoire est divisé par deux."
+        }
+      ]
+    },
+    {
+      "id": "illusion-mineure-amelioree",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 2,
+      "titre": "Illusion mineure améliorée",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 2, vous apprenez le sort mineur illusion mineure. Si vous connaissez déjà ce sort mineur, vous apprenez un autre sort mineur de magicien de votre choix. Le sort mineur ne compte pas dans votre nombre de sorts mineurs connus. Quand vous lancez illusion mineure, vous pouvez créer à la fois un son et une image avec un seul sort."
+        }
+      ]
+    },
+    {
+      "id": "illusions-malleables",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 6,
+      "titre": "Illusions malléables",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 6, lorsque vous lancez un sort d'illusion qui possède une durée de 1 minute ou plus, vous pouvez utiliser votre action pour changer la nature de cette illusion (en respectant les paramètres normaux du sort pour l'illusion), à condition que vous puissiez voir l'illusion."
+        }
+      ]
+    },
+    {
+      "id": "double-illusoire",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 10,
+      "titre": "Double illusoire",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 10, vous pouvez créer une copie illusoire de vous-même en un instant, comme un réflexe instinctif face à un danger. Quand une créature fait un jet d'attaque contre vous, vous pouvez utiliser votre réaction pour interposer ce double illusoire entre l'attaquant et vous-même. L'attaque vous manque automatiquement, et l'illusion se dissipe. Une fois que vous avez utilisé cette capacité, vous ne pouvez plus l'utiliser avant d'avoir terminé un repos court ou long."
+        }
+      ]
+    },
+    {
+      "id": "realite-illusoire",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 14,
+      "titre": "Réalité illusoire",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 14, vous avez appris le secret pour tisser la magie des ombres dans vos illusions et leur donner une semi-réalité. Lorsque vous lancez un sort d'illusion de niveau 1 ou plus, vous pouvez choisir un objet inanimé non magique qui fait partie de l'illusion et en faire un objet réel. Vous pouvez le faire à votre tour par une action bonus lorsque le sort est en cours. L'objet reste réel pendant 1 minute. Par exemple, vous pouvez créer l'illusion d'un pont au-dessus d'un abîme, puis en faire une réalité assez longtemps pour que vos alliés puissent le traverser. L'objet ne peut pas infliger de dégâts ou nuire directement à quiconque."
+        }
+      ]
+    }
+  ]
+}

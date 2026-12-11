@@ -1,0 +1,28 @@
+{
+  "id": "voyageur",
+  "nom": "Voyageur",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vous avez parcouru le monde, adoptant les coutumes de chaque contrée traversée. Votre capacité à vous fondre parmi les locaux est légendaire. Vous connaissez des bribes de nombreuses langues et de nombreuses cultures. Le monde est vaste et vous avez juré d'en voir chaque recoin."
+    }
+  ],
+  "competences": "Survie, Persuasion",
+  "outils": null,
+  "langues": "Deux langues au choix.",
+  "equipement": "un bâton de marche, un souvenir venu d'un pays lointain (choisir ou tirer sur la table des babioles), un livre rempli de notes sur vos périples ou de dessins, une bouteille d'encre et une plume, des vêtements de voyage et une bourse contenant 10 po.",
+  "traits": [
+    {
+      "id": "couleur-locale",
+      "ordre": 1,
+      "code": 4,
+      "titre": "Couleur locale",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vos voyages vous ont appris à adopter rapidement les coutumes des peuples que vous avez croisés, leur accent, leur façon de s'habiller, de se comporter, jusqu'à leur démarche. Lorsque vous arrivez dans une ville ou une région, il ne vous faut pas longtemps pour vous faire passer pour un local. De plus, vous pouvez, si vous le souhaitez, vous comporter comme si vous étiez originaire de tous les endroits que vous avez traversés. Au début de la partie, déterminez avec votre MD combien d'origines vous pouvez imiter."
+        }
+      ]
+    }
+  ]
+}

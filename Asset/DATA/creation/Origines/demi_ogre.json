@@ -1,0 +1,78 @@
+{
+  "id": "demi_ogre",
+  "nom": "Demi-Ogre",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Nul ne sait quelles sont les origines exactes des demi- ogres."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les théories sont nombreuses depuis leur apparition, il y a des siècles. Certaines parlent d'une tribu ogre ayant décidé de s'accoupler avec des humains (de gré ou de force), d'autres d'une expérimentation magique qui aurait mal tourné. Pour la plupart, peu importe : les demi-ogres sont des créatures terrifiantes dont les instincts primaires font des monstres sanguinaires. Personne ne devrait faire confiance à un demi- ogre, et leur arrivée est toujours synonyme de carnage en tous cas, c'est ce que dit la sagesse populaire."
+    }
+  ],
+  "augmentation_caracteristiques": "Votre valeur de Constitution augmente de 2 et votre valeur de Force de 2.",
+  "age": "Les demi-ogres arrivent rapidement à l'âge adulte, à l'âge de 10 ans. Cependant, une fois leur maturité atteinte, ils vieillissent légèrement plus lentement que les êtres humains. Ainsi, un demi-ogre peut vivre jusqu'à un âge de 125 ans, voire plus, pour peu qu'il ait l'incroyable (et rare) chance de ne pas être mort de manière violente auparavant.",
+  "alignement": "Les demi-ogres sont des êtres imprévisibles. Ils tendent souvent vers un alignement Chaotique, même si de rares clans demi-ogres ont appris à se civiliser et sont plus enclins à un alignement Loyal. Les plus sauvages d'entre eux, et ceux élevés au sein de clans ogres, sont souvent mauvais.",
+  "taille": "Les demi-ogres sont de véritables colosses. Les plus petits d'entre eux mesurent 1,80 mètre, mais ils atteignent généralement les 2 mètres de haut, voire plus. Les plus grands peuvent mesurer jusqu'à 2,40 mètres.",
+  "vitesse": "Votre vitesse au sol de base est de 9 mètres.",
+  "langues": "Vous pouvez lire, écrire et parler le commun ainsi que le géant.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "vision-dans-le-noir",
+      "ordre": 1,
+      "titre": "Vision dans le noir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre ascendance ogre vous a octroyé une vision supérieure dans l'obscurité et dans la lumière faible. Dans un rayon de 18 mètres, vous pouvez voir dans une zone de lumière faible comme s'il s'agissait d'une lumière vive et dans l'obscurité comme s'il s'agissait d'une lumière faible. Par contre, vous ne distinguez pas les couleurs dans l'obscurité, seulement des nuances de gris."
+        }
+      ]
+    },
+    {
+      "id": "effrayant",
+      "ordre": 2,
+      "titre": "Effrayant",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous utilisez votre action et vous adoptez une posture agressive, hurlez ou lancez un regard noir suivi d'un grognement effrayant à un adversaire. Ce dernier doit réussir un jet de sauvegarde de Charisme contre une difficulté égale à 8 + votre modificateur de Force + votre bonus de maîtrise. S'il échoue, il est terrorisé pour un nombre de rounds égal à votre bonus de maîtrise. Vous devez effectuer un repos long avant de pouvoir utiliser cette capacité de nouveau."
+        }
+      ]
+    },
+    {
+      "id": "cuir-epais",
+      "ordre": 3,
+      "titre": "Cuir épais",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre peau est si épaisse que vous résistez mieux aux coups que les autres. Vous obtenez une résistance aux dégâts de type contondant."
+        }
+      ]
+    },
+    {
+      "id": "probleme-de-taille",
+      "ordre": 4,
+      "titre": "Problème de taille",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous êtes grand et massif... trop grand et trop massif. Vos armures doivent être taillées sur mesure pour votre taille et votre corpulence. Quand vous achetez une armure, vous devez payer le double de son prix. De même, lorsque vous faites ajuster une armure magique à votre taille, vous devez payer un prix égal au prix de l'armure magique concernée. Si vous portez une armure qui n'a pas été spécialement ajustée à votre taille, votre CA est réduite de 1."
+        }
+      ]
+    },
+    {
+      "id": "paria",
+      "ordre": 5,
+      "titre": "Paria",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre nature même rend souvent les gens nerveux. Vous êtes craint par les races civilisées et méprisé par les ogres. Vous subissez un désavantage sur vos tests de Charisme (Persuasion) et Charisme (Supercherie). De plus, la plupart des gens ont une attitude méfiante, au mieux, vis-à-vis de vous : les gardes vous contrôlent, vous êtes victime de délit de sale gueule et il n'est pas rare que vous soyez le bouc émissaire rêvé pour les populations locales."
+        }
+      ]
+    }
+  ]
+}

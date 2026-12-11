@@ -1,0 +1,28 @@
+{
+  "id": "mendiant",
+  "nom": "Mendiant",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vivant dans la rue, vous avez appris à survivre grâce à la charité et à la ruse. Vous connaissez les refuges cachés et les recoins où personne ne vous cherchera. Votre musique ou vos jeux vous permettent de gagner quelques pièces. Dans l'indigence, vous avez découvert une liberté que les riches ignorent."
+    }
+  ],
+  "competences": "Escamotage, Supercherie.",
+  "outils": "Un instrument de musique (parmi tambours, flûte, chalumeau), un type de jeu au choix.",
+  "langues": null,
+  "equipement": "Couverture rapiécée, habits courants, instrument de musique parmi ceux maîtrisés, bourse contenant 5 po.",
+  "traits": [
+    {
+      "id": "refuge",
+      "ordre": 1,
+      "code": 4,
+      "titre": "Refuge",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez une connaissance intime des zones urbaines, qui vous permet de dénicher un refuge sûr pour vous et vos compagnons. Ce n'est pas un endroit particulièrement confortable ou accueillant, mais vous pouvez gratuitement y trouver un peu de repos sans être inquiété par les intempéries ou les autorités."
+        }
+      ]
+    }
+  ]
+}

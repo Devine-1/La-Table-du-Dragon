@@ -1,0 +1,110 @@
+{
+  "id": "le_bois_ancien",
+  "nom": "Le Bois Ancien",
+  "classe": null,
+  "niveaux": [
+    1,
+    6,
+    10,
+    14
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vous avez conclu un pacte avec l'intelligence ancienne d'une forêt primordiale. Avant l'émergence de la civilisation humaine, avant le temps des elfes, avant même les dragons, il y avait les forêts. Les empires se lèvent et tombent autour d'eux, mais les forêts demeurent en témoignage de l'endurance de la nature.Cependant, les temps changent, et la croissance incontrôlée de la civilisation menace le vert. Les intelligences qui imprègnent les forêts antédiluviennes cherchent des émissaires dans le monde capables d'agir au-delà de leurs branches, et l'une d'elles a entendu votre appel au pouvoir. Vous êtes un gardien du Vieux Bois, une branche quêteuse émanant d'une vaste intelligence assoupie, envoyée pour agir en son nom, peut-être même pour exciser ces êtres inférieurs de ses frontières.C'est une traduction littérale du texte anglais visible sur vos images, qui semble provenir d'un manuel de jeu de rôle (probablement Dungeons & Dragons), décrivant un pacte de druide ou de sorcier lié à une forêt ancienne et primordiale."
+    }
+  ],
+  "traits": [
+    {
+      "id": "liste-de-sorts-etendue",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 1,
+      "titre": "Liste de sorts étendue",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre lien avec la forêt vous permet de choisir des sorts dans une liste de sorts étendue quand vous devez apprendre un sort de sorcier. Les sorts suivants sont ajoutés dans votre liste de sorts de sorcier.Sort1 amitié avec les animaux, lueurs féeriques2 croissance d'épines, messager animal3 invoquer des animaux, protection contre les énergies4 insecte géant, invoquer des êtres des boies5 passage par les arbres, restauration supérieure"
+        }
+      ]
+    },
+    {
+      "id": "seve-magique",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 1,
+      "titre": "Sève magique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 1, votre protecteur vous confère la capacité d'absorber la magie des sorts lancés à proximité. Lorsqu'une créature lance un sort d'un niveau que vous pouvez lancer ou inférieur dans un rayon de 9 mètres autour de vous, vous pouvez utiliser votre réaction pour synthétiser la magie. Le sort se résout normalement, mais vous avez 25 % de chances de regagner un nombre de points de vie égal à votre niveau de sorcier + votre modificateur de Charisme (minimum de 1 point de vie)."
+        }
+      ]
+    },
+    {
+      "id": "defenseur-de-la-foret",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 1,
+      "titre": "Défenseur de la forêt",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 1, votre protecteur vous offre les compétences nécessaires pour le défendre. Vous gagnez la maîtrise des boucliers et vous apprenez le tour de magie gourdin magique. Gourdin magique est considéré comme un tour de magie de sorcier, mais ne compte pas dans le nombre de tours de magie que vous connaissez."
+        }
+      ]
+    },
+    {
+      "id": "le-bois-ancien-et-votre-pacte",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 6,
+      "titre": "Le Bois Ancien et votre pacte",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Quand vous choisissez votre pacte au niveau 3, il est modifié par votre protecteur de la façon suivante :Pacte de la chaîne. Lorsque vous invoquez votre familier ou changez sa forme, vous pouvez choisir la forme d'un arbuste éveillé ou d'un enfant des bruyères en plus des choix de familiers habituels.Pacte de la lame. La lame du Bois Ancien est une arme faite de bois et d'épines qui pousse dans votre paume. Lorsque vous lancez gourdin magique, votre Lame de Pacte est affectée par le sort, quelle que soit la forme que prend votre Lame de Pacte.Pacte du grimoire. Le Bois Ancien fait pousser un grimoire pour vous. La couverture du tome est faite d'écorce durcie provenant des arbres de la forêt, et ses pages sont des feuilles dont la couleur change avec les saisons. Si vous souhaitez ajouter un nouveau sort à votre grimoire, vous devez d'abord le planter dans le sol.Au bout d'une heure, le grimoire sort de terre avec le nouveau sort inscrit sur ses feuilles. Si votre grimoire est perdu ou détruit, vous devez retourner dans votre forêt protectrice pour qu'elle vous en fasse pousser un nouveau."
+        }
+      ]
+    },
+    {
+      "id": "grace-predatrice",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 6,
+      "titre": "Grâce prédatrice",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 6, vous êtes capable de lancer le sort passage sans traces sans dépenser d'emplacement de sort. Une fois que vous avez utilisé cette capacité, vous ne pouvez plus l'utiliser avant d'avoir terminé un repos court ou long. De plus, les terrains difficiles causés par les racines, les broussailles et autres terrains forestiers naturels ne vous coûtent aucun déplacement supplémentaire. Vous pouvez traverser des plantes non magiques sans être ralenti par elles et sans subir de dégâts si elles sont munies d'épines, de piquants ou d'un danger similaire."
+        }
+      ]
+    },
+    {
+      "id": "endurance-de-la-nature",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 10,
+      "titre": "Endurance de la nature",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 10, votre protecteur a imprégné votre corps d'une partie de sa capacité à résister à la magie néfaste. Vous gagnez une résistance aux dégâts des sorts d'un niveau que vous pouvez lancer ou inférieur."
+        }
+      ]
+    },
+    {
+      "id": "avatar-du-bois",
+      "ordre": 7,
+      "code": 7,
+      "niveau": 14,
+      "titre": "Avatar du Bois",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 14, vous pouvez canaliser le pouvoir de la forêt pour vous transformer physiquement et prendre plusieurs de ses aspects. Vos jambes, vos bras et votre torse s'allongent, votre corps se couvre d'une écorce épaisse et sombre, et des branches jaillissent de votre tête tandis que vos cheveux disparaissent. Vous pouvez vous transformer par une action bonus et la transformation dure 1 min. Pendant votre transformation, vous bénéficiez des avantages suivants : Votre CA est de 16 plus votre mod. de DEX. Vous bénéficiez d'une perception des vibrations dans un rayon de 9m, et la portée de vos attaques est augmentée de 1,5m. Vos mains deviennent des griffes en forme de branches et vous pouvez utiliser l'action Attaquer pour attaquer avec les griffes. Vous avez la maîtrise des griffes, et les griffes sont considérées comme magiques pour ce qui est de surmonter la résistance et l'immunité aux attaques et dégâts non magiques. Vous ajoutez votre mod. de CHA à vos jets d'attaque et de dégâts avec les griffes. Les dégâts sont tranchants et le dé de dégâts est un d6. Si vous avez la capacité Pacte de la lame, votre attaque de griffes bénéficie de vos invocations occultes comme s'il s'agissait d'une arme de pacte."
+        }
+      ]
+    }
+  ]
+}

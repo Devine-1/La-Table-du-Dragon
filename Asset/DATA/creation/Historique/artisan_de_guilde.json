@@ -1,0 +1,40 @@
+{
+  "id": "artisan_de_guilde",
+  "nom": "Artisan de guilde",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Membre d'une puissante guilde d'artisans, vous maîtrisez un savoir-faire précis. Votre réseau professionnel vous ouvre des portes dans les grandes villes. Vous payez votre cotisation mais recevez protection et contacts en retour. Votre talent est reconnu et votre guilde veille sur vous."
+    }
+  ],
+  "competences": "Intuition, Persuasion",
+  "outils": "Un type d'outil d'artisan",
+  "langues": "Une au choix",
+  "equipement": "Un jeu d'outil d'artisan (de votre choix), une lettre de recommandation de votre guilde, des vêtements de voyage et une bourse contenant 15 PO.",
+  "traits": [
+    {
+      "id": "affaires-de-la-guilde",
+      "ordre": 1,
+      "code": 5,
+      "titre": "Affaires de la guilde",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Les guildes sont généralement fondées dans des cités suffisamment grandes pour que plusieurs artisans puissent y tenir des commerces de même type. Toutefois, votre guilde pourrait aussi être un réseau d'artisans qui travaillent chacun dans un village différent au sein d'un grand royaume. Travaillez avec votre MD pour déterminer la nature de votre guilde."
+        }
+      ]
+    },
+    {
+      "id": "membre-de-guilde",
+      "ordre": 2,
+      "code": 6,
+      "titre": "Membre de guilde",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "En tant que membre établi et respecté de votre guilde, vous pouvez compter sur certains avantages que vous confère votre adhésion. Vos compagnons de guilde vous procureront le gîte et le couvert si nécessaire, et payeront pour vos funérailles si besoin. Dans certaines villes ou cités, les guildes offrent un endroit où vous pouvez rencontrer d'autres membres de votre profession, ce qui peut être un bon moyen pour faire la connaissance de patrons potentiels, d'alliés ou de larbins."
+        }
+      ]
+    }
+  ]
+}

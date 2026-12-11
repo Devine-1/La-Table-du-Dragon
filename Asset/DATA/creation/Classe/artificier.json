@@ -1,0 +1,590 @@
+{
+  "id": "artificier",
+  "nom": "Artificier",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Maîtres dans l'art de libérer la magie dans les objets du quotidien, les artificiers sont les inventeurs suprêmes. Ils considèrent la magie comme un système complexe qui n'attend que d'être décodé et contrôlé. Les artificiers utilisent leurs outils pour canaliser les pouvoirs des arcanes, en confectionnant des objets magiques tant temporaires que permanents. Pour lancer un sort, un artificier peut utiliser des ingrédients alchimiques et concocter un puissant élixir, du matériel de calligraphie pour tracer un sceau de pouvoir sur l'armure d'un allié, ou encore des outils de bricoleur pour fabriquer une breloque temporaire. La magie des artificiers est liée à leurs outils et à leurs talents."
+    }
+  ],
+  "traits": [
+    {
+      "id": "creer-un-artificier",
+      "ordre": 1,
+      "code": 99,
+      "titre": "Créer un artificier",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Quand vous créez un artificier, pensez à l'historique de votre personnage et à ce qui le conduit à l'aventure."
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "A-t-il un rival ?",
+            "Quelle relation a-t-il avec l'artisan ou l'artificier qui lui a appris les bases de son métier ?",
+            "Parlez avec votre MD sur la façon de jouer les artificiers dans sa campagne et pour déterminer avec quelles sortes d'organisations et de PNJ il a pu tisser des liens."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "ordre": 2,
+      "code": 1,
+      "titre": "Base",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "**Dés de vie:** 1d8 par niveau d'artificier"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**PV au niveau 1:** 8+ Mod. de CON"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Armures:** légères, intermédiaires, bouclier / **Armes:** courantes"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Outils:** outils de bricoleur, outils de voleur, un type d'outils d'artisan de votre choix"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Jets de sauvegarde:** Constitution, Intelligence"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Compétences:** deux au choix parmi Arcanes, Escamotage, Histoire, Investigation, Médecine, Nature, Perception"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Equipement de départ**"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Deux armes courantes de votre choix; une arbalète légère et 20 carreaux;",
+            "au choix : une armure de cuir clouté ou une armure d'écailles;",
+            "des outils de voleur et un paquetage d'exploration souterraine"
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "*Si vous renoncez à cet équipement de départ ainsi qu'aux objets octroyés par votre historique, vous débutez avec 4 x 10 po pour vous acheter du matériel.*"
+        }
+      ]
+    },
+    {
+      "id": "bricolage-magique",
+      "ordre": 3,
+      "code": 1,
+      "titre": "Bricolage magique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous insufflez une étincelle de magie aux objets. Pour cela, vous devez vous munir d'outils de voleur ou d'outils d'artisan. Vous touchez un objet non magique de taille TP au prix d'une action pour lui conférer l'une des propriétés magiques suivantes, au choix :"
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Bricolage magique"
+          ],
+          "lignes": [
+            [
+              "Lumière vive dans un rayon de 1,50 m et une lumière faible sur 1,50 m de plus."
+            ],
+            [
+              "Chaque fois qu'une créature tapote dessus, un message enregistré, audible dans un rayon maximal de 3 m. Vous prononcez ce message de 6 secondes au moment de conférer cette propriété à l'objet."
+            ],
+            [
+              "Odeur permanente de votre choix ou un son non verbal (vent, vagues, gazouillis, etc.). Le phénomène est perceptible dans un rayon de 3 m."
+            ],
+            [
+              "Un effet visuel statique sur l'une des surfaces de l'objet: une image, un texte jusqu'à 25 mots, des lignes et des formes ou une combinaison de ces éléments."
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**La propriété choisie persiste indéfiniment.** Au prix d'une action, vous pouvez toucher l'objet et mettre fin à la propriété. Vous pouvez octroyer ce type de magie à plusieurs objets (maximum égal au modificateur d'intelligence, un minimum) ; il vous suffit d'en toucher un à chaque utilisation de l'aptitude, mais un même objet ne peut bénéficier que d'une seule propriété à la fois. Si vous dépassez cette limite, la propriété la plus ancienne prend fin et la nouvelle s'applique."
+        }
+      ]
+    },
+    {
+      "id": "sort",
+      "ordre": 4,
+      "code": 2,
+      "titre": "Sort",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "**OUTILS REQUIS:** Vous produisez vos effets de sort d'artificier par le biais d'outils. Vous devez disposer d'un focaliseur d'incantation, dans votre cas des outils de voleur ou des outils d'artisan d'un genre ou l'autre, que vous devez tenir pour pouvoir lancer un sort par l'intermédiaire de cette aptitude Sorts (ce qui impose d'emblée la composante « M » à tout sort ainsi lancé)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous devez avoir la maîtrise de l'outil concerné. Reportez-vous au chapitre Équipement du *Player's Handbook* pour plus de détails sur ces outils. Une fois que vous avez acquis l'aptitude Influx d'objet au niveau 2, vous pouvez également utiliser tout objet portant l'un de vos influx comme focaliseur d'incantation."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**SORTS MINEURS:** Vous connaissez deux sorts mineurs que vous choisissez dans la liste des sorts d'artificier. Vous en apprenez d'autres que vous choisissez à plus haut niveau, comme le montre la colonne « Sorts mineurs connus » de la table « L'artificier ». Lorsque vous gagnez un niveau dans cette classe, vous pouvez remplacer l'un des sorts mineurs d'artificier que vous connaissez par un autre sort mineur de la liste de sorts de l'artificier."
+        }
+      ]
+    },
+    {
+      "id": "incantation",
+      "ordre": 5,
+      "code": 3,
+      "titre": "Incantation",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "**PRÉPARATION ET INCANTATION DES SORTS:** Dépensez un emplacement d'un niveau égal à celui du sort. Récupération des emplacements dépensés en terminant un repos long. Vous préparez la liste des sorts disponibles dans la liste des sorts d'artificier. Choisissez autant de sorts que votre mod. d'INT + la moitié du niveau d'artificier (min. un sort). Ces sorts doivent être d'un niveau pour lequel vous disposez d'emplacements."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Exemple : Artificier niveau 5, vous avez 4 emplacements de nv 1 et de 2 emplacements de nv2. Avec une Intelligence de 14, vous préparez une liste contenant 4 sorts de nv 1 ou 2, selon votre choix. Vous modifiez votre liste de sorts préparés lorsque vous terminez un repos long."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**CARACTÉRISTIQUE D'INCANTATION:** Intelligence. Vous utilisez votre mod. d'INT pour le DD de sauvegarde des sorts d'artificier que vous lancez, ainsi que lorsqu'un tel sort entraîne un jet d'attaque de votre part."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**DD de sauvegarde des sorts=** 8 + BM + votre mod. d'INT"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Modificateur d'attaque des sorts=** BM + votre mod. d'INT"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**INCANTATION RITUELLE:** Vous pouvez lancer comme rituel un sort d'artificier"
+        }
+      ]
+    },
+    {
+      "id": "evolution-de-l-artificier",
+      "ordre": 6,
+      "code": 8,
+      "titre": "Évolution de l'artificier",
+      "contenu": [
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "BM",
+            "Aptitudes",
+            "Infusions connues",
+            "Objets imprégnés",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "lignes": [
+            [
+              "1",
+              "2",
+              "Incantation, Bricolage magique",
+              "—",
+              "—",
+              "2",
+              "—",
+              "—",
+              "—",
+              "—"
+            ],
+            [
+              "2",
+              "2",
+              "Imprégnation d'objet",
+              "4",
+              "2",
+              "2",
+              "—",
+              "—",
+              "—",
+              "—"
+            ],
+            [
+              "3",
+              "2",
+              "Spécialité d'artificier, Outil de circonstance",
+              "4",
+              "2",
+              "3",
+              "—",
+              "—",
+              "—",
+              "—"
+            ],
+            [
+              "4",
+              "2",
+              "Amélioration de caractéristiques",
+              "4",
+              "2",
+              "3",
+              "—",
+              "—",
+              "—",
+              "—"
+            ],
+            [
+              "5",
+              "3",
+              "Capacité de spécialité d'artificier",
+              "4",
+              "2",
+              "4",
+              "2",
+              "—",
+              "—",
+              "—"
+            ],
+            [
+              "6",
+              "3",
+              "Expertise de l'outillage",
+              "6",
+              "3",
+              "4",
+              "2",
+              "—",
+              "—",
+              "—"
+            ],
+            [
+              "7",
+              "3",
+              "Trait de génie",
+              "6",
+              "3",
+              "4",
+              "3",
+              "—",
+              "—",
+              "—"
+            ],
+            [
+              "8",
+              "3",
+              "Amélioration de caractéristiques",
+              "6",
+              "3",
+              "4",
+              "3",
+              "—",
+              "—",
+              "—"
+            ],
+            [
+              "9",
+              "4",
+              "Capacité de spécialité d'artificier",
+              "8",
+              "3",
+              "4",
+              "3",
+              "2",
+              "—",
+              "—"
+            ],
+            [
+              "10",
+              "4",
+              "Adepte des objets magiques",
+              "8",
+              "4",
+              "4",
+              "3",
+              "2",
+              "—",
+              "—"
+            ],
+            [
+              "11",
+              "4",
+              "Objet de stockage de sort",
+              "8",
+              "4",
+              "4",
+              "3",
+              "3",
+              "—",
+              "—"
+            ],
+            [
+              "12",
+              "4",
+              "Amélioration de caractéristiques",
+              "8",
+              "4",
+              "4",
+              "3",
+              "3",
+              "—",
+              "—"
+            ],
+            [
+              "13",
+              "5",
+              "-",
+              "10",
+              "4",
+              "4",
+              "3",
+              "3",
+              "1",
+              "—"
+            ],
+            [
+              "14",
+              "5",
+              "Erudit des objets magiques",
+              "10",
+              "5",
+              "4",
+              "3",
+              "3",
+              "1",
+              "—"
+            ],
+            [
+              "15",
+              "5",
+              "Capacité de spécialité d'artificier",
+              "10",
+              "5",
+              "4",
+              "3",
+              "3",
+              "2",
+              "—"
+            ],
+            [
+              "16",
+              "5",
+              "Amélioration de caractéristiques",
+              "10",
+              "5",
+              "4",
+              "3",
+              "3",
+              "2",
+              "—"
+            ],
+            [
+              "17",
+              "6",
+              "-",
+              "12",
+              "5",
+              "4",
+              "3",
+              "3",
+              "3",
+              "1"
+            ],
+            [
+              "18",
+              "6",
+              "Maître des objets magiques",
+              "12",
+              "6",
+              "4",
+              "3",
+              "3",
+              "3",
+              "1"
+            ],
+            [
+              "19",
+              "6",
+              "Amélioration de caractéristiques",
+              "12",
+              "6",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2"
+            ],
+            [
+              "20",
+              "6",
+              "Âme de l'artifice",
+              "12",
+              "6",
+              "4",
+              "3",
+              "3",
+              "3",
+              "2"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "impregnation-d-objet",
+      "ordre": 7,
+      "code": 4,
+      "titre": "Imprégnation d'objet",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 2, vous gagnez la capacité d'imprégner des objets ordinaires avec certaines imprégnations magiques. Les objets magiques que vous créez grâce à cette capacité sont considérés comme des prototypes d'objets permanents."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**IMPRÉGNATIONS CONNUS:** Vous imprégnez des objets ordinaires d'influx pour en faire des objets magiques. À l'acquisition de cette aptitude, choisissez 4 influx d'artificier à apprendre. Vous en apprenez d'autres en atteignant certains niveaux de cette classe. Quand vous gagnez un niveau, vous pouvez remplacer l'un des influx d'artificier que vous avez appris par un nouveau."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**IMPRÉGNER UN OBJET:** En terminant un repos long, vous touchez un objet pour l'imprégner de l'un de vos influx d'artificier et en faire un objet magique. Un influx donné ne fonctionne que sur certains objets. Si l'objet demande l'harmonisation, vous le faites avec lui au moment où vous l'imprégnez de l'influx. Sinon, elle devra se faire selon la procédure normale."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Votre influx reste indéfiniment, mais si vous mourez, il se disperse au bout d'un nombre de jours égal à votre modificateur d'intelligence (minimum de 1 jour)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "L'influx se disperse si vous remplacez votre influx par un autre. Vous imprégnez plusieurs objets ordinaires à la fin d'un repos long. Le nombre d'objets imprégnés vous est limité. Touchez chacun des objets pour les imprégner et chaque influx ne peut en imprégner qu'un. L'influx le plus ancien prend fin et le nouveau s'applique. Quand il prend fin sur un objet qui contient d'autres choses, comme un sac sans fond, son contenu apparaît sans dommages dans son espace et autour."
+        }
+      ]
+    },
+    {
+      "id": "l-outil-de-circonstance",
+      "ordre": 8,
+      "code": 5,
+      "titre": "L'outil de circonstance",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 3, Vous avez appris à confectionner l'outil idéal pour une tâche donnée : que vous soyez équipé d'outils de voleur ou d'outils d'artisan, vous pouvez créer magiquement un exemplaire d'outils d'artisan dans un espace inoccupé à 1,50 m ou moins de vous."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Cette confection vous demande 1 heure de travail ininterrompu, que vous pouvez coupler avec un repos court ou long. Bien que ces outils soient le fruit de la magie, ils ne sont eux-mêmes pas magiques et disparaissent lorsque vous utilisez à nouveau cette aptitude."
+        }
+      ]
+    },
+    {
+      "id": "expertise-de-l-outillage",
+      "ordre": 9,
+      "code": 6,
+      "titre": "Expertise de l'outillage",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 16, Lorsque votre bonus de maîtrise avec un outil est censé s'appliquer à un test de caractéristique que vous effectuez, ce bonus est désormais doublé."
+        }
+      ]
+    },
+    {
+      "id": "trait-de-genie",
+      "ordre": 10,
+      "code": 7,
+      "titre": "Trait de génie",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 7, Vous avez reçu la capacité de trouver des solutions en conditions de stress. Lorsqu'une créature que vous voyez dans un rayon de 9 m (ou vous-même) effectue un test de caractéristique ou un jet de sauvegarde, vous pouvez jouer votre réaction pour ajouter votre modificateur d'Intelligence au jet."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez utiliser cette aptitude autant de fois que votre modificateur d'Intelligence (minimum d'une fois). Vous récupérez ce quota en terminant un repos long."
+        }
+      ]
+    },
+    {
+      "id": "adepte-des-objet-magiques",
+      "ordre": 11,
+      "code": 8,
+      "titre": "Adepte des objet magiques",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 10, Vous avez acquis une connaissance profonde du fonctionnement et de l'utilisation des objets magiques :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Vous pouvez être harmonisé avec un maximum de quatre objets à la fois.",
+            "Lorsque vous confectionnez un objet magique courant ou peu courant, la création ne vous demande que le quart du temps normal et ne vous coûte que la moitié des dépenses en or habituelles."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "objet-de-stockage-de-sort",
+      "ordre": 12,
+      "code": 9,
+      "titre": "Objet de stockage de sort",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 11, Vous pouvez désormais placer un sort dans un objet. Chaque fois que vous terminez un repos long, vous pouvez toucher une arme courante ou de guerre, ou un objet que vous pouvez employer comme focaliseur d'incantation, pour y stocker un sort du 1er ou 2eniveau de la liste des sorts d'artificier, à condition que son incantation demande 1 action (vous n'êtes pas tenu de l'avoir préparé)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Tant qu'elle tient l'objet, une créature peut produire les effets du sort par son biais au prix d'une action, en prenant votre modificateur de caractéristique d'incantation. Si le sort exige la concentration, c'est la créature qui doit se concentrer. Le sort reste dans l'objet jusqu'à ce qu'on l'ait utilisé autant de fois que le double de votre modificateur d'Intelligence (minimum deux fois) ou que vous employiez de nouveau cette aptitude pour stocker un sort dans un objet."
+        }
+      ]
+    },
+    {
+      "id": "erudit-des-objets-magiques",
+      "ordre": 13,
+      "code": 10,
+      "titre": "Erudit des objets magiques",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 14, Votre affinité avec les objets magiques se précise :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Vous pouvez désormais être harmonisé avec un maximum de cinq objets magiques à la fois.",
+            "Vous ne tenez pas compte des contraintes de classe, de race, de sort et de niveau lorsqu'il s'agit de s'harmoniser avec un objet magique ou de l'utiliser."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maitrise-des-objets-magiques",
+      "ordre": 14,
+      "code": 11,
+      "titre": "Maîtrise des objets magiques",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 18, Vous pouvez désormais être harmonisé avecun maximum de six objets magiques à la fois."
+        }
+      ]
+    },
+    {
+      "id": "ame-de-l-artifice",
+      "ordre": 15,
+      "code": 7,
+      "titre": "Ame de l'artifice",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 20, Vous avez développé avec vos objets magiques un lien mystique dans lequel puiser pour vous protéger :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Vous recevez à tous les jets de sauvegarde un bonus de +1 par objet magique avec lequel vous êtes actuellement harmonisé.",
+            "Si vous tombez à O point de vie sans être tué sur-le-champ, vous pouvez jouer votre réaction pour mettre un terme à l'un de vos influx d'artificier et vous retrouver alors à 1 point de vie au lieu de O."
+          ]
+        }
+      ]
+    }
+  ]
+}

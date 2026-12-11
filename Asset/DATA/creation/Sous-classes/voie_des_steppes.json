@@ -1,0 +1,88 @@
+{
+  "id": "voie_des_steppes",
+  "nom": "Voie des steppes",
+  "classe": null,
+  "niveaux": [
+    3,
+    6,
+    10,
+    14
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Bien que l'image habituel du barbare est un puissant combattant tentant de forcer les lignes de la civilisation avec rage et brutalité, cette vision reste caricaturale."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Nombre d'entre eux sont aussi de grands cavaliers et des archers hors-pairs qui doivent aussi faire avec une société primitive et dangereuse. Pour ceux-là, entrer dans le combat enragé est hors de question."
+    }
+  ],
+  "traits": [
+    {
+      "id": "animal-totem",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Animal totem",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous obtenez l'aide d'un animal totem qui vous protège. Il s'agit de l'incarnation d'un esprit protecteur. Choisissez une bête de taille G de dangerosité 1 ou 2 qui ne possède pas de vitesse de vol ou de fouissement. Vous ne pourrez pas en changer. Sa nature est « céleste » désormais. Ses points de vie correspondent à la moitié des vôtres, son attaque est égale à votre score d'attaque et ses dégâts correspondent à 1d8 plus votre bonus de Force. S'il est normalement capable d'effectuer plusieurs attaques, il ne peut plus en effectuer qu'une, au choix entre les attaques qui lui sont accessibles. Il conserve le reste de ses capacités. Si ces dernières infligent des dégâts supérieurs à 1d8, ils deviennent 1d8. Ses caractéristiques restent inchangées pour les tests de caractéristique et les jets de sauvegarde. Vous pouvez choisir une bête « sanguinaire » ou géante : loup sanguinaire, hyène géante, etc"
+        }
+      ]
+    },
+    {
+      "id": "rage-totemique",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 6,
+      "titre": "Rage totémique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 6, quand vous entrez en rage, vous avez désormais l'avantage sur les tests et jets de sauvegarde de Constitution ou de Dextérité. La caractéristique dépend de la bête choisie comme animal totem (Constitution pour le rhinocéros, ou Dextérité pour la panthère, par exemple)."
+        }
+      ]
+    },
+    {
+      "id": "l-esprit-de-la-bete",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 6,
+      "titre": "L'esprit de la bête",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 6, toujours, votre instinct animal se développe. Choisissez un sens entre l'ouïe, la vue et l'odorat. Vous avez désormais l'avantage sur les tests de Sagesse (Perception) basés sur ce sens."
+        }
+      ]
+    },
+    {
+      "id": "fureur-de-la-bete",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 10,
+      "titre": "Fureur de la bête",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 10, vous êtes habité par l'esprit de votre animal totem. En dépensant une utilisation de votre rage, vous déployez votre aura bestiale afin de terrifier vos adversaires. Toutes les créatures dans un rayon de 9 m autour de vous doivent effectuer un jet de sauvegarde de Charisme contre une difficulté de 8 + votre mod. de Force + votre bonus de maîtrise. Celles qui échouent sont alors neutralisées pour un nombre de rounds égal à votre bonus de maîtrise, tous les tests d'attaque les visant bénéficient désormais d'un avantage et leur vitesse devient 0. Celles qui réussissent sont tout de même terrorisées pour un round. Les créatures neutralisées peuvent tenter un nouveau jet de sauvegarde à la fin de chacun de leurs tours. En cas de réussite, elles ne sont plus affectées et l'effet de la capacité prend fin. Vous pouvez désigner autant de créatures que vous le désirez qui ne seront pas touchés par l'effet. Les créatures immunisées à l'état charmé sont immunisées à cette capacité. Vous ne pouvez utiliser cette capacité qu'un nombre de fois égal à votre bonus de maîtrise entre deux repos longs."
+        }
+      ]
+    },
+    {
+      "id": "la-puissance-de-la-bete",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 14,
+      "titre": "La puissance de la bête",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 14, lorsque vous entrez en rage, vous êtes entouré d'une aura de puissance ayant l'apparence fantomatique de votre animal totem. Lorsque vous attaquez, vous obtenez désormais une réussite critique sur un score de 18, 19 ou 20 sur le d20."
+        }
+      ]
+    }
+  ]
+}

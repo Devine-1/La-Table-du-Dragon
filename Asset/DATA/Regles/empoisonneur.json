@@ -1,0 +1,288 @@
+{
+ "id": "empoisonneur",
+ "titre": "Empoisonneur",
+ "sections": [
+  {
+   "id": "presentation",
+   "titre": "Présentation",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Les assassins les plus intelligents savent que le dard ou la morsure d’une créature peut être douloureux, mais ce n’est pas là le véritable danger. La nature mortelle d’un scorpion ou d’un serpent réside dans le venin naturel qu’ils produisent."
+    },
+    {
+     "t": "p",
+     "texte": "Un kit d’empoisonneur permet aux aventuriers avisés de récolter ces venins afin de créer de puissants poisons capables d’immobiliser, d’affaiblir ou d’infliger des souffrances prolongées à leurs cibles."
+    }
+   ]
+  },
+  {
+   "id": "kit",
+   "titre": "Kit d’empoisonneur",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Un kit d’empoisonneur comprend :"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "un journal,",
+      "des fioles en verre,",
+      "un mortier et un pilon,",
+      "divers produits chimiques,",
+      "une tige d’agitation en verre."
+     ]
+    },
+    {
+     "t": "h3",
+     "texte": "Maîtrise"
+    },
+    {
+     "t": "p",
+     "texte": "La maîtrise de ce kit vous permet d’ajouter votre bonus de maîtrise à tous les tests de caractéristique effectués pour fabriquer ou utiliser des poisons."
+    },
+    {
+     "t": "p",
+     "texte": "**Poids :** 1,5 kg **Coût :** 50 po"
+    }
+   ]
+  },
+  {
+   "id": "journal",
+   "titre": "Journal de l’empoisonneur",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Chaque empoisonneur conserve un journal avec son équipement afin d’y consigner ses découvertes et ses recettes. Ces journaux sont très prisés par les assassins et sont rarement partagés."
+    },
+    {
+     "t": "p",
+     "texte": "Lorsqu’un empoisonneur débute, il connaît généralement **trois recettes**. Il peut en apprendre de nouvelles en échangeant des notes avec d’autres, en trouvant d’autres journaux ou en expérimentant avec des venins et des plantes."
+    },
+    {
+     "t": "h3",
+     "texte": "Déchiffrer un journal"
+    },
+    {
+     "t": "p",
+     "texte": "Chaque empoisonneur tient un journal de ses formules, presque toujours rédigé à l’aide d’un code personnel ou d’une sténographie. Cela permet d’empêcher le vol de connaissances ou de protéger son identité si le journal est saisi."
+    },
+    {
+     "t": "p",
+     "texte": "Pour en percer les secrets, un aventurier doit :"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "réussir un test d’Intelligence (kit d’empoisonneur) contre le DD du créateur du journal ;",
+      "consacrer 1 heure par recette au déchiffrement ;",
+      "DD typique : 12 (basé sur le profil de l’Assassin du Manuel des Monstres)."
+     ]
+    },
+    {
+     "t": "formule",
+     "label": "DD du journal",
+     "texte": "8 + bonus de maîtrise + modificateur d’Intelligence"
+    }
+   ]
+  },
+  {
+   "id": "obtention",
+   "titre": "Obtention du venin",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Avant de créer des concoctions dangereuses, vous devez disposer :"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "du venin de certaines créatures,",
+      "des plantes nécessaires,",
+      "ou de suffisamment d’or pour payer quelqu’un afin de les obtenir."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Lorsqu’un poison indique un coût en composants, vous devez soit posséder ces composants, soit dépenser l’or requis. Ce coût peut varier selon la région et peut être indisponible sans les bons contacts."
+    }
+   ]
+  },
+  {
+   "id": "creation",
+   "titre": "Création de poisons",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Une fois les composants obtenus et si vous maîtrisez le kit d’empoisonneur, vous pouvez fabriquer un poison."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Temps requis :** 1 heure",
+      "**Un contenant**",
+      "**Test :** Intelligence ou Sagesse + bonus de maîtrise (kit d’empoisonneur)"
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Si le résultat atteint ou dépasse le DD du poison, celui-ci est créé avec succès et prêt à l’emploi."
+    },
+    {
+     "t": "alerte",
+     "texte": "En cas d’échec, les composants sont perdus."
+    }
+   ]
+  },
+  {
+   "id": "extraction",
+   "titre": "Extraction du venin",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Si vous trouvez une créature dont vous souhaitez extraire le venin :"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Vous devez disposer d’une **fiole vide**.",
+      "L’extraction doit être effectuée sur une créature vivante ou morte depuis moins d’une heure."
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "Extraire vous-même le venin vous permet d’ignorer le coût des composants du poison correspondant."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Test :** Intelligence (kit d’empoisonneur)",
+      "**Durée :** plusieurs minutes",
+      "**DD d’extraction :** 10 + la moitié du FP de la créature (arrondi au supérieur)"
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "**Réussite :** vous obtenez suffisamment de venin pour une dose de poison."
+    },
+    {
+     "t": "p",
+     "texte": "**Échec :** le venin est perdu. Vous devez attendre que la créature produise à nouveau du venin ou en trouver une autre."
+    }
+   ]
+  },
+  {
+   "id": "experimentation",
+   "titre": "Expérimentation avec le venin",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Si vous possédez du venin mais aucune recette correspondante, vous pouvez tenter d’en créer une nouvelle."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Temps requis :** 1 heure",
+      "**Test :** kit d’empoisonneur, contre le DD de recette"
+     ]
+    },
+    {
+     "t": "p",
+     "texte": "La création d’une recette implique de tester le venin sur une créature vivante. La plupart des empoisonneurs utilisent des rats, des cochons ou des poulets, mais certains testent sur eux-mêmes."
+    },
+    {
+     "t": "p",
+     "texte": "Le DD est basé sur le FP de la créature. Le MJ peut accorder l’avantage si vous avez déjà travaillé avec ce venin."
+    },
+    {
+     "t": "formule",
+     "label": "DD de recette",
+     "texte": "12 + la moitié du FP de la créature (arrondi au supérieur)"
+    }
+   ]
+  },
+  {
+   "id": "caracteristiques",
+   "titre": "Caractéristiques des poisons",
+   "blocs": [
+    {
+     "t": "p",
+     "texte": "Certains poisons doivent être ingérés, d’autres s’appliquent par contact via une arme, et d’autres encore prennent la forme d’une brume. Chaque poison précise son mode d’application ; l’utiliser autrement le rend généralement inefficace."
+    },
+    {
+     "t": "p",
+     "texte": "Certains poisons ont un effet initial faible mais possèdent des effets secondaires. Ces effets commencent au début du tour suivant de la créature, uniquement si elle a échoué à son jet de sauvegarde initial."
+    },
+    {
+     "t": "h3",
+     "texte": "Poisons de contact"
+    },
+    {
+     "t": "p",
+     "texte": "Les poisons de contact doivent être appliqués sur une arme. Ils ne sont délivrés que si l’attaque touche et inflige des dégâts."
+    },
+    {
+     "t": "h3",
+     "texte": "Poisons ingérés"
+    },
+    {
+     "t": "p",
+     "texte": "Les poisons ingérés doivent être consommés. Ils ne prennent effet qu’au début du tour suivant de la cible."
+    },
+    {
+     "t": "h3",
+     "texte": "Poisons en brume"
+    },
+    {
+     "t": "p",
+     "texte": "Les poisons en brume doivent être aérosolisés lors de leur création. La cible doit respirer le poison pour en subir les effets."
+    },
+    {
+     "t": "h3",
+     "texte": "Effets secondaires"
+    },
+    {
+     "t": "p",
+     "texte": "Les effets secondaires ne s’appliquent que si la cible échoue à son jet de sauvegarde initial contre le poison."
+    }
+   ]
+  },
+  {
+   "id": "variantes",
+   "titre": "Règles variantes",
+   "sous_titre": "Augmenter la puissance",
+   "blocs": [
+    {
+     "t": "h3",
+     "texte": "Doses multiples"
+    },
+    {
+     "t": "p",
+     "texte": "**Combiner plusieurs doses en une seule :** DD du poison +2 par dose ajoutée."
+    },
+    {
+     "t": "p",
+     "texte": "**Dégâts :** le dé augmente d’un cran (d4 → d6 → d8 → d10 → d12)."
+    },
+    {
+     "t": "p",
+     "texte": "Le MJ peut demander un jet de fabrication avec un DD augmenté de +2 par dose. En cas d’échec : soit vous gardez vos doses d’origine, soit vous perdez 1 dose (au choix du MJ)."
+    },
+    {
+     "t": "h3",
+     "texte": "DD unique de l’empoisonneur"
+    },
+    {
+     "t": "p",
+     "texte": "Le MJ peut remplacer les DD individuels par un DD unique basé sur la compétence :"
+    },
+    {
+     "t": "formule",
+     "label": "DD de sauvegarde contre vos poisons",
+     "texte": "8 + bonus de maîtrise + modificateur d’Intelligence ou de Sagesse"
+    }
+   ]
+  }
+ ]
+}

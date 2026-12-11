@@ -1,0 +1,99 @@
+{
+  "id": "ame_aceree",
+  "nom": "Âme acérée",
+  "classe": null,
+  "niveaux": [
+    3,
+    9,
+    13,
+    17
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "La plupart des assassins frappent avec des armes physiques et nombreux sont les cambrioleurs et espions qui usent d'outils de voleur pour pénétrer où ils ne sont pas les bienvenus. De son côté, !'Âme acérée tue et s'infiltre par l'esprit, en perçant les barrières physiques comme psychiques. Ces roublards découvrent le pouvoir psionique qui est en eux et l'exploitent pour accomplir leurs méfaits. Les guildes de voleurs les accueillent volontiers dans leurs rangs, mais les roublards qui se méfient de qui use d'étranges pouvoirs mentaux pour les basses besognes ont tendance à les regarder d'un sale oeil. Bien des dirigeants aimeraient pouvoir s'acheter les services d'espionnage d'une Âme acérée."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Sous le couvert des forêts ancestrales du Plan Matériel et de la Féerie, certains elfes sylvestres empruntent la voie de !'Âme acérée et font office de gardiens silencieux et meurtriers de ces bois. Dans le cadre de la sempiternelle guerre entre giths, on encourage les githzerais à devenir Âmes acérées, notamment lorsque la discrétion est de mise contre leurs ennemis githyankis."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Vos pouvoirs psioniques vous hantent peut-être depuis l'enfance, pour ne révéler leur véritable potentiel qu'une fois que vous avez connu la tension extrême de l'aventure. À moins que vous soyez parti en quête d'un ordre d'adeptes psychiques reclus où vous avez passé des années à apprendre comment manifester vos facultés."
+    }
+  ],
+  "traits": [
+    {
+      "id": "talent-psionique",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Talent psionique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous abritez en vous une source de puissance psionique. Ce pouvoir est représenté par votre dé de Talent psionique, dont la taille de départ est un d6. / Options de talents psioniques. Vous pouvez utiliser votre dé de Talent psionique de la manière suivante :Truc de psi. Vous pouvez utiliser votre pouvoir psionique pour vous aider : si vous échouez à un jet de caractéristique en utilisant une compétence ou un outil que vous maîtrisez, vous pouvez lancer votre dé de Talent psionique et ajouter le nombre obtenu au jet de caractéristique, ce qui peut transformer l'échec en succès. / Murmures psychiques. Vous pouvez utiliser vos capacités psychiques pour établir une communication télépathique avec les autres. Par une action, vous vous donnez ainsi qu'à au moins une autre créature la capacité de parler télépathiquement avec vous. Dans ce cas, lancez votre dé de Talent psionique et choisissez les créatures que vous pouvez voir, jusqu'à concurrence du nombre obtenu. Durant 1 heure, les créatures choisies peuvent parler télépathiquement avec vous. Pour envoyer ou recevoir un message (aucune action n'est requise), vous et l'autre créature devez être au maximum à 1,5 kilomètre l'un de l'autre. Une créature ne peut pas utiliser cette télépathie si elle ne parle aucune langue, et une créature peut mettre fin à la connexion télépathique à tout moment. Vous et la créature n'avez toutefois pas besoin de parler une langue commune pour vous comprendre."
+        }
+      ]
+    },
+    {
+      "id": "lames-psychiques",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Lames psychiques",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez manifester votre puissance psionique sous la forme de lames scintillantes d'énergie psychique. Lorsque vous êtes sur le point de réaliser une attaque au corps à corps ou à distance avec une arme contre une créature, vous pouvez faire apparaître une lame psychique depuis votre main libre et effectuer l'attaque avec cette lame. Cette lame magique est une arme de corps à corps courante avec les propriétés finesse et lancer. Elle a une portée nominale de 18 mètres mais pas de longue portée, et si le coup touche elle inflige des dégâts psychiques égaux à 1d6 plus le modificateur de la caractéristique que vous avez utilisé pour le jet d'attaque. La lame disparaît immédiatement après avoir touché ou raté sa cible, et elle ne laisse aucune marque sur sa cible si elle inflige des dégâts. Après avoir attaqué avec la lame, vous pouvez effectuer une attaque au corps à corps ou à distance avec une deuxième lame psychique au prix d'une action bonus durant le même tour, à condition que votre autre main soit libre de la créer. Le dé de dégâts de cette attaque bonus est de 1d4 au lieu de 1d6."
+        }
+      ]
+    },
+    {
+      "id": "lames-de-l-ame",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 9,
+      "titre": "Lames de l'âme",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vos Lames psychiques sont maintenant une expression de votre âme imprégnée de psi, vous donnant un contrôle plus fin sur elles de la manière suivante :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Frappes autoguidées. Si vous effectuez un jet d'attaque avec vos Lames psychiques et que vous manquez la cible, vous pouvez lancer votre dé de Talent psionique et ajouter le nombre obtenu au jet d'attaque. Si cela fait réussir l'attaque, votre dé de Talent psionique diminue d'une taille de dé, quel que soit le nombre obtenu.",
+            "Téléportation psychique. Si votre dé de Talent psionique est disponible, vous pouvez lancer vos Lames psychiques pour vous transporter magiquement vers un autre endroit. Par une action bonus, vous faites apparaître l'une de vos Lames psychiques et la jetez dans un espace inoccupé que vous pouvez voir, jusqu'à un nombre de mètres égal à 1,5 fois le nombre le plus élevé de votre dé de Talent Psionique. Vous vous téléportez ensuite dans cet espace, la lame disparaît et votre dé de Talent psionique diminue d'une taille de dé."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "voile-psionique",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 13,
+      "titre": "Voile psionique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez tisser un voile psychique pour vous masquer. Par une action, vous pouvez devenir invisible magiquement, avec tout ce que vous portez ou transportez, pendant 10 minutes ou jusqu'à ce que vous annuliez cet effet (aucune action n'est requise). Cette invisibilité prend fin si vous infligez des blessures à une créature ou si vous forcez une créature à effectuer un jet de sauvegarde. Une fois que vous avez utilisé cette capacité, vous devez terminer un repos long avant de pouvoir l'utiliser à nouveau, à moins que vous ne réduisiez votre dé de Talent Psionique d'une taille de dé pour utiliser à nouveau cette capacité."
+        }
+      ]
+    },
+    {
+      "id": "esprit-dechire",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 17,
+      "titre": "Esprit déchiré",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez lancer vos Lames psychiques directement dans l'esprit d'une créature. Lorsque vous utilisez vos Lames psychiques pour infliger des dégâts d'Attaque sournoise à une créature, vous pouvez forcer cette cible à effectuer un jet de sauvegarde de Sagesse (DD égal à 8 + votre bonus de maîtrise + votre modificateur de Dextérité). À moins que la sauvegarde ne réussisse, la cible est étourdie jusqu'à la fin de votre prochain tour. Une fois que vous avez utilisé cette capacité,vous devez terminer un repos long avant de pouvoir l'utiliser à nouveau, à moins que vous ne réduisiez votre dé de Talent Psionique d'une taille de dé pour utiliser à nouveau cette capacité."
+        }
+      ]
+    }
+  ]
+}

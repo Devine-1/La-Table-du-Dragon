@@ -1,0 +1,189 @@
+{
+  "id": "maitre_de_guerre",
+  "nom": "Maître de guerre",
+  "classe": null,
+  "niveaux": [
+    3,
+    7,
+    10,
+    15
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vous êtes un expert des manoeuvres durant la bataille."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Vous comptez sur la ruse et la prouesse pour vaincre vos ennemis. Une formation intense combinée à une attention constante vous propulse au combat. La victoire est un signe de plus de la suprématie martiale."
+    }
+  ],
+  "traits": [
+    {
+      "id": "disciple-martial",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Disciple martial",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 3, vous gagnez la maîtrise d'un outil d'artisan de votre choix."
+        }
+      ]
+    },
+    {
+      "id": "superiorite-martiale",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Supériorité martiale",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Quand vous choisissez cet archétype au niveau 3, vous apprenez des manoeuvres qui utilisent des dés spéciaux nommés « dés de supériorité »."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Manoeuvres.** Vous apprenez trois manoeuvres de votre choix, qui sont détaillées dans « Manoeuvres » plus bas. Chaque manoeuvres améliore une attaque d'une certaine manière. Vous ne pouvez utiliser qu'une seule manoeuvres par attaque. Vous apprenez deux manoeuvres additionnelles de votre choix au niveau 7, 10 et 15. Chaque fois que vous apprenez une nouvelle manoeuvres, vous pouvez aussi remplacer une manoeuvres déjà connue par une nouvelle."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Dés de supériorité.** Vous avez quatre dés de supériorité, qui sont des d8. Un dé de supériorité est dépensé quand vous l'utilisez. Vous regagnez tous vos dés de supériorité dépensés lorsque vous terminez un repos court ou long. Vous gagnez un dé de supériorité supplémentaire au niveau 7 ainsi qu'au niveau 15."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Jets de sauvegarde.** Certaines de vos manoeuvres requièrent de votre cible un jet de sauvegarde pour résister à ses effets."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Le DD de ce jet de sauvegarde est :** DD du jet de sauvegarde contre la manoeuvres = 8 + votre bonus de maîtrise + votre modificateur de Force ou de Dextérité (au choix)"
+        }
+      ]
+    },
+    {
+      "id": "manoeuvres",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 3,
+      "titre": "Manoeuvres",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "**Attaque menaçante.** Si vous touchez une créature lors d'une attaque avec une arme, vous pouvez dépenser un dé de supériorité pour tenter d'effrayer la cible. Ajoutez votre dé de supériorité aux dégâts, et la cible doit faire un jet de sauvegarde de Sagesse. En cas d'échec, la cible est effrayée jusqu'à la fin de votre prochain tour."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Attaque précise.** Si vous réalisez une attaque avec une arme, vous pouvez dépenser un dé de supériorité et l'ajouter au jet d'attaque. Vous pouvez utiliser cette manoeuvres avant ou après avoir lancé le jet d'attaque, mais avant qu'un quelconque effet de l'attaque ne s'applique."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Balayage.** Si vous touchez une créature lors d'une attaque avec une arme au corps à corps, vous pouvez dépenser un dé de supériorité pour tenter de frapper une autre créature avec la même attaque. Choisissez une autre créature dans un rayon de 1,50 mètre autour de la cible originale et à votre portée. Si votre jet d'attaque contre votre première cible permet également de toucher la seconde, vous infligez à cette dernière les dégâts de votre dé de supériorité. Les dégâts seront du même type sur ceux de la première attaque."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Croc-en-jambe.** Si vous touchez une créature lors d'une attaque avec une arme, vous pouvez utiliser un dé de supériorité pour tenter de mettre votre cible à terre. Ajoutez votre dé de supériorité aux dégâts, et si la cible est de taille G ou plus petite elle devra faire un jet de sauvegarde de Force. En cas d'échec, votre cible tombe à terre."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Désarmement.** Si vous touchez une créature lors d'une attaque avec une arme, vous pouvez dépenser un dé de supériorité pour tenter de désarmer la cible, la forçant à lâcher un objet de votre choix qu'elle a en main. Vous ajoutez le dé de supériorité aux dégâts de l'attaque, et la cible doit faire un jet de sauvegarde de Force. En cas d'échec, elle lâche l'objet que vous avez désigné. L'objet tombe à ses pieds."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Diversion.** Si vous touchez une créature lors d'une attaque avec une arme, vous pouvez dépenser un dé de supériorité pour distraire la créature et provoquer une ouverture pour vos alliés. Ajoutez votre dé de supériorité à vos dégâts. La prochaine attaque contre votre cible aura l'avantage si ce n'est pas vous qui frappez et si elle est faite avant le début de votre prochain tour."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Feinte.** Vous pouvez dépenser un dé de supériorité et utiliser une action bonus à votre tour pour faire une feinte, ciblant une créature dans un rayon de 1,50 mètre autour de vous. Vous avez l'avantage à votre prochain jet d'attaque contre cette créature durant ce tour. Si cette attaque touche, ajoutez votre dé de supériorité aux dégâts. L'avantage est perdu si vous ne l'utilisez pas durant le tour où vous l'avez obtenu."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Fente.** Si vous réalisez une attaque avec une arme au corps à corps durant votre tour, vous pouvez dépenser un dé de supériorité pour augmenter l'allonge de votre frappe de 1,50 mètre. Si vous touchez, ajoutez votre dé de supériorité aux dégâts."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Instruction.** Si vous utilisez votre action Attaquer à votre tour, vous pouvez renoncer à l'une de vos attaques et utiliser une action bonus pour diriger l'un de vos compagnons dans sa frappe. Choisissez une créature amicale qui peut vous voir ou vous entendre et utilisez un dé de supériorité. Cette créature peut immédiatement utiliser sa réaction pour faire une attaque avec une arme, en ajoutant le dé de supériorité aux dégâts."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Jeu de jambes défensif.** Si vous effectuez un déplacement, vous pouvez dépenser un dé de supériorité, jeter le dé et ajouter le résultat à votre CA jusqu'à la fin de votre déplacement."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Manoeuvres tactique.** Si vous touchez une créature lors d'une attaque avec une arme, vous pouvez dépenser un dé de supériorité pour placer l'un de vos alliés dans une position avantageuse. Ajoutez votre dé de supériorité aux dégâts et choisissez une créature amicale qui peut vous voir ou vous entendre. Cette créature pourra utiliser sa réaction pour se déplacer de la moitié de sa vitesse sans provoquer d'attaque d'opportunité de la part de la cible de votre attaque."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Parade.** Si une créature vous touche avec une attaque au corps à corps, vous pouvez utiliser votre réaction et un dé de supériorité pour réduire les dégâts d'un montant égal à votre résultat au dé de supériorité + votre modificateur de Dextérité."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Provocation.** Si vous touchez une créature lors d'une attaque avec une arme, vous pouvez dépenser un dé de supériorité pour tenter d'inciter la cible à vous attaquer. Ajoutez votre dé de supériorité aux dégâts, et la cible doit faire un jet de sauvegarde de Sagesse. En cas d'échec, la cible a un désavantage à tous ses jets d'attaque contre d'autre cible que vous jusqu'à la fin de votre prochain tour."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Regain.** À votre tour, vous pouvez utiliser une action bonus et un dé de supériorité pour renforcer la volonté d'un de vos alliés. Dans ce cas, choisissez un allié qui peut vous voir ou vous entendre. Cette créature gagne un nombre de PV temporaires égal au résultat du dé de supériorité + votre modificateur de Charisme."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Repousser.** Si vous touchez une créature lors d'une attaque avec une arme, vous pouvez dépenser un dé de supériorité pour tenter de repousser la cible. Ajoutez votre dé de supériorité aux dégâts, et si la cible est de taille G ou plus petite, elle devra faire un jet de sauvegarde de Force. En cas d'échec, vous repoussez la cible à 4,50 mètres de vous."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Riposte.** Si une créature vous rate lors d'une attaque au corps à corps, vous pouvez utiliser votre réaction et un dé de supériorité pour faire une attaque avec une arme au corps à corps contre cette créature. Si vous touchez, ajoutez votre dé de supériorité aux dégâts."
+        }
+      ]
+    },
+    {
+      "id": "observation-de-l-ennemi",
+      "ordre": 4,
+      "code": 7,
+      "niveau": 7,
+      "titre": "Observation de l'ennemi",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 7, si vous passez au moins 1 minute à observer ou à interagir avec une créature en n'étant pas engagé dans un combat, vous pouvez apprendre certaines informations à propos de ses capacités comparées aux vôtres. Le MD vous dit si la créature est égale, supérieure ou inférieure à vous par rapport à deux des caractéristiques suivantes de votre choix :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Force",
+            "Dextérité",
+            "Constitution",
+            "classe d'armure",
+            "points de vie actuels",
+            "total des niveaux de classe (le cas échéant)",
+            "niveau de guerrier (le cas échéant)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "superiorite-martiale-amelioree",
+      "ordre": 5,
+      "code": 8,
+      "niveau": 10,
+      "titre": "Supériorité martiale améliorée",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 10, vos dés de supériorité deviennent des d10. À partir du niveau 18 ils deviennent des d12."
+        }
+      ]
+    },
+    {
+      "id": "implacable",
+      "ordre": 6,
+      "code": 9,
+      "niveau": 15,
+      "titre": "Implacable",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 15, si lorsque vous lancez votre jet d'initiative vous n'avez plus de dés de supériorité disponibles, vous en regagnez un."
+        }
+      ]
+    }
+  ]
+}

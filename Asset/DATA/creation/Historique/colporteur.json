@@ -1,0 +1,28 @@
+{
+  "id": "colporteur",
+  "nom": "Colporteur",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Voyageur infatigable, vous parcourez les routes pour vendre vos marchandises de village en village. Vous connaissez les coutumes des communautés rurales et savez vous y faire accepter. Votre vie nomade vous a appris à repérer les signes de la civilisation. Partout où vous passez, on vous offre le gîte pour une nuit."
+    }
+  ],
+  "competences": "Persuasion, Survie.",
+  "outils": "Véhicules (terrestres) ou véhicules (marins).",
+  "langues": "Une langue au choix",
+  "equipement": "Tenue de voyageur équipés d'une capuche, panier, tente pour une personne et couverture, bourse contenant 10 po",
+  "traits": [
+    {
+      "id": "voyageur",
+      "ordre": 1,
+      "code": 5,
+      "titre": "Voyageur",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous connaissez les coutumes des petites communautés et des villages que vous traversez. Vous avez compris comment faire en sorte que l'on vous accepte sans pour autant vous imposer trop longtemps. Vous êtes capable de repérer la présence d'une communauté civilisée à plusieurs kilomètres, sachant où en trouver les traces. De plus, on vous offre toujours le gîte et le couvert, pour une nuit tout du moins."
+        }
+      ]
+    }
+  ]
+}

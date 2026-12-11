@@ -1,0 +1,88 @@
+{
+  "id": "cercle_de_la_lune",
+  "nom": "Cercle de la lune",
+  "classe": null,
+  "niveaux": [
+    2,
+    6,
+    10,
+    14
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les druides du cercle de la lune sont les féroces gardiens du monde sauvage. Leur ordre se réunit lors des pleines lunes pour partager des informations et échanger des avis et avertissements. Ils fréquentent les plus profondes régions des territoires sauvages, où ils peuvent rester des semaines sans croiser le chemin d'une autre créature humanoïde, et encore moins d'un druide."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Changeant comme la lune, un druide de ce cercle peut, une nuit, rôder silencieusement comme un chat, survoler la cime des arbres comme un aigle le jour suivant, et débouler au travers des broussailles sous forme d'ours pour chasser un monstre indésirable. Le druide a le monde sauvage dans le sang."
+    }
+  ],
+  "traits": [
+    {
+      "id": "forme-sauvage-de-combat",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 2,
+      "titre": "Forme sauvage de combat",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous choisissez ce cercle au niveau 2, vous obtenez la possibilité d'utiliser Forme sauvage durant votre tour par une action bonus, au lieu d'une action. De plus, lorsque vous êtes transformé via Forme sauvage, vous pouvez utiliser une action bonus pour dépenser un emplacement de sort et récupérer ainsi 1d8 points de vie par niveau d'emplacement de sort dépensé."
+        }
+      ]
+    },
+    {
+      "id": "formes-du-cercle",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 2,
+      "titre": "Formes du cercle",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Les rites de votre cercle vous permettent de prendre la forme d'animaux plus dangereux. À partir du niveau 2, vous pouvez utiliser Forme sauvage pour vous transformer en une bête de facteur de puissance inférieur ou égal à 1 (ignorez la colonne FP maximum de la table Types de bêtes, vous êtes cependant toujours soumis aux autres restrictions). À partir du niveau 6, vous pouvez vous transformer en une bête de facteur de puissance inférieur ou égal à votre niveau de druide divisé par 3, arrondi à l'entier inférieur."
+        }
+      ]
+    },
+    {
+      "id": "frappe-primitive",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 6,
+      "titre": "Frappe primitive",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 6, vos attaques sous forme de bête comptent comme des attaques magiques pour ce qui est de surmonter la résistance et l'immunité aux attaques et dégâts non magiques."
+        }
+      ]
+    },
+    {
+      "id": "forme-sauvage-elementaire",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 10,
+      "titre": "Forme sauvage élémentaire",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 10, vous pouvez dépenser deux utilisations de Forme sauvage en même temps pour vous transformer en un élémentaire de l'air, de l'eau, de la terre ou du feu."
+        }
+      ]
+    },
+    {
+      "id": "mille-formes",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 14,
+      "titre": "Mille formes",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 14, vous avez appris à utiliser la magie pour améliorer votre forme physique de façon plus subtile. Vous pouvez lancer le sort modification d'apparence à volonté."
+        }
+      ]
+    }
+  ]
+}

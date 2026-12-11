@@ -1,0 +1,28 @@
+{
+  "id": "bandit_de_grand_chemin",
+  "nom": "Bandit de grand chemin",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vous avez écumé les routes peu fréquentées, dépouillant les voyageurs imprudents. Vous connaissez les signes de la nature et le langage codé des brigands. La vie sauvage est votre domaine et la piste votre alliée. Vous savez lire les traces que d'autres ne voient même pas."
+    }
+  ],
+  "competences": "Intimidation, Survie.",
+  "outils": "Véhicules (terrestres)",
+  "langues": "Une langue au choix",
+  "equipement": "Couverture, vêtements de voyageur, quelques chausse-trappes, boîte à amadou, outre d'eau, bourse contenant 10 po.",
+  "traits": [
+    {
+      "id": "signes-de-piste",
+      "ordre": 1,
+      "code": 5,
+      "titre": "Signes de piste",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous évoluez dans votre milieu naturel de prédilection, vous savez lire les multiples signes de la nature qui sont invisibles à un oeil moins averti que le vôtre. De plus, vous pratiquez un langage codé qui permet de laisser des indices à ceux qui, comme vous, ont embrassé le brigandage. Cela vous permet d'éviter la plupart des dangers et des embûches qui guettent souvent le voyageur dans les régions les moins civilisées du monde, et de communiquer avec d'autres brigands sans attirer l'attention."
+        }
+      ]
+    }
+  ]
+}

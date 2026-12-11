@@ -1,0 +1,60 @@
+{
+  "id": "gnome_des_profondeurs",
+  "nom": "Gnome des profondeurs",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les gnomes des forêts et les gnomes des roches sont les gnomes les plus fréquemment rencontrés sur les terres du monde de la surface. Mais il existe une autre sous-race de gnomes que les habitants de la surface ne rencontrent que rarement : les gnomes des profondeurs, aussi connus comme les svirfnebelins. Sur leurs gardes, et se méfiant des étrangers, les svirfnebelins sont rusés et taciturnes, mais peuvent être tout aussi bons, loyaux et compatissants que leurs cousins de la surface."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Nés dans les profondeurs de la terre"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les svirfnebelins ressemblent plus à des créatures de pierre que de chair. Leur peau coriace est généralement grise, brune ou d'une teinte brun-grisâtre qui agit comme un camouflage naturel avec la roche qui les entoure. Leurs corps sont déformés par les muscles ou la graisse dure, et ils sont plus lourds que leur petite taille le suggère ; les svirfnebelins pèsent souvent 50 kg ou plus, mais dépassent rarement de beaucoup les 90 cm de haut. Les males svirfnebelins sont chauves dès la petite enfance, bien que les adultes puissent se laisser pousser la barbe ou des moustaches raides. Les femelles ont la tête couverte de cheveux, et elles attachent généralement leurs cheveux en arrière sous forme de tresses ou les coupent court pour qu'ils ne gênent pas quand elles travaillent. Les svirfnebelins sont bien adaptés à leur existence souterraine. Ils ont une excellente vision dans le noir, et beaucoup d'entre eux ont des talents magiques qui rivalisent avec les sorts innés des drows et des duergars. Ils sont étonnamment forts pour leur taille, endurant des labeurs et des dangers qui abattraient la plupart des autres personnes."
+    }
+  ],
+  "augmentation_caracteristiques": "Votre Intelligence augmente de 2. Votre Dextérité augmente de 1.",
+  "age": "Les gnomes des profondeurs ont une plus petite espérance de vie que les autres gnomes. Ils grandissent à la même vitesse que les humains et sont considérés comme des adultes à 25 ans. Ils vivent de 200 à 250 ans, bien qu'à cause du dur labeur et des dangers de l'Outreterre la mort les réclame généralement bien avant.",
+  "alignement": "Les svirfnebelins croient que leur survie dépend de l'art d'éviter les conflits avec d'autres créatures et de ne pas se faire d'ennemis, leur alignement favori est Neutre. Ils veulent rarement du mal aux autres, et sont peu susceptibles de prendre des risques au nom de ceux-ci.",
+  "taille": "La taille d'un svirfnebelin typique se situe entre 90 et 105 cm et il pèse de 40 à 60 kg. Votre taille est Petite.",
+  "vitesse": "Votre vitesse de base est de 7,50 mètres.",
+  "langues": "Vous pouvez parler, lire et écrire le commun, le gnome, et le commun des profondeurs. Le dialecte de svirfnebelins est plus guttural que celui des gnomes de la surface, et la plupart des svirfnebelins ne connaissent que peu le commun, mais ceux qui traitent avec des étrangers (ce qui vous inclut en tant qu'aventurier) apprennent assez de commun pour communiquer.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "vision-dans-le-noir-superieure",
+      "ordre": 1,
+      "titre": "Vision dans le noir supérieure",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre vision dans le noir a une portée de 36 mètres."
+        }
+      ]
+    },
+    {
+      "id": "ruse-gnome",
+      "ordre": 2,
+      "titre": "Ruse gnome",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez l'avantage aux jets de sauvegarde d'Intelligence, de Sagesse et de Charisme contre la magie."
+        }
+      ]
+    },
+    {
+      "id": "teint-pierreux",
+      "ordre": 3,
+      "titre": "Teint pierreux",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez l'avantage aux jets de Dextérité (Discrétion) pour vous cacher sur un terrain rocheux."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "habitant_de_la_foret",
+  "nom": "Habitant de la forêt",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vous avez toujours vécu au cœur des bois, entre chasse, cueillette et simple vie. Votre connexion avec la forêt est si profonde qu'elle vous protège et vous nourrit. Vous savez lire les signes de la nature et trouver les endroits sûrs. Un événement mystérieux vous a poussé à quitter votre refuge pour le monde."
+    }
+  ],
+  "competences": "Nature, Survie",
+  "outils": "Matériel d'herboriste, outils de menuisier",
+  "langues": "Sylvain",
+  "equipement": "Des habits courants, un piège à mâchoires, un bâton en bois, une pierre à affûter, un paquetage d'explorateur et une bourse contenant 5 po",
+  "traits": [
+    {
+      "id": "forestier",
+      "ordre": 1,
+      "code": 5,
+      "titre": "Forestier",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre expérience de la vie, de la chasse et de la cueillette dans les bois vous donne un panel de compétences dans lequelle vous pouvez puiser lorsque vous voyagez dans une forêt. Si vous passez 1 heure à observer, examiner et explorer votre environnement quand vous êtes dans une forêt, vous êtes capable d'identifier un endroit sûr pour vous reposer. La zone est protégée de tous les éléments, sauf les plus extrêmes, et des bêtes indigènes non magiques de la forêt. De plus, vous trouverez suffisamment de bois sec pour faire un petit feu pour la nuit."
+        }
+      ]
+    },
+    {
+      "id": "evenement-determinent",
+      "ordre": 2,
+      "code": 6,
+      "titre": "Événement déterminent",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez vécu une vie simple au coeur de la forêt, que ce soit en tant que trappeur, fermier ou villageois. Mais quelque chose s'est produit qui vous a mis sur un chemin différent et vous a désigné pour de plus grandes choses:"
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "1D2",
+            "Description"
+          ],
+          "lignes": [
+            [
+              "1",
+              "Vous viviez dans la forêt quand des déchets magiques provenant d'une ville voisine se sont répandus et ont fait fuir le gibier dont vous vous nourrissiez. Vous avez dû déménager pour éviter la perspective d'une longue et lente mort par inanition."
+            ],
+            [
+              "2",
+              "Votre village a été rasé par une armée de morts-vivants. La forêt et ses habitants vous ont protégé et caché de leur raid."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

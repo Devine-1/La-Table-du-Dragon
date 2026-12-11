@@ -1,0 +1,101 @@
+{
+  "id": "nain_des_montagnes",
+  "nom": "Nain des montagnes",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "De riches royaumes d'une ancienne magnificence, des halls creusés aux racines mêmes des montagnes, l'écho des pioches et des marteaux dans les mines profondes et les forges ardentes, un engagement au clan et à la tradition ainsi qu'une intense haine des gobelins et des orques, ce sont les traits communs qui unissent tous les nains."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Le teint de peau des nains varie du brun foncé à des tons plus pâles avec un soupçon de rouge, mais la teinte la plus commune est le brun clair ou la couleur de l'ocre foncé."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Leur chevelure, portée longue mais simplement stylisée, est habituellement noire, grise ou brune, bien que les nains plus pâles aient souvent les cheveux roux. Les hommes accordent une grande valeur à leur barbe et l'entretiennent avec grand soin."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les Nain des colline sont des tailles qui varient selon le sexe. Chez les hommes nous avons une taille moyenne 1m35 et chez les femmesde 1m25."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "En tant que nain des montagnes, vous êtes fort et robuste, et habitué à une vie difficile en terrain accidenté."
+    }
+  ],
+  "augmentation_caracteristiques": "Votre Constitution augmente de 2. Votre Force augmente de 2.",
+  "age": "Les nains vieillissent au même rythme que les humains, mais sont considérés comme jeunes jusqu'à ce qu'ils atteignent l'âge de 50 ans. En moyenne, ils vivent environ 350 ans.",
+  "alignement": null,
+  "taille": "Les nains mesurent entre 1,20 m et 1,50 m pour un poids aux alentours de 70 kg. Votre taille est Moyenne (M).",
+  "vitesse": "Votre vitesse de base est de 7,50 mètres.",
+  "langues": "Vous parlez, lisez et écrivez le commun et le nain. La langue naine comporte de nombreuses consonnes dures et sons gutturaux, et ces caractéristiques se retrouvent lorsqu'un nain parle une autre langue.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "vision-dans-le-noir",
+      "ordre": 1,
+      "titre": "Vision dans le noir",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Habitué à la vie souterraine, vous avez une vision supérieure dans l'obscurité et la lumière faible. Vous pouvez voir à 18 mètres dans une zone de lumière faible comme vous verriez avec une lumière vive, et dans le noir comme vous verriez avec une lumière faible. Dans le noir, vous ne discernez pas les couleurs, uniquement des nuances de gris."
+        }
+      ]
+    },
+    {
+      "id": "resistance-naine",
+      "ordre": 2,
+      "titre": "Résistance naine",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez un avantage aux jets de sauvegarde contre le poison et obtenez la résistance contre les dégâts de poison."
+        }
+      ]
+    },
+    {
+      "id": "entrainement-aux-armes-naines",
+      "ordre": 3,
+      "titre": "Entraînement aux armes naines",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous obtenez la maîtrise des hachettes, des haches d'armes, des marteaux légers et des marteaux de guerre."
+        }
+      ]
+    },
+    {
+      "id": "maitrise-des-outils",
+      "ordre": 4,
+      "titre": "Maîtrise des outils",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous obtenez la maîtrise d'un des outils d'artisan suivant au choix : outils de forgeron, outils de brasseur ou outils de maçon."
+        }
+      ]
+    },
+    {
+      "id": "connaissance-de-la-pierre",
+      "ordre": 5,
+      "titre": "Connaissance de la pierre",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Chaque fois que vous effectuez un jet d'Intelligence (Histoire) en relation avec l'origine d'un travail lié à la pierre, considérez que vous maîtrisez la compétence Histoire et ajoutez le double de votre bonus de maîtrise au jet, au lieu du bonus de maîtrise normal."
+        }
+      ]
+    },
+    {
+      "id": "formation-au-port-des-armures-naines",
+      "ordre": 6,
+      "titre": "Formation au port des armures naines",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous maîtrisez les armures légères et intermédiaires."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "sage",
+  "nom": "Sage",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Détenteur d'un savoir ancien, vous avez consacré votre vie à l'étude et à la recherche. Vous savez où trouver les réponses aux questions les plus complexes. Votre spécialité vous a valu une réputation dans les cercles érudits. Le savoir est votre trésor et la vérité votre quête éternelle."
+    }
+  ],
+  "competences": "Arcanes, Histoire",
+  "outils": null,
+  "langues": "Deux langues au choix.",
+  "equipement": "une bouteille d'encre noire, une plume, un petit couteau, une lettre d'un collègue mort posant une question à laquelle vous n'avez pas encore été en mesure de répondre, des vêtements communs et une bourse contenant 10 po.",
+  "traits": [
+    {
+      "id": "specialite",
+      "ordre": 1,
+      "code": 4,
+      "titre": "Spécialité",
+      "contenu": [
+        {
+          "type": "tableau",
+          "colonnes": [
+            "1D8",
+            "Spécialité"
+          ],
+          "lignes": [
+            [
+              "1",
+              "Alchimiste"
+            ],
+            [
+              "2",
+              "Astronome"
+            ],
+            [
+              "3",
+              "Académicien discrédité"
+            ],
+            [
+              "4",
+              "Bibliothécaire"
+            ],
+            [
+              "5",
+              "Professeur"
+            ],
+            [
+              "6",
+              "Chercheur"
+            ],
+            [
+              "7",
+              "Apprenti magicien"
+            ],
+            [
+              "8",
+              "Scribe"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chercheur",
+      "ordre": 2,
+      "code": 5,
+      "titre": "Chercheur",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous essayez d'apprendre quelque chose ou de vous rappeler d'un fait, si vous ne connaissez pas l'information vous savez souvent où et de qui vous pouvez l'obtenir. Habituellement, cette information se trouve dans une bibliothèque, un scriptorium, une université ou bien un sage, un érudit ou une créature la connaît. Votre MD peut décider que le savoir que vous recherchez est caché dans un lieu presque inaccessible, ou qu'il ne peut simplement pas être trouvé. Déterrer les secrets les plus profonds du multivers peut engendrer une aventure voire même toute une campagne."
+        }
+      ]
+    }
+  ]
+}

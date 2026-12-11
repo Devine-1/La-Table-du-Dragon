@@ -1,0 +1,61 @@
+{
+  "id": "hante",
+  "nom": "Hanté",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Votre passé est marqué par une rencontre avec l'horreur absolue, qui hante encore vos nuits. Les gens perçoivent les ténèbres en vous, alternant crainte et respect. Vous portez le poids d'un événement traumatique qui a changé votre destin. Votre âme est le champ de bataille entre la lumière et l'obscurité."
+    }
+  ],
+  "competences": "choisissez deux compétences parmi Arcanes, Investigation, Religion, Survie",
+  "outils": null,
+  "langues": "choisissez deux langues, l'une d'elle devant être une langue exotique (abyssal, céleste, commun des profondeurs, draconique, infernal, primordial, profond ou sylvestre)",
+  "equipement": "un sac de chasseur de monstres, des vêtements communs, une babiole ayant une signification particulière pour vous (choisissez ou tirez au hasard dans la table à la fin de cet historique) et 1 pa.",
+  "traits": [
+    {
+      "id": "coeur-des-tenebres",
+      "ordre": 1,
+      "code": 4,
+      "titre": "Coeur des ténèbres",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Ceux qui vous regardent dans les yeux peuvent voir que vous avez fait face à une horreur inimaginable, et que vous n'êtes pas étranger aux ténèbres. Bien que certains puissent vous craindre, les roturiers vous recevront très courtoisement, et feront de leur mieux pour vous aider. Sauf si vous incarnez un danger pour eux, ils peuvent même prendre les armes pour se battre à vos côtés si vous êtes seul face à un ennemi."
+        }
+      ]
+    },
+    {
+      "id": "evenement-effroyable",
+      "ordre": 2,
+      "code": 5,
+      "titre": "Événement effroyable",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre chemin de vie a été déterminé par un sombre moment, une décision fatidique ou une tragédie. Vous sentez maintenant une obscurité qui menace de vous consumer. Vous craignez n'avoir aucun espoir de rédemption:"
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "1D3",
+            "Description"
+          ],
+          "lignes": [
+            [
+              "1",
+              "Un monstre a massacré des dizaines d'innocents et épargné votre vie. Vous ne savez pas pourquoi."
+            ],
+            [
+              "2",
+              "Vous êtes né sous une étoile sombre. Vous pouvez la sentir vous observer. Parfois, elle vous appelle, au plus obscur de la nuit."
+            ],
+            [
+              "3",
+              "Une apparition qui hante votre famille depuis des générations vous hante à votre tour. Vous ne savez pas ce qu'elle veut, mais elle ne vous quitte pas."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

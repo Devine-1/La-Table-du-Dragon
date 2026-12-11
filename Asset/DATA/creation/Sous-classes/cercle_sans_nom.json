@@ -1,0 +1,129 @@
+{
+  "id": "cercle_sans_nom",
+  "nom": "Cercle sans nom",
+  "classe": null,
+  "niveaux": [
+    2,
+    6,
+    10,
+    14
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Les Archidruides sont les gardiens de l'ordre naturel, et la mort en fait partie. Le Cercle sans nom est un cercle particulier dont les adeptes ne parlent pas. Ils ne se réunissent que rarement, voyagent souvent seuls et veillent à ce que l'âme des morts rejoigne bien Thanatos."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Ils combattent la non-vie sous toutes ses formes, apportent le repos aux âmes tourmentées et effectuent aussi les rites funéraires. Voilà pourquoi leur robe est blanche, couleur du deuil dans les anciennes traditions."
+    }
+  ],
+  "traits": [
+    {
+      "id": "magie-des-morts",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 2,
+      "titre": "Magie des morts",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 2, vous apprenez les tours de magie contact glacial et épargner les mourants. De plus, vous pouvez dépenser une utilisation de votre forme sauvage pour lancer un sort de cercle (cf. ci-après) sans dépenser d'emplacement de sort. Enfin, vous bénéficiez d'un avantage à tous les tests de Charisme que vous effectuez pour interagir avec des créatures de la catégorie des morts-vivants. À partir du niveau 20, vous pouvez utiliser une de vos utilisations de forme sauvage afin de lancer un sort de cercle trois fois, au maximum, entre deux repos courts ou longs."
+        }
+      ]
+    },
+    {
+      "id": "sorts-de-cercle",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 2,
+      "titre": "Sorts de cercle",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre connexion mystique avec les esprits des morts vous donne la capacité de lancer certains sorts. Du niveau 2 au niveau 9, vous obtenez accès aux sorts suivants. Ces sorts sont toujours préparés et ils ne comptent pas dans le nombre maximum de sorts que vous pouvez préparer. Si vous apprenez un sort qui n'apparaît pas dans la liste de sorts de druide, considérez-le quand même comme un sort de druide."
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "Sort"
+          ],
+          "lignes": [
+            [
+              "2",
+              "protection contre le mal et le bien"
+            ],
+            [
+              "3",
+              "doux repos"
+            ],
+            [
+              "4",
+              "flamme éternelle"
+            ],
+            [
+              "5",
+              "communication avec les morts"
+            ],
+            [
+              "6",
+              "catalepsie"
+            ],
+            [
+              "7",
+              "protection contre la mort"
+            ],
+            [
+              "8",
+              "bannissement"
+            ],
+            [
+              "9",
+              "sanctification"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "forme-d-ombre",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 6,
+      "titre": "Forme d'ombre",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 6, vous pouvez dépenser une utilisation de forme sauvage pour vous transformer en ombre. Lorsque vous êtes sous forme d'ombre, vous pouvez communiquer par télépathie avec tous les morts-vivants dans un rayon de 36 mètres. Vous ne pouvez ni parler ni communiquer avec les êtres vivants."
+        }
+      ]
+    },
+    {
+      "id": "repose-en-paix",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 10,
+      "titre": "Repose en paix",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 10, tous les morts-vivants subissent un désavantage lorsqu'ils vous attaquent. De plus, vous pouvez lancer le sort invisibilité une fois entre deux repos courts, mais il n'affecte que les morts-vivants. Les autres créatures vous voient normalement."
+        }
+      ]
+    },
+    {
+      "id": "forme-d-esprit",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 14,
+      "titre": "Forme d'esprit",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 14, vous pouvez dépenser une utilisation de forme sauvage pour vous transformer en feu follet. Lorsque vous êtes sous forme d'esprit, vous pouvez communiquer par télépathie avec tous les morts-vivants dans un rayon de 36 mètres. Vous ne pouvez ni parler ni communiquer avec les êtres vivants."
+        }
+      ]
+    }
+  ]
+}

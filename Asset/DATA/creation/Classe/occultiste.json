@@ -1,0 +1,547 @@
+{
+  "id": "occultiste",
+  "nom": "Occultiste",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Un pseudodragon lové sur ses épaules, un jeune elfe vêtu d’une robe dorée sourit chaleureusement, tissant la trame d’un sortilège avec ses paroles mielleuses tout en incitant les sentinelles du palais à se plier à sa volonté. Alors que les flammes surgissent de sa main, une humaine flétrie susurre le nom secret de son patron démoniaque, insufflant à son sort une magie diabolique. Balayant son regard entre un livre vétuste et l’étrange alignement des astres, un tieffelin éperdu psalmodie un rituel mystique qui ouvrira un portail vers un monde distant."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les occultistes sont des chercheurs de la connaissance dissimulée dans la trame du multivers. Par l’entremise de pactes conclus avec de mystérieux êtres dotés de pouvoirs surnaturels, les occultistes libèrent des effets magiques à la fois subtiles et spectaculaires. Tirant parti du savoir ancien d’êtres tels que les nobles fées, les démons, les diables, les sorcières et les entités extraplanaires du Royaume lointain, les occultistes assemblent les secrets arcaniques pour renforcer leur propre puissance."
+    }
+  ],
+  "traits": [
+    {
+      "id": "creer-un-occultiste",
+      "ordre": 1,
+      "code": 99,
+      "titre": "Créer un occultiste",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Lorsque vous concevez votre personnage occultiste, attardez vous sur l’identité de votre patron et les obligations que votre pacte vous imposera."
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Qu’est-ce qui vous a incité à conclure ce pacte ?",
+            "Comment avez-vous rencontré votre patron ?",
+            "Avez-vous été séduit par l’invocation d’un diable, ou avez-vous débusqué un rituel qui vous permet de contacter un ancien dieu ?",
+            "Avez-vous cherché votre patron ou est-ce plutôt lui qui vous a trouvé ?",
+            "Les obligations de votre pacte vous causent-elles de la souffrance ou servez-vous joyeusement dans l’anticipation des récompenses promises ?"
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Discutez avec votre MD pour établir l’importance que prendra votre pacte dans la carrière d’aventurier de votre personnage. Les demandes de votre patron pourraient vous mener à l’aventure ou elles pourraient consister à réaliser de petites faveurs entre les aventures."
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Quelle est la nature de la relation avec votre patron ?",
+            "Est-elle amicale, hostile, inquiétante ou romantique ?",
+            "Quelle importance votre patron vous accorde-t-il ?",
+            "Quel rôle occupez-vous dans les plans de votre patron ?",
+            "Connaissez-vous d’autres serviteurs de votre patron ?"
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Comment votre patron communique-t-il avec vous ? Si vous possédez un familier, il pourrait s’adresser à vous avec la voix de votre patron. Certains occultistes trouvent des messages de la part de leur patron gravés sur les arbres, entremêlés dans des feuilles de thé ou dérivant parmi les nuages. Des messages que seul l'occultiste peut distinguer. D’autres occultistes s’entretiennent avec leur patron par l’entremise de rêves ou de visions éveillées, ou bien font affaire avec des intermédiaires."
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "ordre": 2,
+      "code": 1,
+      "titre": "Base",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "**Dés de vie :** 1d8 par niveau de sorcier"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Points de vie au niveau 1 :** 8 + Mod. de CON"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Armures :** armures légères / **Armes :** armes courantes"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Outils :** aucun"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Jets de sauvegarde :** Sagesse, Charisme"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Compétences :** choisissez deux compétences parmi les suivantes : Arcanes, Histoire, Intimidation, Investigation, Nature, Religion et Supercherie"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Équipement**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "(a) une arbalète légère et 20 carreaux ou (b) n'importe quelle arme courante; (a) une sacoche à composantes ou (b) un focaliseur arcanique; (a) un paquetage d'érudit ou (b) un paquetage d'exploration souterraine; une armure de cuir, n'importe quelle arme courante et deux dagues"
+        }
+      ]
+    },
+    {
+      "id": "protecteur-d-outre-monde",
+      "ordre": 3,
+      "code": 1,
+      "titre": "Protecteur d'outre-monde",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 1, vous avez passé un pacte avec un être de l'outre monde de votre choix. Votre choix vous permet d'accéder à certaines aptitudes particulières au niveau 1 puis aux niveaux 6, 10 et 14."
+        }
+      ]
+    },
+    {
+      "id": "magie-de-pacte",
+      "ordre": 4,
+      "code": 2,
+      "titre": "Magie de pacte",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vos recherches ésotériques ainsi que la magie dont vous a fait don votre protecteur vous permettent de lancer des sorts avec facilité."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**TOURS DE MAGIE:**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 1, vous connaissez 2 tours de magie de votre choix issus de la liste de sorts d'Occultiste. Vous apprenez d'autres tours de magie d'Occultiste au niveau 4 et 10."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**EMPLACEMENTS DE SORTS:**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Tous vos emplacements de sort sont de même niveau. Pour lancer un de vos sorts de sorcier de niveau 1 ou supérieur, vous dépensez un emplacement de sort. Vous regagnez tous les emplacements de sort que vous avez utilisés après un court repos ou un long repos. Par exemple, Occultiste de niveau 5, vous avez 2 emplacements de sort de niveau 3. Pour lancer le sort de niveau 1 vague tonnante, vous utilisez un de ces emplacements de sort et vous le lancez comme un sort de niveau 3."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**SORTS CONNUS DE NIVEAU 1 ET SUPÉRIEUR:**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 1, vous connaissez 2 sorts de niveau 1 choisis dans la liste de sorts d'Occultiste. Vous apprenez uniquement des sorts dont le niveau correspond à votre niveau de sorcier. Quand vous atteignez le niveau 6, par exemple, vous apprenez un nouveau sort qui peut être de niveau 1, 2 ou 3."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "De plus, quand vous gagnez un niveau dans cette classe, vous choisissez un sort de sorcier que vous connaissez et pouvez le remplacer par un autre sort. Il doit aussi s'agir d'un sort pour lequel vous possédez des emplacements."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**CARACTÉRISTIQUE D'INCANTATION:**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La caractéristique d'incantation que vous utilisez est le Charisme. De plus, vous utilisez votre Mod. de CHA afin de définir le DD dujet de sauvegarde de sort que vous avez lancé et quand vous faites une attaque avec un sort."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**DD d'un jet de sauvegarde =** 8 + BM + Mod. de CHA"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Modificateur d'attaque de sort =** BM + Mod. de CHA"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**FOCALISEUR D'INCANTATION:**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez utiliser un focaliseur arcanique comme focaliseur d'incantation pour vos sorts de sorcier."
+        }
+      ]
+    },
+    {
+      "id": "evolution-de-l-occultiste",
+      "ordre": 5,
+      "code": 8,
+      "titre": "Évolution de l'occultiste",
+      "contenu": [
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "BM",
+            "Aptitudes",
+            "Tour de magie",
+            "Sorts connus",
+            "Emplacement de sorts",
+            "Niveau sort",
+            "Manifestation Connues"
+          ],
+          "lignes": [
+            [
+              "1",
+              "2",
+              "Patron d'Outremonde, Magie de pacte",
+              "2",
+              "2",
+              "1",
+              "1",
+              "-"
+            ],
+            [
+              "2",
+              "2",
+              "Manifestations occultes",
+              "2",
+              "3",
+              "2",
+              "1",
+              "2"
+            ],
+            [
+              "3",
+              "2",
+              "Faveur de pacte",
+              "2",
+              "4",
+              "2",
+              "2",
+              "2"
+            ],
+            [
+              "4",
+              "2",
+              "Amélioration de caractéristiques",
+              "3",
+              "5",
+              "2",
+              "2",
+              "2"
+            ],
+            [
+              "5",
+              "3",
+              "-",
+              "3",
+              "6",
+              "2",
+              "3",
+              "3"
+            ],
+            [
+              "6",
+              "3",
+              "Capacité de patron d'Outremonde",
+              "3",
+              "7",
+              "2",
+              "3",
+              "3"
+            ],
+            [
+              "7",
+              "3",
+              "-",
+              "3",
+              "8",
+              "2",
+              "4",
+              "4"
+            ],
+            [
+              "8",
+              "3",
+              "Amélioration de caractéristiques",
+              "3",
+              "9",
+              "2",
+              "4",
+              "4"
+            ],
+            [
+              "9",
+              "4",
+              "-",
+              "3",
+              "10",
+              "2",
+              "5",
+              "5"
+            ],
+            [
+              "10",
+              "4",
+              "Capacité de patron d'Outremonde",
+              "4",
+              "10",
+              "2",
+              "5",
+              "5"
+            ],
+            [
+              "11",
+              "4",
+              "Arcanum mystique (niveau 6)",
+              "4",
+              "11",
+              "3",
+              "5",
+              "5"
+            ],
+            [
+              "12",
+              "4",
+              "Amélioration de caractéristiques",
+              "4",
+              "11",
+              "3",
+              "5",
+              "6"
+            ],
+            [
+              "13",
+              "5",
+              "Arcanum mystique (niveau 7)",
+              "4",
+              "12",
+              "3",
+              "5",
+              "6"
+            ],
+            [
+              "14",
+              "5",
+              "Capacité de patron d'Outremonde",
+              "4",
+              "12",
+              "3",
+              "5",
+              "6"
+            ],
+            [
+              "15",
+              "5",
+              "Arcanum mystique (niveau 8)",
+              "4",
+              "13",
+              "3",
+              "5",
+              "7"
+            ],
+            [
+              "16",
+              "5",
+              "Amélioration de caractéristiques",
+              "4",
+              "13",
+              "3",
+              "5",
+              "7"
+            ],
+            [
+              "17",
+              "6",
+              "Arcanum mystique (niveau 9)",
+              "4",
+              "14",
+              "4",
+              "5",
+              "7"
+            ],
+            [
+              "18",
+              "6",
+              "-",
+              "4",
+              "14",
+              "4",
+              "5",
+              "8"
+            ],
+            [
+              "19",
+              "6",
+              "Amélioration de caractéristiques",
+              "4",
+              "15",
+              "4",
+              "5",
+              "8"
+            ],
+            [
+              "20",
+              "6",
+              "Maître de l'occulte",
+              "4",
+              "15",
+              "4",
+              "5",
+              "8"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "invocations-occultes",
+      "ordre": 6,
+      "code": 3,
+      "titre": "Invocations occultes",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vos recherches ésotériques vous ont permis de découvrir des invocations occultes, fragments d'un savoir interdit, qui vous confèrent des capacités magiques permanentes."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 2, vous gagnez deux invocations occultes de votre choix. Vos options d'invocations occultes sont détaillées à la fin de la section consacrée à cette classe. Une fois que vous atteignez certains niveaux d'Occultiste, vous apprenez deux nouvelles invocations occultes de votre choix."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "De plus, quand vous gagnez un niveau dans cette classe, vous pouvez choisir une invocation que vous connaissez et la remplacer par une autre que vous pouvez apprendre à ce niveau."
+        }
+      ]
+    },
+    {
+      "id": "pacte",
+      "ordre": 7,
+      "code": 4,
+      "titre": "Pacte",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 3, votre protecteur l'outre-monde vous accorde un cadeau en récompense de vos loyaux services. Vous gagnez au choix l'une des trois aptitudes suivantes."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**PACTE DE LA CHAÎNE:**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous apprenez le sort appel de familier, que vous pouvez lancer comme un rituel. Ce sort n'est pas comptabilisé dans les sorts que vous connaissez. Quand vous lancez ce sort, vous pouvez choisir une forme classique pour votre familier ou l'une des formes spéciales suivantes : **diablotin, pseudodragon, quasit ou esprit follet**. De plus, quand vous choisissez l'action attaquer, vous pouvez renoncer à l'une de vos attaques pour permettre à votre familier d'utiliser sa réaction pour faire une attaque."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**PACTE DE LA LAME:**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez utiliser votre action pour créer une arme de pacte dans votre main libre.Vous pouvez choisir la forme que prend cette arme de corps à corps à chaque fois que vous la créez. Tant que vous la maniez, vous avez la maîtrise de cette arme et elle est considérée comme magique si vous êtes confronté à une créature ayant une résistance ou une immunité aux attaques et aux dégâts non magiques. Votre arme de pacte disparaît si elle se trouve à plus de 1,50 m de vous pendant 1 minute ou plus."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Elle disparaît aussi si vous utilisez de nouveau cette aptitude, si vous la révoquez (vous n'avez pas besoin d'utiliser une action pour cela) ou si vous mourez. Vous pouvez transformer une arme magique en arme de pacte en accomplissant un rituel spécial pendant que vous avez cette arme en main. Ce rituel prend 1 heure et peut être accompli pendant un court repos. Vous pouvez alors révoquer l'arme, qui est envoyée dans un espace extradimensionnel. Elle réapparaît dès que vo.us créez votre arme de pacte."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Il n'est pas possible de transformer un artefact ou une arme consciente de cette manière. L'arme que vous avez transformée ainsi cesse d'être votre arme de pacte si vous mourez, si vous accomplissez le rituel d'une heure avec une autre arme ou si vous utilisez un rituel d'une heure pour briser votre lien avec cette arme. Quand le lien est brisé, si l'arme se trouvait dans l'espace extradimensionnel, elle apparaît à vos pieds."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**PACTE DU GRIMOIRE:**"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Votre protecteur vous donne un grimoire appelé un livre des ombres. Quand vous gagnez cette aptitude, vous choisissez 3 tours de magie dans n'importe quelle liste de sorts (les trois n'ont pas besoin de provenir de la même)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Tant que le livre est sur vous, vous pouvez lancer ces tours de magie à volonté et ils ne sont pas comptabilisés dans les tours de magie que vous connaissez. S'ils n'apparaissent pas dans la liste des sorts d'Occultiste, vous pouvez quand même les considérer comme des sorts d'Occultiste."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Si vous perdez votre livre des ombres, vous pouvez accomplir une cérémonie d'une heure pour que votre patron vous donne un nouveau livre en remplacement. Cette cérémonie peut être accomplie pendant un court repos ou un long repos et, à l'issue de celle-ci, le livre précédent est détruit. Votre livre des ombres se désagrège à votre mort."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "***Aptitude optionnelle TASHA***"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "PACTE DU TALISMAN"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Votre protecteur vous confie une amulette, un talisman utile dans les moments-clés. Lorsque le porteur rate un test de caractéristique, il peut ajouter un d4 au jet correspondant, ce qui peut transformer l'échec en réussite. Ce bénéfice peut servir autant de fois que votre bonus de maîtrise, et ce quota est restauré lorsque vous terminez un repos long."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Si vous perdez le talisman, vous pouvez accomplir une cérémonie d'une heure pour recevoir un nouvel exemplaire de la part de votre protecteur. La cérémonie peut se mener durant un repos court ou long, et détruit l'amulette précédente. Le talisman est réduit en cendres si vous mourez."
+        }
+      ]
+    },
+    {
+      "id": "arcanum-mystique",
+      "ordre": 8,
+      "code": 5,
+      "titre": "Arcanum mystique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 11, votre protecteur vous révèle un secret magique appelé un arcanum. Choisissez un sort de niveau 6 dans la liste des sorts de sorcier pour qu'il devienne cet arcanum. Vous pouvez lancer votre sort d'arcanum une fois sans utiliser d'emplacement de sort. Vous devez finir un long repos avant de recommencer. À plus hauts niveaux, vous gagnez de nouveaux sorts de sorcier de votre choix que vous pouvez lancer ainsi :"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "un sort de niveau 7 au niveau 13, un sort de niveau 8 au niveau 15 et un sort de niveau 9 au niveau 17. Il vous suffit d'un long repos pour récupérer tous les arcanums mystiques dépensés."
+        }
+      ]
+    },
+    {
+      "id": "sorts-occultes",
+      "ordre": 9,
+      "code": 6,
+      "titre": "Sorts occultes",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous connaissez un nombre limité de sorts, mais vous pouvez les lancer à volonté grâce à vos emplacements de sorts. Vous regagnez vos emplacements de sorts après un repos court ou long."
+        }
+      ]
+    },
+    {
+      "id": "maitre-de-l-occulte",
+      "ordre": 10,
+      "code": 7,
+      "titre": "Maître de l'occulte",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 20, vous pouvez puiser dans vos réserves d'énergie mystique et demander à votre protecteur de régénérer vos emplacements de sorts utilisés. Vous passez une minute à demander l'aide de votre protecteur pour qu'il vous fasse regagner tous les emplacements de sorts liés à votre aptitude pacte magique. Une fois que vous avez utilisé cette aptitude une fois pour regagner vos emplacements de sorts, vous devez terminer un long repos avant de faire de nouveau appel à votre protecteur."
+        }
+      ]
+    },
+    {
+      "id": "polyvalence-occulte",
+      "ordre": 11,
+      "code": 7,
+      "titre": "Polyvalence occulte",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "***Aptitude optionnelle TASHA***"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Chaque fois que vous atteignez dans cette classe un niveau qui vous octroie l'aptitude Amélioration de caractéristique, vous pouvez opter pour l'un des bénéfices suivants, représentant l'évolution de votre étude des arts occultes :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Remplacez un sort mineur appris par l'aptitude Magie de pacte de cette classe par un autre sort mineur de la liste de sorts d'occultiste.",
+            "Remplacez l'option que vous aviez choisie pour l'aptitude Pacte par une autre option de cette même aptitude.",
+            "Si vous êtes au moins de niveau 12 d'occultiste, remplacez l'un des sorts de votre aptitude Arcanum mystique par une autre sort d'occultiste du même niveau. Si ce changement vous prive des prérequis de certaines de vos Manifestations occultes, vous devez également remplacer celles-ci par d'autres invocations auxquelles vous pouvez prétendre."
+          ]
+        }
+      ]
+    }
+  ]
+}

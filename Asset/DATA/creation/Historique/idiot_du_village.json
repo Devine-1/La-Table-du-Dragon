@@ -1,0 +1,65 @@
+{
+  "id": "idiot_du_village",
+  "nom": "Idiot du village",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Apparemment simple d'esprit, vous êtes pourtant bien plus que ce que l'on croit. Votre apparence pitoyable vous permet de passer partout sans éveiller les soupçons. Les gens vous ignorent ou vous protègent, rarement vous punissent. Sous votre masque de naïveté se cache peut-être un esprit bien plus affûté."
+    }
+  ],
+  "competences": "Discrétion, Représentation",
+  "outils": "un type de jeu simple mais dont vous semblez être le seul à connaitre les règles (genre « le jeu du caillou »).",
+  "langues": "vous parlez le Gnééééé, une langue sans sens réel, basé sur des sons simples et des onomatopées.",
+  "equipement": "un bâton, un sifflet, des vêtements communs rapiécés, une bourse contenant de jolis cailloux et un autre objet au choix (d'une valeur maximale de 5 po).",
+  "traits": [
+    {
+      "id": "pitoyable",
+      "ordre": 1,
+      "code": 5,
+      "titre": "Pitoyable",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Il est évident que vous êtes limité et que vous n'êtes pas responsable de vos actes... Tout le monde s'en rend compte dès le premier regard et cela vous permet d'être traité différemment. La plupart des gens font comme si vous n'étiez pas là et vous pouvez traîner partout sans attirer la méfiance. Vous faites pitié et le châtiment est toujours plus doux que le crime. Lorsque vous réalisez des actes répréhensibles ou vous trouvez à un endroit où vous ne devriez pas vous trouver, vous n'êtes pas inquiété. « C'est pas sa faute, il est débile ! ». Mais cela ne vous empêche pas de prendre des coups de temps en temps lorsque vous vous faites virer."
+        }
+      ]
+    },
+    {
+      "id": "evenement-declencheur",
+      "ordre": 2,
+      "code": 6,
+      "titre": "Événement déclencheur",
+      "contenu": [
+        {
+          "type": "tableau",
+          "colonnes": [
+            "1D6",
+            "Description"
+          ],
+          "lignes": [
+            [
+              "1",
+              "Je suis né comme ça. J'ai toujours été un peu lent..."
+            ],
+            [
+              "2",
+              "J'ai subi un gros choc à la tête."
+            ],
+            [
+              "3",
+              "Je suis en fuite et je me cache dans ce village qui m'a adopté sous cette identité depuis des années."
+            ],
+            [
+              "4",
+              "C'était un simple jeu d'enfant... Mais j'ai vite compris qu'il me permettait de faire ce que je voulais."
+            ],
+            [
+              "5",
+              "J'ai fondu un plomb après avoir été témoin de la mort violente de mes parents ou d'un parent proche (frère, soeur...)."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

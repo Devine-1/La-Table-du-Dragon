@@ -1,0 +1,89 @@
+{
+  "id": "anthropologue",
+  "nom": "Anthropologue",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Vous avez vécu parmi des peuples étrangers, adoptant leurs coutumes et leurs langues. Votre immersion totale dans une culture différente a façonné votre vision du monde. Vous êtes devenu un caméléon social capable de vous adapter partout. Vos expériences lointaines vous ont transformé en passeur entre les civilisations."
+    }
+  ],
+  "competences": "Intuition, Religion",
+  "outils": null,
+  "langues": "Deux de votre choix",
+  "equipement": "Un carnet de route relié de cuir, une bouteille d'encre, un porte-plume, une tenue de voyageur, un colifichet à la signification spéciale et une bourse contenant 10 PO.",
+  "traits": [
+    {
+      "id": "cameleon-culturel",
+      "ordre": 1,
+      "code": 4,
+      "titre": "Caméléon culturel",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Avant de devenir un aventurier, vous avez vécu la majeure partie de votre vie d'adulte à l'étranger, parmi des gens différents de vous. Vous en êtes venu à comprendre ces cultures étrangères et les coutumes de leurs peuples qui vous ont finalement considérés comme l'un des leurs. L'une de ces cultures a eu plus d'influence sur vous que les autres ce qui a façonné vos croyances et vos habitudes. Choisissez une race de la culture qui vous a adopté ou déterminez-la au hasard grâce à la table des cultures d'adoption"
+        }
+      ]
+    },
+    {
+      "id": "table-des-cultures-d-adoption",
+      "ordre": 2,
+      "code": 5,
+      "titre": "Table des cultures d'adoption",
+      "contenu": [
+        {
+          "type": "tableau",
+          "colonnes": [
+            "1D8",
+            "Culture d'adoption"
+          ],
+          "lignes": [
+            [
+              "1",
+              "Aarakocra"
+            ],
+            [
+              "2",
+              "Nain"
+            ],
+            [
+              "3",
+              "Elfe"
+            ],
+            [
+              "4",
+              "Gobelin"
+            ],
+            [
+              "5",
+              "Halfelin"
+            ],
+            [
+              "6",
+              "Humain"
+            ],
+            [
+              "7",
+              "Homme-Lézard"
+            ],
+            [
+              "8",
+              "Orc"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "expert-en-linguistique",
+      "ordre": 3,
+      "code": 6,
+      "titre": "Expert en linguistique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous pouvez communiquer avec des humanoïdes quiç ne parlent pas les langues que vous connaissez. Vous devez observer les humanoïdes interagir entre eux pendant une journée au moins, après quoi, vous apprenez quelques mots , expressions et gestes importants et suffisants pour communiquer de manière rudimentaire"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "id": "serment_de_conquete",
+  "nom": "Serment de conquête",
+  "classe": null,
+  "niveaux": [
+    3,
+    7,
+    15,
+    20
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Le serment de conquête s'adresse aux paladins qui cherchent à trouver la gloire en combattant et en subjuguant leurs ennemis. Pour ces paladins, rétablir l'ordre n'est pas suffisant, ils doivent également écraser les forces du chaos. Ils sont parfois surnommés les chevaliers tyrans ou les marchands de fer. Ceux qui prêtent ce serment se réunissent en d'obscures congrégations qui se mettent au service de divinités ou de philosophies guerrières, mais bien organisées."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Certains de ces paladins qui accordent plus d'importance à la loi qu'au baume de la miséricorde vont jusqu'à s'associer avec les puissances des Neuf Enfers. L'archidiable Bel, seigneur de guerre d'Avernus, compte ainsi de nombreux paladins (surnommés chevaliers infernaux) parmi les rangs de ses plus fervents partisans. Les chevaliers infernaux décorent leurs armures de trophées récupérés sur leurs ennemis tombés comme sinistre avertissement destiné à ceux qui voudraient s'opposer à eux et aux décrets de leurs seigneurs. Les adversaires les plus acharnés de ces chevaliers infernaux sont les autres paladins liés à ce même serment, qui considèrent que leurs frères se sont aventurés trop loin dans les ténèbres."
+    }
+  ],
+  "traits": [
+    {
+      "id": "principes-de-conquete",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Principes de Conquête",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Un paladin qui choisit ce serment porte les principes de conquête gravés en haut du bras."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Étouffe la flamme de l'espoir. Il n'est pas suffisant de vaincre l'ennemi au combat. Ta victoire doit être si écrasante qu'elle doit aussi détruire chez l'ennemi sa volonté de se battre pour toujours. Une épée peut mettre fin à une vie. La peur peut mettre fin à un empire."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Règne d'une main de fer. Une fois la conquête réalisée, ne tolère aucune contestation. Ta parole est loi. Ceux qui y obéissent doivent être récompensés. Les autres doivent être punis et servir d'exemple à tous ceux qui voudraient les suivre."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La force par-dessus tout. Tu devras régner jusqu'à ce qu'un plus puissant que toi n'apparaisse. Alors il te faudra devenir encore plus puissant et surpasser le défi... ou n'être plus rien."
+        }
+      ]
+    },
+    {
+      "id": "sorts-de-serment",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Sorts de serment",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous gagnez des sorts de serment aux niveaux de paladin indiqués."
+        },
+        {
+          "type": "tableau",
+          "colonnes": [
+            "Niveau",
+            "Sort"
+          ],
+          "lignes": [
+            [
+              "3",
+              "armure d'Agathys, injonction"
+            ],
+            [
+              "5",
+              "arme spirituelle, immobilisation de personne"
+            ],
+            [
+              "9",
+              "malédiction, peur"
+            ],
+            [
+              "13",
+              "domination de bête, peau de pierre"
+            ],
+            [
+              "17",
+              "domination de personne, brume mortelle"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conduit-divin",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 3,
+      "titre": "Conduit divin",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Quand vous prêtez votre serment au niveau 3, vous gagnez les deux options suivantes de Conduit divin: Présence conquérante. Vous pouvez utiliser votreConduit divin afin d'exalter une présence terrifiante. Par une action, vous forcez toutes les créatures de votre choix que vous pouvez voir dans un rayon de 9 mètres autour de vous à faire un jet de sauvegarde de Sagesse. En cas d'échec, vous effrayez la créature durant 1 minute. La créature effrayée peut relancer son jet de sauvegarde à la fin de chacun de ses tours, et mettre un terme à cet effet en cas de succès. / Frappe guidée. Vous pouvez utiliser votre Conduit divin afin de frapper avec une précision surnaturelle. Lorsque vous faites un jet d'attaque, vous pouvez utiliser votre Conduit divin pour ajouter un bonus de +10 au jet. Vous pouvez choisir d'ajouter ce bonus une fois le jet effectué, mais avant que le MD ne vous dise si l'attaque touche ou non."
+        }
+      ]
+    },
+    {
+      "id": "aura-de-conquete",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 7,
+      "titre": "Aura de conquête",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 7, une aura menaçante émane de vous tant que vous n'êtes pas incapable d'agir. Cette aura s'étend sur un rayon de 3 mètres autour de vous, mais est bloquée en cas d'abris total. Si vous effrayez une créature, sa vitesse est réduite à 0 tant qu'elle est située dans l'aura, et cette créature prend des dégâts psychiques égaux à la moitié de votre niveau de paladin si elle commence son tour à l'intérieur de l'aura. Au niveau 18, l'effet de l'aura s'étend à 9 mètres."
+        }
+      ]
+    },
+    {
+      "id": "blame-meprisant",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 15,
+      "titre": "Blâme méprisant",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 15, ceux qui osent vous frapper sont psychologiquement punis pour leur audace. Chaque fois qu'une créature vous touche avec une attaque, elle prend des dégâts psychiques égaux à votre modificateur de Charisme (minimum 1) si vous n'êtes pas incapable d'agir."
+        }
+      ]
+    },
+    {
+      "id": "conquerant-invincible",
+      "ordre": 6,
+      "code": 6,
+      "niveau": 20,
+      "titre": "Conquérant invincible",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 20, vous pouvez réaliser d'extraordinaires prouesses martiales. Au prix d'une action, vous pouvez devenir magiquement un avatar de conquête et obtenir les avantages suivants durant 1 minute :"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Vous gagnez la résistance à tous les types de dégâts.",
+            "Quand, pendant votre tour, vous utilisez l'action Attaquer, vous avez droit à une attaque supplémentaire durant cette même action.",
+            "Vos attaques au corps à corps avec une arme portent un coup critique pour un résultat du dé de 19 ou 20."
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Une fois ce pouvoir utilisé, vous devez terminer un repos long avant de pouvoir le réutiliser."
+        }
+      ]
+    }
+  ]
+}

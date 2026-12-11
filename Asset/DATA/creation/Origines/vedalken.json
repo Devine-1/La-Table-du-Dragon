@@ -1,0 +1,57 @@
+{
+  "id": "vedalken",
+  "nom": "Vedalken",
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Rien n'est parfait : non seulement les vedalkens adhèrent à cette idée, mais ils s'en réjouissent. Car chaque erreur dans l'élaboration d'un outil, d'un plan ou d'une théorie, que l'expérience pratique va révéler, est la chance d'un affinage possible, et le progrès est une marche sans fin vers un état de perfection qui pourrait ne jamais être atteint. Cette philosophie conduit les vedalkens à poursuivre leur travail avec un enthousiasme ravi, jamais découragés par les revers de la fortune, et sans cesse excités par chaque nouvelle opportunité d'amélioration."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Rationalité tranquille"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les vedalkens sont grands et minces, mesurant une tête de plus que les humains mais pesant à peu près autant. Leur peau imberbe couvre une gamme de nuances de bleu et de violet. Leurs yeux ont des tons bleu ou violet foncés. Ils n'ont pas d'oreille externe et leur nez est large et plat. En règle générale, les vedalkens ont une conversation grégaire [qui pousse à former des groupes et à avoir les mêmes comportements]. Cependant, ils sont réservés sur leur vie personnelle et ont tendance à s'engager davantage pour des idées que pour des personnes. Ils forment des amitiés étroites basées sur des intérêts mutuels ou des désaccords convaincants, et leurs interactions se concentrent sur leurs réflexions concernant ces problèmes plutôt que sur leurs sentiments à leur égard. Pour les membres des autres races, les vedalkens semblent souvent froids, voire sans émotion. Mais cela n'est pas juste car ils ressentent les émotions de la même manière que les autres races ; ils ne sont simplement pas habiles pour les afficher. Une rationalité tranquille guide leurs actions ; ils élaborent et suivent des plans minutieux et sont suffisamment patients pour ne rien faire du tout lorsque le résultat idéal repose sur l'inaction."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Raisonner vers la perfection"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Leur intelligence curieuse et leur esprit rationnel inclinent fortement les vedalkens vers l'adhésion au Sénat Azorius, à l'organisation Simic et (moins souvent) à la ligue Izzet. Quelle que soit la guilde à laquelle ils s'affilient, ils mettent toute leur intelligence au service de l'élaboration et de l'amélioration des lois, des procédures, et des sciences magiques de celle-ci. Un vedalken pense que le chemin vers l'inaccessible but de la perfection est pavé des pierres de l'éducation, de la délibération minutieuse et de l'expérimentation contrôlée. Du reste, leur désir de contrôle étroit pour éviter les erreurs désastreuses les rend généralement moins enclin à la ligue Izzet, où les erreurs explosives sont célébrées. Certains vedalkens dirigent leur énergie vers le perfectionnement d'eux-mêmes, plutôt que de la résolution d'un problème en particulier, de l'amélioration d'une théorie ou du perfectionnement d'une société à travers la fabrication soignée et le perfectionnement des lois."
+    }
+  ],
+  "augmentation_caracteristiques": "Votre Intelligence augmente de 2 et votre Sagesse augmente de 1.",
+  "age": "Les vedalkens grandissent et vieillissent un peu comme des humains, mais chaque étape de leur vie est beaucoup plus longue. Pour la plupart, les activités adultes sont censées avoir démarrées vers 40 ans, et leur espérance de vie est généralement comprise entre 350 et 500 ans.",
+  "alignement": "Les vedalkens sont le plus souvent loyaux, et rarement mauvais.",
+  "taille": "Les vedalkens sont plus grands que les humains mais aussi plus minces. Ils mesurent en moyenne entre 1,80 et 2 mètres, et pèsent généralement moins de 90 kg. Votre taille est Moyenne (M).",
+  "vitesse": "Votre vitesse de base est de 9 mètres.",
+  "langues": "Vous parlez, lisez et écrivez le commun.",
+  "type_creature": null,
+  "traits": [
+    {
+      "id": "calme-vedalken",
+      "ordre": 1,
+      "titre": "Calme vedalken",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez un avantage à tous vos jets de sauvegarde d'Intelligence, de Sagesse et de Charisme."
+        }
+      ]
+    },
+    {
+      "id": "precis-sans-effort",
+      "ordre": 2,
+      "titre": "Précis sans effort",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous maîtrisez une des compétences suivantes (choisissez) : Arcanes, Escamotage, Histoire, Investigation, Médecine ou Représentation. Vous maîtrisez également un outil de votre choix. De plus, chaque fois que vous faites un jet de caractéristique avec la compétence ou l'outil choisi, lancez un d4 et ajoutez le résultat au total."
+        }
+      ]
+    }
+  ]
+}

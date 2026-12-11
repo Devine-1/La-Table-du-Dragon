@@ -1,0 +1,88 @@
+{
+  "id": "voie_du_zelote",
+  "nom": "Voie du zélote",
+  "classe": null,
+  "niveaux": [
+    3,
+    6,
+    10,
+    14
+  ],
+  "description": [
+    {
+      "type": "paragraphe",
+      "texte": "Certaines divinités inspirent leurs adeptes au point qu'ils se laissent aller à une féroce fureur guerrière. Ces barbares sont des zélotes, des guerriers qui canalisent leur rage afin de créer d'extraordinaires manifestations de puissance divine."
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Parmi les mondes de D&D, de nombreux dieux poussent leurs disciples à adhérer à cette voie. Tempus, dans les Royaumes Oubliés, Hextor et Erythnul à Greyhawk en sont de bons exemples. En général, les dieux qui inspirent les zélotes sont des divinités représentant le combat, la destruction et la violence. Ils ne sont pas tous mauvais, mais il n'y en a pas beaucoup de bons parmi eux."
+    }
+  ],
+  "traits": [
+    {
+      "id": "fureur-divine",
+      "ordre": 1,
+      "code": 1,
+      "niveau": 3,
+      "titre": "Fureur divine",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 3, vous pouvez canaliser la fureur divine dans vos attaques avec une arme. Si vous êtes en rage, la première créature que vous touchez à chacun de vos tours lors d'une attaque avec une arme prend des dégâts supplémentaires égaux à 1d6 + la moitié de votre niveau barbare. Les dégâts supplémentaires sont nécrotiques ou radiants ; vous choisissez le type de dégâts lorsque vous gagnez cette capacité."
+        }
+      ]
+    },
+    {
+      "id": "guerrier-des-dieux",
+      "ordre": 2,
+      "code": 2,
+      "niveau": 3,
+      "titre": "Guerrier des dieux",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 3, votre âme est destinée à des batailles sans fin. Si un sort, comme rappel à la vie, avait pour seul effet de vous ramener à la vie (mais pas comme mort-vivant), le lanceur de sort n'a pas besoin de posséder les composantes matérielles pour lancer le sort sur vous."
+        }
+      ]
+    },
+    {
+      "id": "obstination-fanatique",
+      "ordre": 3,
+      "code": 3,
+      "niveau": 6,
+      "titre": "Obstination fanatique",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 6, la puissance divine qui alimente votre rage peut vous protéger. Si vous échouez à un jet de sauvegarde pendant votre rage, vous pouvez relancer le dé et devez alors utiliser le nouveau résultat. Vous pouvez utiliser cette capacité seulement une fois par rage."
+        }
+      ]
+    },
+    {
+      "id": "presence-zelatrice",
+      "ordre": 4,
+      "code": 4,
+      "niveau": 10,
+      "titre": "Présence zélatrice",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "Au niveau 10, vous apprenez à canaliser la puissance divine pour inspirer le fanatisme chez les autres. Par une action bonus, vous exprimez votre fureur en libérant un cri de guerre imprégné d'énergie divine. Jusqu'à 10 autres créatures de votre choix dans un rayon de 18 mètres autour de vous et qui peuvent vous entendre gagnent un avantage aux jets d'attaque et de sauvegarde jusqu'au début de votre prochain tour. Vous devez terminer un repos long avant de pouvoir utiliser cette capacité à nouveau."
+        }
+      ]
+    },
+    {
+      "id": "enrage-par-dela-la-mort",
+      "ordre": 5,
+      "code": 5,
+      "niveau": 14,
+      "titre": "Enragé par-delà la mort",
+      "contenu": [
+        {
+          "type": "paragraphe",
+          "texte": "À partir du niveau 14, la puissance divine qui alimente votre rage vous permet d'asséner des coups mortels. Si vous êtes en rage, avoir 0 point de vie ne vous rend pas inconscient. Vous devez toujours faire les jets de sauvegarde contre la mort et si vous prenez des dégâts en étant à 0 point de vie, vous en subissez les effets normalement. Néanmoins, si vous deviez mourir pour avoir raté vos jets de sauvegarde contre la mort, vous ne mourrez qu'à la fin de votre rage et si vous êtes toujours à 0 point de vie."
+        }
+      ]
+    }
+  ]
+}
