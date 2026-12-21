@@ -8379,7 +8379,6 @@
       "prix_min_po": 101,
       "prix_max_po": 500,
       "description": [
-        "Potion, peu courant",
         "Ce flacon contient une vase jaune étonnamment docile. Lorsque vous la libérez, aussi longtemps qu'elle peut à la fois vous voir et vous entendre, elle suivra vos instructions pendant 24 heures, mais ne reviendra jamais dans son flacon. Une fois la journée écoulée, la vase essaiera de partir. Vous pouvez la convaincre de vous rejoindre en tant que compagnon en réussissant un test de Charisme (Persuasion) DD 18. Si vous réussissez, la vase se joint à vous et vous devez effectuer ce test de caractéristique chaque jour pour qu'elle reste à vos côtés. En cas d'échec, la vase s'en va. Et si vous obtenez un 1 naturel sur le dé, la vase devient hostile à votre égard.",
         "Description : Le liquide dans ce flacon semble extrêmement flasque et visqueux. Un expert de la nature pourra aisément identifier son essence. L'odeur est particulièrement nauséabonde lorsqu'on enlève le bouchon.",
         "VASE JAUNE : Vase de taille Minuscule, non alignée | Classe d'armure : 10 (armure naturelle) | Points de vie : 18 (4d4) | Vitesse : 3 m | FOR 12 (+1), DEX 6 (-2), CON 14 (+2), INT 2 (-4), SAG 6 (-2), CHA 7 (-2) | Compétences : Discrétion +2 | Résistance aux dégâts : acide, froid, feu | Sens : vision dans le noir 9 m, Perception passive 10 | Facteur de puissance : 1/2 (100 XP) | Amorphe. La vase peut se déplacer à travers un espace large de 2,5 cm sans que cela soit considéré comme un passage dans un espace étroit. | Apparence trompeuse. Lorsque la vase reste immobile, elle est impossible à distinguer d'une flaque d'huile ou d'un caillou mouillé. | Actions : Pseudopode. Attaque avec une arme au corps à corps : +3 à l'attaque, allonge 1,5 m, une cible. Touché : (1d6 + 1) dégâts contondants plus (2d6) dégâts d'acide."
@@ -8698,39 +8697,7 @@
       ],
       "source": "Découvertes étranges (Objets démoniaques)"
     },
-    {
-      "nom": "Potion de furie noire",
-      "nom_en": "",
-      "categorie": "Potion",
-      "sous_categorie": "",
-      "rarete": "Rare",
-      "harmonisation": false,
-      "conditions_harmonisation": "",
-      "maudit": false,
-      "intelligent": false,
-      "consommable": true,
-      "bonus_attaque": "",
-      "bonus_ca": "",
-      "type_armure": "",
-      "proprietes": "Pendant 1 heure : ajoute le bonus de maîtrise aux dégâts des attaques basées sur la Force ; JdS Sagesse DD 15 pour faire autre chose qu'attaquer",
-      "charges_max": "",
-      "recuperation": "",
-      "effets": "Pendant 1 heure, ajoute votre bonus de maîtrise aux dégâts de vos attaques basées sur la Force. Pour effectuer une action autre qu'attaquer, vous devez réussir un jet de sauvegarde de Sagesse DD 15 (en cas d'échec, attaque la créature la plus proche ; en cas de réussite, permet de mettre fin à l'effet).",
-      "sort_contenu": "",
-      "niveau_sort": "",
-      "conditions_utilisation": "",
-      "poids_kg": "",
-      "prix_po": "",
-      "fourchette_prix": "501 à 5 000 po",
-      "prix_min_po": 501,
-      "prix_max_po": 5000,
-      "description": [
-        "Potion, rare",
-        "Pendant une heure après avoir bu cette potion, vous êtes empli d'une rage aveugle. Vous infligez des dégâts supplémentaires avec vos attaques basées sur la Force équivalents à votre bonus de maîtrise. Lors de votre tour, si vous souhaitez effectuer une action autre que l'action pour attaquer, vous devez effectuer un jet de sauvegarde de Sagesse DD 15. En cas d'échec, vous attaquez la créature la plus proche (allié ou ennemi). En cas de réussite, vous pouvez choisir de mettre fin à l'effet de la potion.",
-        "Description : Ce flacon contient une potion violette avec des reflets noirs. Il a dû appartenir à un alchimiste, car des symboles sont inscrits dessus. L'étiquette comporte une inscription en commun indiquant : « Efficace, mais dangereuse : à ne boire qu'en dernier recours »."
-      ],
-      "source": "Découvertes étranges (Objets démoniaques)"
-    },
+
     {
       "nom": "Trident de l'usurpateur",
       "nom_en": "",
@@ -10428,39 +10395,6 @@
       "source": "Découvertes étranges (Objets elfiques)"
     },
     {
-      "nom": "Potion de renforcement des armes",
-      "nom_en": "",
-      "categorie": "Potion",
-      "sous_categorie": "",
-      "rarete": "Très rare",
-      "harmonisation": false,
-      "conditions_harmonisation": "",
-      "maudit": false,
-      "intelligent": false,
-      "consommable": true,
-      "bonus_attaque": "+3 (pendant 24 h si bue) ou +1 permanent (appliquée 1 semaine)",
-      "bonus_ca": "",
-      "type_armure": "",
-      "proprietes": "Bue : toutes vos armes comptent comme +3 pendant 24 h ; appliquée par petites doses sur une arme non magique pendant 1 semaine : la rend magique +1 de façon permanente",
-      "charges_max": "",
-      "recuperation": "",
-      "effets": "Deux usages : si bue, toutes les armes utilisées comptent comme des armes +3 pendant 24 heures ; si appliquée par petites doses sur une arme non magique pendant une semaine, cette arme devient une arme magique +1 de façon permanente.",
-      "sort_contenu": "",
-      "niveau_sort": "",
-      "conditions_utilisation": "",
-      "poids_kg": "",
-      "prix_po": "",
-      "fourchette_prix": "5 001 à 50 000 po",
-      "prix_min_po": 5001,
-      "prix_max_po": 50000,
-      "description": [
-        "Potion, très rare",
-        "Il est possible de boire cette potion ou de l'appliquer par petites doses sur une arme au fil du temps. Si vous buvez cette potion, toutes les armes que vous utilisez comptent comme des armes +3 pendant 24 heures. Si vous appliquez cette potion par petites doses sur une arme non magique pendant une semaine, cette arme devient une arme magique +1 de façon permanente.",
-        "Description : Ce flacon est particulier et semble avoir été traité de manière à être imperméable au pouvoir de la potion. Le liquide a une odeur inhabituelle, totalement métallique. Lorsque l'on agite le flacon, il produit un son semblable à celui d'une arme que l'on aiguise."
-      ],
-      "source": "Découvertes étranges (Objets elfiques)"
-    },
-    {
       "nom": "Rapière elfique d'acrobaties",
       "nom_en": "",
       "categorie": "Arme",
@@ -11304,39 +11238,6 @@
         "Arme (hachette), peu courant",
         "Lorsque vous tenez cette hachette magique, vous effectuez vos tests de perception dans un lieu faiblement éclairé ou dans l'obscurité avec un avantage, et vous bénéficiez de la vision dans le noir avec une portée de 18 mètres, si vous ne l'aviez pas déjà.",
         "Description : Fabriquée en acier nain, cette hachette est robuste et sa lame tranchante, son manche est sombre tandis que l'acier est décoré de runes naines. Cette hache est généralement possédée par des aventuriers qui aiment explorer des cavernes ou des ruines souterraines."
-      ],
-      "source": "Découvertes étranges (Objets de l'Alliance)"
-    },
-    {
-      "nom": "Potion arc-en-ciel",
-      "nom_en": "",
-      "categorie": "Potion",
-      "sous_categorie": "",
-      "rarete": "Peu courant",
-      "harmonisation": false,
-      "conditions_harmonisation": "",
-      "maudit": false,
-      "intelligent": false,
-      "consommable": true,
-      "bonus_attaque": "",
-      "bonus_ca": "",
-      "type_armure": "",
-      "proprietes": "Pendant 10 minutes : action pour se concentrer sur une créature et percevoir le monde comme elle, révélant un détail apprécié (plat, passe-temps ou personne favorite)",
-      "charges_max": "",
-      "recuperation": "",
-      "effets": "Pendant 10 minutes après consommation, permet d'utiliser une action pour se concentrer sur une autre créature, percevoir le monde comme elle le perçoit et apprendre un petit détail la concernant (par exemple son plat préféré, son passe-temps favori ou la personne qu'elle apprécie le plus).",
-      "sort_contenu": "",
-      "niveau_sort": "",
-      "conditions_utilisation": "",
-      "poids_kg": "",
-      "prix_po": "",
-      "fourchette_prix": "101 à 500 po",
-      "prix_min_po": 101,
-      "prix_max_po": 500,
-      "description": [
-        "Potion, peu courant",
-        "Lorsque vous buvez cette potion multicolore et lumineuse, vous gagnez la capacité à percevoir le monde comme les autres le perçoivent. Pendant 10 minutes après avoir bu cette potion, vous pouvez utiliser une action pour vous concentrer sur une autre créature. Vous apprenez un petit détail concernant cette créature, généralement quelque chose qu'elle apprécie, par exemple son plat préféré, son passe-temps favori ou la personne qu'elle apprécie le plus.",
-        "Description : En apparence, il s'agit d'un simple flacon rond contenant un liquide de couleur arc-en-ciel. On raconte que certains alchimistes devaient attraper un arc-en-ciel dans le flacon pour obtenir ce résultat."
       ],
       "source": "Découvertes étranges (Objets de l'Alliance)"
     },

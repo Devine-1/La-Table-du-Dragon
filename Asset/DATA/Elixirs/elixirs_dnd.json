@@ -6737,6 +6737,23 @@
         "Secret : Ces potions sont de fabrication gobeline ; en outre, chaque potion a 10 % de chance d'empoisonner son utilisateur lors du premier round de son prochain combat.",
         "Description : Ce flacon se compose de métal endommagé avec des détails en or, il est surmonté d'un bouchon en métal et une lanière en cuir permet de le transporter facilement. Les gobelins essayant toujours de surpasser les orcs, ils ont créé leur propre version de la potion de fureur orc, la rendant plus puissante et plus instable. Ils l'ont appelée la potion d'invincibilité et, son taux de réussite étant assez élevé, vous n'avez guère besoin de vous soucier du faible risque d'incident."
       ]
+    },
+    {
+      "id": "Potion-de-furie-noire",
+      "nom": "Potion de furie noire",
+      "sous_titre": "",
+      "type": "",
+      "rarete": "Rare",
+      "statut": "",
+      "officiel": false,
+      "source": "Découvertes étranges (Objets démoniaques)",
+      "kits": ["alchimiste"],
+      "ingredients": "incognita",
+      "description": [
+        "Pendant une heure après avoir bu cette potion, vous êtes empli d'une rage aveugle. Vous infligez des dégâts supplémentaires avec vos attaques basées sur la Force équivalents à votre bonus de maîtrise. Lors de votre tour, si vous souhaitez effectuer une action autre que l'action pour attaquer, vous devez effectuer un jet de sauvegarde de Sagesse DD 15. En cas d'échec, vous attaquez la créature la plus proche (allié ou ennemi). En cas de réussite, vous pouvez choisir de mettre fin à l'effet de la potion.",
+        "Description : Ce flacon contient une potion violette avec des reflets noirs. Il a dû appartenir à un alchimiste, car des symboles sont inscrits dessus. L'étiquette comporte une inscription en commun indiquant : « Efficace, mais dangereuse : à ne boire qu'en dernier recours »."
+        ]
     }
+
   ]
 }
