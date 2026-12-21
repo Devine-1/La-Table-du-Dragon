@@ -554,7 +554,9 @@ body.mode-joueur #tokenDetail { display:none !important; }
   <label>Taille :</label>
   <input type="range" id="gridSize" min="20" max="500" value="100">
   <span id="gridSizeVal">100px</span>
-  <label title="Comment sont comptées les cases parcourues en diagonale">Diagonales :</label>
+  <label title="Forme des cases de la grille">Type :</label>
+  <select id="gridType"><option value="carre">Carrée</option><option value="hexp">Hexagonale (pointe en haut)</option><option value="hexf">Hexagonale (côté plat en haut)</option></select>
+  <label title="Comment sont comptées les cases parcourues en diagonale (grille carrée)">Diagonales :</label>
   <select id="gridDiag"><option value="un">1 case</option><option value="demi">1,5 case (1-2-1-2)</option><option value="reelle">Distance réelle</option></select>
 </div>
 
@@ -994,7 +996,7 @@ const state = {
   measureStart:null, measureEnd:null,
   showGrid:false, sidebarCollapsed:false,
   activeFilters:new Set(['ville','village','donjon','temple','auberge','forteresse','nature','autre']),
-  gridColor:'#d4a853', gridOpacity:0.15, gridSize:100,
+  gridColor:'#d4a853', gridOpacity:0.15, gridSize:100, grille:'carre',
   editingPnjId:null,
   customTypes:{},  // { id: {name, icon, color} }
   removedBaseTypes:[],  // ids de types de base retirés par l'utilisateur
@@ -1081,6 +1083,62 @@ function expandSidebar(){
   }
 }
 
+// ==================== GRILLE HEXAGONALE ====================
+// state.grille : 'carre' | 'hexp' (hexagones pointe en haut) | 'hexf' (hexagones côté plat en haut).
+// La taille de grille est la distance entre les centres de deux hexagones voisins.
+const SQ3 = Math.sqrt(3);
+function grilleHex(){ return state.grille==='hexp' || state.grille==='hexf'; }
+function hexOrigine(){ const S=state.gridSize; return state.grille==='hexp' ? {x:S/2, y:S/SQ3} : {x:S/SQ3, y:S/2}; }
+// pixels (relatifs à l'origine) -> coordonnées axiales fractionnaires
+function hexAxial(x,y){
+  const S=state.gridSize; let q,r;
+  if(state.grille==='hexp'){ r=2*y/(S*SQ3); q=x/S-r/2; } else { q=2*x/(S*SQ3); r=y/S-q/2; }
+  return {q,r};
+}
+function hexArrondi(q,r){
+  const s=-q-r; let rq=Math.round(q), rr=Math.round(r), rs=Math.round(s);
+  const dq=Math.abs(rq-q), dr=Math.abs(rr-r), ds=Math.abs(rs-s);
+  if(dq>dr && dq>ds) rq=-rr-rs; else if(dr>ds) rr=-rq-rs;
+  return {q:rq, r:rr};
+}
+function hexCentre(q,r){
+  const S=state.gridSize, o=hexOrigine();
+  return state.grille==='hexp' ? {x:o.x+S*(q+r/2), y:o.y+S*SQ3/2*r} : {x:o.x+S*SQ3/2*q, y:o.y+S*(r+q/2)};
+}
+function hexAimante(x,y){ const o=hexOrigine(), a=hexAxial(x-o.x,y-o.y), n=hexArrondi(a.q,a.r); return hexCentre(n.q,n.r); }
+// Distance en cases (hexagones) d'un déplacement dx, dy en pixels
+function hexNorme(dx,dy){ const a=hexAxial(dx,dy); return (Math.abs(a.q)+Math.abs(a.r)+Math.abs(a.q+a.r))/2; }
+function tracerGrille(ctx,w,h){
+  const S=state.gridSize; ctx.beginPath();
+  if(!grilleHex()){
+    for(let x=0;x<=w;x+=S){ ctx.moveTo(x,0); ctx.lineTo(x,h); }
+    for(let y=0;y<=h;y+=S){ ctx.moveTo(0,y); ctx.lineTo(w,y); }
+    ctx.stroke(); return;
+  }
+  const R=S/SQ3, o=hexOrigine(), pointy=state.grille==='hexp';
+  const hexa=(cx,cy)=>{
+    for(let k=0;k<6;k++){
+      const a=(60*k-(pointy?30:0))*Math.PI/180, px=cx+R*Math.cos(a), py=cy+R*Math.sin(a);
+      if(k===0) ctx.moveTo(px,py); else ctx.lineTo(px,py);
+    }
+    ctx.closePath();
+  };
+  if(pointy){
+    const rMax=Math.ceil(h/(S*SQ3/2))+1;
+    for(let r=-1;r<=rMax;r++){
+      const q0=Math.floor((-S-o.x)/S-r/2), q1=Math.ceil((w+S-o.x)/S-r/2);
+      for(let q=q0;q<=q1;q++){ const c=hexCentre(q,r); hexa(c.x,c.y); }
+    }
+  } else {
+    const qMax=Math.ceil(w/(S*SQ3/2))+1;
+    for(let q=-1;q<=qMax;q++){
+      const r0=Math.floor((-S-o.y)/S-q/2), r1=Math.ceil((h+S-o.y)/S-q/2);
+      for(let r=r0;r<=r1;r++){ const c=hexCentre(q,r); hexa(c.x,c.y); }
+    }
+  }
+  ctx.stroke();
+}
+
 // ==================== GRID ====================
 function drawGrid(){
   if(!state.showGrid || !state.mapWidth){ gridCanvas.style.display='none'; return; }
@@ -1092,11 +1150,7 @@ function drawGrid(){
   ctx.strokeStyle = state.gridColor;
   ctx.globalAlpha = state.gridOpacity;
   ctx.lineWidth = 1;
-  const step = state.gridSize;
-  ctx.beginPath();
-  for(let x=0;x<=w;x+=step){ ctx.moveTo(x,0); ctx.lineTo(x,h); }
-  for(let y=0;y<=h;y+=step){ ctx.moveTo(0,y); ctx.lineTo(w,y); }
-  ctx.stroke();
+  tracerGrille(ctx,w,h);
   ctx.globalAlpha = 1;
 }
 
@@ -1752,7 +1806,7 @@ function saveToStorage(){
     removedBaseTypes:state.removedBaseTypes,
     scale:state.scale,
     tokens:packTok.tokens, images:packTok.images,
-    gabarits:state.gabarits, brouillard:state.brouillard, diag:state.diag,
+    gabarits:state.gabarits, brouillard:state.brouillard, diag:state.diag, grille:state.grille,
     labelFontSize:state.labelFontSize,
     markerIconSize:state.markerIconSize,
     theme:state.theme,
@@ -1843,6 +1897,7 @@ function loadFromStorage(){
       { const lus = Array.isArray(data.tokens) ? data.tokens : []; try{ state.tokens = imagesTokensRestaurer(lus, data.images); }catch(e){ state.tokens = lus; } }
       state.gabarits = Array.isArray(data.gabarits) ? data.gabarits : [];
       state.diag = ['un','demi','reelle'].includes(data.diag) ? data.diag : 'un';
+      state.grille = ['carre','hexp','hexf'].includes(data.grille) ? data.grille : 'carre';
       state.brouillard = data.brouillard && Array.isArray(data.brouillard.calques) ? data.brouillard : { calques:[], actif:null, vueJoueur:false };
       state.gridColor = data.gridColor||'#d4a853';
       state.gridOpacity = data.gridOpacity!==undefined?data.gridOpacity:0.15;
@@ -1895,7 +1950,7 @@ function buildExportPayload(scope){
   }
   // scope 'full' : sauvegarde/restauration complète de la carte
   return { ...base, type:'full', markers:state.markers, mapWidth:state.mapWidth, mapHeight:state.mapHeight,
-    gridColor:state.gridColor, gridOpacity:state.gridOpacity, gridSize:state.gridSize,
+    gridColor:state.gridColor, gridOpacity:state.gridOpacity, gridSize:state.gridSize, grille:state.grille,
     customTypes:state.customTypes, scale:state.scale, tokens:state.tokens, gabarits:state.gabarits, brouillard:state.brouillard, labelFontSize:state.labelFontSize, markerIconSize:state.markerIconSize, theme:state.theme, systeme:state.systeme };
 }
 function downloadJSON(data, filenamePrefix){
@@ -2575,11 +2630,7 @@ async function saveMapImage() {
     ctx.strokeStyle = state.gridColor;
     ctx.globalAlpha = state.gridOpacity;
     ctx.lineWidth = 1;
-    const step = state.gridSize;
-    ctx.beginPath();
-    for (let x = 0; x <= state.mapWidth; x += step) { ctx.moveTo(x, 0); ctx.lineTo(x, state.mapHeight); }
-    for (let y = 0; y <= state.mapHeight; y += step) { ctx.moveTo(0, y); ctx.lineTo(state.mapWidth, y); }
-    ctx.stroke();
+    tracerGrille(ctx, state.mapWidth, state.mapHeight);
     ctx.globalAlpha = 1;
   }
 
@@ -2686,6 +2737,7 @@ if(!window.MODE_JOUEUR && loadFromStorage()){
   $('gridOpacityVal').textContent = Math.round(state.gridOpacity*100)+'%';
   $('gridSize').value = state.gridSize;
   $('gridSizeVal').textContent = formatGridSize();
+  if($('gridType')){ $('gridType').value = state.grille||'carre'; if($('gridDiag')) $('gridDiag').disabled = grilleHex(); }
   $('btnToggleGrid').classList.toggle('active', state.showGrid);
   $('gridSettings').classList.toggle('show', state.showGrid);
   mapImage.onload = ()=>{
@@ -2771,6 +2823,31 @@ function dhDepuisResume(r){
   return { kind:'pj', fiche:Object.assign({ nom:String(r.nom||''), esquive:(r.esquive==null?null:r.esquive) }, dhSeuilsResume(r)),
     blessure:dhMarques(r.blessure), stress:dhMarques(r.stress), armure:dhMarques(r.armure) };
 }
+// ---- synchro carte <-> fiche (index.html) : cases de blessure, stress et armure ----
+// Carte -> fiche : envoyé à la fiche de ce navigateur (onglet ouvert par « Rejoindre » ou autre onglet).
+// Fiche -> carte : la fiche envoie son résumé à chaque modification (voir session.js pour les joueurs).
+var dhCanalFiche = null;
+try{ if(typeof BroadcastChannel!=='undefined') dhCanalFiche = new BroadcastChannel('dh-fiche-sync'); }catch(e){}
+function dhPousserVersFiche(token){
+  if(!token || !token.dh || token.dh.kind!=='pj') return;
+  const m = { t:'dh-cases', nom:String((token.dh.fiche && token.dh.fiche.nom) || ''),
+    blessure:dhCompte(token.dh.blessure), stress:dhCompte(token.dh.stress), armure:dhCompte(token.dh.armure) };
+  try{ if(dhCanalFiche) dhCanalFiche.postMessage(m); }catch(e){}
+  try{ if(window.opener && !window.opener.closed) window.opener.postMessage(m, location.origin==='null' ? '*' : location.origin); }catch(e){}
+}
+// MJ (ou carte hors session) : un token de personnage sans propriétaire suit la fiche ouverte sur ce navigateur
+if(dhCanalFiche) dhCanalFiche.onmessage = e=>{
+  const m = e.data;
+  if(!m || m.t!=='dh-resume' || !m.resume || m.resume.v!==1 || window.MODE_JOUEUR) return;
+  let change = false;
+  state.tokens.forEach(t=>{
+    if(t.dh && t.dh.kind==='pj' && !t.owner && t.dh.fiche && t.dh.fiche.nom && t.dh.fiche.nom===m.resume.nom){ t.dh = dhDepuisResume(m.resume); change = true; }
+  });
+  if(!change) return;
+  saveToStorage(); renderTokens(); renderTokenList();
+  const sel = state.tokens.find(x=>x.id===state.selectedTokenId);
+  if(sel && sel.dh && $('tokenDetail').classList.contains('open')) renderTokenDhSheet(sel);
+};
 function dhLireResumeActif(){
   const r = DH.stockage.lireJSON(LS_FICHE_RESUME, null); return (r && r.v===1) ? r : null;
 }
@@ -2913,6 +2990,7 @@ $('tokenDhSheet').addEventListener('change', e=>{
   if(!token || !token.dh || !Array.isArray(token.dh[t.dataset.piste])) return;
   token.dh[t.dataset.piste][+t.dataset.i] = t.checked;
   saveToStorage(); renderTokenList();
+  if(!token.owner || window.MODE_JOUEUR) dhPousserVersFiche(token);
 });
 $('tokenDhSheet').addEventListener('click', async e=>{
   if(!e.target.dataset || e.target.dataset.act!=='resync') return;
@@ -3483,7 +3561,7 @@ setInterval(()=>{ if(iniSignature()!==iniSigAffichee){ renderInitiative(); if(wi
 renderInitiative();
 
 // ==================== ÉTAPE 2/3 : STATUTS, GABARITS, BROUILLARD ====================
-window.CARTE_BUILD = 'r17';
+window.CARTE_BUILD = 'r19';
 state.gabarits = state.gabarits || [];
 state.brouillard = state.brouillard || { calques:[], actif:null, vueJoueur:false };
 function fxStatutsListe(){
@@ -3730,9 +3808,9 @@ if(!window.MODE_JOUEUR){
   ba.addEventListener('click',()=>{ state.aimant=!state.aimant; ba.classList.toggle('active',state.aimant); DH.stockage.ecrire('carte_aimant',state.aimant?'1':'0'); histToast('Aimantation '+(state.aimant?'activée':'désactivée')); });
   $('btnToggleGrid').after(ba);
 }
-const trace = { id:null, pts:[], len:0 };
+const trace = { id:null, pts:[], len:0, seg:[] };
 function traceReset(){
-  trace.id=null; trace.pts=[]; trace.len=0;
+  trace.id=null; trace.pts=[]; trace.len=0; trace.seg=[];
   const s=$('traceSvg'); if(s) s.innerHTML='';
 }
 function traceCouche(){
@@ -3745,6 +3823,7 @@ function traceCouche(){
 // Distance en cases d'un déplacement (dx, dy en pixels) selon le mode des diagonales :
 // 'un' = une diagonale compte 1 case, 'demi' = 1,5 case en moyenne (règle 1-2-1-2), 'reelle' = distance à vol d'oiseau
 function distCases(dx,dy){
+  if(grilleHex()) return hexNorme(dx,dy);
   const S=state.gridSize||100, ax=Math.abs(dx)/S, ay=Math.abs(dy)/S, mx=Math.max(ax,ay), mn=Math.min(ax,ay);
   return state.diag==='reelle' ? Math.hypot(ax,ay) : state.diag==='demi' ? mx+mn/2 : mx;
 }
@@ -3763,16 +3842,43 @@ function traceDessine(){
   t.setAttribute('fill','#fff'); t.setAttribute('stroke','#000'); t.setAttribute('stroke-width','.7'); t.setAttribute('font-size','16'); t.textContent=traceLabel(trace.len); s.appendChild(t);
 }
 // Appelée par le glisser d'un token : applique l'aimantation et enregistre le trajet
+// Deux cases voisines (diagonale comprise) : écart d'au plus une case, ou retour sur la case précédente
+function trajetProche(a,x,y){
+  const S=state.gridSize||100;
+  const d = grilleHex() ? hexNorme(x-a.x,y-a.y) : Math.max(Math.abs(x-a.x),Math.abs(y-a.y))/S;
+  return d;
+}
 function positionDeDrag(token, mp, e){
   let x=clamp(mp.x,0,state.mapWidth), y=clamp(mp.y,0,state.mapHeight);
   const aimante = state.aimant !== !!(e && e.shiftKey);
   if(aimante){
     const S=state.gridSize;
-    x=clamp((Math.floor(x/S)+0.5)*S,0,state.mapWidth); y=clamp((Math.floor(y/S)+0.5)*S,0,state.mapHeight);
+    if(grilleHex()){ const c=hexAimante(x,y); x=clamp(c.x,0,state.mapWidth); y=clamp(c.y,0,state.mapHeight); }
+    else { x=clamp((Math.floor(x/S)+0.5)*S,0,state.mapWidth); y=clamp((Math.floor(y/S)+0.5)*S,0,state.mapHeight); }
   }
-  if(trace.id!==token.id){ trace.id=token.id; trace.pts=[{x:token.x,y:token.y}]; trace.len=0; trace.taille=token.size; }
-  const l=trace.pts[trace.pts.length-1];
-  if(Math.hypot(x-l.x,y-l.y)>=3){ trace.len+=distCases(x-l.x,y-l.y)*state.gridSize; trace.pts.push({x,y}); }
+  if(trace.id!==token.id){ trace.id=token.id; trace.pts=[{x:token.x,y:token.y}]; trace.len=0; trace.seg=[]; trace.taille=token.size; }
+  if(!trace.seg) trace.seg=[];
+  const n=trace.pts.length, l=trace.pts[n-1];
+  if(Math.hypot(x-l.x,y-l.y)>=3){
+    const S=state.gridSize;
+    if(aimante && n>=2){
+      const a=trace.pts[n-2], d=trajetProche(a,x,y);
+      if(d<0.5){
+        // retour sur la case précédente : on annule le dernier pas
+        trace.len-=trace.seg.pop()||0; trace.pts.pop();
+        traceEmettre(token); return {x,y};
+      }
+      if(d<=1.01){
+        // le curseur est passé par une case voisine avant d'arriver (coin d'une diagonale) :
+        // on remplace les deux pas par un seul, directement de la case précédente à la nouvelle
+        trace.len-=trace.seg.pop()||0; trace.pts.pop();
+        const dd=distCases(x-a.x,y-a.y)*S; trace.len+=dd; trace.seg.push(dd); trace.pts.push({x,y});
+        traceEmettre(token); return {x,y};
+      }
+    }
+    const dd=distCases(x-l.x,y-l.y)*S;
+    trace.len+=dd; trace.seg.push(dd); trace.pts.push({x,y});
+  }
   traceEmettre(token);
   return {x,y};
 }
@@ -3911,6 +4017,14 @@ document.addEventListener('dragstart',e=>{ e.preventDefault(); },true);
   }, {passive:false});
 })();
 
+// Type de grille (carrée / hexagonale) : choix dans le panneau de la grille (synchronisé avec les joueurs par session.js)
+(function(){
+  if(!state.grille) state.grille='carre';
+  const sel=$('gridType'); if(!sel) return;
+  sel.value=state.grille;
+  if($('gridDiag')) $('gridDiag').disabled=grilleHex();
+  sel.addEventListener('change',()=>{ state.grille=sel.value; if($('gridDiag')) $('gridDiag').disabled=grilleHex(); drawGrid(); saveToStorage(); });
+})();
 // Diagonales : choix dans le panneau de la grille (synchronisé avec les joueurs par session.js)
 (function(){
   if(!state.diag) state.diag='un';
