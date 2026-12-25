@@ -1,0 +1,20 @@
+CARTE INTERACTIVE : à copier dans un autre projet
+
+À la racine
+  carte_interactive.html
+Dossier carte/ (propre à la carte)
+  session.js, vision.js, table.js, peerjs.min.js (s'il est présent)
+
+Fichiers communs, à garder à leur place (ne pas les dupliquer dans carte/)
+  assets/JS/commun.js      obligatoire
+  assets/JS/campagne.js    chargé par la page
+  assets/JS/acces.js       chargé par la page
+  assets/CSS/commun.css    apparence
+  assets/Image/onglet.svg, icone-apple-180.png
+  manifest.webmanifest
+
+Selon le système de jeu
+  assets/JS/bestiaire.js (Daggerheart)
+  assets/JS/forge.js et assets/DATA/Monstres/ListeMonstres.json (D&D)
+
+Mode hors ligne : sw.js (adapter sa liste de fichiers au projet).

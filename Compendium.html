@@ -396,7 +396,6 @@
       <div class="ht" id="hct"></div>
       <div class="hr">
         <a class="btn" href="Monstre.html">Créer un monstre</a
-        ><button class="btn" id="bsync" type="button">Liste de base</button
         ><button class="btn" id="bimp" type="button">Importer</button
         ><button class="btn" id="bexp" type="button">Exporter</button>
       </div>
@@ -513,7 +512,7 @@
           "--hh",
           document.querySelector("header.top").offsetHeight + "px",
         );
-      /* Liste de base (Asset/DATA/Monstres/ListeMonstres.json) : les nouvelles créatures sont ajoutées automatiquement (une seule fois, une créature supprimée ne revient pas) ; source et auteur sont mis à jour à chaque affichage. Les fiches différentes du fichier et les fiches supprimées sont proposées dans le bouton « Liste de base ». */
+      /* La liste de base (Asset/DATA/Monstres/ListeMonstres.json) est chargée et mise à jour automatiquement à chaque ouverture, sans action. Sont conservées : les fiches modifiées par vous (plus récentes que celles du fichier) et les suppressions. */
       const stable = (v) =>
           v && typeof v == "object"
             ? Array.isArray(v)
@@ -539,21 +538,13 @@
             .replace(/[^a-z0-9]+/g, "-")
             .replace(/^-|-$/g, "");
       async function chargerBase() {
-        const B = (S.base = {
-          liste: [],
-          nouvelles: [],
-          diff: [],
-          supp: [],
-          erreur: "",
-        });
         try {
           /* cache: "no-store" : sinon le navigateur peut reservir l'ancien fichier */
           const r = await fetch("Asset/DATA/Monstres/ListeMonstres.json", {
             cache: "no-store",
           });
           if (!r.ok) {
-            B.erreur =
-              "fichier introuvable ou illisible (code " + r.status + ")";
+            console.warn("ListeMonstres.json illisible : " + r.status);
             return;
           }
           const j = await r.json();
@@ -562,95 +553,44 @@
             if (c && typeof c == "object" && !c.uid && c.name)
               c.uid = "base:" + slugNom(c.name);
           });
-          B.liste = F.normalise(j).monstres;
+          const liste = F.normalise(j).monstres;
           const vus = new Set(
             JSON.parse(localStorage.getItem("compendium_base_vus") || "[]"),
           );
-          for (const m of B.liste) {
-            const ex = S.mon.find((x) => x.uid == m.uid);
+          for (const m of liste) {
+            const i = S.mon.findIndex((x) => x.uid == m.uid),
+              ex = S.mon[i];
             if (ex) {
-              if (ex.source != m.source || ex.author != m.author) {
+              vus.add(m.uid);
+              const modifiee = (ex.updated || 0) > (m.updated || 0);
+              if (!modifiee && differe(ex, m)) {
+                const n = { ...m };
+                if (!n.thumb && ex.thumb && ex.sbIllust === n.sbIllust)
+                  n.thumb = ex.thumb;
+                S.mon[i] = n;
+                await F.Store.put("monstres", n);
+              } else if (ex.source != m.source || ex.author != m.author) {
                 ex.source = m.source;
                 ex.author = m.author;
                 await F.Store.put("monstres", ex);
               }
-              vus.add(m.uid);
-              if (differe(ex, m)) B.diff.push({ uid: m.uid, name: m.name });
               continue;
             }
-            if (vus.has(m.uid)) {
-              B.supp.push({ uid: m.uid, name: m.name });
-              continue;
-            }
+            if (vus.has(m.uid)) continue; /* supprimée par vous */
             vus.add(m.uid);
             S.mon.push(m);
-            B.nouvelles.push({ uid: m.uid, name: m.name });
             await F.Store.put("monstres", m);
           }
           localStorage.setItem("compendium_base_vus", JSON.stringify([...vus]));
           S.mon.sort(byName);
         } catch (e) {
-          B.erreur = e.message || String(e);
+          console.warn("Liste de base non chargée : " + (e.message || e));
         }
-      }
-      function majBase() {
-        const B = S.base || {},
-          n = (B.diff || []).length + (B.supp || []).length,
-          b = $("#bsync");
-        b.textContent =
-          "Liste de base" + (B.erreur ? " !" : n ? " (" + n + ")" : "");
-        b.title = B.erreur
-          ? "Lecture de ListeMonstres.json impossible : " + B.erreur
-          : B.nouvelles && B.nouvelles.length
-            ? B.nouvelles.length + " nouvelle(s) créature(s) ajoutée(s)"
-            : n
-              ? n + " fiche(s) à vérifier"
-              : "Compendium à jour avec ListeMonstres.json";
-      }
-      function baseModal() {
-        const d = $("#sy"),
-          B = S.base || { liste: [], nouvelles: [], diff: [], supp: [] },
-          ck = (arr, g, on) =>
-            `<div style="max-height:24vh;overflow:auto;margin-bottom:6px">${arr.map((m) => `<label class="ck" style="color:var(--ink);font:1rem 'Cormorant Garamond'"><input type="checkbox" data-g="${g}" value="${esc(m.uid)}" ${on ? "checked" : ""}> ${esc(m.name)}</label>`).join("")}</div>`;
-        d.innerHTML = `<h3>Liste de base</h3><div style="font:1rem 'Cormorant Garamond'">Fichier : Asset/DATA/Monstres/ListeMonstres.json (${B.liste.length} créature(s), Compendium : ${S.mon.length})</div>${B.erreur ? `<p style="color:#a11a1a"><b>Lecture impossible :</b> ${esc(B.erreur)}</p>` : ""}${B.nouvelles.length ? `<p>${B.nouvelles.length} nouvelle(s) créature(s) ajoutée(s) à l'ouverture de cette page : ${esc(B.nouvelles.slice(0, 8).map((m) => m.name).join(", "))}${B.nouvelles.length > 8 ? "…" : ""}.</p>` : ""}${B.diff.length ? `<label>Fiches différentes du fichier (${B.diff.length}) : cocher pour les remplacer par la version du fichier. Les modifications faites dans le Compendium seront perdues.</label>${ck(B.diff, "diff", true)}` : ""}${B.supp.length ? `<label>Fiches supprimées du Compendium (${B.supp.length}) : cocher pour les remettre.</label>${ck(B.supp, "supp", false)}` : ""}${!B.erreur && !B.diff.length && !B.supp.length ? "<p>Tout est à jour : aucune fiche ne diffère du fichier.</p>" : ""}<div class="act">${B.diff.length || B.supp.length ? '<button class="btn on" id="sya">Appliquer</button>' : ""}<button class="btn" id="syc">Fermer</button></div>`;
-        $("#syc").onclick = () => d.close();
-        const ap = $("#sya");
-        if (ap)
-          ap.onclick = async () => {
-            const pris = (g) =>
-              [...d.querySelectorAll(`input[data-g="${g}"]:checked`)].map(
-                (c) => c.value,
-              );
-            for (const u of pris("diff")) {
-              const m = B.liste.find((x) => x.uid == u),
-                ex = S.mon.find((x) => x.uid == u);
-              if (m && ex) {
-                Object.assign(ex, m);
-                await F.Store.put("monstres", ex);
-              }
-            }
-            for (const u of pris("supp")) {
-              const m = B.liste.find((x) => x.uid == u);
-              if (m && !S.mon.find((x) => x.uid == u)) {
-                const c = { ...m };
-                S.mon.push(c);
-                await F.Store.put("monstres", c);
-              }
-            }
-            B.diff = B.diff.filter((x) => !pris("diff").includes(x.uid));
-            B.supp = B.supp.filter((x) => !pris("supp").includes(x.uid));
-            S.mon.sort(byName);
-            d.close();
-            majBase();
-            draw();
-          };
-        d.showModal();
       }
       async function load() {
         try {
           S.mon = (await F.Store.all("monstres")).sort(byName);
           await chargerBase();
-          majBase();
           S.lst = await F.Store.all("listes");
           if (!actL()) S.act = S.lst[0] ? S.lst[0].id : null;
           const u = new URLSearchParams(location.search).get("sel");
@@ -1115,6 +1055,7 @@
             const r = F.normalise(j);
             for (const m of r.monstres) {
               if (m.sbIllust && !m.thumb) m.thumb = await F.thumb(m.sbIllust);
+              m.updated = Date.now();
               await F.Store.put("monstres", m);
               const i = S.mon.findIndex((x) => x.uid == m.uid);
               i < 0 ? S.mon.push(m) : (S.mon[i] = m);
@@ -1233,7 +1174,6 @@
         d.showModal();
       }
       $("#bexp").onclick = () => expModal(false);
-      $("#bsync").onclick = baseModal;
       $("#lx").onclick = () => expModal(true);
       Entete.init();
       load();

@@ -257,6 +257,18 @@ mark { background: rgba(201, 162, 39, 0.45); color: inherit; border-radius: 2px;
 
 /* ───────── Source de la mixture, bouton Grimoire masqué ───────── */
 .src { margin-top: 16px; text-align: right; font-family: var(--f-name); font-style: italic; font-size: 0.95rem; color: var(--ink-soft); }
+/* ───────── Potions personnelles ───────── */
+header.top #bnew, header.top #bman { display: inline-flex; align-items: center; }
+dialog { width: min(720px, 94vw); max-height: 90vh; overflow: auto; border: 2px solid var(--blood); border-radius: 8px; background: var(--parch-solid); color: var(--ink); font-family: var(--f-body); padding: 18px; }
+dialog::backdrop { background: rgba(20, 10, 5, 0.6); }
+dialog h2 { font-family: var(--f-name); color: var(--blood); margin-bottom: 12px; }
+.fgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+.fgrid label { display: flex; flex-direction: column; gap: 3px; font-family: var(--f-label); }
+.fgrid .large { grid-column: 1 / -1; }
+.fgrid input, .fgrid select, .fgrid textarea { font: 1rem var(--f-body); padding: 6px; border: 1px solid var(--line); border-radius: 4px; background: #fffaf0; color: var(--ink); }
+.fgrid textarea { min-height: 70px; resize: vertical; }
+.pick { display: flex; gap: 8px; align-items: center; padding: 5px 0; border-bottom: 1px dotted var(--line); }
+.pact { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
     </style>
   </head>
   <body>
@@ -267,6 +279,8 @@ mark { background: rgba(201, 162, 39, 0.45); color: inherit; border-radius: 2px;
         <div class="hr">
           <button class="btn tog" id="ftog" type="button" aria-controls="filters">Filtres<span id="badge"></span></button>
           <span id="count" aria-live="polite"></span>
+          <button class="btn primary" id="bnew" type="button">✚ Créer</button>
+          <button class="btn" id="bman" type="button">Mes potions</button>
         </div>
       </header>
       <main>
@@ -398,17 +412,148 @@ mark { background: rgba(201, 162, 39, 0.45); color: inherit; border-radius: 2px;
         d.ondragleave = () => d.classList.remove("over");
         d.ondrop = (ev) => { ev.preventDefault(); take(ev.dataTransfer.files[0]); };
       }
+      /* ═════════ Potions personnelles ═════════ */
+      const STORE = "elixirs_perso_v1";
+      let OFFICIELS = [];
+      const getPerso = () => { try { return JSON.parse(localStorage.getItem(STORE) || "[]"); } catch { return []; } };
+      function setPerso(a) {
+        try { localStorage.setItem(STORE, JSON.stringify(a)); return true; }
+        catch { alert("Enregistrement impossible : stockage du navigateur plein ou bloqué."); return false; }
+      }
+      const uid = () => "perso-" + Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
+      function preparer(e, i) {
+        const desc = Array.isArray(e.description) ? e.description : String(e.description || "").split("\n").filter(Boolean);
+        const kits = Array.isArray(e.kits) ? e.kits : [];
+        const nom = String(e.nom || "Sans nom");
+        return {
+          ...e, i, id: e.id ?? "e" + i, nom, desc, kits, cle: e.statut || "autre", cat: e.categorie || "fabricable",
+          _n: norm(nom), _d: norm(desc.join(" ")), _i: norm([e.ingredients, ...Object.values(e.recette || {})].join(" ")),
+        };
+      }
+      const assembler = () => { S.all = [...OFFICIELS, ...getPerso().map((e) => ({ ...e, perso: true }))].map(preparer); };
+      function listes() {
+        for (const [sel, cle, vide] of [["#f-type", "type", "Tous les types"], ["#f-source", "source", "Toutes les sources"]]) {
+          const v = $(sel).value;
+          const l = [...new Set(S.all.map((e) => e[cle]).filter(Boolean))].sort((a, b) => a.localeCompare(b, "fr"));
+          $(sel).innerHTML = `<option value="">${vide}</option>` + l.map((t) => `<option>${esc(t)}</option>`).join("");
+          $(sel).value = l.includes(v) ? v : "";
+        }
+      }
+      function actualiser(id) {
+        assembler();
+        listes();
+        S.sel = null;
+        apply();
+        showDetail(null);
+        if (id) select(id);
+      }
+      const nettoyer = ({ i, desc, cle, cat, _n, _d, _i, perso, ...e }) => e;
+      function telecharger(liste, nom) {
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(new Blob([JSON.stringify({ elixirs: liste }, null, 2)], { type: "application/json" }));
+        a.download = nom;
+        a.click();
+        setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+      }
+      function fenetre(html) {
+        const d = document.createElement("dialog");
+        d.innerHTML = html;
+        document.body.append(d);
+        d.addEventListener("close", () => d.remove(), { once: true });
+        d.showModal();
+        return d;
+      }
+      function formulaire(base, modifier) {
+        const o = base || {}, r = o.recette || {};
+        const champ = (l, n, v, extra = "") => `<label>${l}<input name="${n}" value="${esc(v ?? "")}" ${extra}></label>`;
+        const zone = (l, n, v) => `<label class="large">${l}<textarea name="${n}">${esc(v ?? "")}</textarea></label>`;
+        const choix = (l, n, opts, v) => `<label>${l}<select name="${n}">${opts.map(([k, t]) => `<option value="${esc(k)}" ${k === (v || "") ? "selected" : ""}>${esc(t)}</option>`).join("")}</select></label>`;
+        const d = fenetre(`<form><h2>${modifier ? "Modifier ma potion" : "Créer une potion"}</h2><div class="fgrid">
+          ${champ("Nom", "nom", o.nom, "required")}
+          ${champ("Type", "type", o.type || "Élixir")}
+          ${choix("Rareté", "rarete", [["", "Non précisée"], ...RARETES.map(([k]) => [k, k])], o.rarete)}
+          ${choix("Statut", "statut", [["", "Autre"], ["reglement", "Règlement"], ["interdit", "Interdite"]], o.statut)}
+          ${choix("Catégorie", "categorie", CATEGORIES, o.categorie || "fabricable")}
+          ${champ("DD de fabrication", "dd", o.dd)}
+          ${champ("Prix", "prix", o.prix)}
+          ${champ("Application", "application", o.application)}
+          ${champ("Source", "source", o.source || "Création personnelle")}
+          <label class="large">Kits nécessaires<span>${KITS.map(([k, l]) => `<input type="checkbox" name="kits" value="${k}" ${(o.kits || []).includes(k) ? "checked" : ""}> ${l} `).join("")}</span></label>
+          ${zone("Ingrédients", "ingredients", o.ingredients)}
+          ${zone("Description (une ligne par paragraphe)", "description", Array.isArray(o.description) ? o.description.join("\n") : o.description)}
+          ${champ("Recette : contenant", "contenant", r.contenant)}
+          ${champ("Recette : cœur", "coeur", r.coeur)}
+          ${champ("Recette : âme", "ame", r.ame)}
+          ${champ("Recette : corps", "corps", r.corps)}
+          </div><div class="pact"><button class="btn primary" type="submit">Enregistrer</button><button class="btn" type="button" data-fermer>Annuler</button></div></form>`);
+        d.querySelector("[data-fermer]").onclick = () => d.close();
+        d.querySelector("form").onsubmit = (ev) => {
+          ev.preventDefault();
+          const f = new FormData(ev.target), v = (n) => String(f.get(n) || "").trim();
+          const e = { ...nettoyer(o), id: modifier ? o.id : uid(), kits: f.getAll("kits") };
+          for (const n of ["nom", "type", "rarete", "statut", "categorie", "dd", "prix", "application", "source", "ingredients"]) e[n] = v(n);
+          e.description = v("description").split("\n").filter(Boolean);
+          const rec = Object.fromEntries(["contenant", "coeur", "ame", "corps"].map((n) => [n, v(n)]).filter(([, x]) => x));
+          if (Object.keys(rec).length) e.recette = rec; else delete e.recette;
+          const a = getPerso(), k = a.findIndex((x) => x.id === e.id);
+          if (k < 0) a.push(e); else a[k] = e;
+          if (!setPerso(a)) return;
+          d.close();
+          actualiser(e.id);
+        };
+      }
+      async function importer(fichiers) {
+        const a = getPerso(), erreurs = [];
+        let n = 0;
+        for (const f of fichiers) {
+          try {
+            const j = JSON.parse((await f.text()).replace(/^\uFEFF/, ""));
+            const liste = Array.isArray(j) ? j : j.elixirs || j.items || (j.nom ? [j] : null);
+            if (!Array.isArray(liste)) throw new Error("aucune potion trouvée");
+            for (const o of liste) {
+              if (!o || !o.nom) continue;
+              if (OFFICIELS.some((x) => norm(x.nom) === norm(o.nom) && String(x.description) === String(o.description))) continue;
+              const k = a.findIndex((x) => x.id === o.id || norm(x.nom) === norm(o.nom));
+              const id = k >= 0 ? a[k].id : OFFICIELS.some((x) => x.id === o.id) || !o.id ? uid() : String(o.id);
+              const e = { ...nettoyer(o), id, source: o.source || "Création personnelle" };
+              if (k < 0) a.push(e); else a[k] = e;
+              n++;
+            }
+          } catch (x) { erreurs.push(f.name + " : " + x.message); }
+        }
+        if (!setPerso(a)) return;
+        actualiser();
+        alert(n + " potion(s) importée(s)." + (erreurs.length ? "\nFichiers en erreur :\n" + erreurs.join("\n") : ""));
+      }
+      function gerer() {
+        const a = getPerso();
+        const d = fenetre(`<h2>Mes potions (${a.length})</h2>
+          ${a.map((e) => `<label class="pick"><input type="checkbox" value="${esc(e.id)}"><b>${esc(e.nom)}</b><span>${esc(e.type || "")}</span></label>`).join("") || "<p>Aucune potion personnelle pour le moment.</p>"}
+          <div class="pact"><button class="btn primary" data-a="import">Importer (un ou plusieurs JSON)</button><button class="btn" data-a="modele">Modèle JSON</button><button class="btn" data-a="sel">Exporter la sélection</button><button class="btn" data-a="tout">Exporter tout</button><button class="btn" data-a="suppr">Supprimer la sélection</button><button class="btn" data-a="fermer">Fermer</button></div>
+          <input type="file" accept=".json,application/json" multiple hidden>`);
+        const input = d.querySelector("input[type=file]");
+        input.onchange = async () => { const f = [...input.files]; d.close(); await importer(f); };
+        d.onclick = (ev) => {
+          const act = ev.target.closest("[data-a]")?.dataset.a;
+          if (!act) return;
+          const ids = [...d.querySelectorAll(".pick input:checked")].map((x) => x.value);
+          if (act === "import") input.click();
+          else if (act === "fermer") d.close();
+          else if (act === "modele") telecharger([{ nom: "Ma potion", type: "Élixir", rarete: "Rare", statut: "", categorie: "fabricable", kits: ["alchimiste"], dd: "15", prix: "100 PO", ingredients: "", description: ["Premier paragraphe."], recette: { contenant: "Fiole", coeur: "", ame: "", corps: "" } }], "modele_potions.json");
+          else if (act === "tout") a.length ? telecharger(a, "potions_perso.json") : alert("Aucune potion à exporter.");
+          else if (!ids.length) alert("Sélectionnez au moins une potion.");
+          else if (act === "sel") telecharger(a.filter((e) => ids.includes(e.id)), "potions_selection.json");
+          else if (confirm("Supprimer " + ids.length + " potion(s) ?") && setPerso(a.filter((e) => !ids.includes(e.id)))) { d.close(); actualiser(); }
+        };
+      }
+      $("#bnew").onclick = () => OFFICIELS.length && formulaire();
+      $("#bman").onclick = () => OFFICIELS.length && gerer();
+
       function start(json) {
         const brut = Array.isArray(json) ? json : json.elixirs;
         if (!Array.isArray(brut)) throw new Error("Format inattendu : une liste de mixtures est attendue");
-        S.all = brut.map((e, i) => {
-          const desc = Array.isArray(e.description) ? e.description : String(e.description || "").split("\n").filter(Boolean);
-          return {
-            ...e, i, id: e.id ?? "e" + i, desc, cle: e.statut || "autre", cat: e.categorie || "fabricable",
-            kits: e.kits || [], nom: e.nom || "Sans nom",
-            _n: norm(e.nom), _d: norm(desc.join(" ")), _i: norm([e.ingredients, ...Object.values(e.recette || {})].join(" ")),
-          };
-        });
+        OFFICIELS = brut;
+        assembler();
         buildFilters();
         bind();
         apply();
@@ -454,7 +599,20 @@ mark { background: rgba(201, 162, 39, 0.45); color: inherit; border-radius: 2px;
           if (b.dataset.nav === "back") document.body.classList.remove("dopen");
           else step(+b.dataset.nav);
         });
+        $("#detail").addEventListener("click", (ev) => {
+          const act = ev.target.closest("[data-perso]")?.dataset.perso;
+          const e = S.all[S.sel];
+          if (!act || !e) return;
+          if (act === "modifier") formulaire(e, true);
+          else if (act === "copier") formulaire({ ...e, nom: e.nom + " (copie)", source: "Création personnelle" });
+          else if (act === "exporter") telecharger([nettoyer(e)], "potion_perso.json");
+          else if (confirm("Supprimer « " + e.nom + " » ?") && setPerso(getPerso().filter((x) => x.id !== e.id))) {
+            document.body.classList.remove("dopen");
+            actualiser();
+          }
+        });
         document.addEventListener("keydown", (e) => {
+          if (document.querySelector("dialog[open]")) return;
           const typing = /^(INPUT|SELECT|TEXTAREA)$/.test(document.activeElement.tagName);
           if (e.key === "/" && !typing) { e.preventDefault(); $("#f-nom").focus(); }
           else if (!typing && (e.key === "ArrowDown" || e.key === "ArrowUp")) { e.preventDefault(); step(e.key === "ArrowDown" ? 1 : -1); }
@@ -594,6 +752,7 @@ mark { background: rgba(201, 162, 39, 0.45); color: inherit; border-radius: 2px;
           <div class="body">${e.desc.map((p) => `<p>${surligne(p, S.td)}</p>`).join("")}</div>
           ${recette}
           ${kits ? `<div class="orn"></div><div class="stat"><div class="k">Kits nécessaires (voir les règles)</div></div><div class="cls">${kits}</div>` : ""}
+          <div class="pact">${e.perso ? '<button class="btn primary" data-perso="modifier">Modifier</button><button class="btn" data-perso="exporter">Exporter</button><button class="btn" data-perso="supprimer">Supprimer</button>' : ""}<button class="btn" data-perso="copier">Dupliquer</button></div>
           ${e.source ? `<div class="src">Source : ${esc(e.source)}</div>` : ""}
         </div>`;
       }

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Carte Interactive // CYBERMONDE</title>
+<title>Carte Interactive</title>
 <link rel="icon" type="image/svg+xml" href="assets/Image/onglet.svg">
 <link rel="stylesheet" href="assets/CSS/commun.css">
 <link rel="manifest" href="manifest.webmanifest">
@@ -520,8 +520,8 @@ body.mode-joueur #tokenDetail { display:none !important; }
   <button class="toolbar-btn" id="btnZoomOut" title="Zoom −">−</button>
   <button class="toolbar-btn" id="btnReset" title="Réinitialiser (0)">⌂</button>
   <div class="toolbar-sep"></div>
-  <button class="toolbar-btn" id="btnUndo" title="Annuler (Ctrl+Z)" disabled><span class="btn-text">ANNULER</span></button>
-  <button class="toolbar-btn" id="btnRedo" title="Rétablir (Ctrl+Y)" disabled><span class="btn-text">RÉTABLIR</span></button>
+  <button class="toolbar-btn" id="btnUndo" title="Annuler (Ctrl+Z)" disabled><span class="btn-text" style="font-size:1.3em">↶</span></button>
+  <button class="toolbar-btn" id="btnRedo" title="Rétablir (Ctrl+Y)" disabled><span class="btn-text" style="font-size:1.3em">↷</span></button>
   <div class="toolbar-sep"></div>
   <button class="toolbar-btn" id="btnToggleGrid" title="Grille (G)">⊞ <span class="btn-text">GRILLE</span></button>
   <button class="toolbar-btn" id="btnChangeMap" title="Changer de carte"><span class="btn-text">CARTE</span></button>
@@ -546,6 +546,7 @@ body.mode-joueur #tokenDetail { display:none !important; }
 
 <!-- Grid settings -->
 <div class="grid-settings" id="gridSettings">
+  <label><input type="checkbox" id="gridVisible"> Afficher la grille</label>
   <label>Couleur :</label>
   <input type="color" id="gridColor" value="#d4a853">
   <label>Opacité :</label>
@@ -1467,7 +1468,7 @@ function createTokenEl(token){
   el.addEventListener('mousedown', e=>{
     if(window.MODE_JOUEUR){
       // Joueur : seul son propre token se déplace ; sur les autres, le glisser déplace la carte
-      if(token.owner && token.owner===window.SESSION_MON_ID){ e.stopPropagation(); state.draggingTokenId = token.id; }
+      if(window.SESSION_MON_ID && (token.owner===window.SESSION_MON_ID || token.ctrl===window.SESSION_MON_ID)){ e.stopPropagation(); state.draggingTokenId = token.id; }
       return;
     }
     e.stopPropagation();
@@ -1797,7 +1798,17 @@ function imagesTokensRestaurer(tokens,images){
 }
 function saveToStorage(){
   let packTok; try{ packTok = imagesTokensCompacter(state.tokens); }catch(e){ packTok = { tokens:state.tokens, images:{} }; }
-  const data = {
+  const data = carteDonnees(packTok);
+  // Si l'écriture échoue (carte trop lourde, stockage plein), commun.js prévient l'utilisateur.
+  if(carteChargee && !DH.ecrituresBloquees) DH.base.ecrire('carte', JSON.stringify(data))
+    .then(()=>{ localStorage.removeItem('cyber_map_data'); if(DH.noterModif) DH.noterModif(); })
+    .catch(()=>DH.toast('Carte non enregistrée : stockage plein ou indisponible'));
+  histPush();
+}
+let carteChargee = false;
+function carteDonnees(packTok){
+  if(!packTok){ try{ packTok = imagesTokensCompacter(state.tokens); }catch(e){ packTok = { tokens:state.tokens, images:{} }; } }
+  return {
     markers:state.markers, mapImage:mapImage.src,
     mapWidth:state.mapWidth, mapHeight:state.mapHeight,
     gridColor:state.gridColor, gridOpacity:state.gridOpacity,
@@ -1812,9 +1823,6 @@ function saveToStorage(){
     theme:state.theme,
     systeme:state.systeme
   };
-  // Si l'écriture échoue (carte trop lourde, stockage plein), commun.js prévient l'utilisateur.
-  DH.stockage.ecrireJSON('cyber_map_data', data);
-  histPush();
 }
 
 // ==================== HISTORIQUE (annuler / rétablir) ====================
@@ -1884,8 +1892,8 @@ function retablir(){
   histAppliquer(snap);
   histMajBoutons(); histToast('Action rétablie');
 }
-function loadFromStorage(){
-  const raw = DH.stockage.lire('cyber_map_data');
+function loadFromStorage(brut){
+  const raw = brut || DH.stockage.lire('cyber_map_data');
   if(!raw) return false;
   try{
     const data = JSON.parse(raw);
@@ -1956,9 +1964,9 @@ function buildExportPayload(scope){
 function downloadJSON(data, filenamePrefix){
   DH.telechargerJSON(data, filenamePrefix+'_'+DH.dateDuJour()+'.json');
 }
-function exportJSON(){ downloadJSON(buildExportPayload('full'), 'carte_cyber_complet'); }
-function exportTokensJSON(){ downloadJSON(buildExportPayload('tokens'), 'carte_cyber_tokens'); }
-function exportMarkersJSON(){ downloadJSON(buildExportPayload('markers'), 'carte_cyber_points'); }
+function exportJSON(){ downloadJSON(buildExportPayload('full'), 'carte_complet'); }
+function exportTokensJSON(){ downloadJSON(buildExportPayload('tokens'), 'carte_tokens'); }
+function exportMarkersJSON(){ downloadJSON(buildExportPayload('markers'), 'carte_points'); }
 
 function importJSON(file){
   DH.lireJSONFichier(file, data=>{
@@ -2021,6 +2029,7 @@ function importJSON(file){
 function loadMapImage(file){
   const reader = new FileReader();
   reader.onload = e=>{
+    if(window.TABLE && window.TABLE.nouvelleCarte && state.mapWidth && e.target.result !== mapImage.src) window.TABLE.nouvelleCarte();
     mapImage.src = e.target.result;
     mapImage.onload = ()=>{
       state.mapWidth = mapImage.naturalWidth; state.mapHeight = mapImage.naturalHeight;
@@ -2153,12 +2162,12 @@ $('btnZoomOut').addEventListener('click', ()=>{ const r=mapContainer.getBounding
 $('btnReset').addEventListener('click', resetView);
 
 // Grid
-$('btnToggleGrid').addEventListener('click', ()=>{
-  state.showGrid = !state.showGrid;
-  $('btnToggleGrid').classList.toggle('active', state.showGrid);
-  $('gridSettings').classList.toggle('show', state.showGrid);
-  drawGrid(); saveToStorage();
-});
+function syncGrille(){
+  $('btnToggleGrid').classList.toggle('active', !!state.showGrid);
+  $('gridVisible').checked = !!state.showGrid;
+}
+$('btnToggleGrid').addEventListener('click', ()=>$('gridSettings').classList.toggle('show'));
+$('gridVisible').addEventListener('change', e=>{ state.showGrid = e.target.checked; syncGrille(); drawGrid(); saveToStorage(); });
 $('gridColor').addEventListener('input', e=>{ state.gridColor=e.target.value; drawGrid(); saveToStorage(); });
 $('gridOpacity').addEventListener('input', e=>{ state.gridOpacity=e.target.value/100; $('gridOpacityVal').textContent=e.target.value+'%'; drawGrid(); saveToStorage(); });
 $('gridSize').addEventListener('input', e=>{ state.gridSize=parseInt(e.target.value); $('gridSizeVal').textContent=formatGridSize(); drawGrid(); saveToStorage(); });
@@ -2605,8 +2614,7 @@ window.addEventListener('keydown', e=>{
     case 't': case 'T': setTool('token'); break;
     case 'g': case 'G':
       state.showGrid = !state.showGrid;
-      $('btnToggleGrid').classList.toggle('active', state.showGrid);
-      $('gridSettings').classList.toggle('show', state.showGrid);
+      syncGrille();
       drawGrid(); saveToStorage();
       break;
   }
@@ -2687,7 +2695,7 @@ async function saveMapImage() {
 
   // Exporter
   const blob = await new Promise(resolve => canvas.toBlob(resolve, 'image/png'));
-  DH.telecharger(blob, 'carte_cyber_' + DH.dateDuJour() + '.png');
+  DH.telecharger(blob, 'carte_' + DH.dateDuJour() + '.png');
 }
 
 
@@ -2730,7 +2738,9 @@ renderTokenList();
 // Cacher explicitement les panneaux de détail au démarrage
 $('markerDetail').style.display = 'none';
 $('tokenDetail').style.display = 'none';
-if(!window.MODE_JOUEUR && loadFromStorage()){
+DH.base.lire('carte').catch(()=>null).then(stocke=>{
+const brut = DH.stockage.lire('cyber_map_data') || stocke;
+if(!window.MODE_JOUEUR && loadFromStorage(brut)){
   uploadOverlay.classList.add('hidden');
   $('gridColor').value = state.gridColor;
   $('gridOpacity').value = Math.round(state.gridOpacity*100);
@@ -2738,8 +2748,7 @@ if(!window.MODE_JOUEUR && loadFromStorage()){
   $('gridSize').value = state.gridSize;
   $('gridSizeVal').textContent = formatGridSize();
   if($('gridType')){ $('gridType').value = state.grille||'carre'; if($('gridDiag')) $('gridDiag').disabled = grilleHex(); }
-  $('btnToggleGrid').classList.toggle('active', state.showGrid);
-  $('gridSettings').classList.toggle('show', state.showGrid);
+  syncGrille();
   mapImage.onload = ()=>{
     state.mapWidth = mapImage.naturalWidth; state.mapHeight = mapImage.naturalHeight;
     gridCanvas.width = state.mapWidth; gridCanvas.height = state.mapHeight;
@@ -2749,6 +2758,8 @@ if(!window.MODE_JOUEUR && loadFromStorage()){
 }
 histReset();
 setTimeout(recompresserImagesTokens, 800);
+carteChargee = true;
+});
 window.addEventListener('resize', ()=>{
   if(state.sidebarCollapsed){
     mapContainer.style.left = '0';
@@ -2821,7 +2832,7 @@ function dhSeuilsResume(r){
 }
 function dhDepuisResume(r){
   return { kind:'pj', fiche:Object.assign({ nom:String(r.nom||''), esquive:(r.esquive==null?null:r.esquive) }, dhSeuilsResume(r)),
-    blessure:dhMarques(r.blessure), stress:dhMarques(r.stress), armure:dhMarques(r.armure) };
+    blessure:dhMarques(r.blessure), stress:dhMarques(r.stress), armure:dhMarques(r.armure), espoir:dhMarques(r.espoir), equip:r.equip||null };
 }
 // ---- synchro carte <-> fiche (index.html) : cases de blessure, stress et armure ----
 // Carte -> fiche : envoyé à la fiche de ce navigateur (onglet ouvert par « Rejoindre » ou autre onglet).
@@ -2831,7 +2842,7 @@ try{ if(typeof BroadcastChannel!=='undefined') dhCanalFiche = new BroadcastChann
 function dhPousserVersFiche(token){
   if(!token || !token.dh || token.dh.kind!=='pj') return;
   const m = { t:'dh-cases', nom:String((token.dh.fiche && token.dh.fiche.nom) || ''),
-    blessure:dhCompte(token.dh.blessure), stress:dhCompte(token.dh.stress), armure:dhCompte(token.dh.armure) };
+    blessure:dhCompte(token.dh.blessure), stress:dhCompte(token.dh.stress), armure:dhCompte(token.dh.armure), espoir:token.dh.espoir && token.dh.espoir.length ? dhCompte(token.dh.espoir) : null };
   try{ if(dhCanalFiche) dhCanalFiche.postMessage(m); }catch(e){}
   try{ if(window.opener && !window.opener.closed) window.opener.postMessage(m, location.origin==='null' ? '*' : location.origin); }catch(e){}
 }
@@ -2950,6 +2961,14 @@ function dhPiste(label, cle, arr, cls){
     arr.map((v,i)=>'<input type="checkbox" class="dh-box '+cls+'" data-piste="'+cle+'" data-i="'+i+'"'+(v?' checked':'')+' title="'+label+' '+(i+1)+'">').join('')+
     '</span></div>';
 }
+function dhEquip(q){
+  if(!q) return '';
+  return [['Arme principale',q.principale],['Arme secondaire',q.secondaire],['Armure',q.armure]].map(([titre,o])=>{
+    if(!o || !o.nom) return '';
+    const infos = [o.trait, o.portee, o.degats, o.seuils && 'seuils '+o.seuils, o.score && 'score '+o.score].filter(Boolean).join(', ');
+    return '<div class="dh-atk"><b>'+titre+' :</b> '+dhEsc(o.nom)+(infos?' ('+dhEsc(infos)+')':'')+(o.atout?'<div><b>Atout :</b> '+dhEsc(o.atout)+'</div>':'')+'</div>';
+  }).join('');
+}
 function renderTokenDhSheet(token){
   const box = $('tokenDhSheet');
   if(!box) return;
@@ -2977,7 +2996,7 @@ function renderTokenDhSheet(token){
     h += '<div class="dh-esquive"><span>ESQUIVE</span><b>'+(f.esquive==null?'-':dhEsc(f.esquive))+'</b></div>';
     if(f.seuilMineur!=null || f.seuilMajeur!=null) h += '<div class="dh-stats"><div class="dh-stat"><b>'+(f.seuilMineur==null?'-':dhEsc(f.seuilMineur))+'</b><span>Dommages mineurs</span></div><div class="dh-stat"><b>'+(f.seuilMajeur==null?'-':dhEsc(f.seuilMajeur))+'</b><span>Dommages majeurs</span></div></div>';
     else h += '<div class="dh-esquive"><span>SEUILS DE DOMMAGES</span><b>non reçus de la fiche</b></div>';
-    h += dhPiste('Blessure','blessure',d.blessure,'dh-b') + dhPiste('Stress','stress',d.stress,'dh-s') + dhPiste('Armure','armure',d.armure,'dh-a');
+    h += dhPiste('Blessure','blessure',d.blessure,'dh-b') + dhPiste('Stress','stress',d.stress,'dh-s') + dhPiste('Armure','armure',d.armure,'dh-a') + dhPiste('Espoir','espoir',d.espoir,'dh-b') + dhEquip(d.equip);
     h += '<button type="button" class="dh-btn" data-act="resync" title="Relit la fiche active de ce navigateur">↻ Resynchroniser avec la fiche active</button>';
   }
   h += '</div>';
@@ -3581,12 +3600,12 @@ fxCss.textContent = `
 .fx-panel.show{display:flex}
 .fx-panel button,.fx-panel select,.fx-panel input{background:var(--bg);color:var(--text);border:1px solid var(--border-color);border-radius:5px;padding:.2rem .4rem;font-size:.78rem;cursor:pointer}
 .fx-panel button.on{border-color:var(--accent);color:var(--accent)}
-#gabaritSvg,#fogCanvas{position:absolute;left:0;top:0;pointer-events:none}
-#gabaritSvg{z-index:12}#fogCanvas{z-index:40}
+#gabaritSvg{position:absolute;left:0;top:0;pointer-events:none}
+#gabaritSvg{z-index:12}
 #gabaritSvg .g{pointer-events:auto;cursor:context-menu}
 `;
 document.head.appendChild(fxCss);
-['gabarit:GABARIT:Gabarit de zone (K)','brouillard:BROUILLARD:Brouillard de guerre (B)'].forEach(d=>{
+['gabarit:GABARIT:Gabarit de zone (K)'].forEach(d=>{
   if(window.MODE_JOUEUR) return;
   const [t,l,ti]=d.split(':'), b=document.createElement('button');
   b.className='toolbar-btn'; b.dataset.tool=t; b.title=ti; b.innerHTML='<span class="btn-text">'+l+'</span>';
@@ -3595,11 +3614,10 @@ document.head.appendChild(fxCss);
 const _setTool = setTool;
 setTool = function(t){ _setTool(t); fxPanel(); };
 function fxPoseCouche(){
-  mapWrapper.querySelectorAll('#gabaritSvg,#fogCanvas').forEach(e=>e.remove());
+  mapWrapper.querySelectorAll('#gabaritSvg').forEach(e=>e.remove());
   const s=document.createElementNS('http://www.w3.org/2000/svg','svg'); s.id='gabaritSvg';
   s.setAttribute('width',state.mapWidth||0); s.setAttribute('height',state.mapHeight||0); mapWrapper.appendChild(s);
-  const c=document.createElement('canvas'); c.id='fogCanvas'; c.width=state.mapWidth||1; c.height=state.mapHeight||1; mapWrapper.appendChild(c);
-  gabDessine(); fogDessine();
+  gabDessine();
 }
 const _renderMarkers = renderMarkers;
 renderMarkers = function(){ _renderMarkers(); fxPoseCouche(); };
@@ -3698,35 +3716,10 @@ function gabDessine(){
     t.setAttribute('fill','#fff'); t.setAttribute('stroke','#000'); t.setAttribute('stroke-width','.6'); t.setAttribute('font-size','16'); t.textContent=gabLabel(fxG.cur.taille); s.appendChild(t); }
 }
 
-// ---------- Brouillard ----------
-const fxB = { mode:'peindre', pinceau:1, rect:false, drag:null };
-function fogCalque(){ const b=state.brouillard; return b.calques.find(c=>c.id===b.actif)||null; }
-function fogDessine(){
-  const cv=$('fogCanvas'); if(!cv) return; const x=cv.getContext('2d'); x.clearRect(0,0,cv.width,cv.height);
-  const b=state.brouillard, S=state.gridSize, opaque = window.MODE_JOUEUR || b.vueJoueur;
-  b.calques.forEach(c=>{
-    if(c.revele) return;
-    x.fillStyle = opaque ? '#05060a' : (c.id===b.actif ? 'rgba(212,168,83,.55)' : 'rgba(5,6,10,.6)');
-    Object.keys(c.cases).forEach(k=>{ const [i,j]=k.split(',').map(Number); x.fillRect(i*S,j*S,S+0.5,S+0.5); });
-  });
-  if(fxB.drag && fxB.drag.r){ const r=fxB.drag.r; x.strokeStyle='#d4a853'; x.lineWidth=3; x.strokeRect(r.x0*S,r.y0*S,(r.x1-r.x0+1)*S,(r.y1-r.y0+1)*S); }
-}
-function fogCases(i0,j0,i1,j1,ajoute){
-  const c=fogCalque(); if(!c) return; const S=state.gridSize;
-  const maxI=Math.ceil(state.mapWidth/S)-1, maxJ=Math.ceil(state.mapHeight/S)-1;
-  for(let i=Math.max(0,Math.min(i0,i1)); i<=Math.min(maxI,Math.max(i0,i1)); i++)
-    for(let j=Math.max(0,Math.min(j0,j1)); j<=Math.min(maxJ,Math.max(j0,j1)); j++){
-      if(ajoute) c.cases[i+','+j]=1; else delete c.cases[i+','+j]; }
-}
-function fogPinceau(mp){
-  const S=state.gridSize, i=Math.floor(mp.x/S), j=Math.floor(mp.y/S), r=fxB.pinceau-1;
-  fogCases(i-r,j-r,i+r,j+r,fxB.mode==='peindre'); fogDessine();
-}
-
 // ---------- Panneau d'outil ----------
 function fxPanel(){
   let p=$('fxPanel'); if(!p){ p=document.createElement('div'); p.id='fxPanel'; p.className='fx-panel'; document.body.appendChild(p); }
-  if(window.MODE_JOUEUR || (state.tool!=='gabarit' && state.tool!=='brouillard')){ p.classList.remove('show'); return; }
+  if(window.MODE_JOUEUR || state.tool!=='gabarit'){ p.classList.remove('show'); return; }
   p.classList.add('show'); p.innerHTML='';
   const bt=(txt,fn,on)=>{ const b=document.createElement('button'); b.textContent=txt; if(on) b.className='on'; b.onclick=fn; p.appendChild(b); return b; };
   if(state.tool==='gabarit'){
@@ -3735,33 +3728,13 @@ function fxPanel(){
     const c=document.createElement('input'); c.type='color'; c.value=fxG.couleur; c.oninput=()=>fxG.couleur=c.value; p.appendChild(c);
     bt('Tout effacer',()=>{ state.gabarits=[]; saveToStorage(); gabDessine(); });
     p.append('Glisser depuis un point (ou un token) · clic droit sur un gabarit : supprimer');
-  } else {
-    const b=state.brouillard;
-    p.append('Calque :');
-    const sel=document.createElement('select');
-    b.calques.forEach(c=>{ const o=document.createElement('option'); o.value=c.id; o.textContent=c.nom+(c.revele?' (révélé)':''); if(c.id===b.actif) o.selected=true; sel.appendChild(o); });
-    sel.onchange=()=>{ b.actif=sel.value; fogDessine(); fxPanel(); }; p.appendChild(sel);
-    bt('+ Nouveau',()=>{ const n=(prompt('Nom du calque :','Zone '+(b.calques.length+1))||'').trim(); if(!n) return;
-      const c={id:'f'+Date.now().toString(36),nom:n,cases:{},revele:false}; b.calques.push(c); b.actif=c.id; saveToStorage(); fogDessine(); fxPanel(); });
-    const c=fogCalque();
-    if(c){
-      bt(c.revele?'Masquer':'Révéler',()=>{ c.revele=!c.revele; saveToStorage(); fogDessine(); fxPanel(); },c.revele);
-      bt('Remplir',()=>{ fogCases(0,0,1e4,1e4,true); saveToStorage(); fogDessine(); });
-      bt('Peindre',()=>{fxB.mode='peindre';fxPanel();},fxB.mode==='peindre');
-      bt('Gommer',()=>{fxB.mode='gommer';fxPanel();},fxB.mode==='gommer');
-      bt('Rectangle',()=>{fxB.rect=!fxB.rect;fxPanel();},fxB.rect);
-      const pi=document.createElement('select'); [1,2,3,5].forEach(n=>{ const o=document.createElement('option'); o.value=n; o.textContent='Pinceau '+n+'×'+n; if(n===fxB.pinceau) o.selected=true; pi.appendChild(o); });
-      pi.onchange=()=>fxB.pinceau=+pi.value; p.appendChild(pi);
-      bt('Supprimer',()=>{ if(!confirm('Supprimer le calque « '+c.nom+' » ?')) return; b.calques=b.calques.filter(x=>x!==c); b.actif=b.calques.length?b.calques[0].id:null; saveToStorage(); fogDessine(); fxPanel(); });
-    }
-    bt(b.vueJoueur?'Vue MJ':'Vue joueur',()=>{ b.vueJoueur=!b.vueJoueur; fogDessine(); fxPanel(); },b.vueJoueur);
   }
 }
 
 // ---------- Souris (capture : prioritaire sur le déplacement de carte) ----------
 mapContainer.addEventListener('mousedown',e=>{
   if(window.MODE_JOUEUR || e.button!==0) return;
-  if(state.tool!=='gabarit' && state.tool!=='brouillard') return;
+  if(state.tool!=='gabarit') return;
   e.stopImmediatePropagation(); e.preventDefault();
   const mp=screenToMap(e.clientX,e.clientY);
   if(state.tool==='gabarit'){
@@ -3769,30 +3742,21 @@ mapContainer.addEventListener('mousedown',e=>{
     if(t){ const k=state.tokens.find(k=>t.dataset.id? k.id===t.dataset.id : false); if(k) o={x:k.x,y:k.y}; }
     fxG.cur={forme:fxG.forme,couleur:fxG.couleur,x:o.x,y:o.y,angle:0,taille:state.gridSize/2};
     gabDessine();
-  } else {
-    if(!fogCalque()){ histToast('Crée d’abord un calque'); return; }
-    if(fxB.rect){ const S=state.gridSize,i=Math.floor(mp.x/S),j=Math.floor(mp.y/S); fxB.drag={r:{x0:i,y0:j,x1:i,y1:j}}; fogDessine(); }
-    else { fxB.drag={}; fogPinceau(mp); }
   }
 },true);
 window.addEventListener('mousemove',e=>{
   if(fxG.cur){
     const mp=screenToMap(e.clientX,e.clientY), g=fxG.cur;
     g.angle=Math.atan2(mp.y-g.y,mp.x-g.x)*180/Math.PI; g.taille=Math.max(8,Math.hypot(mp.x-g.x,mp.y-g.y)); gabDessine();
-  } else if(fxB.drag){
-    const mp=screenToMap(e.clientX,e.clientY);
-    if(fxB.drag.r){ const S=state.gridSize; fxB.drag.r.x1=Math.floor(mp.x/S); fxB.drag.r.y1=Math.floor(mp.y/S); fogDessine(); }
-    else fogPinceau(mp);
   }
 });
 window.addEventListener('mouseup',()=>{
   if(fxG.cur){ if(fxG.cur.taille>12) state.gabarits.push(fxG.cur); fxG.cur=null; saveToStorage(); gabDessine(); }
-  if(fxB.drag){ const r=fxB.drag.r; if(r) fogCases(r.x0,r.y0,r.x1,r.y1,fxB.mode==='peindre'); fxB.drag=null; saveToStorage(); fogDessine(); }
 });
 window.addEventListener('keydown',e=>{
   if(window.MODE_JOUEUR||e.ctrlKey||e.metaKey||e.altKey) return;
   const tg=e.target.tagName; if(tg==='INPUT'||tg==='TEXTAREA'||tg==='SELECT') return;
-  const k=e.key.toLowerCase(); if(k==='k') setTool('gabarit'); else if(k==='b') setTool('brouillard');
+  const k=e.key.toLowerCase(); if(k==='k') setTool('gabarit');
 });
 fxPoseCouche(); fxPanel(); histReset();
 
@@ -3856,6 +3820,7 @@ function positionDeDrag(token, mp, e){
     if(grilleHex()){ const c=hexAimante(x,y); x=clamp(c.x,0,state.mapWidth); y=clamp(c.y,0,state.mapHeight); }
     else { x=clamp((Math.floor(x/S)+0.5)*S,0,state.mapWidth); y=clamp((Math.floor(y/S)+0.5)*S,0,state.mapHeight); }
   }
+  if(window.visionBloque && visionBloque(token,x,y)) return {x:token.x,y:token.y};
   if(trace.id!==token.id){ trace.id=token.id; trace.pts=[{x:token.x,y:token.y}]; trace.len=0; trace.seg=[]; trace.taille=token.size; }
   if(!trace.seg) trace.seg=[];
   const n=trace.pts.length, l=trace.pts[n-1];
@@ -4068,7 +4033,9 @@ traceCouche();
 histReset();
 
 </script>
-<script src="assets/JS/session.js"></script>
+<script src="carte/vision.js"></script>
+<script src="carte/table.js"></script>
+<script src="carte/session.js"></script>
 </body>
 
 </html>

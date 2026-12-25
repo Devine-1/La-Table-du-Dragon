@@ -1,10 +1,11 @@
 // Vision dynamique : murs, portes, fenêtres, lumières. Tracés libres, indépendants de la grille.
 // Les portées sont exprimées en cases. Pénombre : 25 % au-delà de la vue claire, voile à 70 %.
 (function () {
-  var ensemble = true, mode = '', debut = null, choisi = null, apercu = '', porteeLampe = 4, couleurLampe = '#ffb060', fxLampe = 'flamme', halo, halos = [], signature = '';
+  var memoire, courant, memChange = false, memRaz = null, memDernier = 0, mode = '', debut = null, choisi = null, apercu = '', porteeLampe = 4, couleurLampe = '#ffb060', fxLampe = 'flamme', halo, halos = [], signature = '';
   var dark, traits, panneau, bouton, tmp = {};
+  var DECALAGES = [[0, 0], [1, 0], [-1, 0], [0, 1], [0, -1], [1, 1], [-1, 1], [1, -1], [-1, -1]];
   function V() { var b = state.brouillard; return b.vision || (b.vision = { actif: false, murs: [], lampes: [] }); }
-  function portee(t) { return t.vision != null ? +t.vision : (t.owner || (t.dh && t.dh.kind === 'pj') ? 6 : 0); }
+  function portee(t) { return t.vision != null ? +t.vision : (t.owner || t.ctrl || (t.dh && t.dh.kind === 'pj') ? 6 : 0); }
 
   // Polygone visible depuis (x, y), limité à un carré de demi-côté R
   function polygone(x, y, R, murs) {
@@ -52,7 +53,7 @@
       degrade.addColorStop(0, c + '88'); degrade.addColorStop(0.6, c + '44'); degrade.addColorStop(1, c + '00');
       g.save(); chemin(g, halos[i]); g.clip(); g.fillStyle = degrade; g.beginPath(); g.arc(l.x, l.y, R, 0, 7); g.fill(); g.restore();
     });
-    if (dark.actif) { g.setTransform(1, 0, 0, 1, 0, 0); g.globalCompositeOperation = 'destination-out'; g.drawImage(dark, 0, 0); }
+    if (dark.actif) { g.setTransform(1, 0, 0, 1, 0, 0); g.globalCompositeOperation = 'destination-out'; g.drawImage(courant, 0, 0); }
   }
   function chemin(g, p) { g.beginPath(); p.forEach(function (q, i) { g[i ? 'lineTo' : 'moveTo'](q[0], q[1]); }); g.closePath(); }
   function toile(nom, w, h, k) {
@@ -63,20 +64,47 @@
     return g;
   }
   function voyants() {
-    if (window.MODE_JOUEUR) return state.tokens.filter(function (t) { return t.owner && t.owner === window.SESSION_MON_ID; });
+    if (window.MODE_JOUEUR) return state.tokens.filter(function (t) { return window.SESSION_MON_ID && (t.owner === window.SESSION_MON_ID || t.ctrl === window.SESSION_MON_ID); });
     return state.tokens.filter(function (t) { return t.id === apercu; });
   }
 
+  // ---- Mémoire d'exploration (côté joueur) : ce qui a été vu reste visible en voilé, sans les créatures ----
+  function cleMemoire() { return 'dhVisionMem:' + (window.SESSION_MON_ID || 'x') + ':' + state.mapWidth + 'x' + state.mapHeight + ':' + (mapImage.src || '').length; }
+  function chargerMemoire() {
+    try {
+      var o = JSON.parse(localStorage.getItem(cleMemoire()) || 'null'); memRaz = o ? o.raz : null;
+      if (!o || o.raz !== (V().raz || 0)) { memRaz = V().raz || 0; return; }
+      var img = new Image(); img.onload = function () { memoire.getContext('2d').drawImage(img, 0, 0, memoire.width, memoire.height); signature = ''; }; img.src = o.data;
+    } catch (e) { memRaz = V().raz || 0; }
+  }
+  function sauverMemoire() {
+    if (!memChange || Date.now() - memDernier < 5000) return;
+    memChange = false; memDernier = Date.now();
+    try { localStorage.setItem(cleMemoire(), JSON.stringify({ raz: V().raz || 0, data: memoire.toDataURL() })); } catch (e) {}
+  }
   function obscurite(k, w, h) {
+    var actif = obscuriteBrute(k, w, h);
+    var cg = courant.getContext('2d', { willReadFrequently: true });
+    cg.setTransform(1, 0, 0, 1, 0, 0); cg.clearRect(0, 0, w, h); cg.drawImage(dark, 0, 0);
+    if (actif && window.MODE_JOUEUR && V().memoire !== false) {
+      var g = dark.getContext('2d'); g.globalCompositeOperation = 'destination-out'; g.globalAlpha = 0.55; g.drawImage(memoire, 0, 0); g.globalAlpha = 1;
+    }
+    return actif;
+  }
+  function retenir(source) { if (window.MODE_JOUEUR) { memoire.getContext('2d').drawImage(source, 0, 0); memChange = true; } }
+  function obscuriteBrute(k, w, h) {
     var S = state.gridSize, v = V();
     var g = dark.getContext('2d', { willReadFrequently: true });
     g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, w, h);
     var globale = !window.MODE_JOUEUR && !apercu;   // vue d'ensemble du MJ
-    if (!v.actif || (globale && !ensemble)) return false;
+    if (!v.actif) return false;
     var loin = Math.max(state.mapWidth, state.mapHeight) * 2;
     g.globalCompositeOperation = 'source-over'; g.fillStyle = '#05060a'; g.fillRect(0, 0, w, h);
     var lumieres = v.lampes.map(function (l) { return { x: l.x, y: l.y, r: l.r }; });
-    var percer = function (forme) { g.globalCompositeOperation = 'destination-out'; chemin(g, forme); g.fill(); };
+    var percer = function (forme) {
+      g.save(); g.setTransform(k, 0, 0, k, 0, 0); g.globalCompositeOperation = 'destination-out'; chemin(g, forme); g.fill(); g.restore();
+      if (window.MODE_JOUEUR) { var m = memoire.getContext('2d'); m.save(); m.setTransform(k, 0, 0, k, 0, 0); chemin(m, forme); m.fillStyle = '#fff'; m.fill(); m.restore(); memChange = true; }
+    };
     if (v.jour) {
       // Plein jour : aucune limite de portée, seuls les murs et ouvrants fermés arrêtent la vue
       (globale ? state.tokens : voyants()).forEach(function (t) { percer(polygone(t.x, t.y, loin, v.murs)); });
@@ -111,10 +139,40 @@
       var vue = polygone(moi.x, moi.y, loin, v.murs);
       [['p', penombre, 0.3], ['c', claire, 1]].forEach(function (z) {
         z[1].globalCompositeOperation = 'destination-in'; chemin(z[1], vue); z[1].fill();
-        g.globalCompositeOperation = 'destination-out'; g.globalAlpha = z[2]; g.drawImage(tmp[z[0]], 0, 0); g.globalAlpha = 1;
+        retenir(tmp[z[0]]); g.globalCompositeOperation = 'destination-out'; g.globalAlpha = z[2]; g.drawImage(tmp[z[0]], 0, 0); g.globalAlpha = 1;
       });
     });
     return true;
+  }
+
+  // Brouillard épais : bords fondus puis volutes, uniquement là où il fait sombre
+  var tampon = document.createElement('canvas'), volutes = null;
+  function textureVolutes() {
+    var c = document.createElement('canvas'); c.width = c.height = 512;
+    var g = c.getContext('2d');
+    for (var i = 0; i < 90; i++) {
+      var x = Math.random() * 512, y = Math.random() * 512, r = 30 + Math.random() * 80;
+      var teinte = i % 2 ? '125,135,160' : '0,0,0';
+      // Recopié sur les bords voisins pour que le motif se répète sans couture
+      [-512, 0, 512].forEach(function (dx) { [-512, 0, 512].forEach(function (dy) {
+        var d = g.createRadialGradient(x + dx, y + dy, 0, x + dx, y + dy, r);
+        d.addColorStop(0, 'rgba(' + teinte + ',0.16)'); d.addColorStop(1, 'rgba(' + teinte + ',0)');
+        g.fillStyle = d; g.fillRect(x + dx - r, y + dy - r, 2 * r, 2 * r);
+      }); });
+    }
+    return c;
+  }
+  function brouillard(w, h, cellule) {
+    var g = dark.getContext('2d'), flou = Math.max(6, Math.round(cellule * 0.45)), m = flou * 2;
+    // Marge sombre autour de l'image : le flou ne doit pas éclaircir les bords de la carte
+    tampon.width = w + 2 * m; tampon.height = h + 2 * m;
+    var t = tampon.getContext('2d');
+    t.fillStyle = '#05060a'; t.fillRect(0, 0, tampon.width, tampon.height); t.clearRect(m, m, w, h); t.drawImage(dark, m, m);
+    g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.globalCompositeOperation = 'source-over';
+    g.clearRect(0, 0, w, h); g.filter = 'blur(' + flou + 'px)'; g.drawImage(tampon, -m, -m); g.filter = 'none';
+    g.globalCompositeOperation = 'source-atop';
+    g.fillStyle = g.createPattern(volutes || (volutes = textureVolutes()), 'repeat'); g.fillRect(0, 0, w, h);
+    g.restore();
   }
 
   function dessine() {
@@ -127,14 +185,21 @@
       });
       signature = '';
     }
+    [dark, halo, traits].forEach(function (c) { c.style.width = w0 + 'px'; c.style.height = h0 + 'px'; });
     var v = V();
-    var sig = JSON.stringify([v, ensemble, survol, apercu, mode, debut, choisi && choisi.id, w0, h0, state.gridSize,
-      state.tokens.map(function (t) { return [t.id, t.x, t.y, t.vision, t.noir, t.cache, t.owner]; })]);
+    var sig = JSON.stringify([v, state.systeme, state.scale, survol, apercu, mode, debut, choisi && choisi.id, w0, h0, state.gridSize,
+      state.tokens.map(function (t) { return [t.id, t.x, t.y, t.vision, t.noir, t.cache, t.owner, t.ctrl]; })]);
     var change = sig !== signature; signature = sig;
     var k = Math.min(1, 2048 / Math.max(w0, h0)), w = Math.round(w0 * k), h = Math.round(h0 * k);
     if (change) {
-      if (dark.width !== w || dark.height !== h) { dark.width = halo.width = traits.width = w; dark.height = halo.height = traits.height = h; }
+      if (dark.width !== w || dark.height !== h || !memoire) {
+        dark.width = halo.width = traits.width = w; dark.height = halo.height = traits.height = h;
+        memoire = document.createElement('canvas'); courant = document.createElement('canvas'); memoire.width = courant.width = w; memoire.height = courant.height = h;
+        if (window.MODE_JOUEUR) chargerMemoire();
+      }
+      if (window.MODE_JOUEUR && memRaz !== (v.raz || 0)) { memoire.getContext('2d').clearRect(0, 0, w, h); memRaz = v.raz || 0; memChange = true; }
       dark.actif = obscurite(k, w, h);
+      if (dark.actif) brouillard(w, h, state.gridSize * k);
       // Chez le MJ le voile reste transparent, pour garder toute la carte lisible
       dark.style.opacity = window.MODE_JOUEUR || apercu ? 1 : 0.55;
       halos = v.lampes.map(function (l) { return polygone(l.x, l.y, l.r * state.gridSize * 1.3, v.murs); });
@@ -145,6 +210,9 @@
         if (dark.actif) v.murs.forEach(function (m) { if (m.t !== 'mur' && eclaire(m, k, w, h)) ouvrant(g, m); });
       } else if (mode || v.actif) {
         v.murs.forEach(function (m) { if (m.t === 'mur') { g.lineCap = 'round'; ligne(g, m.a, m.b, '#ff5a5a', 5); } else ouvrant(g, m); });
+        if (v.spawn) {
+          g.strokeStyle = '#05ffa1'; g.lineWidth = 4; g.beginPath(); g.arc(v.spawn.x, v.spawn.y, 16, 0, 7); g.moveTo(v.spawn.x - 24, v.spawn.y); g.lineTo(v.spawn.x + 24, v.spawn.y); g.moveTo(v.spawn.x, v.spawn.y - 24); g.lineTo(v.spawn.x, v.spawn.y + 24); g.stroke();
+        }
         g.fillStyle = '#ffe28a';
         v.lampes.forEach(function (l) { g.beginPath(); g.arc(l.x, l.y, 9, 0, 7); g.fill(); });
         if (mode === 'mur' || mode === 'porte' || mode === 'fenetre') {
@@ -156,9 +224,10 @@
         }
       }
     }
+    sauverMemoire();
     dessineHalos(k, w, h);
     // Les tokens hors de vue sont masqués (réappliqué à chaque passage : les tokens sont redessinés par la carte)
-    var d = dark.getContext('2d'), miens = voyants().map(function (t) { return t.id; });
+    var d = courant.getContext('2d', { willReadFrequently: true }), miens = voyants().map(function (t) { return t.id; });
     mapWrapper.querySelectorAll('.token').forEach(function (el) {
       var t = state.tokens.find(function (x) { return x.id === el.dataset.id; }); if (!t) return;
       var cache = dark.actif && (window.MODE_JOUEUR || apercu) && miens.indexOf(t.id) < 0 && d.getImageData(Math.max(0, Math.min(w - 1, t.x * k)), Math.max(0, Math.min(h - 1, t.y * k)), 1, 1).data[3] > 230;
@@ -239,6 +308,7 @@
       var l = v.lampes.findIndex(function (x) { return Math.hypot(x.x - p[0], x.y - p[1]) < 15; });
       if (l >= 0) v.lampes.splice(l, 1);
       else { var i = v.murs.findIndex(function (m) { return distSeg(p, m) < 12; }); if (i >= 0) v.murs.splice(i, 1); }
+    } else if (mode === 'apparition') { v.spawn = { x: p[0], y: p[1] };
     } else if (mode === 'token') {
       choisi = state.tokens.filter(function (t) { return Math.hypot(t.x - p[0], t.y - p[1]) < state.gridSize * 0.7; })[0] || null;
       menu();
@@ -247,19 +317,28 @@
   }
 
   function el(tag, texte, parent) { var e = document.createElement(tag); if (texte) e.textContent = texte; (parent || panneau).appendChild(e); return e; }
+  // Équivalent réel d'une portée : 1,5 m par case en D&D 5e, sinon l'échelle choisie pour la carte
+  function distance(n) {
+    function fr(x) { return String(Math.round(x * 10) / 10).replace('.', ','); }
+    if (state.systeme === 'dnd5') return '= ' + fr(n * 1.5) + ' m';
+    var e = state.scale;
+    return e && e.pixelsPerUnit > 0 ? '= ' + fr(n * state.gridSize / e.pixelsPerUnit) + ' ' + (e.unitName || 'm') : '';
+  }
   function menu() {
     panneau.textContent = '';
     var v = V();
     el('button', v.actif ? 'Vision : activée' : 'Vision : désactivée').onclick = function () { v.actif = !v.actif; saveToStorage(); menu(); };
+    el('button', v.memoire === false ? 'Exploration : non mémorisée' : 'Exploration : mémorisée').onclick = function () { v.memoire = v.memoire === false; saveToStorage(); menu(); };
+    el('button', 'Effacer l’exploration des joueurs').onclick = function () { v.raz = (v.raz || 0) + 1; saveToStorage(); };
     el('button', v.jour ? 'Ambiance : plein jour' : 'Ambiance : nuit').onclick = function () { v.jour = !v.jour; saveToStorage(); menu(); };
-    var voile = el('button', ensemble ? 'Voile MJ : affiché' : 'Voile MJ : masqué');
-    voile.onclick = function () { ensemble = !ensemble; menu(); };
-    [['mur', 'Mur'], ['porte', 'Porte'], ['fenetre', 'Fenêtre'], ['ouvrir', 'Ouvrir / fermer'], ['lampe', 'Lumière'], ['token', 'Régler un token'], ['effacer', 'Effacer']].forEach(function (m) {
+    [['apparition', 'Point d’apparition'], ['mur', 'Mur'], ['porte', 'Porte'], ['fenetre', 'Fenêtre'], ['ouvrir', 'Ouvrir / fermer'], ['lampe', 'Lumière'], ['token', 'Régler un token'], ['effacer', 'Effacer']].forEach(function (m) {
       var b = el('button', m[1]); if (mode === m[0]) b.className = 'on';
       b.onclick = function () { mode = mode === m[0] ? '' : m[0]; debut = choisi = null; apercu = ''; menu(); };
     });
     function nombre(titre, valeur, fn) {
       var l = el('label', titre + ' '), i = el('input', '', l); i.type = 'number'; i.min = 0; i.step = 1; i.value = valeur; i.style.width = '60px';
+      var m = el('span', ' ' + distance(valeur), l);
+      i.oninput = function () { m.textContent = ' ' + distance(Math.max(0, +i.value || 0)); };
       i.onchange = function () { fn(Math.max(0, +i.value || 0)); saveToStorage(); };
     }
     if (mode === 'lampe') {
@@ -281,6 +360,10 @@
         cf.onchange = function () { t.fantome = cf.checked; saveToStorage(); };
       }
     }
+    if (v.spawn) el('button', 'Replacer les joueurs au point').onclick = function () {
+      var i = 0; state.tokens.forEach(function (t) { if (t.owner) { var o = DECALAGES[i++ % 9]; t.x = v.spawn.x + o[0] * state.gridSize; t.y = v.spawn.y + o[1] * state.gridSize; } });
+      saveToStorage(); if (window.renderTokens) renderTokens();
+    };
     var s = el('select'); el('option', 'Vue MJ', s).value = '';
     state.tokens.forEach(function (t) { el('option', 'Voir comme ' + t.name, s).value = t.id; });
     s.value = apercu; s.onchange = function () { apercu = s.value; mode = ''; debut = null; menu(); };
