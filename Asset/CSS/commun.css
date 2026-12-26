@@ -1,0 +1,293 @@
+/* ============================================================
+   commun.css : styles partagés par toutes les pages
+   - polices (déclarées une seule fois, chemins relatifs à ce fichier)
+   - boîtes de dialogue et toast (voir assets/JS/commun.js et acces.js)
+   ============================================================ */
+
+/* ---------- Polices ---------- */
+@font-face {
+  font-family: "Montserrat";
+  src: url("../Font/Montserrat-Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("../Font/Montserrat-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("../Font/Montserrat-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("../Font/Montserrat-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "League Spartan";
+  src: url("../Font/LeagueSpartan-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Merriweather";
+  src: url("../Font/Merriweather-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Merriweather";
+  src: url("../Font/Merriweather-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* ---------- Boîtes de dialogue et toast ---------- */
+.dhacces-fond {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  background: rgba(8, 8, 20, 0.65);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+.dhacces-boite {
+  background: var(--charcoal, #14162b);
+  color: var(--ink, #eeeef7);
+  border: 1px solid var(--rule, rgba(190, 194, 230, 0.25));
+  border-radius: 14px;
+  padding: 20px 22px;
+  width: min(360px, 100%);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
+  font-family: inherit;
+}
+.dhacces-titre {
+  margin: 0 0 12px;
+  font-size: 1rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border-bottom: 2px solid var(--rule, rgba(190, 194, 230, 0.25));
+  padding-bottom: 8px;
+}
+.dhacces-texte {
+  margin: 0 0 12px;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--muted, #a9a6c8);
+}
+.dhacces-champ {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 9px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--rule, rgba(190, 194, 230, 0.25));
+  background: rgba(255, 255, 255, 0.06);
+  color: inherit;
+  font: inherit;
+  font-size: 0.9rem;
+}
+.dhacces-champ:focus {
+  outline: 2px solid var(--accent, #a691d2);
+  outline-offset: 1px;
+}
+.dhacces-erreur {
+  min-height: 1.2em;
+  margin: 6px 0 0;
+  font-size: 0.78rem;
+  color: #ff9aa8;
+}
+.dhacces-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+  margin-top: 12px;
+}
+.dhacces-btn {
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.78rem;
+  font-weight: bold;
+  text-transform: lowercase;
+  border: 1px solid var(--rule, rgba(190, 194, 230, 0.25));
+  background: transparent;
+  color: var(--ink, #eeeef7);
+  border-radius: 999px;
+  padding: 7px 18px;
+}
+.dhacces-btn:hover {
+  border-color: var(--accent, #a691d2);
+}
+.dhacces-btn:focus-visible {
+  outline: 2px solid var(--accent, #a691d2);
+  outline-offset: 2px;
+}
+.dhacces-btn.principal {
+  background: var(--ink, #eeeef7);
+  color: var(--charcoal, #14162b);
+  border-color: var(--ink, #eeeef7);
+}
+.dhacces-btn.danger {
+  background: #ff9aa8;
+  border-color: #ff9aa8;
+  color: #1a0b10;
+}
+.dhacces-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  transform: translateX(-50%);
+  z-index: 99999;
+  max-width: min(90vw, 520px);
+  text-align: center;
+  background: var(--charcoal, #14162b);
+  color: var(--ink, #eeeef7);
+  border: 1px solid var(--rule, rgba(190, 194, 230, 0.25));
+  border-radius: 999px;
+  padding: 8px 18px;
+  font-size: 0.8rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+/* Les dialogues remplaçant alert()/confirm() passent au-dessus de tout */
+.dh-dialogue {
+  z-index: 100000;
+}
+/* Les messages gardent leurs retours à la ligne (\n) */
+.dh-message {
+  white-space: pre-line;
+  color: var(--ink, #eeeef7);
+}
+
+/* ---------- Sauvegarde de campagne (campagne.js) ---------- */
+/* Le bouton « Campagne » reprend le style des liens du menu de chaque page */
+button.bandeau-nav-campagne {
+  cursor: pointer;
+}
+.dh-campagne-boite {
+  width: min(440px, 100%);
+}
+.dh-campagne-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0;
+}
+.dh-campagne-rappel {
+  display: block;
+  margin: 10px 0 0;
+  font-size: 0.8rem;
+  color: var(--muted, #a9a6c8);
+}
+.dh-campagne-rappel select {
+  font: inherit;
+  margin-left: 4px;
+  padding: 3px 6px;
+  border-radius: 6px;
+  border: 1px solid var(--rule, rgba(190, 194, 230, 0.25));
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--ink, #eeeef7);
+}
+.dh-campagne-rappel select option {
+  color: #14162b;
+}
+.dh-rappel {
+  position: fixed;
+  left: 50%;
+  bottom: 70px;
+  transform: translateX(-50%);
+  z-index: 99998;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+  max-width: min(94vw, 560px);
+  background: var(--charcoal, #14162b);
+  color: var(--ink, #eeeef7);
+  border: 1px solid var(--accent, #a691d2);
+  border-radius: 14px;
+  padding: 10px 16px;
+  font-size: 0.8rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+}
+
+/* ---------- Plusieurs personnages (personnages.js) ---------- */
+.dhperso-boite {
+  width: min(640px, 100%);
+  max-height: 90vh;
+  overflow: auto;
+}
+.dhperso-liste {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 8px 0 12px;
+}
+.dhperso-ligne {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 10px;
+  border: 1px solid var(--rule, rgba(190, 194, 230, 0.25));
+  border-radius: 10px;
+}
+.dhperso-ligne.actif {
+  border-color: var(--accent, #a691d2);
+  background: rgba(166, 145, 210, 0.12);
+}
+.dhperso-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.dhperso-nom {
+  font-weight: bold;
+  overflow-wrap: anywhere;
+}
+.dhperso-badge {
+  align-self: flex-start;
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: var(--accent, #a691d2);
+  color: #14162b;
+}
+.dhperso-date {
+  font-size: 0.7rem;
+  color: var(--muted, #a9a6c8);
+}
+.dhperso-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.dhperso-actions .dhacces-btn {
+  padding: 4px 11px;
+  font-size: 0.72rem;
+}
+.dhacces-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+.dhperso-pied {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: flex-end;
+}

@@ -17,72 +17,55 @@
    ============================================================ */
 "use strict";
 
-var VERSION = "2026-12-21-17";
-var CACHE = "dh-" + VERSION;
+var VERSION = "2026-12-26-04";
+var CACHE = "dnd-" + VERSION;
 var DELAI_RESEAU_MS = 4000;
 
 var FICHIERS = [
   "./",
-  "index.html",
-  "catalogue.html",
-  "carte_interactive.html",
   "Compendium.html",
-  "ecran-mj.html",
-  "kohd.html",
-  "manifest.webmanifest",
-  "assets/CSS/commun.css",
-  "assets/CSS/fiche.css",
-  "assets/JS/acces.js",
-  "assets/JS/arme_principale.js",
-  "assets/JS/arme_secondaire.js",
-  "assets/JS/armure.js",
-  "assets/JS/artiste_martiale.js",
-  "assets/JS/ascendances.js",
-  "assets/JS/bestiaire.js",
-  "assets/JS/butin.js",
-  "assets/JS/carte.js",
-  "assets/JS/classes.js",
-  "assets/JS/catalogue_perso.js",
-  "assets/JS/commun.js",
-  "assets/JS/contenu_perso.js",
-  "assets/JS/campagne.js",
-  "assets/JS/personnages.js",
-  "assets/JS/communautes.js",
-  "assets/JS/consommable.js",
-  "assets/JS/domaines.js",
-  "assets/JS/environnements.js",
-  "assets/JS/export_pdf.js",
-  "assets/JS/fiche.js",
-  "assets/JS/fiche_pdf_modele.js",
-  "assets/JS/forme_bestiale.js",
-  "assets/JS/notes_session.js",
-  "assets/JS/pdf-lib.min.js",
+  "Grimoire.html",
+  "Matos.html",
+  "Monstre.html",
+  "Objets_Magique.html",
+  "carte_interactive.html",
+  "elixirs.html",
+  "familier.html",
+  "index.html",
+  "regles.html",
+  "Asset/CSS/commun.css",
+  "Asset/JS/acces.js",
+  "Asset/JS/campagne.js",
+  "Asset/JS/commun.js",
+  "Asset/JS/entete.js",
+  "Asset/JS/export-pdf.js",
+  "Asset/JS/forge.js",
+  "Asset/JS/pdf-lib.min.js",
+  "Asset/JS/site.json",
+  "Asset/JS/sorts.js",
+  "Asset/Font/CinzelDecorative-Bold.ttf",
+  "Asset/Font/CormorantGaramond-Regular.ttf",
+  "Asset/Font/CormorantGaramond-SemiBoldItalic.ttf",
+  "Asset/Font/EduNSWACTHandPre-Medium.ttf",
+  "Asset/Font/IMFellEnglish-Italic.ttf",
+  "Asset/Font/IMFellEnglish-Regular.ttf",
+  "Asset/Font/LeagueSpartan-ExtraBold.ttf",
+  "Asset/Font/MedievalSharp-Regular.ttf",
+  "Asset/Font/Merriweather-BoldItalic.ttf",
+  "Asset/Font/Merriweather-Italic.ttf",
+  "Asset/Font/Montserrat-Light.ttf",
+  "Asset/Font/Montserrat-Regular.ttf",
+  "Asset/Font/Montserrat-SemiBold.ttf",
+  "Asset/Font/Montserrat-Thin.ttf",
+  "Asset/Font/TopSecretStamp-Regular.ttf",
+  "Asset/image/Fond-DND.jpg",
+  "Asset/image/de20-180.png",
+  "Asset/image/d%C3%A9%2020.svg",
+  "carte/dnd-joueur.js",
+  "carte/peerjs.min.js",
   "carte/session.js",
-  "carte/vision.js",
   "carte/table.js",
-  "assets/JS/transformation.js",
-  "assets/Font/LeagueSpartan-ExtraBold.ttf",
-  "assets/Font/Merriweather-BoldItalic.ttf",
-  "assets/Font/Merriweather-Italic.ttf",
-  "assets/Font/Montserrat-Light.ttf",
-  "assets/Font/Montserrat-Regular.ttf",
-  "assets/Font/Montserrat-SemiBold.ttf",
-  "assets/Font/Montserrat-Thin.ttf",
-  "assets/Image/Arcane.svg",
-  "assets/Image/Codex.svg",
-  "assets/Image/Gr%C3%A2ce.svg",
-  "assets/Image/Lame.svg",
-  "assets/Image/Minuit.svg",
-  "assets/Image/Os.svg",
-  "assets/Image/Effroi.svg",
-  "assets/Image/Sagesse.svg",
-  "assets/Image/Splendeur.svg",
-  "assets/Image/Vaillance.svg",
-  "assets/Image/icone-192.png",
-  "assets/Image/icone-512-maskable.png",
-  "assets/Image/icone-512.png",
-  "assets/Image/icone-apple-180.png",
-  "assets/Image/onglet.svg"
+  "carte/vision.js"
 ];
 
 self.addEventListener("install", function (event) {
@@ -119,7 +102,7 @@ self.addEventListener("activate", function (event) {
         return Promise.all(
           noms
             .filter(function (n) {
-              return n.indexOf("dh-") === 0 && n !== CACHE;
+              return n.indexOf("dnd-") === 0 && n !== CACHE;
             })
             .map(function (n) {
               return caches.delete(n);

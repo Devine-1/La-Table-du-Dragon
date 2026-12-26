@@ -4,11 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Carte Interactive</title>
-<link rel="icon" type="image/svg+xml" href="assets/Image/onglet.svg">
-<link rel="stylesheet" href="assets/CSS/commun.css">
-<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="Asset/image/d%C3%A9%2020.svg">
+<link rel="stylesheet" href="Asset/CSS/commun.css">
 <meta name="theme-color" content="#14162b">
-<link rel="apple-touch-icon" href="assets/Image/icone-apple-180.png">
+<link rel="apple-touch-icon" href="Asset/image/de20-180.png">
 <style>
 :root {
   --bg:#050508;
@@ -911,9 +910,9 @@ body.mode-joueur #tokenDetail { display:none !important; }
   </div>
 </div>
 
-<script src="assets/JS/commun.js"></script>
-<script src="assets/JS/campagne.js"></script>
-<script src="assets/JS/acces.js"></script>
+<script src="Asset/JS/commun.js"></script>
+<script src="Asset/JS/campagne.js"></script>
+<script src="Asset/JS/acces.js"></script>
 <script>
 // Bandeau d'erreur : si une erreur JavaScript survient, elle s'affiche en bas de l'écran (utile pour la signaler)
 (function(){
@@ -2867,7 +2866,7 @@ function dhLireResumeActif(){
 function dhChargerBestiaire(cb){
   if(typeof BESTIAIRE_DATA!=='undefined') return cb(true);
   let sc = document.getElementById('dhBestiaireScript');
-  if(!sc){ sc = document.createElement('script'); sc.id='dhBestiaireScript'; sc.src='assets/JS/bestiaire.js'; document.head.appendChild(sc); }
+  if(!sc){ sc = document.createElement('script'); sc.id='dhBestiaireScript'; sc.src='Asset/JS/bestiaire.js'; document.head.appendChild(sc); }
   sc.addEventListener('load', ()=>cb(true));
   sc.addEventListener('error', ()=>cb(false));
 }
@@ -2918,7 +2917,7 @@ $('dhBtnMonstre').addEventListener('click', ()=>{
   if(picker.style.display!=='none'){ picker.style.display = 'none'; return; }
   $('dhNote').textContent = 'Chargement du bestiaire...';
   dhChargerBestiaire(ok=>{
-    if(!ok){ $('dhNote').textContent = 'Bestiaire introuvable (assets/JS/bestiaire.js).'; return; }
+    if(!ok){ $('dhNote').textContent = 'Bestiaire introuvable (Asset/JS/bestiaire.js).'; return; }
     $('dhNote').textContent = '';
     picker.style.display = '';
     dhRemplirMonstres();
@@ -3125,10 +3124,10 @@ function dndDepuisMonstre(m){
   const s = dndStatsMonstre(m);
   const pv = Math.max(0, Math.round(s.pv||0));
   return { kind:'mon', nom:String(m.name||'Monstre'), uid:m.uid||'', fp:(m.cr==null?'':String(m.cr)), type:(m.type?String(m.type):''),
-    pvMax:pv, pv:pv, pvTemp:0, ca:(s.ca==null?null:Math.round(s.ca)), vitesse:(s.vit==null?0:s.vit), init:Math.round(s.init||0), expr:s.expr||'', _img:s.img };
+    pvMax:pv, pv:pv, pvTemp:0, ca:(s.ca==null?null:Math.round(s.ca)), vitesse:(s.vit==null?0:s.vit), init:Math.round(s.init||0), expr:s.expr||'', _img:s.img, ...(window.dndExtrasMonstre ? dndExtrasMonstre(m) : {}) };
 }
 function dndDepuisResume(r){
-  return { kind:'pj', nom:String(r.nom||''), pvMax:Math.max(0,Math.round(dndNum(r.pvMax))), pv:Math.max(0,Math.round(dndNum(r.pv))),
+  return { kind:'pj', dd:r.dd, att:r.att, sv:r.sv, comp:r.comp, armes:r.armes, nom:String(r.nom||''), pvMax:Math.max(0,Math.round(dndNum(r.pvMax))), pv:Math.max(0,Math.round(dndNum(r.pv))),
     pvTemp:Math.max(0,Math.round(dndNum(r.pvTemp))), ca:(r.ca==null?null:Math.round(dndNum(r.ca))), vitesse:dndNum(r.vitesse), init:Math.round(dndNum(r.init)) };
 }
 function dndLireResumeActif(){
@@ -3324,6 +3323,7 @@ function renderTokenDndSheet(token){
   } else {
     h += '<div class="dnd-head"><h4>'+dhEsc(token.name)+'</h4></div><div class="dh-note">Aucune fiche D&amp;D liée (« Modifier » pour en importer une).</div>';
   }
+  if(d && window.dndDetails) h += dndDetails(d);
   h += '<div class="dnd-ini">';
   if(ini) h += '<div class="dnd-ini-val">Initiative : <b>'+dhEsc(ini.v)+'</b>'+(ini.d!=null?' <small>(d20 '+ini.d+' '+dndSg(ini.v-ini.d)+')</small>':'')+'</div>';
   h += '<button type="button" class="dh-btn" data-act="iniroll">'+(ini?'Relancer l\'initiative':'Lancer l\'initiative')+'</button> ';
@@ -4035,6 +4035,7 @@ histReset();
 </script>
 <script src="carte/vision.js"></script>
 <script src="carte/table.js"></script>
+<script src="carte/dnd-joueur.js"></script>
 <script src="carte/session.js"></script>
 </body>
 

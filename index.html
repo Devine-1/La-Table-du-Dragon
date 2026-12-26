@@ -1612,6 +1612,15 @@
             ca: n(C.ca, null),
             vitesse: n(C.vit),
             init: n(C.init),
+            dd: C.dd || null,
+            att: C.dd ? n(C.att) : null,
+            sv: AB.map(([k]) => ({ n: k.toUpperCase(), v: n(C.sv[k]), m: (st().sauvegardes || []).includes(k) || S.sv[k] ? 1 : 0 })),
+            comp: SK.map(([nom], i) => ({ n: nom, v: n(C.sk[i]), m: S.comp[nom] || 0 })),
+            armes: S.armes.filter((a) => a.n).map((a) => ({
+              n: a.n,
+              t: n((a.car == "f" ? Math.max(C.M.dex, C.M.for) : C.M[a.car || "for"]) + (a.p ? C.BM : 0) + (+a.b || 0)),
+              d: a.d || "",
+            })),
           };
         } catch (e) {
           return null;
@@ -3955,7 +3964,27 @@ ${blocs}
         ((o && o.traits) || [])
           .flatMap((x) => x.contenu || [])
           .filter((c) => c && c.type == "tableau");
+      /* PV modifiés sur la carte interactive : repris par la fiche */
+      function reprendrePvCarte() {
+        try {
+          const m = JSON.parse(localStorage.getItem("dnd-carte-pv"));
+          if (!m || m.nom !== S.nom) return false;
+          localStorage.removeItem("dnd-carte-pv");
+          S.pvc = Math.max(0, +m.pv || 0);
+          S.pvt = Math.max(0, +m.pvTemp || 0);
+          return true;
+        } catch (e) {
+          return false;
+        }
+      }
+      window.addEventListener("storage", (e) => {
+        if (e.key === "dnd-carte-pv" && reprendrePvCarte()) {
+          save();
+          render();
+        }
+      });
       async function render() {
+        if (reprendrePvCarte()) save();
         try {
           await chargerTables();
           const C = calc();
